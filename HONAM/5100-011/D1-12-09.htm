@@ -1,0 +1,485 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>D1-12-09 : 신호장치 고장에 의한 비상제동 체결</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "1.0_1";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-011 동력차 주요 고장(MF)" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>D1-12-09 : 신호장치 고장에 의한 비상제동 체결</h1>
+<p>&#160;</p>
+<p>7.1 D1-12-09 : 신호장치 고장에 의한 비상제동 체결</p>
+<p>7.1.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC58, EC59]</p>
+<p>● K3-1-U2200-T-025 &#160;&#160;열차 무선통신</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2600-T-402 &#160;&#160;신호장치 및 센서</p>
+<p>7.1.2 회로도</p>
+<p>7.1.3 블록 다이어그램</p>
+<p>그림 1. 신호장치와 차량간의 인터페이스</p>
+<p>그림 2. 정보 인터페이스</p>
+<table dir="ltr" style="table-layout: fixed; font-size: 13px; font-family: Arial, sans, sans-serif; 
+		 border-collapse: collapse; border: 1px solid #ccc;" cellspacing="0">
+	<colgroup>	<col width="100" />
+		<col width="100" />
+		<col width="100" />
+		<col width="100" />
+	</colgroup>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-top: 1px solid #353535; 
+			 border-right: 1px solid #5d5d5d; border-bottom: 1px solid #787878; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;" bgcolor="#D6D6D6">Type</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-top: 1px solid #353535; 
+			 border-right: 1px solid #5d5d5d; border-bottom: 1px solid #787878; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;" bgcolor="#D6D6D6">신호명</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-top: 1px solid #353535; 
+			 border-right: 1px solid #5d5d5d; border-bottom: 1px solid #787878; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;" bgcolor="#D6D6D6">기능</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-top: 1px solid #353535; 
+			 border-bottom: 1px solid #787878; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;" 
+			 bgcolor="#D6D6D6">V/NV</td>
+	</tr>
+	<tr style="height: 21px;">
+		<td rowspan="17" style="padding: 2px 3px 2px 3px; vertical-align: bottom; 
+			 border-right: 1px solid #5d5d5d; border-bottom: 1px solid #5d5d5d; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;"><div style="max-height: 372px;">
+			<span>입력</span>
+		</div></td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">QAV 
+		 (R-F-01, 02)</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">방향 
+		 제어기 위치-전진</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-bottom: 1px solid #5d5d5d; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">Vital</td>
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">RELCV 
+		 (<a href="javascript:TextPopup(this)" id="HotSpot38456" class="glossterm">R-EB-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot38456', 'POPUP38456');
+//]]></script><span class="glosstext" id="POPUP38456" style="display: none;"> [운전실 배전반]Relay 1 For Emergency Braking</span>)</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">열차 
+		 비상 제동 릴레이 상태 정보</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-bottom: 1px solid #5d5d5d; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">Non Vital</td>
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">RELFS 
+		 (SB ACTIVE)</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">상용 
+		 제동 장치 체결 상태</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-bottom: 1px solid #5d5d5d; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">Vital</td>
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">US/UM 
+		 (SINGLE UNIT MULTIPLE UNIT)</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">중련연결 
+		 상태</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-bottom: 1px solid #5d5d5d; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">Vital</td>
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">CAB 
+		 (<a href="javascript:TextPopup(this)" id="HotSpot44472" class="glossterm">R-SB-02</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot44472', 'POPUP44472');
+//]]></script><span class="glosstext" id="POPUP44472" style="display: none;"> [운전실 배전반]Relay 02 For Switch Box</span>/05)</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">CAB 
+		 상태</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-bottom: 1px solid #5d5d5d; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">Vital</td>
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">QBLGENE 
+		 (<a href="javascript:TextPopup(this)" id="HotSpot22697" class="glossterm">R-SB-15</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot22697', 'POPUP22697');
+//]]></script><span class="glosstext" id="POPUP22697" style="display: none;"> [운전실 배전반]Relay 15 For Switch Box</span>)</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">Sleeping 
+		 모드</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-bottom: 1px solid #5d5d5d; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">Vital</td>
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">ZTEST 
+		 (<a href="javascript:TextPopup(this)" id="HotSpot46144" class="glossterm">SW-TSPSTK-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot46144', 'POPUP46144');
+//]]></script><span class="glosstext" id="POPUP46144" style="display: none;"> [운전실 배전반]Switch For On-Board Signal Control Unit Test</span>)</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">시험 
+		 스위치</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-bottom: 1px solid #5d5d5d; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">Vital</td>
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">ZEXPL 
+		 (SW-MODE-01)</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">ERTMS/TVM 
+		 선택 스위치</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-bottom: 1px solid #5d5d5d; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">Vital</td>
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">ATSAK 
+		 (<a href="javascript:TextPopup(this)" id="HotSpot55976" class="glossterm">PB-AKATS-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot55976', 'POPUP55976');
+//]]></script><span class="glosstext" id="POPUP55976" style="display: none;"> [운전실 DESK]PB Switch For ATS Acknowledge</span>)</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">ATS 
+		 인지 버튼</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-bottom: 1px solid #5d5d5d; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">Vital</td>
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">ATS 
+		 RESET (R-RSATS-01)</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">ATS 
+		 재설정 버튼</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-bottom: 1px solid #5d5d5d; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">Non Vital</td>
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">ATS 
+		 SB (<a href="javascript:TextPopup(this)" id="HotSpot9123" class="glossterm">MC-IC-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot9123', 'POPUP9123');
+//]]></script><span class="glosstext" id="POPUP9123" style="display: none;"> [운전실 DESK]Powering Braking Control Lever</span> BL-01, BL-<a href="javascript:TextPopup(this)" id="HotSpot38629" class="glossterm">AUX</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot38629', 'POPUP38629');
+//]]></script><span class="glosstext" id="POPUP38629" style="display: none;"> [장치 용어]보조블럭(Auxiliary Block)</span>-01)</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">제동레버 
+		 - 상용제동 체결</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-bottom: 1px solid #5d5d5d; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">Vital</td>
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">ATS 
+		 EB<br />
+		(BL-01, BL-<a href="javascript:TextPopup(this)" id="HotSpot39978" class="glossterm">AUX</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot39978', 'POPUP39978');
+//]]></script><span class="glosstext" id="POPUP39978" style="display: none;"> [장치 용어]보조블럭(Auxiliary Block)</span>-01)</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">제동레버 
+		 - 비상제동 체결</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-bottom: 1px solid #5d5d5d; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">Vital</td>
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">BPAMV 
+		 1/2 (LS-PSTKARM-01/02)</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">TVM 
+		 수동 설정</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-bottom: 1px solid #5d5d5d; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">Non Vital</td>
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">BPDM 
+		 (LS-DRM-01)</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">TVM 
+		 해제</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-bottom: 1px solid #5d5d5d; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">Non Vital</td>
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">ZBGIS 
+		 (SW-BGIS-01)</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">제동 
+		 장치 상태</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-bottom: 1px solid #5d5d5d; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">Vital</td>
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">ZETCS(<a href="javascript:TextPopup(this)" id="HotSpot27998" class="glossterm">SW-PSTK-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot27998', 'POPUP27998');
+//]]></script><span class="glosstext" id="POPUP27998" style="display: none;"> [운전실 배전반]Switch For On-Board Signal Control Unit</span>)</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">PSTK 
+		 선택 스위치</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-bottom: 1px solid #5d5d5d; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">Vital</td>
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">ADC 
+		 (<a href="javascript:TextPopup(this)" id="HotSpot35317" class="glossterm">R-DACS-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot35317', 'POPUP35317');
+//]]></script><span class="glosstext" id="POPUP35317" style="display: none;"> [운전실 배전반]Relay For Door All Close</span>)</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">모든 
+		 승강문 닫힘</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-bottom: 1px solid #5d5d5d; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">Vital</td>
+	</tr>
+	<tr style="height: 21px;">
+		<td rowspan="5" style="padding: 2px 3px 2px 3px; vertical-align: bottom; 
+			 border-right: 1px solid #5d5d5d; border-bottom: 1px solid #353535; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;"><div style="max-height: 104px;">
+			<span>출력</span>
+		</div></td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">DEFFSB 
+		 (CRET-A/B)</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">견인기능 
+		 금지 명령</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-bottom: 1px solid #5d5d5d; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">Non Vital</td>
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">SECTAUTO</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">자동 
+		 전차선 절연구간 처리</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-bottom: 1px solid #5d5d5d; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">Non Vital</td>
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">RFU</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">비상제동 
+		 명령</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-bottom: 1px solid #5d5d5d; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">Vital</td>
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">DJMIN 
+		 A/B</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">Minor 
+		 default CB</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-bottom: 1px solid #5d5d5d; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">Non Vital</td>
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #353535; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">DJMAJ 
+		 A/B</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #353535; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">Major 
+		 default CB</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-bottom: 1px solid #353535; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">Non Vital</td>
+	</tr>
+</table>
+<p>표 1. 신호장치와 차량간의 인터페이스</p>
+<p>● 하기 고장코드 관련 블록 다이어그램 참조</p>
+<p>휠 센서 및 레이더 관련 : 51-12-15</p>
+<p>BTM 및 BTM 안테나 관련 : 51-12-22</p>
+<p>DMI(MMI) 관련 : 51-12-2A</p>
+<p>PSTK(MTORE) 관련 : 51-12-2F</p>
+<p>EVC <a href="javascript:TextPopup(this)" id="HotSpot7719" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot7719', 'POPUP7719');
+//]]></script><span class="glosstext" id="POPUP7719" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> BOX 관련 : 51-12-30</p>
+<p>TVM 2G/BSP 센서 관련 : 51-12-37</p>
+<p>7.1.4 고장코드 출력 논리식</p>
+<p>D1-12-09 = 1, if</p>
+<p>((/IC_RPSTK01+/IC_RPSTK02)*/(IC_REB01+IC_REB11))*(IC_SWPSTKA01+IC_SWPSTKB01)*PSTK_INIT_OK*(PSTK_EVCMODE_F+PSTK_CSD_STATE_F)*SB_KEY_ON*/PSTK_EB_TEST*/((PSTK_BTM_A1_STATE_F*PSTK_BTM_B1_STATE_F)+(PSTK_EVC_ANTENA_1_STATE_F*PSTK_EVC_ANTENA_2_STATE_F))*T5 
+ = 1</p>
+<p>● IC_RPSTK01(0) : PSTK 비상제동1</p>
+<p>● IC_RPSTK02(0) : PSTK 비상제동2</p>
+<p>● IC_REB01(0) : 비상제동</p>
+<p>● IC_REB11(0) : 비상제동</p>
+<p>● IC_SWPSTKA01(1) : PSTK SW &quot;ON&quot;</p>
+<p>● IC_SWPSTKB01(1) : PSTK SW &quot;ON&quot;</p>
+<p>● PSTK_INIT_OK(1) : PSTK 초기화 완료상태</p>
+<p>● PSTK_EVCMODE_F(1) : PSTK 시스템 고장1</p>
+<p>● PSTK_CSD_STATE_F(1) : PSTK 시스템 고장2</p>
+<p>● SB_KEY_ON(1) : SB 투입 동력차</p>
+<p>● PSTK_EB_TEST(1) : PSTK EB 시험 진행 중</p>
+<p>● PSTK_BTM_A1_STATE_F(1) : PSTK BTM A1 고장</p>
+<p>● PSTK_BTM_B1_STATE_F(1) : PSTK BTM B1 고장</p>
+<p>● PSTK_EVC_ANTENA_1_STATE_F(1) : PSTK Antenna1 고장</p>
+<p>● PSTK_EVC_ANTENA_2_STATE_F(1) : PSTK Antenna2 고장</p>
+<p>● T5 : 5초 지연</p>
+<p>7.1.5 검지 원칙</p>
+<p>SB가 투입된 동력차의 차상 신호장치가 초기화 완료상태이고, 차상신호장치 차단 스위치가 1/2 &quot;OFF&quot; 
+ 위치에 있지 않으며, 신호장치에 의한 비상제동 시험이 아닌 상태에서 아래와 같은 조건에 의해 비상제동이 체결된 경우가 5초 이상 
+ 지속되면 고장으로 검지한다.</p>
+<p>● 차상신호장치 시스템 고장1</p>
+<p>● 차상신호장치 시스템 고장2</p>
+<p>● 차상신호장치 BTM A/B 두 채널 모두 고장</p>
+<p>● 차상신호장치 EVC 안테나 1/2 두 채널 모두 고장</p>
+<p>7.1.6 고장의 결과</p>
+<p>● 동력차에 해당 고장이 발생 시 D1-12-09 코드가 저장된다.</p>
+<p>● &quot;차상신호장치 고장에 의한 비상제동 체결&quot; 메시지가 현시된다. - DU2</p>
+<p>● EB 표시등 점등 - DU1</p>
+<p>● PSTK 표시등 점등 - DU2</p>
+<p>● 차량에 비상제동이 체결된다.</p>
+<p>● PSTK-A 랙 및 B 랙에서 중고장이 발생한다.</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.1.7 진단</p>
+<p>● 신호장치 구성품간 연결 상태 점검</p>
+<p>☞ K3-1-U2500-T-407</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot26342" class="glossterm">CB-PSTKC1-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot26342', 'POPUP26342');
+//]]></script><span class="glosstext" id="POPUP26342" style="display: none;"> [운전실 배전반]Circuit Breaker 01 For PSTKC1</span>, CB-PSTKC2-01의 트립 여부 점검</p>
+<p>● 트립 된 차단기를 원위치 하여 시스템을 Reset 하여 복귀가 안 되면 고장부품을 교체하여야 한다.</p>
+<p>신호장치 구성품 관련 문제일 경우</p>
+<p>☞ K3-1-U2600-T-402 문서 참조</p>
+<p>고장코드 91-12-08, 51-12-05, 51-12-07, 51-12-13, 51-12-14, 51-12-22, 51-12-23, 
+ 51-12-26, 51-12-27이 존재할 가능성이 있으니 연계하여 점검한다.</p>
+<p>7.1.8 고장수리 및 시험</p>
+<p>● 고장부품을 교체한다. &#160;&#160;&#160;&#160;&#160;&#160;</p>
+<p>☞ K3-1-U2600-T-402</p>
+<p>● 필요시, 아래의 시험을 실시한다. </p>
+<p>● ATS/<a href="javascript:TextPopup(this)" id="HotSpot19188" class="glossterm">ATC</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot19188', 'POPUP19188');
+//]]></script><span class="glosstext" id="POPUP19188" style="display: none;"> [장치 용어]Automatic Train Control의 약어로 차상장치(PSTK)의 하나의 구성기능</span>/ATP 시험                                   K3-1-U2400-T-450</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

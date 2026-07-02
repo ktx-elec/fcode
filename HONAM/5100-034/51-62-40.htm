@@ -1,0 +1,101 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>51-62-40 : 방송장치 무선 랜 고장</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "10.0_31";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-034 기타 고장(OF) - 2/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+<h1>51-62-40 : 방송장치 무선 랜 고장</h1>
+<p>7.31 51-62-40 : 방송장치 무선 랜 고장</p>
+<p>7.31.1 참고 문서</p>
+<p>● K3-1-U2200-T-024 &#160;&#160;열차 방송장치</p>
+<p>● K3-1-U2200-T-027 &#160;&#160;객차 전기회로 [EC45]</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-406 &#160;&#160;방송/비디오, 인터콤, 알람장치</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>7.31.2 회로도</p>
+<p>7.31.3 블록 다이어그램</p>
+<p>그림 33. 편성내 무선랜 계통도</p>
+<p>7.31.4 고장코드 출력 논리식</p>
+<p>51-62-40 = 1, if PA_WIRELESSLAN_FT * T1 = 1</p>
+<p>● PA_WIRELESSLAN_FT(1) : 무선랜 고장</p>
+<p>● T1 : 1초 지연</p>
+<p>7.31.5 검지 원칙</p>
+<p>● 각 서버들의 상태 확인 응답내용 중에 네트워크 내부 JMP 장비 접속불가시</p>
+<p>● A/V 제어기가 각 서버로 상태 요구 시 해당 서버의 응답내용 중에 네트워크 접속장애가 발생했을 때</p>
+<p>● A/V 제어기는 T1 방송 제어랙의 PA CPU로 고장정보를 전달한다.</p>
+<p>● T1 방송 제어랙의 PA CPU는 고장정보를 TDCS로 전달한다.</p>
+<p>7.31.6 고장의 결과</p>
+<p>● 내부접속 실패 및 전원 &quot;OFF&quot;시 고장발생</p>
+<p>● 발생 위치 : T1 ~ T8 (중련 편성시 T1 ~ T16)</p>
+<p>7.31.7 진단 </p>
+<p>● 무선 랜 장치에 전원이 공급 되는지 점검</p>
+<p>전면의 전원작동램프를 확인한다.</p>
+<p>● 랜 케이블 점검</p>
+<p>서버를 통하여 서로 Ping 테스트를 실시한다.</p>
+<p>● 무선 랜 안테나 및 무선동축케이블 점검</p>
+<p>무선네트워크가 형성하는지 노트북 또는 PC로 확인한다.</p>
+<p>☞ K3-1-U2500-T-406 (필요시)</p>
+<p>7.31.8 고장수리 및 시험</p>
+<p>● 수리</p>
+<p>무선 랜 장치 교체</p>
+<p>무선 랜 안테나 교체</p>
+<p>무선 동축케이블 보완</p>
+<p>● 무선 접속을 통해 업로드 확인</p>
+<p>● 무선 접속을 통해 다운로드 확인</p>
+<p>☞ K3-1-U2500-T-406 (필요시)</p>
+<p>● 수리 후 TDCS에 동일 고장기록 발생유무 확인</p>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../../gate-check.js" data-root="../../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content="../.."/>
+	<meta name="gCommonRootRelPath" content="../.."/>
+  <meta name="gTopicId" content="1.3.0_335"/>
+  <script type="text/javascript" src="../../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../../template/single_page/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title> 53-41-40: WSP 자기대차 활주방지 고장</title>
+<meta name="rh-index-keywords" content="53-41-40"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX - 770 TS">
+        <span>KTX - 770 TS</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+<p>1.309. 53-41-40: WSP 자기대차 활주방지 고장<br/>1.309.1. 회로도</p>
+<p> </p>
+<p> </p>
+<p><br/>1.309.2. 블록 다이아그램</p>
+<p> </p>
+<p>1.309.3. 고장검지 로직<br/>53-41-40 = 1 if /WSP_COM_FLT * WSP_F_My * T1 = 1<br/>1) WSP_COM_FLT(1) : WSP 통신 고장<br/>2) WSP_F_My(1) : WSP 자기대차 활주방지 고장<br/>3) T1 : 1초 지연</p>
+<p>1.309.4. 검지원칙<br/>차량 초기전원 인가 시, 자기진단을 실시하고 활주방지 밸브에 순간 제어 전원을 공급하여 피드백 되는 밸브 동작 전류를 CHECK, 피드백 신호가 검지되지 않으면 고장검지 및 운행 중 활주방지제어장치를 진단하여 고장을 검지함. 제어 고장신호는 통신을 통하여 TCMS로 전송되고, TCMS는 고장코드 53-41-40을 저장한다.</p>
+<p>1.309.5. 고장의 결과<br/>1) 해당 고장이 발생 시 53-41-40 코드가 저장된다.<br/>2) “활주방지 고장”메시지 현시 - DU2<br/>3) 활주방지 램프점등 - DU1<br/>4) 해당대차 차단(BC COCK 또는 SR COCK 차단)<br/>5) 발생 위치 : TC1, M&#39;1, M1, M2, M&#39;2, TC2</p>
+<p>1.309.6. 고장수리 및 시험<br/>1) 해당 대차의 WSP 장치와 활주방비밸브 결선상태 점검<br/>2) 해당 대차의 활주방비밸브 교체 후 시험<br/>3) WSP CPU 보드 점검 및 교체 후 시험 K22-4-U2600-HQ-T-603<br/>4) 아래의 항목의 시험을 실시한다. <br/>- 활주방지시험</p>
+
+
+
+
+
+
+
+<br/>
+<p style="font-size:70%; text-align: center; color: blue;">수도권철도차량정비단 품질안전처 신뢰성관리부 </p>
+
+
+
+
+</body></html>

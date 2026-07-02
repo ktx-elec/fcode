@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="3.0_245"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/emu260/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>51-19-F2: 축전지 접지 고장</title>
+<meta name="rh-index-keywords" content="51-19-F2"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-이음 고장코드">
+        <span>KTX-이음 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+1.447. 51-19-F2: 축전지 접지 고장<br/>1.447.1. 회로도<p></p>
+<p>1.447.2. 블록 다이아그램<br/>해당사항 없음.</p>
+<p>1.447.3. 고장검지 로직<br/>51-19-F2 = 1 if /IV_CBZRBA01 * T2 = 1<br/>1) IV_CBZRBA01(1) : 축전지 접지<br/>2) T2 : 2초 지연</p>
+<p>1.447.4. 검지원칙<br/>열차 편성 내에 M2 차량에 CB-ZRBA-01와 PB-TSZR-01가 설치되어 있다.<br/>CB-ZRBA-01는 아래의 3가지 조건에 따라서 CB가 트립 될 수 있다.</p>
+<p>1) 편성 차량에 임의의 제어회로에서 전원(DC 100V)이 차체와 접촉으로 인한 접지고장 발생시 <br/>2) PB-TSZR-01를 취급 시 <br/>3) CI 접지계전기 동작 시 <br/>이때 CB 트립은 CB 보조 접점을 이용하여 신호를 M2차량 VCU에 전송한다.</p>
+<p>1.447.5. 고장의 결과<br/>1) 해당 고장이 발생 시 51-19-F2 코드가 저장된다.<br/>2) &quot;축전지 접지 고장&quot; 메시지 현시 - DU2<br/>3) 발생 위치 : M2</p>
+<p>1.447.6. 진단<br/>1) DU2 화면 고장현시 확인<br/>2) CB-ZRBA-01 트립 여부 점검<br/>가) 편성내 다른 임의의 CB 트립 여부 확인<br/>나) 차량 제어회로의 고장 여부 확인(차량배선, 차단기, 접촉기, 계전기, 기타 제어기) <br/>다) CI등의 장치내부 접지고장 발생여부 확인</p>
+<p>1.447.7. 고장수리 및 시험<br/>1) 접지 고장 발생 시 관련 회로/배선 수리 필요 <br/>2) 전장품 고장 시 전장품 수리 필요 <br/>3) 수리 후 CB-ZRBA-01를 복귀시켜 동일 고장 발생여부를 확인한다.</p>
+
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+</body></html>

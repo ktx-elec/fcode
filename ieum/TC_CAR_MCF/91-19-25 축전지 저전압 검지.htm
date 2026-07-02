@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="2.0_32"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/emu260/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>91-19-25: 축전지 저전압 검지</title>
+<meta name="rh-index-keywords" content="91-19-25"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-이음 고장코드">
+        <span>KTX-이음 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+<p><br/>1.31. 91-19-25: 축전지 저전압 검지<br/>1.31.1. 회로도</p>
+<p>1.31.2. 고장검지 로직<br/>91-19-25 = 1 if /BMS_COM_FLT * BATTERY LOW VOLTAGE FAULT * T2 = 1<br/>1) BMS_COM_FLT(1) : BMS 통신 고장<br/>2) BATTERY LOW VOLTAGE FAULT(1) : 축전지 저전압 검지 <br/>3) T2 : 2초 지연</p>
+<p>1.31.3. 검지원칙<br/>● 디지털 멀티미터를 이용하여 축전지 충전기의 출력 전압을 측정한다.<br/>● 비정상적인 전압이 측정 될 시, 다음 문서를 참고하여 해당 PT 보드를 교체한다. <br/>● 측정 전압이 정상임에도 OVUV가 발생하는 경우 제어기 보드의 문제로 판단하여 제어기 보드를 교체한다.<br/>● 고장 조건 : 75V 5%<br/>● 고장처리 및 재기동 : 3분 이내 3회 발생 시 중고장</p>
+<p>1.31.4. 고장의 결과<br/>축전지 충전기의 30kW 모듈 출력 필터 캐패시터 전압 및 최종 출력 전압이 고장 조건 미만인 경우 발생하며, 축전지 충전기의 동작을 정지한다.</p>
+<p>1.31.5. 고장수리 및 시험<br/>1) 고장부품을 교체한다. <br/>2) 축전지 충전기 기능시험 <br/>3) 수리 후 동일 고장 발생여부를 확인한다.</p>
+
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+
+</body></html>

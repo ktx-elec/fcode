@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="7.0_4"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/emu260/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>D1-22-04: 귀환회로 미접지 고장</title>
+<meta name="rh-index-keywords" content="D1-22-04"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-이음 고장코드">
+        <span>KTX-이음 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+<p>1.3. D1-22-04: 귀환회로 미접지 고장<br/>1.3.1. 회로도</p>
+<p>1.3.2. 블록 다이아그램</p>
+<p>1.3.3. 고장검지 로직<br/>D1-22-04 = 1 if MCB_ON * /MPHCU_COM_FLT * (GAP_CT_HV_02 &gt; 80) * T5 = 1<br/>1) MCB_ON(1) : MCB 투입 상태<br/>2) GAP_CT_HV_02 : M&#39;1/M&#39;2 차량의 주변압기 후단 전류 실효치(0 ~ 7750A) 차이<br/>3) MPHCU_COM_FLT(1) : MPHCU 통신 고장<br/>4) T5 : 5초 지연</p>
+<p>1.3.4. 검지원칙<br/>MCB 투입이후 TCMS는 M’1과 M’2의 CT-HV-02로 부터의 전류를 비교하여 80A 이상의 차이가 발생 시 고장을 검지하고, 현시 및 저장한다.<br/>1.3.5. 고장의 결과<br/>1) 해당 고장이 발생 시 D1-22-04 코드가 저장된다.<br/>2) &quot;귀환회로 미접지 고장&quot; 메시지 현시 - DU2<br/>3) 발생 위치 : 객차2, 객차5 (중련 편성 시 객차2, 객차5, 객차8, 객차11)</p>
+<p>1.3.6. 진단<br/>1) M’1 및 M’2차량의 차체와 대차, 대차와 레일간 접지상태 확인<br/>2) HTEB 내부 회로의 연결상태 확인</p>
+<p>1.3.7. 고장수리 및 시험<br/>1) 고장부품을 교체한다.<br/>2) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+</body></html>

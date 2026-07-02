@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="8.0_259"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/emu260/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>54-31-6C: 속도센서1 고장</title>
+<meta name="rh-index-keywords" content="54-31-6C"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-이음 고장코드">
+        <span>KTX-이음 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+
+1.41. 54-31-6C: 속도센서1 고장<br/>1.41.1. 회로도<p></p>
+<p>1.41.2. 블록 다이아그램</p>
+<p>1.41.3. 고장검지 로직<br/>54-31-6C = 1 if /CI_COM_FLT * PG1_FT * T1 = 1<br/>1) CI_COM_FLT(1) : C/I 통신 고장<br/>2) PG1_FT(1) : 속도센서1 고장<br/>3) T1 : 1초 지연</p>
+<p>1.41.4. 검지원칙<br/>PG1 출력을 측정하여 10초(10km/h 미만), 2초(10km/h 이상)간 PG 신호가 출력되지 않으면 PG 고장을 검지한다. 이 고장신호는 3분 2회 고장 시 통신을 통하여 TCMS로 전송되고, TCMS는 고장코드 54-31-6C를 저장한다.</p>
+<p>1.41.5. 고장의 결과<br/>주변환장치 에서는 경고장으로 처리하여 자동 재기동 실시<br/>1) 고장 발생 시점에 대한 FAULT EVENT 및 FAULT TRACE DATA 기록 후 3분 2회 고장 시 TCMS로 전송<br/>2) 컨버터 및 인버터 Gate 차단하고 주 접촉기(K-MK)를 개방(OPEN) 시킨다.<br/>3) 주변환장치 에서는 자동 재기동을 실시<br/>4) 자동 재기동을 실시 후 3분내 3회 이상 고장 발생 시 중고장으로 처리<br/>5) 중고장이 발생할 경우 주변환장치 제어기 상부 인터페이스 유니트(Interface Unit)상 FAULT LED (RED)가 점등된다.<br/>6) 주변환장치 제어기 상부 인터페이스 유니트(Interface Unit)상 RUN LED(Green)가 소등된다.</p>
+<p>1.41.6. 진단<br/>1) FAULT TRACE DATA를 검토하여 관련 신호등 외부 요인이 없는지 파악한다.다음문서를 참조한다.주변환장치 소프트웨어 설명서 K20-5-U3100-HQ-T-010<br/>2) 주변환장치의 CN2 커넥터 점검(핀 No. : 1~4, 6~9, 11~14, 16~19) <br/>3) PGI BOARD의 커넥터 점검(핀 No. : D26 ~ D20, Z26 ~ Z20)<br/>4) PGI BOARD 점검<br/>5) IDSP BOARD 점검<br/>1.41.7. 고장수리 및 시험<br/>진단 결과에 따라 필요시 해당 부분을 수정 보완 작업을 실시한 후 아래 순서에 의하여 확인 시험을 실시한다.<br/>1) 주변환장치 제어 전원 인가 후 속도센서1 고장 해제 확인(운전석 모니터)<br/>2) 주변환장치 제어기 상부 인터페이스 유니트(Interface Unit)상 FAULT LED(RED)가 소등되는지 확인한다.<br/>3) 주변환장치 제어기 상부 인터페이스 유니트(Interface Unit)상 RUN LED(Green)가 점등되는지 확인한다.<br/>4) 단독 제동시험 및 견인 시험 K20-5-U2400-HQ-T-301<br/>5) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+</body></html>

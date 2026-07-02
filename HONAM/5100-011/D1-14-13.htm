@@ -1,0 +1,198 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>D1-14-13 : 상용제동 PWM 채널이상 검지</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "1.0_7";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-011 동력차 주요 고장(MF)" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>D1-14-13 : 상용제동 PWM 채널이상 검지</h1>
+<p>7.7 D1-14-13 : 상용제동 <a href="javascript:TextPopup(this)" id="HotSpot31531" class="glossterm">PWM</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot31531', 'POPUP31531');
+//]]></script><span class="glosstext" id="POPUP31531" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> 채널이상 검지</p>
+<p>7.7.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC18]</p>
+<p>● K3-1-U2200-T-025 &#160;&#160;열차 무선통신</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-072 &#160;&#160;편성 공압회로</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2500-T-520 &#160;&#160;제동장치 및 공압계통</p>
+<p>● K3-1-U2600-T-408 &#160;&#160;속도지령장치</p>
+<p>● K3-1-U2600-T-525 &#160;&#160;제동 제어기</p>
+<p>7.7.2 회로도</p>
+<p>7.7.3 블록 다이어그램</p>
+<p>그림 9. 제동장치 BL <a href="javascript:TextPopup(this)" id="HotSpot26786" class="glossterm">PWM</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot26786', 'POPUP26786');
+//]]></script><span class="glosstext" id="POPUP26786" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> 이상 블록 다이어그램</p>
+<p>그림 10. 상용제동 <a href="javascript:TextPopup(this)" id="HotSpot17570" class="glossterm">PWM</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot17570', 'POPUP17570');
+//]]></script><span class="glosstext" id="POPUP17570" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> 채널이상 블록 다이어그램</p>
+<p>그림 11. 정보 인터페이스</p>
+<p>7.7.4 고장코드 출력 논리식</p>
+<p>D1-14-13 = 1, if ALL_ECU_PWM_ERR * /((/IC_CBBLCM01 + (IC_BLCMFA01 * 
+ MBL_PWM_ERR1)) * (/IC_CBBLCM02 + (IC_BLCMFA02 * MBL_PWM_ERR2))) * SB_KEY_ON 
+ * T3 = 1</p>
+<p>● ALL_ECU_PWM_ERR(1) : 모든 제동장치가 MVB로 <a href="javascript:TextPopup(this)" id="HotSpot60555" class="glossterm">PWM</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot60555', 'POPUP60555');
+//]]></script><span class="glosstext" id="POPUP60555" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> 채널이상 전송</p>
+<p>● IC_CBBLCM01(1) : BLCU1 전원공급 CB &quot;ON&quot;</p>
+<p>● IC_BLCMFA01(1) : BLCU1 고장</p>
+<p>● MBL_PWM_ERR1(1) : BLCU1로부터 입력되는 <a href="javascript:TextPopup(this)" id="HotSpot35496" class="glossterm">PWM</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot35496', 'POPUP35496');
+//]]></script><span class="glosstext" id="POPUP35496" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> 값 이상</p>
+<p>● IC_CBBLCM02(1) : BLCU2 전원공급 CB &quot;ON&quot;</p>
+<p>● IC_BLCMFA02(1) : BLCU2 고장</p>
+<p>● MBL_PWM_ERR2(1) : BLCU2로부터 입력되는 <a href="javascript:TextPopup(this)" id="HotSpot20881" class="glossterm">PWM</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot20881', 'POPUP20881');
+//]]></script><span class="glosstext" id="POPUP20881" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> 값 이상</p>
+<p>● SB_KEY_ON(1) : SB 투입 동력차</p>
+<p>● Tx : x초 지연</p>
+<p>*제동장치 BL <a href="javascript:TextPopup(this)" id="HotSpot22300" class="glossterm">PWM</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot22300', 'POPUP22300');
+//]]></script><span class="glosstext" id="POPUP22300" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> 이상 : dsb_error = 1,</p>
+<p>WHEN [{(pwm2_1 &lt; 5% ) + (pwm2_1 &gt; 95% )} * (dsb_cnt &gt; 20*1)} 
+ + {(pwm2_2 &lt; 5% ) + (pwm2_2 &gt; 95% )} * (dsb_cnt &gt; 20*1)}]</p>
+<p>dsb_error : <a href="javascript:TextPopup(this)" id="HotSpot11590" class="glossterm">pwm</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot11590', 'POPUP11590');
+//]]></script><span class="glosstext" id="POPUP11590" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> channel 이상 플래그</p>
+<p>pwm2_1 : 제동레버 pwm1</p>
+<p>pwm2_2 : 제동레버 pwm2</p>
+<p>dsb_cnt : 고장검지 카운터</p>
+<p>7.7.5 검지 원칙</p>
+<p>SB가 투입된 동력차에서 주 제동레버 제어기1(BLCU1)과 주 제동레버 제어기2(BLCU2) 중 1개 이상이 정상동작 상태인 
+ 경우 편성내 모든 제동장치로부터 <a href="javascript:TextPopup(this)" id="HotSpot35085" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot35085', 'POPUP35085');
+//]]></script><span class="glosstext" id="POPUP35085" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> 네트워크를 통해 상용제동 <a href="javascript:TextPopup(this)" id="HotSpot22250" class="glossterm">PWM</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot22250', 'POPUP22250');
+//]]></script><span class="glosstext" id="POPUP22250" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> 이상 검지가 3초 이상 지속적으로 전송되는 경우 CCU는 
+ "상용제동 <a href="javascript:TextPopup(this)" id="HotSpot26272" class="glossterm">PWM</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot26272', 'POPUP26272');
+//]]></script><span class="glosstext" id="POPUP26272" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> 채널이상 검지" 고장검지를 한다.</p>
+<p>*제동장치 BL <a href="javascript:TextPopup(this)" id="HotSpot35788" class="glossterm">PWM</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot35788', 'POPUP35788');
+//]]></script><span class="glosstext" id="POPUP35788" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> 이상</p>
+<p>주 제동레버 pwm1과 pwm2 신호가 5% 이하 또는 95% 이상 검지되는 시간이 1초 이상 지속되면 고장으로 검지한다.</p>
+<p>7.7.6 고장의 결과</p>
+<p>● 동력차에 해당 고장이 발생 시 D1-14-13 코드가 저장된다.</p>
+<p>● "상용제동 <a href="javascript:TextPopup(this)" id="HotSpot57209" class="glossterm">PWM</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot57209', 'POPUP57209');
+//]]></script><span class="glosstext" id="POPUP57209" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> 채널 이상" 검지 메시지 현시 - DU2</p>
+<p><a href="javascript:TextPopup(this)" id="HotSpot40555" class="glossterm">PWM</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot40555', 'POPUP40555');
+//]]></script><span class="glosstext" id="POPUP40555" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> 채널 신호 이상시 제동에 이상이 있다.</p>
+<p>비상제동을 사용하여 정지하여야 한다.</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>*제동장치 BL <a href="javascript:TextPopup(this)" id="HotSpot48648" class="glossterm">PWM</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot48648', 'POPUP48648');
+//]]></script><span class="glosstext" id="POPUP48648" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> 이상</p>
+<p><a href="javascript:TextPopup(this)" id="HotSpot9954" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot9954', 'POPUP9954');
+//]]></script><span class="glosstext" id="POPUP9954" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> Network Line(통신)으로 TDCS에 고장정보를 지속적으로 출력한다.</p>
+<p>CPU Board 전면 LED 디스플레이 정보의 스위치 SW8(C), SW9(0)으로 돌리면 고장정보 &quot;1&quot; 
+ 현시</p>
+<p>상용제동 체결 안됨.</p>
+<p>단, 비상제동은 유효함.</p>
+<p>7.7.7 진단</p>
+<p>● BLCU 장치에서의 점검 사항</p>
+<p>동력차 72V 전원의 유무를 CB-BLCM-01과 CB-BLCM-02의 앞단 1108번 라인에서 확인한다.</p>
+<p>동력차 배전반의 CB-BLCM-01과 <a href="javascript:TextPopup(this)" id="HotSpot24829" class="glossterm">CB-BLCM-02</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot24829', 'POPUP24829');
+//]]></script><span class="glosstext" id="POPUP24829" style="display: none;"> [운전실 배전반]Circuit Breaker For Brake Lever Control Unit 2</span> 트립 여부를 확인한다.</p>
+<p>SR 보드 전면 판넬에 현시된 고장코드를 확인한다. </p>
+<p>☞ K3-1-U2600-T-408</p>
+<p>트립 시 재 투입하여 <a href="javascript:TextPopup(this)" id="HotSpot26220" class="glossterm">PWM</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot26220', 'POPUP26220');
+//]]></script><span class="glosstext" id="POPUP26220" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> 값을 확인한다.</p>
+<p>KTX-호남 EMCO의 유지보수 소프트웨어인 Winmonext를 이용하여 BL 보드 입/출력 <a href="javascript:TextPopup(this)" id="HotSpot45289" class="glossterm">PWM</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot45289', 'POPUP45289');
+//]]></script><span class="glosstext" id="POPUP45289" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> 값을 점검한다.</p>
+<p>☞ NM5584 유지보수 설명서(KTX-산천 EMCO) &#160;&#160;KII-1-U3100-T-006</p>
+<p>R-ISBL-01의 여자(ON)상태 및 보조접점의 닫힘(ON) 상태를 1252A 라인, 1252B 라인 및 1254A 라인, 
+ 1254B 라인에서 점검한다.</p>
+<p>1252번 라인 및 1254 라인에서 전압을 점검하고 검지되면 주 제동레버 모듈 장치 또는 BL 보드를 교체한다.</p>
+<p>필요시, 주 제동레버의 위치 점검 </p>
+<p>☞ 공압장치 검수 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-420</p>
+<p>필요시, 주 제동레버 분해 점검 </p>
+<p>☞ K3-1-U2600-T-525</p>
+<p>필요시, KTX-호남 EMCO의 유지보수 소프트웨어인 Winmonext를 이용하여 BL-01을 교정한다. </p>
+<p>☞ NM5584 유지보수 설명서(KTX-산천 EMCO) &#160;&#160;KII-1-U3100-T-006</p>
+<p>*제동장치 BL <a href="javascript:TextPopup(this)" id="HotSpot7101" class="glossterm">PWM</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot7101', 'POPUP7101');
+//]]></script><span class="glosstext" id="POPUP7101" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> 이상</p>
+<p>CPU Board 전면 LED 디스플레이 정보의 스위치 SW8(0), SW9(0, 1)로 돌려서 <a href="javascript:TextPopup(this)" id="HotSpot31450" class="glossterm">PWM</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot31450', 'POPUP31450');
+//]]></script><span class="glosstext" id="POPUP31450" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> 입력값(%) 확인</p>
+<p>CPU Board 전면 LED 디스플레이 정보의 스위치 SW8(C), SW9(0)로 돌리면 고장정보 &quot;0&quot; 
+ 현시</p>
+<p><a href="javascript:TextPopup(this)" id="HotSpot6563" class="glossterm">ECU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot6563', 'POPUP6563');
+//]]></script><span class="glosstext" id="POPUP6563" style="display: none;"> [장치 용어]제동제어장치(Electric Control Unit)</span> IF2 카드 점검 및 교환</p>
+<p>☞ K3-1-U2500-T-520</p>
+<p>☞ K3-1-U2600-T-528</p>
+<p>Brake <a href="javascript:TextPopup(this)" id="HotSpot33098" class="glossterm">PWM</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot33098', 'POPUP33098');
+//]]></script><span class="glosstext" id="POPUP33098" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> 배선점검(1252C, 1252D, 1254C, 1254D)</p>
+<p>상용제동 작동상태 점검</p>
+<p>☞ K3-1-U2500-T-520</p>
+<p>고장코드 91-14-03, 91-14-04 이 존재할 가능성이 있으니 연계하여 점검한다.</p>
+<p>7.7.8 고장수리 및 시험</p>
+<p>● 제동레버 모듈 교체 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2600-T-525</p>
+<p>● 제동장치시험 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2500-T-520</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

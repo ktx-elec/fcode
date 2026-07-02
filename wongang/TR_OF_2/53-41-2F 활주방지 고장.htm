@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="10.0_69"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>53-41-2F : 활주방지 고장</title>
+</head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+1.61. 53-41-2F : 활주방지 고장 <br/> <br/> <p></p>
+<p>1.61.1. 참고 문서<br/>1) K14-1-U2200-T-027 객차 전기회로 [EC29 ~ EC37]<br/>2) K14-1-U2200-T-071 공압 설비<br/>3) K14-1-U2200-T-072 편성 공압회로<br/>4) K14-1-U2200-T-081 데이터 관리 및 전송<br/>5) K14-1-U2400-T-420 공압장치 검수<br/>6) K14-1-U2400-T-450 전반검수 시험<br/>7) K14-1-U2500-T-402 열차진단제어장치<br/>8) K14-1-U2500-T-603 제동장치 및 공압계통<br/>9) K14-1-U2600-T-631 제동 제어, 작동장치(제동 중계밸브 포함)<br/>1.61.2. 회로도</p>
+<p>1.61.3. 블록 다이어그램</p>
+<p>SPEED1<br/>측속도센서(해당대차)<br/>측속도센서(인접대차)<br/>차량로직회로<br/>마스콘제동지령<br/>BBCU(감쇄지령)<br/>제동레버제동지령<br/>해당대차의MB(동력차만)<br/>제동압력(압력센서)<br/>NOISEFILTER<br/>통신중계보드<br/>RS232<br/>MAX233<br/>IF2(전압변화회로)<br/>IF2(PWM READ)<br/>ASIC<br/>감시측 CPU<br/>차량로직회로<br/>인접대차로부터활주제어입력<br/>인접대차활주제어출력<br/>제어측 CPU<br/>IF2<br/>A/D채널<br/>COUNT<br/>PARKING<br/>PWM1-1<br/>ABRC<br/>PWM2-1<br/>BEA<br/>ACP<br/>DC 72A<br/>SWITCH<br/>SPEED2<br/>SPEED3<br/>SPEED4<br/>EB1EB2<br/>POWERING1-1<br/>BRAKING1-1<br/>HOLDING<br/>CPR<br/>POWERING1-2<br/>BRAKING1-2<br/>BRAKING2-1<br/>BRAKING2-2<br/>PWM1-2<br/>PWM2-2<br/>BCP<br/>DC 72B<br/>GND<br/>제어CPU FAIL<br/>150KPH 동작<br/>긴급제동시 고압제어 밸브 출력<br/>P72<br/>비상<br/>P72V<br/>NRBD 출력<br/>강제완해밸브<br/>BCV<br/>EBV<br/>HV1<br/>RV1<br/>RV2<br/>RV3<br/>RV4<br/>HV2<br/>HV3<br/>HV4</p>
+<p>그림 61. 제동장치 제어 개요도</p>
+<p><br/>1.61.4. 고장코드 출력 논리식<br/>53-41-2F = 1, if ECU_ANTI_SKID_F * T1 = 1<br/>1) ECU_ANTI_SKID_F(1) : 제동장치 활주방지 검지<br/>2) T1 : 1초 지연</p>
+<p>ECU_ANTI_SKID_F = 1 , if MVB(bc_error =1), WHEN {(bcdn &lt; 0.5) * (bc_error_cnt &gt; 20*1)}<br/>1) bc_error : bc 센서 에러 플래그<br/>2) bcdn : bc 센서신호 입력<br/>3) bc_error_cnt : 고장검지 카운터<br/>1.61.5. 검지 원칙<br/>BC압력센서로부터 신호 입력이 0.5V보다 작게 검지되는 시간이 1초 이상 지속되면 검지된다. 이 고장신호는 통신을 통하여 TDCS로 전송되고, TDCS는 고장코드 53-41-2F를 저장한다.</p>
+<p>1.61.6. 고장의 결과<br/>1) 고장기록에 활주방지 고장이 기록되고, <br/>2) 운전실 DU1 화면에 활주방지 램프 현시됨.<br/>3) 발생 위치 : 모든 ECU</p>
+<p>1.61.7. 진단<br/>1) BC압력센서(PM-BC1) 점검 및 교체다음문서를 참조한다. K14-1-U2500-T-603<br/>1) 배선, 공급전원(DC12V), 출력전압(완해시 1V) 점검(BCU 내부 B101, B102, B104)<br/>2) 해당 동력대차 전자제어장치(ECU) CPU Board 점검 및 교환 다음문서를 참조한다. K14-1-U2500-T-603, K14-1-U2600-T-631 <br/>3) 필요시, 모니터링 프로그램을 이용하여 고장기록 및 상태 DATA 점검Monitoring Program for ECU &amp; BBCU KII-1-U3100-1-T-028</p>
+<p>1.61.8. 고장수리 및 시험<br/>1) 완해 제동 반복(3회) <br/>1) 교체 후 시험 K14-1-U2600-T-631<br/>2) 아래 항목의 시험을 실시한다. K14-1-U2400-T-450<br/>가) 제동장치시험<br/>2) 수리 후 동일고장 발생여부를 확인한다.<br/>
+
+
+
+</p><p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+</body></html>

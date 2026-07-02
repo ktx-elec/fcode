@@ -1,0 +1,159 @@
+
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../../gate-check.js" data-root="../../../index.html"></script>
+ <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=2.5, user-scalable=yes" />
+<meta name="generator" content="Adobe RoboHelp 10" />
+<title>KTX 5010</title>
+<link rel="Stylesheet" href="../template/Android_Phone_Layout/mobile.css" type="text/css" />
+ <link rel="StyleSheet" href="../BSSCDHTM.css" type="text/css" /><script type="text/javascript" language="JavaScript">//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]></script><style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+<script type="text/javascript" src="../template/scripts/constants.js" language="JavaScript1.2"></script>
+<script type="text/javascript" src="../template/scripts/utils.js" language="JavaScript1.2"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js" language="JavaScript1.2"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js" language="JavaScript1.2"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js" language="JavaScript1.2"></script>
+<script type="text/javascript" src="../template/scripts/settings.js" language="JavaScript1.2"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js" language="JavaScript1.2"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js" language="JavaScript1.2"></script>
+<script type="text/javascript" src="../template/scripts/loadcsh.js" language="JavaScript1.2"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js" language="JavaScript1.2"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js" language="JavaScript1.2"></script>
+<script type="text/javascript" src="../template/scripts/showhidecontrols.js" language="JavaScript1.2"></script>
+<script type="text/javascript" src="../template/scripts/pageloader.js" language="JavaScript1.2"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js" language="JavaScript1.2"></script>
+<script type="text/javascript" src="../template/scripts/searchfield.js" language="JavaScript1.2"></script>
+<script type="text/javascript" language="JavaScript1.2">
+gRootRelPath = "..";
+gCommonRootRelPath = "../..";
+</script>
+<script type="text/javascript" language="JavaScript1.2">
+gTopicId = "8.0_24";
+</script>
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+
+<div class="header">
+	<table class="headertable">
+		<tr>
+			<td class="home"><a href="../homepage.htm"><img src="../template/Android_Phone_Layout/btn_home.png" alt="" style=" border:none; width:100%; max-width:44px;" border="0" /></a></td>
+			<td class="title">KTX 5010</td>
+			<td class="logo">&#160;</td>
+		</tr>
+	</table>
+</div>
+<div class="searchholder">
+	<table class="searchholdertable">
+		<tr>
+			<td><div class="wSearchField">
+				<input id="searchBox" class="wSearchField" type="search" data-placeholder="-찾기-" onkeydown="searchHelp(event, 'searchBox')" data-search="true" /><a class="wSearchLink" onclick="searchHelp(null, 'searchBox')" href="#"><img src="../template/Android_Phone_Layout/Search.png" alt="" class="wSearchLink" border="0" style="width:100%; max-width:44px" /></a> 
+				 
+			</div></td>
+		</tr>
+	</table>
+</div>
+<div class="contentholder">
+	<div class="options">
+		 
+	</div>
+	<div class="wTopic" id="rh_default_topic_placeholder_id">
+
+
+
+  <table style="width:100%; border:none; border-spacing:0px; padding:0px; background-color:transparent; margin-bottom: 5px;">
+   <tr style="vertical-align:middle">
+   <td style="text-align:left; border-width: 0 0 1px 0; border-style: solid; border-color: silver;">
+   <h1>44-15-01: (최소값에 의한) 제동관 압력센서 감시</h1>
+</td>
+   <td style="text-align:right"></td>
+</tr>
+  </table>
+<!-- Placeholder for topic body. -->
+  <div>
+   <p>6.9. 44-15-01: (최소값에 의한) 제동관 압력센서 감시</p>
+   <p>6.9.1. 사용된 관련문서</p>
+   <p>― K661-1-U2410-GL+T-001 유지보수 기술문서 “공통사항”</p>
+   <p>― K611-1-E1310-RB+T-009 동력차 LV 회로</p>
+   <p>― K611-11143B-E1332-RT+T015 제동 블록 다이어그램</p>
+   <p>― K661-1-U2510-GL+T-520 제동장치 확인</p>
+   <p>― K661-1-U2410-GL+T-450 전반검수(FGI)시험</p>
+   <p> K611-1-E1331-RT+T-019 Combining the brakes</p>
+   <p>6.9.2. 블록 다이어그램</p>
+   <p></p>
+   <p></p>
+   <p>6.9.3. 고장코드 출력 공식</p>
+   <p>44-15-01 = 1 if L_def_capteur_bas = 1</p>
+   <p></p>
+   <p>L_def_capteur_bas = 1 for Vpcg 
+   < 3.5 <?rh-glo_start class="glossterm" ?>mA<?rh-glo_end ?> for 30 s (4 consecutive tests)</p>
+   <p>L_def_capteur_bas: 압력센서 <a href="javascript:TextPopup(this)" id="HotSpot19755" class="glossterm">SE-PE-PB-01</a><script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+TextPopupInit('HotSpot19755', 'POPUP19755');
+//]]></script><span class="glosstext" id="POPUP19755" style="display: none;"> BP 압력 센서</span> 최소값(3.5 mA) 고장으로 간주하는 <a href="javascript:TextPopup(this)" id="HotSpot17766" class="glossterm">MBU</a><script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+TextPopupInit('HotSpot17766', 'POPUP17766');
+//]]></script><span class="glosstext" id="POPUP17766" style="display: none;"> 모터 블록 컴퓨터</span> 내부 변수</p>
+   <p>Vpcg: 압력센서 SE-PE-PB-01에 의한 제동관 BP 압력의 다시읽기로 간주하는 MBU 내부 변수</p>
+   <p></p>
+   <p>6.9.4. 감지 원칙</p>
+   <p>각 모터블록은 운전실 제동조작기의 작용을 지시하는 적용(제동) 또는 완해를 감지하도록 제동관 BP와 연결되어 있다. 압력센서 SE-PE-PB-01은 4-20mA의 범위안에서 압력/전류의 전환을 하게 하여 MB 전자제어장치에 의한 정보의 처리를 가능하도록 한다. <a href="javascript:TextPopup(this)" id="HotSpot47454" class="glossterm">MV</a><script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+TextPopupInit('HotSpot47454', 'POPUP47454');
+//]]></script><span class="glosstext" id="POPUP47454" style="display: none;"> 속도 측정 보드모터 블록 속도 측정 보드</span> 카드는 이 압력센서의 올바른 작동을 감시하여 최소값이 3.5 mA에 도달하면 고장으로 판단한다.</p>
+   <p></p>
+   <p>6.9.5. 고장의 결과</p>
+   <p>― 고장코드 44-15-01 및 컨텍스트 0과 3의 저장</p>
+   <p>― 시그널 L_deltapv(측정압력과 기준압력 사이의 차이를 감지)의 미승인 단, 비상제동(L_maurg = 1) 때는 예외</p>
+   <p>― BP 기준값을 '0'으로 셋팅(VRCG = 0)</p>
+   <p></p>
+   <p>6.9.6. 진단</p>
+   <p>이 고장은 제동관 압력측정센서 SE-PE-PB-01의 고장 또는 제동관 BP 압력의 전환고장을 나타내므로, 다음 사항을 확인한다.</p>
+   <p>― 다음 문서에 따른 압력센서 SE-PE-PB-01 K661-1-U2510-GL+T-520</p>
+   <p>"제동관 압력센서 SE-PE-BP-01" 제동장치의 확인</p>
+   <p>― <a href="javascript:TextPopup(this)" id="HotSpot14227" class="glossterm">PC_MNT</a><script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+TextPopupInit('HotSpot14227', 'POPUP14227');
+//]]></script><span class="glosstext" id="POPUP14227" style="display: none;"> 모터 블록 및 보조 블록 유지보수 진단 소프트웨어</span> 프로그램을 사용하여 모터블록전자제어장치(MBU) 랙의 완전 자기진단테스트 수행에 의한 <a href="javascript:TextPopup(this)" id="HotSpot37687" class="glossterm">IFPS</a><script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+TextPopupInit('HotSpot37687', 'POPUP37687');
+//]]></script><span class="glosstext" id="POPUP37687" style="display: none;"> 모터 블록 공압 제동 인터페이스 보드</span> 및 MV 카드</p>
+   <p>― MB 커플러 CF2</p>
+   <p>― 선번호 x0118A 및 x0118(x = 1, 2 또는 3은 관련 MB에 따라 달라짐)</p>
+   <p>― 커넥터</p>
+   <p></p>
+   <p>― MV 카드에서 변수 VMES_PCG에 대한 제어 패널의 생성을 통해 제동 적용(체결) 및 완해를 여러 번 시행하여 P C_MNT 프로그램의 인터페이스 PC_TAB에 의해 제동관 BP의 압력을 표시한다.</p>
+   <p></p>
+   <p></p>
+   <p>6.9.7. 고장수리 후의 시험</p>
+   <p>― PC_MNT 프로그램을 사용하여 모터블록전자제어장치(MBU) 랙의 완전 자기진단테스트 수행에 의한 고장수리 후, 고장코드의 없음</p>
+   <p></p>
+   <p>― 다음 문서에 따른 1인 제동시험 K661-1-U2410-GL+T-450</p>
+   <p></p>
+   <p style="text-align: center;"></p>
+   <p style="text-align: center;"><span style="font-size: 8pt; color: #000000;">수도권철도차량정비단 품질안전처 신뢰성관리부</span></p>
+  </div>
+ </div>
+	
+</div>
+</body>
+</html>

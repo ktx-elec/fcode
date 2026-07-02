@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="3.0_37"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>51-12-39 : PSTK 알람메시지8 : MVB 고장</title>
+<meta name="rh-index-keywords" content="51-12-39"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+
+<p>1.37. 51-12-39 : PSTK 알람메시지8 : MVB 고장<br/>1.37.1. 참고 문서<br/>1) K14-1-U2200-T-011 동력차<br/>2) K14-1-U2200-T-012 동력차 저전압 전기회로 [EC54]<br/>3) K14-1-U2200-T-025 열차 무선통신<br/>4) K14-1-U2200-T-081 데이터 관리 및 전송<br/>5) K14-1-U2400-T-410 전기장치 전반검수<br/>6) K14-1-U2400-T-450 전반검수 시험<br/>7) K14-1-U2500-T-402 열차진단제어장치<br/>8) K14-1-U2500-T-403 신호장치 및 신호현시장치<br/>9) K14-1-U2600-T-403 신호장치 및 센서<br/>1.37.2. 회로도</p>
+<p>1.37.3. 블록 다이어그램</p>
+<p><br/>1.37.4. 고장코드 출력 논리식<br/>51-12-39 = 1, if PSTK_MSG8_MVB_DEF * T2 = 1<br/>1) PSTK_MSG8_MVB_DEF(1) : PSTK가 MVB 고장 메시지 MVB로 전송<br/>2) T2 : 2초 지연</p>
+<p>PSTK_MSG8_MVB_DEF = 1, IF MVB(MSG8_MVB_DEF = 1), WHEN [(MVB_A_STATE = 2) * (MVB_B_STATE = 2) = 1]<br/>1) MSG8_MVB_DEF : 알람 메시지8 MVB 결함 내부 변수0 : 정상1 : 결함 (양쪽 통신 라인을 통하여 MVB 박스와 EVC간에 어떠한 정보의 교환 할 수 없음을 의미함) <br/>2) MVB_A_STATE : 신호장치(EVC) MVB 박스 A 상태 내부 변수0 : MVB 박스 A 상태 OK1 : MVB 박스 A 초기화2 : MVB 박스 A 결함<br/>3) MVB_B_STATE : 신호장치(EVC) MVB 박스 B 상태 내부 변수0 : MVB 박스 B 상태 OK1 : MVB 박스 B 초기화2 : MVB 박스 B 결함</p>
+<p>1.37.5. 검지 원칙 <br/>신호 장치(EVC)와 열차진단제어장치(TDCS)는 MVB 버스를 통하여 통신을 하는데, PSTK-A 랙에 연결된 MVB A 박스의 상태에 결함이 발생하면, MVB_A_STATE 변수가 2가 되어 통신으로 TDCS로 전송되고, TDCS는 고장코드 51-12-30을 기록하고, PSTK-B 랙에 연결된 MVB B 박스의 상태에 결함이 발생하면, MVB_B_STATE 변수가 2가 되어 통신으로 TDCS로 전송되고, TDCS는 고장코드 51-12-31을 기록한다. 이때, 동시에 MVB_A_STATE 변수가 2가 되고, MVB_B_STATE 변수가 2가 되면 MSG8_MVB_DEF 변수는 1이 되어 통신으로 TDCS로 전송되고, TDCS는 고장코드 51-12-39를 저장한다.<br/>1.37.6. 고장의 결과<br/>1) 양쪽 통신라인을 통해 MVB박스와 EVC간에 어떠한 정보도 교환할 수 없다.<br/>2) 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>1.37.7. 진단 <br/>1) PSTK 랙의 전원 공급라인 CB-PSTKC1-01, CB-PSTKC2-01, 및 SW-PSTK-01을 점검하여 공급전압 상태를 확인한다.<br/>1) PSTK-A 랙과 PSTK-B 랙의 CCTE 카드의 LED 점등 상태를 점검한다. K14-1-U2200-T-081, K14-1-U2500-T-403<br/>2) PSTK-A 랙과 MVB BOX1 간의 배선 상태를 점검한다, 또한 PSTK-B 랙과 MVB BOX2 간의 배선 상태를 점검한다.<br/>3) PCSAM 소프트웨어로 PSTK 내부 결함 기록을 조사한다.<br/>4) PSTK-A 랙, 또는 MVB BOX1의 작동 상태 점검 및 교체 또한 PSTK-B 랙, 또는 MVB BOX2의 작동 상태 점검 및 교체</p>
+<p>1.37.8. 고장수리 및 시험<br/>1) 고장부품을 교체한다. K14-1-U2600-T-403<br/>2) ATS/ATC/ATP 시험 K14-1-U2400-T-450<br/>3) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+
+</body></html>

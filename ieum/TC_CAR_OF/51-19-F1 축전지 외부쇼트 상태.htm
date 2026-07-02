@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="3.0_244"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/emu260/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>51-19-F1: 축전지 외부쇼트 상태</title>
+<meta name="rh-index-keywords" content="51-19-F1"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-이음 고장코드">
+        <span>KTX-이음 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+<p>1.180. 51-19-F1: 축전지 외부쇼트 상태<br/>1.180.1. 회로도</p>
+<p><br/>1.180.2. 블록 다이아그램</p>
+<p>1.180.3. 고장검지 로직<br/>51-19-F1 = 1 if /BMS_COM_FLT * SHORT * T2 = 1<br/>1) BMS_COM_FLT(1) : BMS 통신 고장<br/>2) SHORT(1) : 축전지 외부쇼트 상태<br/>3) T2 : 2초 지연</p>
+<p>1.180.4. 검지원칙<br/>1) PRE-CHARGING 동작 중에 PRE-DCK를 CLOSE한 후 외부전압 측정값이 축전지 전압의 40%이하인 경우 검지.<br/>2) RUN MODE 중에 외부전압 측정값이 축전지 전압의 40%이하인 경우 검지.</p>
+<p>1.180.5. 고장의 결과<br/>축전지의 방전 접촉기(DCK), 돌입전류 방지 접촉기(PRE-DCK)가 OFF되어 방전이 불가능한 상태가 된다. TCMS에 SHORT 알람이 송신된다.</p>
+<p>1.180.6. 고장수리 및 시험<br/>축전지 외부의 배선에서 (+), (-)가 서로 붙은 곳이 없는지 확인한다. 이후에는 CB-BMS-01, 02를 통해 MBMS를 reset한 후에 고장검지여부를 확인한다.</p>
+
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+</body></html>

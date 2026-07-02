@@ -1,0 +1,106 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>51-13-2F : ATESS JRU 초기화 고장검지</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "3.0_55";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-013 동력차 기타 고장(OF) - 1/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>51-13-2F : ATESS JRU 초기화 고장검지</h1>
+<p>7.55 51-13-2F : ATESS JRU 초기화 고장검지</p>
+<p>7.55.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC53]</p>
+<p>● K3-1-U2200-T-025 &#160;&#160;열차 무선통신</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2500-T-400 &#160;&#160;속도계 및 속도연산장치</p>
+<p>● K3-1-U2600-T-407 &#160;&#160;속도연산장치</p>
+<p>7.55.2 회로도</p>
+<p>7.55.3 블록 다이어그램</p>
+<p>7.55.4 고장코드 출력 논리식</p>
+<p>51-13-2F = 1, if SB_KEY_ON * JRU_NOT_INITAIL_DEFAULT * T1 = 1</p>
+<p>● SB_KEY_ON(1) : SB 투입 동력차</p>
+<p>● JRU_NOT_INITAIL_DEFAULT(1) : JRU 초 지연기화 고장</p>
+<p>● T1 : 1초 지연</p>
+<p>JRU_NOT_INITAIL_DEFAULT = 1, if <a href="javascript:TextPopup(this)" id="HotSpot26809" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot26809', 'POPUP26809');
+//]]></script><span class="glosstext" id="POPUP26809" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span>(FAULT 13 = 1), WHEN [E_JRU_INIT_TOO_LONG 
+ = 1]</p>
+<p>● FAULT 13 : ATESS JRU 초기화 감시 내부 변수</p>
+<p>● E_JRU_INIT_TOO_LONG : JRU 기능의 초기상태 내부 변수</p>
+<p>7.55.5 검지 원칙</p>
+<p>SB가 투입된 동력차에서 JRU 소프트웨어의 초기화 시간이 너무 길다고 판단이 되면, 내부고장코드 FAULT 13의 변수가 
+ 1이 되어 통신으로 TDCS로 전송되고, TDCS는 고장코드 51-13-2F를 기록한다.</p>
+<p>7.55.6 고장의 결과</p>
+<p>● JRU 기능이 초기화 되지 않았다.</p>
+<p>● 신호장치에서 전송되는 정보를 기록할 준비가 되지 않았다</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.55.7 진단 </p>
+<p>● CJRU 카드 전면의 디스플레이 창에 &quot;DEF&quot;가 표시되는지 확인한다.</p>
+<p>● CJRU 카드 전면의 디스플레이 창에 &quot;D13&quot;이 표시되는지 확인한다.</p>
+<p>● MVA 소프트웨어로 ATESS 내부 결함 기록을 조사한다.</p>
+<p>● CJRU 카드 전면의 LED가 &quot;ON&quot; 상태인지 점검한다.</p>
+<p>● CJRU 카드의 점검 및 교체</p>
+<p>☞ K3-1-U2500-T-400, K3-1-U2600-T-407</p>
+<p>7.55.8 고장수리 및 시험</p>
+<p>● MVA 소프트웨어로 ATESS 내부 결함 기록을 삭제한다.</p>
+<p>● 아래 항목의 시험을 실시한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>TSL</p>
+<p>운전자 경계장치</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

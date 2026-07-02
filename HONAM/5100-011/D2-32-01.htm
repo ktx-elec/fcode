@@ -1,0 +1,127 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>D2-32-01 : 동력전달장치 불균형 검지</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "1.0_21";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-011 동력차 주요 고장(MF)" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>D2-32-01 : 동력전달장치 불균형 검지</h1>
+<p>7.21 D2-32-01 : 동력전달장치 불균형 검지</p>
+<p>7.21.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC66]</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-430 &#160;&#160;기계장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2500-T-623 &#160;&#160;동력전달장치</p>
+<p>● K3-1-U2600-T-624 &#160;&#160;동력전달장치</p>
+<p>7.21.2 회로도</p>
+<p>Tripod Unbalance &amp; Parking Brake</p>
+<p>7.21.3 블록 다이어그램</p>
+<p>그림 38. 정보 인터페이스</p>
+<p>7.21.4 고장코드 출력 논리식</p>
+<p>D2-32-01 = 1, if MR_OV_7 * (IC_CCISTUx + (IC_PSTUx * /BGCUTx * /SAVED_BGCUTx)) 
+ * T1</p>
+<p>● MR_OV_7(1) : 주공기압 7.0Bar 이상</p>
+<p>● IC_CCISTUx(1) : x대차 동력전달장치 불균형 BYPASS</p>
+<p>● IC_CCISPKx(1) : x대차 동력전달장치 불균형 BYPASS</p>
+<p>● IC_PSTUx(1) : x대차 동력전달장치 불균형</p>
+<p>● BGCUTx(1) : x대차 차단</p>
+<p>● SAVED_BGCUTx(1) : x대차 차단 기록상태</p>
+<p>● T1 : 1초 지연</p>
+<p>7.21.5 검지 원칙</p>
+<p>차량의 주공기 압력이 정상상태(7.0 Bar 이상)에서 임의 대차가 차단상태가 아니고, 내부 메모리에 대차가 차단된 것으로 
+ 저장된 것이 없는 상태에서 동력전달장치 불균형 정보(IC-PSTU01, IC-PSTU02)가 인가되거나, 동력전달장치 검지회로 
+ 바이패스 정보(IC-CCISTU01, IC-CCISTU02)가 인가되면 CCU는 고장을 검지한다. CCU는 동력전달장치 불균형이 
+ 검지된 대차를 담당하는 모터블럭을 <a href="javascript:TextPopup(this)" id="HotSpot49525" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot49525', 'POPUP49525');
+//]]></script><span class="glosstext" id="POPUP49525" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> 네트워크를 이용하여 명령을 전달하여 차단시킨다.</p>
+<p>견인력의 동력전달 과정에서 비정상적인 어떤 힘이 가해지면 차축 기어 감속기 장치에 연결된 리액션 암은 제동 명령 스토퍼를 
+ 치게 된다. PS-TU-01, PS-TU-02의 압력이 4.7Bar 이하로 떨어지면 CCU는 동력전달장치 불균형 검지용 신호 
+ IC-PSTU1과 IC-PSTU2의 신호를 검지하여 해당 고장코드를 저장한다.</p>
+<p>참고로 CCU에 차량제어 신호를 통한 동력전달장치 불균형 검지신호 또는 통신에 의한 동력전달장치 불균형 신호가 인가되면, 
+ CCU는 동력전달장치 불균형 고장검지에 의한 비상제동 명령(기계적 고장신호) 신호를 출력한다.</p>
+<p>7.21.6 고장의 결과</p>
+<p>● 동력차에 해당 고장이 발생 시 D2-32-01 코드가 저장된다.</p>
+<p>● &quot;동력전달장치 불균형 검지&quot; 메시지 현시 - DU2</p>
+<p>● 기계적 고장 램프 점등 - DU1</p>
+<p>● 비상제동 램프 점등 - DU1</p>
+<p>● 모터블럭 차단상태 - DU1</p>
+<p>● 견인고장 (MBTT01) 램프점등 - DU1</p>
+<p>● 주차제동 램프점등 - DU2</p>
+<p>● CCU에서 비상제동 명령 신호를 출력한다.</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.21.7 진단</p>
+<p>● 트리포드 불균형 압력스위치(Tripod Unbalance Pressure Switch PS-TU1/2)의 상태를 점검하고 
+ <a href="javascript:TextPopup(this)" id="HotSpot30407" class="glossterm">TDCS</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot30407', 'POPUP30407');
+//]]></script><span class="glosstext" id="POPUP30407" style="display: none;"> [장치 용어]열차 진단 및 제어장치(Train Diagnostic and Contorl System)</span> 입력신호의 변화를 확인한다.</p>
+<p>● 동력전달장치 점검 및 그리스 주입</p>
+<p>☞ K3-1-U2500-T-623</p>
+<p>● 세이프 셋의 복구</p>
+<p>☞ K3-1-U2600-T-624</p>
+<p>● 다음의 경우에는 트라이포드 샤프트를 교체한다.</p>
+<p>가이드 샤프트의 슬라이딩 면에 과다한 그리스 누유 발생시</p>
+<p>가이드 샤프트에 외부 충격에 의한 파손 발생시</p>
+<p>균형추(Balance Weight)에 이상</p>
+<p>발견시</p>
+<p>씰 주유구(Seal Nipple)의 낙실 발견시</p>
+<p>☞ K3-1-U2600-T-6247.21.8 고장수리 및 시험</p>
+<p>● 고장부품을 교체한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2600-T-624</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

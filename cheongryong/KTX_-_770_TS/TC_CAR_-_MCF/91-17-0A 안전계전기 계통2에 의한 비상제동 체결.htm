@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../../gate-check.js" data-root="../../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content="../.."/>
+	<meta name="gCommonRootRelPath" content="../.."/>
+  <meta name="gTopicId" content="1.2.0_17"/>
+  <script type="text/javascript" src="../../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../../template/single_page/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>91-17-0A: 안전계전기 계통2에 의한 비상제동 체결</title>
+<meta name="rh-index-keywords" content="91-17-0A"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX - 770 TS">
+        <span>KTX - 770 TS</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+<p>1.17. 91-17-0A: 안전계전기 계통2에 의한 비상제동 체결<br/>1.17.1. 회로도</p>
+<p>1.17.2. 고장검지 로직<br/>91-17-0A = 1 if SB_KEY_ON * (/IC_CBEBC02 + (IC_CBEBC02 * /IC_REM02 * IC_RVA01 * IC_RPSTK01 * IC_RPSTK02 * IC_RTSL01 * IC_RTRPEB01 * /(/(IC_RVA01 * IC_RPSTK01 * IC_RPSTK02 * IC_RTSL01 * IC_RTRPEB01) * /(IC_REM01 * IC_REM02)))) * T2 = 1<br/>1) SB_KEY_ON(1) : SB투입 제어차<br/>2) IC_CBEBC02(1) : 안전장치 비상제동회로2 전원공급정상<br/>3) IC_REM01(1) : 안전장치에 의한 비상제동 조건01<br/>4) IC_REM02(1) : 안전장치에 의한 비상제동 조건02<br/>5) IC_RVA01(1) : Vigilance 제어기 동작 정상<br/>6) IC_RPSTK01, IC_RPSTK02(1) : PSTK 비상제동<br/>7) IC_RTSL01(1) : 속도제한장치(TSL) 비상제동 아님<br/>8) IC_RTRPEB01(1) : 열차방호장치에 의한 비상제동 아님 명령<br/>9) Tx : x초 지연</p>
+<p>1.17.3. 검지원칙<br/>SB가 투입된 운전실에서 안전계전기 계통1 전원공급 CB(CB-EBC-02)가 트립되거나 CB는 정상이고 아래 조건 중 하나라도 만족하지 않는 상태에서 안전계전기 계통1 릴레이 정보가 LOW로 인가되는 경우<br/>1) VDS에 의한 비상제동<br/>2) 신호장치에 의한 비상제동<br/>3) TSL에 의한 비상제동<br/>4) TRPU(열차방호장치)에 의한 비상제동</p>
+<p>1.17.4. 고장의 결과<br/>1) 신호장치, TCMS(VA,TSL), 열차방호장치가 정상 기동되면 R-EM-02를 여자 시킨다.<br/>2) 이 계전기 접점은 비상제동라인에 있어 계전기(R-EM-02)가 소자 시 차량은 비상제동이 체결된다.</p>
+<p>1.17.5. 진단<br/>1) 해당 안전장치가 정상인 상태로 조치를 하거나 해당 BY-PASS 스위치(SW-VA-01,SW-CGSP-01, SW-TSL-01, SW-EBIS-01) 또는 SW-EMIS-01를 취급하면 R-EM-01가 여자된다. 이에 따라서 차량은 비상제동체결을 해제한다.</p>
+<p>1.17.6. 고장수리 및 시험<br/>1) CB-EBC-02 트립상태 확인 <br/>2) 주요장치(신호장치, TCMS, 열차방호장치) 정상상태 확인 <br/>3) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

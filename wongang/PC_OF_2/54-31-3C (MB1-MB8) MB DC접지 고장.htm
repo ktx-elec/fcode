@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="4.0_42"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>54-31-3C : (MB1-MB8) MB DC접지 고장</title>
+<meta name="rh-index-keywords" content="54-31-3C"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+<p>1.25. 54-31-3C : (MB1-MB8) MB DC접지 고장<br/>1.25.1. 참고 문서<br/>1) K14-1-U2200-T-011 동력차<br/>2) K14-1-U2200-T-012 동력차 저전압 전기회로 [EC23 ~ EC26]<br/>3) K14-1-U2200-T-041 견인 및 전기제동<br/>4) K14-1-U2200-T-042 동력차 동력 및 보조회로 [EC85]<br/>5) K14-1-U2200-T-081 데이터 관리 및 전송<br/>6) K14-1-U2400-T-410 전기장치 전반검수<br/>7) K14-1-U2400-T-450 전반검수 시험<br/>8) K14-1-U2500-T-402 열차진단제어장치<br/>9) K14-1-U2600-T-107 주전력변환장치<br/>10) 161511M01-11412000-E1350T001 <br/> 부품설명서 - 주전력변환장치 제어기(산천Ⅰ, Ⅱ)<br/>11) 161511M01-11412300-E5330X001<br/> 검사 및 시험기준서 – 주전력변환장치(산천Ⅰ, Ⅱ)<br/>1) K14-111431-E1330-T-003 부품설명서-주전력변환장치제어기( )<br/>2) REDV205056 검사 및 시험절차서-주전력변환장치 제어기( )<br/>1.25.2. 회로도 <br/> <br/> </p>
+<p><br/>1.25.3. 회로도 <br/> <br/> </p>
+<p><br/>1.25.4. 블록 다이어그램 <br/> <br/> </p>
+<p><br/>1.25.5. 블록 다이어그램 <br/> <br/> </p>
+<p><br/>1.25.6. 고장코드 출력 논리식 <br/> <br/> </p>
+<p>54-31-3C = 1, if LGD_FT * /IV_ISWHV01 * /IC_RERFA01 * T1 = 1<br/>1) LGD_FT(1) : 모터블럭으로부터 전송되는 접지고장 상태<br/>2) IV_ISWHV01(1) : T8호차 25KV 차단스위치 차단상태 <br/>3) IC_RERFA01(1) : 모터블럭 접지고장<br/>4) T1 : 1초 지연</p>
+<p>1.25.7. 고장코드 출력 논리식 <br/> <br/> </p>
+<p>LGD_FT = R-MBEA-01 &gt; DC 38V | R-MBEA-02 &gt; AC332mA<br/>LGD_FT : M/B 내부 접지 고장에 대한 내부 변수<br/>R-MBEA-01, R-MBEA-02 : 접지 계전기 릴레이</p>
+<p>1.25.8. 검지 원칙 <br/> <br/> </p>
+<p>모터블럭이 내부 접지고장 정보를 전송하고, 자동 차단된 상태에서 T8호차의 25KV 고압차단 스위치가 자동차단된 상태로 1초 이상 지속되면 54-31-3C 고장이 검지되고 내부 메모리에 저장된다.</p>
+<p>1.25.9. 검지 원칙 <br/> <br/> </p>
+<p>주전력변환장치가 동작 중에 고압부와 접지 사이에 누설이 발생하면 접지 계전기가 동작하여 LGD 고장이 검지된다.</p>
+<p>1.25.10. 고장의 결과 <br/> <br/> </p>
+<p>1) 모터블럭 자동차단<br/>2) MVB 통신을 통하여 TDCS에 고장기록을 전송<br/>3) 운전실 고장기록 화면에 &quot;모터블럭 DC 접지고장&quot; 현시<br/>4) 운전실 RESET에 의해 재기동 되지 않음<br/>5) 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>1.25.11. 고장의 결과 <br/> <br/> </p>
+<p>MB에서는 중고장으로 처리하여 격리신호를 차량으로 전송<br/>1) 고장 발생 시점에 대한 FAULT EVENT 및 FAULT TRACE DATA 기록<br/>2) 컨버터 및 인버터 Gate 차단하고, 주 컨텍터 OPEN 시킨다.<br/>3) 모터블럭 격리신호를 차량으로 전송<br/>4) 모터블럭 제어기 하단 IFU(Interface Unit)상 FAULT LED(RED) 및 ISO LED(Yellow)가 점등된다.<br/>5) 모터블럭 제어기 하단 IFU(Interface Unit)상 RUN LED(Green)가 소등된다.</p>
+<p>1.25.12. 진단 <br/> <br/> </p>
+<p>1) FAULT TRACE DATA를 검토하여 관련 전압변동 등의 외부 요인이 없는지 파악한다.다음문서를 참조한다.주전력변환장치 고장분석용 프로그램 KII-1-U3100-T-025<br/>1) 접지계전기 RMBEA-02 점검<br/>2) DC 고압단 부품 및 배선의 접지여부 점검</p>
+<p>1.25.13. 진단 <br/> <br/> </p>
+<p>FAULT TRACE DATA를 검토하여 관련 전압 변동등의 외부요인이 없는지 파악한다.<br/>1) 접지 계전기인 R-MBEA-01 점검<br/>2) 접지 계전기인 R-MBEA-02 점검<br/>3) DIN1 BOARD의 커넥터 점검(핀 No. : Z16, Z14)<br/>4) DIN1 BOARD 점검</p>
+<p>1.25.14. 고장수리 및 시험<br/>1) 고장부품을 교체 도는 접지부위를 수리한다. K14-1-U2600-T-107<br/>1) 모터블럭 제어전원 인가 후 모터블럭 DC 접지고장 해제확인 (운전실 모니터)<br/>2) 견인 시험 K14-1-U2400-T-450<br/>2) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+
+</body></html>

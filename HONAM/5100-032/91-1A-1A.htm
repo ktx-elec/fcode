@@ -1,0 +1,112 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>91-1A-1A : 위치 미확인 객차 열감지</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "8.0_15";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-032 주요 보완 고장(MCF)" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>91-1A-1A : 위치 미확인 객차 열감지</h1>
+<p>7.15 91-1A-1A : 위치 미확인 객차 열감지</p>
+<p>7.15.1 참고 문서</p>
+<p>● K3-1-U2200-T-026 &#160;&#160;열차 화재감지</p>
+<p>● K3-1-U2200-T-027 &#160;&#160;객차 전기회로 [EC47]</p>
+<p>● K3-1-U2300-T-503 &#160;&#160;플라스틱 플렉시블 호스</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2500-T-520 &#160;&#160;제동장치 및 공압계통</p>
+<p>7.15.2 회로도</p>
+<p>7.15.3 블록 다이어그램</p>
+<p>그림 28. 정보 인터페이스</p>
+<p>7.15.4 고장코드 출력 논리식</p>
+<p>91-1A-1A = 1, if ONE_VCU_COMFLT * IC_TRHEAT01 * T2 = 1</p>
+<p>● ONE_VCU_COMFLT(1) : 진단제어장치 <a href="javascript:TextPopup(this)" id="HotSpot37392" class="glossterm">VCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot37392', 'POPUP37392');
+//]]></script><span class="glosstext" id="POPUP37392" style="display: none;"> [장치 용어]TDCS 단말장치(Vehicle Control Unit)</span> 1대 이상 통신고장</p>
+<p>● IC_TRHEAT01(1) : 임의 객차 배전반 열감지</p>
+<p>● T2 : 2초 지연</p>
+<p>7.15.5 검지 원칙</p>
+<p>임의 객차제어장치(<a href="javascript:TextPopup(this)" id="HotSpot39404" class="glossterm">VCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot39404', 'POPUP39404');
+//]]></script><span class="glosstext" id="POPUP39404" style="display: none;"> [장치 용어]TDCS 단말장치(Vehicle Control Unit)</span>)가 1대 이상 통신 두절 상태에서 CCU에 임의객차 배전반 열감지 정보(IC_TRHEAT01)가 
+ HIGH로 인가되면 고장을 검지한다. 임의 객차 배전반 열감지가 동작하면 TRAIN LINE으로 연결된 IC_TRHEAT01이 
+ HIGH로 동작하게 된다.</p>
+<p>축전지 전원 투입시, 열감지 릴레이 R-PEFI-01이 정상 상태로 여자되어, 그 보조접점과 연계되어 있는 IC_TRHET01은 
+ LOW 상태가 된다. 주공기압 정상시의 <a href="javascript:TextPopup(this)" id="HotSpot21446" class="glossterm">PS-MA-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot21446', 'POPUP21446');
+//]]></script><span class="glosstext" id="POPUP21446" style="display: none;"> [객차 Under Frame]Fire Detection Main Duct Pressure Switch / [공압장치블럭]Pressure Switch For Main Reservior Pressure / [공압장치 BLOCK]Pressure Switch For Main Reservior Pressure</span> 접점은 "ON" 조건에서, 열 미발생시는 PS-FI-xx접점이 
+ "OFF" 되므로 열감지 릴레이 R-PEFI-01은 정상적인 여자 상태를 유지하게 된다.</p>
+<p>열 발생으로 인하여 PS-FI-xx접점이 &quot;ON&quot; 되는 경우에는 R-PEFI-01의 단락회로가 구성되어 
+ 회로차단기 CB-SIFI-01이 트립되므로 R-PEFI-01이 &quot;OFF&quot; 되어 열감지 Train Line(2460E선, 
+ 객차 EC47)이 여자된다.</p>
+<p>7.15.6 고장의 결과</p>
+<p>● 동력차에서 해당 고장이 발생 시 91-1A-1A 코드가 저장된다.</p>
+<p>● &quot;위치 미확인 객차 열감지&quot; 메시지 현시 - DU2</p>
+<p>● R-PEFI-01 릴레이가 &quot;OFF&quot; 된다. 에어컨 제어전원 차단에 의해 Air-Con이 정지된다. 
+ 배기팬이 정지된다.</p>
+<p>● 발생 위치 : 발생은 해당 객차이나 검지는 동력차에서 수행</p>
+<p>7.15.7 진단</p>
+<p>● CB-PEFI-01이 차단되었는지 확인한다.</p>
+<p>● 화재감지용 릴산 튜브가 파열된 것은 없는지 점검한다.</p>
+<p>● 압력스위치 PS-FI-01의 개폐 값과 실제 압력을 점검한다.</p>
+<p>● R-PEFI-01릴레이의 작동상태, <a href="javascript:TextPopup(this)" id="HotSpot32001" class="glossterm">PS-FI-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot32001', 'POPUP32001');
+//]]></script><span class="glosstext" id="POPUP32001" style="display: none;"> [객차 배전반]Electric Cabinet Fire Detection Pressure Switch 01</span> 및 PS-MA-01의 배선 상태를 점검한다.</p>
+<p>7.15.8 고장수리 및 시험</p>
+<p>● 고장부품을 교체한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2500-T-520</p>
+<p>● 시험 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>● 수리 후 동일 고장 발생여부를 확인한다.</p>
+</body>
+</html>

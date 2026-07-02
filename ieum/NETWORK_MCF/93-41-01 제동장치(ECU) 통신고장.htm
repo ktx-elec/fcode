@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="4.0_2"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/emu260/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>93-41-01: 제동장치(ECU) 통신고장</title>
+<meta name="rh-index-keywords" content="93-41-01"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-이음 고장코드">
+        <span>KTX-이음 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+<p>1.2. 93-41-01: 제동장치(ECU) 통신고장<br/>1.2.1. 회로도</p>
+<p><br/>1.2.2. 블록 다이아그램</p>
+<p><br/>1.2.3. 고장검지 로직<br/>93-41-01 = 1 if ECU_COM_FLT * T10 = 1<br/>1) ECU_COM_FLT(1) : ECU 통신 고장<br/>2) T10 : 10초 지연</p>
+<p>1.2.4. 검지원칙<br/>해당 ECU장치의 정상 상태가 10초 이상 유지하면 검지를 시작한다. 통신 시 ECU 장치로부터 통신 확인용 내부 신호가 일정시간(5초) 동안 변하지 않는 조건이 10초 동안 지속되면, 통신 이상으로 간주하여 해당 통신 고장 코드를 발생한다.</p>
+<p>1.2.5. 고장의 결과<br/>1) 해당 고장이 발생 시 93-41-01 코드가 저장된다.<br/>2) &quot;제동장치(ECU) 통신고장&quot; 현시 - DU2<br/>3) 발생 위치 : 모든 객차</p>
+<p>1.2.6. 진단<br/>1) 해당 차량의 ECU 장치의 이상 유무를 점검한다. <br/>2) 해당 차량의 ECU 장치의 입력 전압을 점검한다.<br/>3) 해당 차량의 ECU 장치의 MVB 통신용 COM 보드를 점검한다.<br/>4) 해당 차량의 ECU 장치의 MVB 통신 연결 부위의 결합 상태를 점검한다.<br/>5) 객차의 경우 ECU 장치 인접 장치와 통신 케이블 배선 상태를 점검한다.<br/>6) 해당 차량의 ECU 장치의 통신보드에서 L3 or L4 LED가 점등되어있는지 육안 확인한다.<br/>7) 해당 차량의 CCU/VCU 장치 EVPS 카드의 LED &quot;ON&quot; 상태를 점검한다.<br/>8) 해당 차량의 CCU/VCU 장치 EVCPU 카드의 RUN LED &quot;ON&quot; 상태를 점검한다.<br/>9) 해당 차량 CCU/VCU 장치의 EVGW 카드 전면에 있는 MVB 관련 LED &quot;ON&quot; 상태를 점검한다.</p>
+<p>1.2.7. 고장수리 및 시험<br/>1) 고장부품을 교체한다. K20-4-U2600-HQ-T-602<br/>2) 제동장치 시험 <br/>3) 견인시험 <br/>4) 수리 후 동일 고장 발생여부를 확인한다.<br/>
+
+
+</p><p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+</body></html>

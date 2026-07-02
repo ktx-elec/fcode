@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="2.0_39"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/emu260/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>91-46-04: 차축발열</title>
+<meta name="rh-index-keywords" content="91-46-04"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-이음 고장코드">
+        <span>KTX-이음 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+<p>1.37. 91-46-04: 차축발열<br/>1.37.1. 회로도</p>
+<p>1.37.2. 블록 다이아그램</p>
+<p><br/>1.37.3. 고장검지 로직<br/>91-46-04 = 1 if SB_KEY_ON * HOT_BOX_DETECTED * T1 = 1<br/>1) SB_KEY_ON(1) ; 주제어 운전실<br/>2) HOT_BOX_DETECTED(1) : PSTK가 차축발열 검지를 전송한 상태<br/>3) T1 : 1초 지연</p>
+<p>1.37.4. 검지원칙<br/>선로에 고정 설치된 장비가 액슬박스의 온도를 검지할 수 있도록, 측정 부위가 차축 베어링 박스 케이싱 아래에 설치되어 있다. 차축 발열 감지 장치는 열차 통과 전후에 선로 회로에 의해 작동여부가 결정된다. 모터 기어에 영향을 미치는 오류가 일어났을 때 측면(왼쪽 혹은 오른쪽)에 따라 경보를 3 레벨로 만드는 설비 캐비닛 에서 센서에 의해 수신되는 모든 정보가 처리된다. <br/>1) &quot;위험 경보&quot;는 매우 뜨겁고 위험한 액슬박스 상태임(온도 &gt;= 90℃)<br/>2) &quot;단순 경보&quot;는 연속적인 위험을 야기 시킬 수 있는 비정상적으로 뜨거운 액슬박스 상태임(60℃에서 89℃ 사이)<br/>3) &quot;기술 경보&quot;는 동일한 차륜세트에 설치된 다른 액슬박스와 비교하여 비정상적 으로 온도가 상승하는 액슬박스<br/>경보가 울릴 경우, 열차내 경보의 형식과 위치는 열차 제어실에 신호를 보낸다. 열차 통제실의 제어기는 궤도 신호를 이용하여 열차 정지를 요청하며 현장에서 액슬박스 이나 박스의 과열을 검사할 수 있는 기장에게 경보 상태를 보고한다.<br/>차상신호장치로부터 차축발열 정보가 MVB로 전송되면, CCU는 해당 고장을 검지하여 화면현시 및 저장하고, 상용제동 60%의 제동이 동작하도록 디지털 출력(OC-RBKHB01) 을 수행한다. 이 경우 차량은 상용제동의 60%의 제동력이 동작되고, 차량의 속도가 35Km/h 이하인 경우는 전기제동이 동작되지 않고, 공기제동이 동작된다. 차축발열에 의해 상용제동 60%의 제동이 동작하는 경우 차상신호장치의 MMI에서 인지버튼을 취급하면 차축발열 정보가 차상신호장치로부터 TCMS로 전달되지 않게 되고, 이 때 TCMS의 상용제동 60% 출력은 LOW가된다.</p>
+<p>1.37.5. 고장의 결과<br/>1) 제어차에 해당 고장이 발생 시 91-46-04 코드가 저장된다.<br/>2) &quot;차축발열&quot; 메시지 현시 - DU2<br/>3) 차축발열 램프점등 - DU1<br/>4) 차상신호장치 MMI 차축발열 램프 점등 - MMI<br/>5) 차축발열이 검지되면 신호장치의 차축발열 감지 신호에 의하여 CCU제어에 의해 추진 및 제동장치가 제동 60%를 체결한다.<br/>6) 기장은 차축발열 감지의 경우 운전 매뉴얼의 절차를 적용한다.</p>
+<p>1.37.6. 진단<br/>1) 진행방향 기지로 회송한다. <br/>2) 예방유지보수 절차서에 따라 차축을 점검한다. K20-1-U2500-HQ-T-512</p>
+<p>1.37.7. 고장수리 및 시험<br/>1) 고장수리 절차서에 따른다. K20-1-U2600-HQ-T-512<br/>2) ATS/ATP 시험 K20-5-U2400-HQ-T-302<br/>3) 견인 시험 <br/>4) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+
+</body></html>

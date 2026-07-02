@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="4.0_63"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>54-31-53 : (MB1-MB8) 제어기 CPU 고장</title>
+<meta name="rh-index-keywords" content="54-31-53"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+<p>1.46. 54-31-53 : (MB1-MB8) 제어기 CPU 고장<br/>1.46.1. 참고 문서<br/>1) K14-1-U2200-T-011 동력차<br/>2) K14-1-U2200-T-012 동력차 저전압 전기회로 [EC23 ~ EC26]<br/>3) K14-1-U2200-T-041 견인 및 전기제동<br/>4) K14-1-U2200-T-042 동력차 동력 및 보조회로 [EC85]<br/>5) K14-1-U2200-T-081 데이터 관리 및 전송<br/>6) K14-1-U2400-T-410 전기장치 전반검수<br/>7) K14-1-U2400-T-450 전반검수 시험<br/>8) K14-1-U2500-T-402 열차진단제어장치<br/>9) K14-1-U2600-T-107 주전력변환장치<br/>10) 161511M01-11412000-E1350T001 <br/> 부품설명서 - 주전력변환장치 제어기(산천Ⅰ, Ⅱ)<br/>11) 161511M01-11412300-E5330X001<br/> 검사 및 시험기준서 – 주전력변환장치(산천Ⅰ, Ⅱ)<br/>1) K14-111431-E1330-T-003 부품설명서-주전력변환장치제어기( )<br/>2) REDV205056 검사 및 시험절차서-주전력변환장치 제어기( )<br/>1.46.2. 회로도 <br/> <br/> </p>
+<p><br/>1.46.3. 회로도 <br/> <br/> </p>
+<p><br/>1.46.4. 블록 다이어그램 <br/> <br/> </p>
+<p><br/>1.46.5. 블록 다이어그램 <br/> <br/> </p>
+<p><br/>1.46.6. 고장코드 출력 논리식 <br/> <br/> </p>
+<p>54-31-53 = 1, if CPU_FT * T1 = 1<br/>1) CPU_FT(1) : 제어기 CPU 고장<br/>2) T1 : 1초 지연</p>
+<p>CPU_FT = 1, when CDFT = CNV_CDFT or INV_CDFT or CON_CDFT<br/>1) CDFT : 제어기 CPU 고장에 대한 내부 변수<br/>2) CNV_CDFT : CON B/D 고장 검지에 대한 내부 변수<br/>3) INV_CDFT : INV B/D 고장 검지에 대한 내부 변수<br/>4) CON_CDFT : ACON B/D 고장 검지에 대한 내부 변수</p>
+<p>1.46.7. 고장코드 출력 논리식 <br/> <br/> </p>
+<p>CDFT = CDSP_CDFT or IDSP_CDFT<br/>1) CDFT : 제어기 CPU 고장에 대한 내부 변수<br/>2) CDSP_CDFT : CDSP B/D 고장 검지에 대한 내부 변수<br/>3) IDSP_CDFT : IDSP B/D 고장 검지에 대한 내부 변수</p>
+<p>1.46.8. 검지 원칙<br/>제어기 유니트의 CON B/D, INV B/D, ACON B/D의 CPU가 올바르게 동작하지 않는 경우 고장이 검지된다. 이 고장신호는 3분 2회 고장시 통신을 통하여 TDCS로 전송되고, TDCS는 고장코드 54-31-53을 저장한다.<br/>1.46.9. 고장의 결과<br/>MB에서는 경고장으로 처리하여 자동 재기동 실시<br/>1) 고장 발생 시점에 대한 FAULT EVENT 및 FAULT TRACE DATA 기록 후 3분 2회 고장시 TDCS로 전송<br/>2) 컨버터 Gate 차단, 인버터 Gate 차단<br/>3) 주 메인 컨텍터 OPEN(K-MK-01, K-MK-02)<br/>4) 모터블럭 격리신호 차량으로 전송<br/>5) 모터블럭 제어기 하단 IFU(Interface Unit)상 FAULT LED(RED)가 점등된다.<br/>6) 모터블럭 제어기 하단 IFU(Interface Unit)상 RUN LED(Green)가 소등된다.<br/>7) 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>1.46.10. 진단 <br/> <br/> </p>
+<p>1) CONVERTER BOARD 점검<br/>2) INVERTER BOARD 점검<br/>3) ACON BOARD 점검<br/>4) MASTER BOARD 점검<br/>1) 모니터링 프로그램 TD Viewer를 이용하여 Trace Data 점검다음문서를 참조한다.주전력변환장치 고장분석용 프로그램 KII-1-U3100-T-025</p>
+<p>1.46.11. 진단 <br/> <br/> </p>
+<p>1) CDSP BOARD 점검<br/>2) IDSP BOARD 점검<br/>1.46.12. 고장수리 및 시험<br/>진단 결과에 따라 필요시 해당 부분을 수정 보완 작업을 실시한 후 아래 순서에 의하여 확인 시험을 실시한다.<br/>1) 모터블럭 제어 전원 인가 후 제어기 CPU 고장 해제 확인(운전석 모니터)<br/>2) 모터블럭 제어기 하단 IFU(Interface Unit)상 FAULT LED(RED)가 소등되는지 확인한다.<br/>3) 모터블럭 제어기 하단 IFU(Interface Unit)상 RUN LED(Green)가 점등되는지 확인한다.<br/>1) 단독 제동시험 및 견인 시험 K14-1-U2400-T-450<br/>4) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

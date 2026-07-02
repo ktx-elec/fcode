@@ -1,0 +1,134 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>D5-18-02 : 보조블럭 열감지</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "1.0_26";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-011 동력차 주요 고장(MF)" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>D5-18-02 : 보조블럭 열감지</h1>
+<p>7.26 D5-18-02 : 보조블럭 열감지</p>
+<p>7.26.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;&#160;동력차 저전압 전기회로 [EC29]</p>
+<p>● K3-1-U2200-T-026 &#160;&#160;&#160;열차 화재감지</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-061 &#160;&#160;&#160;보조 전력</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2600-T-383 &#160;&#160;&#160;보조 전력변환장치</p>
+<p>7.26.2 회로도</p>
+<p>7.26.3 블록 다이어그램</p>
+<p>그림 46. 보조블럭 열감지 블록 다이어그램</p>
+<p>그림 47. 정보 인터페이스</p>
+<p>7.26.4 고장코드 출력 논리식</p>
+<p>D5-18-02 = 1, if IC_RMRPS01 * IC_RAUXHEAT01 * T1 = 1</p>
+<p>● IC_RMRPS01(1) : 주공기압 7.0 이상</p>
+<p>● IC_RAUXHEAT01(1) : 보조블럭 열감지</p>
+<p>● T1 : 1초 지연</p>
+<p>7.26.5 검지 원칙</p>
+<p>주공기압축기 압력 정상(9Bar) 이후 보조블럭 열감지 정보 1초 이상 HIGH 인 경우</p>
+<p>● 주공기압축기(MAIN COMPRESSOR) 압력 &gt; 9Bar± 1, PS-RGCP-01의 접점이 &quot;ON&quot; 
+ 이면 IC-RGPS03 = 1이 된다.</p>
+<p>● 열감지 압력 스위치 PS-AUXHEAT-01의 보조접점이 2.8Bar ± 0.15에서 &quot;ON&quot; 된다.</p>
+<p>● 이때, 보조블럭의 R-AUXHEAT-01이 여자(ON) 되고 IC-RAUXHEAT-01 = 1이 된다.</p>
+<p>● 위의 조건이 만족되면, R-HEAT-01이 여자(ON)된다.</p>
+<p>7.26.6 고장의 결과</p>
+<p>● 동력차에 해당 고장이 발생 시 D5-18-02 코드가 저장된다.</p>
+<p>● &quot;보조블럭 열감지&quot; 메시지 현시 - DU2</p>
+<p>● 열감지 램프 점등 - DU1</p>
+<p>● 정상(비상)팬터 사용 시 반대편(현위치) 동력차 보조블럭인 경우 &quot;주회로 차단기 차단 램프&quot; 점등 - 
+ DU1 및 &quot;지붕라인 25KV&quot; 개방점등 - DU2</p>
+<p>● 정상(비상)팬터 사용 시 현위치(반대편) 동력차 보조블럭인 경우 &quot;주회로 차단기 개방&quot;램프 점등 - 
+ DU1 및 &quot;지붕라인 25KV&quot; 개방 점등 - DU2</p>
+<p>● 견인력 차단램프(MBTT) 점등 - DU1</p>
+<p>주공기압이 정상 상태에서 보조블럭 열감지 신호가 1초 이상 발생하면, <a href="javascript:TextPopup(this)" id="HotSpot34573" class="glossterm">R-HEAT-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot34573', 'POPUP34573');
+//]]></script><span class="glosstext" id="POPUP34573" style="display: none;"> [운전실 배전반]Relay For Heat Detection</span> 여자(ON)시 보조접점이 R-ISMCB-01을 
+ 여자(ON)시키고, <a href="javascript:TextPopup(this)" id="HotSpot39475" class="glossterm">R-HEAT-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot39475', 'POPUP39475');
+//]]></script><span class="glosstext" id="POPUP39475" style="display: none;"> [운전실 배전반]Relay For Heat Detection</span> 의 보조접점과 R-ISMCB-01의 보조접점이 "OFF" 되어 MCB를 
+ 차단시킴. </p>
+<p>R-HEAT-01이 여자(ON) 되면서 보조접점에 의하여 R-ISHV-01이 여자(ON) 되어, ISW-HV-01 이 작동된다.</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.26.7 진단</p>
+<p>● CCU에 고장코드 D5-18-02가 저장되어 있는지 점검한다.</p>
+<p>● 보조블럭에 화재의 징후(탄 냄새, 릴산 튜브의 공기누설)를 확인한다.</p>
+<p>● 접촉기, 콘덴서, 전선, 터미널 함, 고압 터미널 등과 같은 고압 장치 누전, 아크 흔적을 확인한다.</p>
+<p>☞ K3-1-U2400-T-410</p>
+<p>☞ K3-1-U2500-T-360</p>
+<p>☞ K3-1-U2600-T-383</p>
+<p>● 블럭 내외부의 통로에서 릴산 튜브 절손 여부 확인</p>
+<p>● 릴산튜브 연결부에서의 공기누설 여부 확인</p>
+<p>● 계전기 R-HEAT-01이 부정확하게 설치된 베이스, 금속 부스러기 등, 충격에 의하여 우연히 전원공급(bistable)여부 
+ 확인</p>
+<p>● 압력 스위치 PS-AUXBHEAT-01을 확인한다.</p>
+<p>7.26.8 고장수리 및 시험</p>
+<p>● 수리</p>
+<p>릴산 튜브</p>
+<p>전기 장치</p>
+<p>손상된 부품</p>
+<p>푸쉬버튼 PB-RSMCB-01을 취급하여 <a href="javascript:TextPopup(this)" id="HotSpot32437" class="glossterm">R-ISMCB-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot32437', 'POPUP32437');
+//]]></script><span class="glosstext" id="POPUP32437" style="display: none;"> [운전실 배전반]Relay For MCB Isolation</span>, <a href="javascript:TextPopup(this)" id="HotSpot40984" class="glossterm">R-ISHV-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot40984', 'POPUP40984');
+//]]></script><span class="glosstext" id="POPUP40984" style="display: none;"> [T8 객차 배전반]Relay For High Voltage Isolating</span>/02를 재 활성화 한다.</p>
+<p>● 아래 항목의 시험을 실시한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>동력차 열 감지</p>
+<p>견인 시험 </p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

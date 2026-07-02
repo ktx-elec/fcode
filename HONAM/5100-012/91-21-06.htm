@@ -1,0 +1,120 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>91-21-06 : 회귀전류(Return Current) 검지</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "2.0_24";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-012 동력차 주요 보완 고장(MCF)" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>91-21-06 : 회귀전류(Return Current) 검지</h1>
+<p>7.24 91-21-06 : 회귀전류(Return Current) 검지</p>
+<p>7.24.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC10]</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-061 &#160;&#160;보조 전력</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-330 &#160;&#160;기계장치 제한검수</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2600-T-600 &#160;&#160;팬터그래프</p>
+<p>● K3-1-U2600-T-363 &#160;&#160;주회로 차단기</p>
+<p>7.24.2 회로도</p>
+<p>7.24.3 블록 다이어그램</p>
+<p>그림 35. 정보 인터페이스</p>
+<p>7.24.4 고장코드 출력 논리식</p>
+<p>91-21-06 = 1, if IC_RRCFA01 * T1 = 1</p>
+<p>● IC_RRCFA01(1) : 회귀전류 상태</p>
+<p>● T1 : 1초 지연</p>
+<p>7.24.5 검지 원칙</p>
+<p>Return Current가 발생된 경우 <a href="javascript:TextPopup(this)" id="HotSpot21573" class="glossterm">R-RCFA-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot21573', 'POPUP21573');
+//]]></script><span class="glosstext" id="POPUP21573" style="display: none;"> [보조블럭]Return Current Fault Relay</span> 릴레이가 동작하고, 관련 정보가 CCU로 인가되면 CCU는 고장을 
+ 검지하고, 현시 및 저장한다.</p>
+<p>7.24.6 고장의 결과</p>
+<p>● 동력차에 해당 고장이 발생 시 91-21-06 코드가 저장된다.</p>
+<p>● &quot;회귀전류 고장검지&quot; 메시지 현시 - DU2</p>
+<p>● 팬터 상승된 차량에서 검지된 경우</p>
+<p><a href="javascript:TextPopup(this)" id="HotSpot37330" class="glossterm">MCB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot37330', 'POPUP37330');
+//]]></script><span class="glosstext" id="POPUP37330" style="display: none;"> [동력차 옥상]Main Circuit Breaker</span> 차단 램프 점등 - DU1</p>
+<p>견인차단 (LS-TT-FA-01) 점등 - DU1</p>
+<p>25KV 차단스위치 차단 현시 - DU2</p>
+<p>● 팬터 상승되지 않은 차량에서 검지된 경우</p>
+<p>견인차단 (LS-TT-FA-01) 점등 - DU1</p>
+<p>25KV 차단스위치 차단 현시 - DU2</p>
+<p><a href="javascript:TextPopup(this)" id="HotSpot15294" class="glossterm">MCB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot15294', 'POPUP15294');
+//]]></script><span class="glosstext" id="POPUP15294" style="display: none;"> [동력차 옥상]Main Circuit Breaker</span> 차단 램프 점등 - DU1</p>
+<p>● Return Current 가 검지되면 R-RCFA-01을 여자 시키고 RR-RCFA-01 이 여자되면서 MCB가 차단되며 
+ 투입도 불가능하다.</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.24.7 진단 </p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot20085" class="glossterm">MCB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot20085', 'POPUP20085');
+//]]></script><span class="glosstext" id="POPUP20085" style="display: none;"> [동력차 옥상]Main Circuit Breaker</span> 차단 및 <a href="javascript:TextPopup(this)" id="HotSpot49383" class="glossterm">R-RCFA-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot49383', 'POPUP49383');
+//]]></script><span class="glosstext" id="POPUP49383" style="display: none;"> [보조블럭]Return Current Fault Relay</span> Close 여부 점검</p>
+<p>● Z-RC-01, Z-RC-02, Z-RC-03, Z-RC-04의 저항값이 0.82Ω인지 점검 및 교환</p>
+<p>● 회귀전류 장치의 변형, 균열 등 점검</p>
+<p>☞ K3-1-U2400-T-330</p>
+<p>7.24.8 고장수리 및 시험</p>
+<p>● 고장부품을 교체한다.</p>
+<p>● 필요시, 다음 항목의 시험을 추가한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>단독 제동 시험</p>
+<p>견인 시험</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

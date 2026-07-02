@@ -1,0 +1,104 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>54-31-61 : (MB1-MB8) MB 인접대차 휠반경 불일치</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "4.0_53";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-014 동력차 기타 고장(OF) - 2/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>54-31-61 : (MB1-MB8) MB 인접대차 휠반경 불일치</h1>
+<p>7.53 54-31-61 : (MB1-MB8) <a href="javascript:TextPopup(this)" id="HotSpot43547" class="glossterm">MB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot43547', 'POPUP43547');
+//]]></script><span class="glosstext" id="POPUP43547" style="display: none;"> [장치 용어]주전력변환장치(Motor Block)</span> 인접대차 휠반경 불일치</p>
+<p>7.53.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC37]</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-042 &#160;&#160;동력차 동력 및 보조회로 [EC85]</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2600-T-300 &#160;&#160;주전력변환장치</p>
+<p>● 161511M01-11412000-E1350T001 &#160;&#160;&#160;&#160;부품설명서 - 주전력변환장치 
+ 제어기</p>
+<p>● 161511M01-11412300-E5330X001 &#160;&#160;&#160;&#160;검사 및 시험기준서 - 
+ 주전력변환장치</p>
+<p>7.53.2 회로도</p>
+<p>7.53.3 고장코드 출력 논리식</p>
+<p>54-31-60 = 1, if WHEELR2_FT * T2 = 1</p>
+<p>● WHEELR2_FT(1) : 모터블럭이 MVB로 전송하는 인접대차 휠반경 불일치 고장</p>
+<p>● T2 : 2초 지연</p>
+<p>7.53.4 검지 원칙</p>
+<p>모터블럭이 자체적으로 자동 휠보정 기능을 수행한 후 운행 중, 인접대차 휠반경 불일치를 검지하여 MVB로 진단제어장치에 전송하면 
+ 54-31-61 고장이 검지되고, 내부 메모리에 저장된다.</p>
+<p>7.53.5 고장의 결과</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot47290" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot47290', 'POPUP47290');
+//]]></script><span class="glosstext" id="POPUP47290" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> 통신을 통하여 TDCS에 고장기록을 전송</p>
+<p>● 운전실 고장기록 화면에 "<a href="javascript:TextPopup(this)" id="HotSpot34181" class="glossterm">MB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot34181', 'POPUP34181');
+//]]></script><span class="glosstext" id="POPUP34181" style="display: none;"> [장치 용어]주전력변환장치(Motor Block)</span> 인접대차 휠반경 불일치 고장" 현시</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.53.6 진단</p>
+<p>● 인접 동력대차 속도센서 (1번(13번) 대차에서 고장발생 시 SE-SP-01, 2번(12번) 대차에서 고장발생 시 SE-SP-03) 
+ 점검</p>
+<p>● 센서연결 커넥터의 핀 밀림 등 접합여부 점검</p>
+<p>● 센서의 저항치를 측정하여 단선(∞) 또는 단락(0) 여부 확인</p>
+<p>7.53.7 고장수리 및 시험</p>
+<p>● 고장부품을 교체한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2600-T-528</p>
+<p>● 10㎞/h 이상 속도로 10초간 주행시험 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

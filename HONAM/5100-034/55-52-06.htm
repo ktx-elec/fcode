@@ -1,0 +1,102 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>55-52-06 : 객차용 인버터(CVCF) 접지고장</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "10.0_65";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-034 기타 고장(OF) - 2/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>55-52-06 : 객차용 인버터(CVCF) 접지고장</h1>
+<p>7.65 55-52-06 : 객차용 인버터(<a href="javascript:TextPopup(this)" id="HotSpot31987" class="glossterm">CVCF</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot31987', 'POPUP31987');
+//]]></script><span class="glosstext" id="POPUP31987" style="display: none;"> [장치 용어]객실 인버터(Constant Variable Constant Frequency)</span>) 접지고장</p>
+<p>7.65.1 참고 문서</p>
+<p>● K3-1-U2200-T-027 &#160;&#160;객차 전기회로 [EC03]</p>
+<p>● K3-1-U2200-T-061 &#160;&#160;보조 전력</p>
+<p>● K3-1-U2400-T-420 &#160;&#160;공압장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2600-T-382 &#160;&#160;인버터</p>
+<p>7.65.2 회로도</p>
+<p>7.65.3 블록 다이어그램</p>
+<p>7.65.4 고장코드 출력 논리식</p>
+<p>55-52-06 = 1, if IV_ER01 * T1 = 1</p>
+<p>● IV_ER01(1) : <a href="javascript:TextPopup(this)" id="HotSpot25331" class="glossterm">CVCF</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot25331', 'POPUP25331');
+//]]></script><span class="glosstext" id="POPUP25331" style="display: none;"> [장치 용어]객실 인버터(Constant Variable Constant Frequency)</span> 접지고장</p>
+<p>● T1 : 1초 지연</p>
+<p>7.65.5 검지 원칙</p>
+<p>객실 인버터(<a href="javascript:TextPopup(this)" id="HotSpot20507" class="glossterm">CVCF</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot20507', 'POPUP20507');
+//]]></script><span class="glosstext" id="POPUP20507" style="display: none;"> [장치 용어]객실 인버터(Constant Variable Constant Frequency)</span>)에 접지고장이 생긴 경우 객실 인버터 CONTROL UNIT 내부 접점 SPR2R을 통하여 해당 객차의 
+ VCU로 <a href="javascript:TextPopup(this)" id="HotSpot56867" class="glossterm">IV-ER01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot56867', 'POPUP56867');
+//]]></script><span class="glosstext" id="POPUP56867" style="display: none;"> [VCU 입출력 신호]객차용 인버터(440VAC) 접지 고장</span> 신호가 HIGH로 인가되면, TDCS는 해당 고장코드를 저장한다.</p>
+<p>7.65.6 고장의 결과</p>
+<p>● 객차에 해당 고장이 발생 시 55-52-06 코드가 저장된다.</p>
+<p>● &quot;객차용 인버터 접지고장&quot; 메시지 현시 - DU2</p>
+<p>● 객차 CVCF가 동작이 정지된다.</p>
+<p>● 발생 위치 : T3, T5 (중련 편성시 T13, T15)</p>
+<p>7.65.7 진단</p>
+<p>● 인버터 정지여부 확인</p>
+<p>● 440U, 440V, 440W 선 접지여부 점검</p>
+<p>7.65.8 고장수리 및 시험</p>
+<p>● 접지를 수리하거나 고장부품을 교체한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2600-T-382</p>
+<p>● 아래의 항목에 대한 시험을 실시한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>객차 인버터 연장급전 시험</p>
+<p>주변압기 냉각송풍 및 오일펌프 작동 시험</p>
+<p>견인 시험</p>
+<p>● 수리 후 동일 고장 발생여부를 확인한다.</p>
+</body>
+</html>

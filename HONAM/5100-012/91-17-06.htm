@@ -1,0 +1,118 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>91-17-06 : 제어명령회로 02 전원공급 CB 트립</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "2.0_14";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-012 동력차 주요 보완 고장(MCF)" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>91-17-06 : 제어명령회로 02 전원공급 CB 트립</h1>
+<p>7.14 91-17-06 : 제어명령회로 02 전원공급 CB 트립</p>
+<p>7.14.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC01]</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>7.14.2 회로도</p>
+<p>7.14.3 블록 다이어그램</p>
+<p>그림 19. 정보 인터페이스</p>
+<p>7.14.4 고장코드 출력 논리식</p>
+<p>91-17-06 = 1, if SB_KEY_ON * /IC_CBCO02 * T1 = 1</p>
+<p>● SB_KEY_ON(1) : SB 투입 동력차</p>
+<p>● IC_CBCO02(1) : 제어명령회로02 전원공급 CB &quot;ON&quot;</p>
+<p>● T1 : 1초 지연</p>
+<p>7.14.5 검지 원칙</p>
+<p>SB가 투입된 동력차의 SB 제어, 팬터그래프 제어, <a href="javascript:TextPopup(this)" id="HotSpot28203" class="glossterm">MCB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot28203', 'POPUP28203');
+//]]></script><span class="glosstext" id="POPUP28203" style="display: none;"> [동력차 옥상]Main Circuit Breaker</span> 제어, F/R 제어, 객차 HVAC 및 조명장치, 세척 모드 
+ 제어 기능 라인에 접지사고 등  이상이 발생하거나, 차량 축전지 전원을 공급하는 CB-CO-02가 정상 작동을 하지 
+ 않고 트립 되면, /<a href="javascript:TextPopup(this)" id="HotSpot13792" class="glossterm">IC-CBCO02</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot13792', 'POPUP13792');
+//]]></script><span class="glosstext" id="POPUP13792" style="display: none;"> [CCU 입출력 신호]차량 제어 전원공급 02 정상</span> 신호가 HIGH가 되며, 고장코드 91-17-06이 저장된다.</p>
+<p>7.14.6 고장의 결과</p>
+<p>● 동력차에 해당 고장이 발생 시 91-17-06 코드가 저장된다.</p>
+<p>● &quot;제어명령회로 02 전원공급 CB 트립&quot; 메시지 현시 - DU2</p>
+<p>● 현위치 동력차 정상팬터 선택인 경우 상기 메시지만 현시</p>
+<p>● 현위치 동력차 비상팬터 선택인 경우 고장발생 편성에서</p>
+<p>&quot;팬터하강&quot; 현시 - DU2</p>
+<p>&quot;주회로 차단기 개방&quot; 현시 - DU1</p>
+<p>&quot;가선전압 0V&quot; 현시 - DU1</p>
+<p>SB 제어, 팬터그래프 제어, <a href="javascript:TextPopup(this)" id="HotSpot40562" class="glossterm">MCB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot40562', 'POPUP40562');
+//]]></script><span class="glosstext" id="POPUP40562" style="display: none;"> [동력차 옥상]Main Circuit Breaker</span> 제어, F/R 제어, 객차 HVAC 및 조명장치, 세척 모드 제어 기능 라인으로 CB-CO-02를 
+ 통하여 전원이 공급되지 않는다.</p>
+<p>● Switch Box, Panto Control, <a href="javascript:TextPopup(this)" id="HotSpot13528" class="glossterm">MCB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot13528', 'POPUP13528');
+//]]></script><span class="glosstext" id="POPUP13528" style="display: none;"> [동력차 옥상]Main Circuit Breaker</span> Control, F/R Control, Washing Mode 
+ control 기능에 전기적 이상 발생</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.14.7 진단</p>
+<p>● SW-ISCO-02 위치가 &quot;ON&quot; 인지 확인한다.</p>
+<p>● 동력차 72V 전원의 유무를 CB-CO-02의 앞단 1102J번 라인에서 확인한다.</p>
+<p>● 배전반의 <a href="javascript:TextPopup(this)" id="HotSpot31057" class="glossterm">CB-CO-02</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot31057', 'POPUP31057');
+//]]></script><span class="glosstext" id="POPUP31057" style="display: none;"> [운전실 배전반]Circuit Breaker For 72V Power Supply 2</span> 트립 여부를 확인한다.</p>
+<p>● K-BA-02의 작동 상태 및 접점의 동작 상태 및 배선을 점검한다.</p>
+<p>● D-BA-22의 소손 여부를 점검한다.</p>
+<p>● CB-CO-02의 연속 트립 시 뒷단의 관련회로 접지 및 부품 이상을 점검한다.</p>
+<p>☞ K3-1-U2400-T-410</p>
+<p>7.14.8 고장수리 및 시험</p>
+<p>● 고장부품을 교체하거나 접지된 것을 수리한다.</p>
+<p>● 견인 시험 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

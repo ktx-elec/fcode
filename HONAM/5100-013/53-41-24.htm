@@ -1,0 +1,126 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>53-41-24 : (ECU1-ECU26) 초기화시 RAM 체크에러 검지</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "3.0_122";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-013 동력차 기타 고장(OF) - 1/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>53-41-24 : (ECU1-ECU26) 초기화시 RAM 체크에러 검지</h1>
+<p>7.122 53-41-24 : (ECU1-ECU26) 초기화시 RAM 체크에러 검지</p>
+<p>7.122.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC37, EC38]</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-071 &#160;&#160;공압 설비</p>
+<p>● K3-1-U2200-T-072 &#160;&#160;편성 공압회로</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-420 &#160;&#160;공압장치 검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2500-T-520 &#160;&#160;제동장치 및 공압계통</p>
+<p>● K3-1-U2600-T-528 &#160;&#160;제동 제어, 작동장치(제동 중계밸브 포함)</p>
+<p>7.122.2 회로도</p>
+<p>7.122.3 블록 다이어그램</p>
+<p>그림 18. <a href="javascript:TextPopup(this)" id="HotSpot30187" class="glossterm">ECU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot30187', 'POPUP30187');
+//]]></script><span class="glosstext" id="POPUP30187" style="display: none;"> [장치 용어]제동제어장치(Electric Control Unit)</span> 내부 CPU 개요도</p>
+<p>7.122.4 고장코드 출력 논리식</p>
+<p>53-41-24 = 1, if ECU_SELFTEST_RAMERROR * T1 = 1</p>
+<p>● ECU_SELFTEST_RAMERROR(1) : 초기화시 RAM 체크에러</p>
+<p>● T1 : 1초 지연</p>
+<p>ECU_SELFTEST_RAMERROR = 1 ,  if <a href="javascript:TextPopup(this)" id="HotSpot10326" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot10326', 'POPUP10326');
+//]]></script><span class="glosstext" id="POPUP10326" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> (ram_check_error =1), WHEN 
+ {(power_flg = 1) * (ram_check_error = 1)}</p>
+<p>● power_flg : 전원 플래그(최초 차량에 전원을 인가하여 전원 정상상태 플래그)</p>
+<p>● ram_check_error : 고장검지 에러 플래그</p>
+<p>7.122.5 검지 원칙</p>
+<p>최초 차량 전원 인가시 프로세서에서 Ram에 데이터를 쓰고 읽어들여 read/write 값이 불일치 시 고장 검지함. 이 
+ 고장신호는 통신을 통하여 TDCS로 전송되고, TDCS는 고장코드 53-41-24를 저장한다.</p>
+<p>7.122.6 고장의 결과</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot31534" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot31534', 'POPUP31534');
+//]]></script><span class="glosstext" id="POPUP31534" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> Network Line(통신)으로 TDCS에 고장정보를 지속적으로 출력한다.</p>
+<p>● 운전실 DU화면에 제동장치 고장 현시</p>
+<p>● CPU Board 전면 LED 디스플레이 정보의 스위치 SW8(B), SW9(0)로 돌리면 고장정보 &quot;1&quot; 
+ 현시 </p>
+<p>☞ K3-1-U2500-T-520</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.122.7 진단</p>
+<p>● ECU의 CPU Board 점검 및 교환</p>
+<p>☞ K3-1-U2600-T-528</p>
+<p>● 정상 상태 시, CPU Board 전면 LED 디스플레이 정보의 스위치 SW8(B), SW9(0)로 돌리면 고장정보 &quot;0&quot; 
+ 현시 </p>
+<p>☞ K3-1-U2500-T-520</p>
+<p>● 필요시, 모니터링 프로그램을 이용하여 고장기록 및 상태 DATA 점검</p>
+<p>☞ Monitoring Program for <a href="javascript:TextPopup(this)" id="HotSpot14679" class="glossterm">ECU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot14679', 'POPUP14679');
+//]]></script><span class="glosstext" id="POPUP14679" style="display: none;"> [장치 용어]제동제어장치(Electric Control Unit)</span> & <a href="javascript:TextPopup(this)" id="HotSpot57430" class="glossterm">BBCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot57430', 'POPUP57430');
+//]]></script><span class="glosstext" id="POPUP57430" style="display: none;"> [장치 용어]제동 블렌딩 제어장치(Brake Blending Control Unit)</span>           KII-1-U3100-1-T-028</p>
+<p>7.122.8 고장수리 및 시험</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot34574" class="glossterm">ECU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot34574', 'POPUP34574');
+//]]></script><span class="glosstext" id="POPUP34574" style="display: none;"> [장치 용어]제동제어장치(Electric Control Unit)</span> 전원(CB-BK11, 12 또는 <a href="javascript:TextPopup(this)" id="HotSpot36544" class="glossterm">CB-BK-21</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot36544', 'POPUP36544');
+//]]></script><span class="glosstext" id="POPUP36544" style="display: none;"> [운전실 배전반]Circuit Breaker 21 For Brake Non-Release / [객차 배전반]Circuit Breaker For Trailer Bogie Brake Indicator</span>, 22) "ON/OFF" 수행(3회) 후 해당코드 
+ 발생여부 확인</p>
+<p>● 교체 후 시험 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2600-T-528</p>
+<p>● 아래 항목의 시험을 실시한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>제동장치시험</p>
+<p>활주방지시험</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

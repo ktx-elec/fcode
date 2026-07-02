@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../../gate-check.js" data-root="../../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content="../.."/>
+	<meta name="gCommonRootRelPath" content="../.."/>
+  <meta name="gTopicId" content="1.2.0_45"/>
+  <script type="text/javascript" src="../../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../../template/single_page/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>93-41-23: 위치 미확인 제동완해불량</title>
+<meta name="rh-index-keywords" content="93-41-23"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX - 770 TS">
+        <span>KTX - 770 TS</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+<p>1.41. 93-41-23: 위치 미확인 제동완해불량<br/>1.41.1. 회로도</p>
+<p><br/>1.41.2. 블록 다이아그램</p>
+<p><br/>1.41.3. 고장검지 로직<br/>93-41-23 = 1 if TCMS_COM_FLT * NO_BRAKE * /IC_BKNR01 * ALL_REL * NO_HB * T20 = 1<br/>1) TCMS_COM_FLT(1) : 하나 이상의 CCU, VCU 통신고장<br/>2) NO_BRAKE(1) : 제동 완해 제어상태<br/>3) IC_BKNR01(1) : 모든 대차 제동완해상태<br/>4) ALL_REL(1) : 통신정상 CCU, VCU에 연결된 대차 모두 제동 완해 상태<br/>5) NO_HB(1) : 홀딩제동 푸시버튼 미취급 상태<br/>6) T20 : 20초 지연</p>
+<p>1.41.4. 검지원칙<br/>편성내 하나 이상의 CCU 또는 VCU가 통신 고장인 상태, 주제어 운전실에 제동 완해한 상태, 통신이 정상인 CCU와 VCU에서 제동완해 불량 상태가 없는 상태, 주제어 운전실에서 홀딩제동이 취급되지 않은 상태에서 주제어 운전실 CCU로 임의 대차 제동 신호가 20초 이상 인가되는 경우 해당 고장을 검지한다.</p>
+<p>1.41.5. 고장의 결과<br/>1) TCMS 통신 불량 상태인 호차에서 제동완해 불량이 발생 함. <br/>2) 운전실 DU화면에 제동완해 불량 경고등 점등<br/>3) 제동완해 불량 경고등 점등 시 강제완해 버튼을 취급하여 제동완해 3회 동작<br/>4) 강제완해 불능 시 통신 불량상태인 CCU 또는 VCU와 연계된 대차 차단<br/>5) 발생 위치 : 통신 불량인 CCU 또는 VCU와 연계된 대차</p>
+<p>1.41.6. 진단<br/>1) 해당 구동대차 제동판넬 공기누설 확인<br/>2) 해당 구동대차 BC압력센서 점검 및 교환 K22-4-U2500-HQ-T-618<br/>3) 해당 구동대차 전자제어장치(ECU) 점검 및 교환 K22-4-U2600-HQ-T-602<br/>4) 해당 구동대차 전공제동밸브 제동 체결 및 완해상태 점검 K22-4-U2500-HQ-T-619<br/>5) 해당 구동대차 제동표시기 점검 및 교환<br/>6) 필요 시, 모니터링 프로그램을 이용하여 고장기록 및 상태 DATA 점검 <br/>7) 필요 시, 해당 부수대차 전공제동밸브를 분해 점검한다. <br/> <br/>1.41.7. 고장수리 및 시험<br/>1) 교체 후 시험 K22-4-U2600-HQ-T-621<br/>2) 아래 항목의 시험을 실시한다. K22-5-U2400-HQ-T-302<br/>가) 활주방지시험<br/>나) 제동장치시험<br/>다) 견인 시험<br/>3) 수리 후 동일 고장 발생여부를 확인한다.<br/>
+
+
+</p><p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

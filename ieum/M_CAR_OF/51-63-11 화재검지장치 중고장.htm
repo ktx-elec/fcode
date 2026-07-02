@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="8.0_191"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/emu260/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>51-63-11: 화재검지장치 중고장</title>
+<meta name="rh-index-keywords" content="51-63-11"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-이음 고장코드">
+        <span>KTX-이음 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+1.256. 51-63-11: 화재검지장치 중고장<br/>1.256.1. 회로도<p></p>
+<p><br/>1.256.2. 블록 다이아그램</p>
+<p>1.256.3. 고장검지 로직<br/>51-63-11 = 1 if /FDS_COM_FLT * 수신기 중고장 * /CAR_COM_FLT * T2 = 1<br/>1) FDS_COM_FLT(1) : FDS 통신 고장<br/>2) 수신기 중고장(1) : 수신기 중고장<br/>3) CAR_COM_FLT(1) : 해당 차량 통신 고장<br/>4) T2 : 2초 지연</p>
+<p>1.256.4. 검지원칙<br/>화재감지장치(FDU)가 내부 중고장 정보를 RS-485 통신을 통해 VCU로 전송하면 VCU는 WTB 통신을 통해 정보를 CCU에 전송하고, CCU는 고장정보가 1초 이상 지속되면 고장(51-63-11)을 기록한다.</p>
+<p>1.256.5. 고장의 결과<br/>1) &quot;화재감지장치 중고장&quot; 현시 - DU1<br/>2) 발생 위치 : T1 ~ T8</p>
+<p>1.256.6. 진단<br/>1) CB-RCFI-01이 트립 되어 있는지 확인한다.<br/>2) 필요시, 화재센서 진단 소프트웨어를 이용하여 기록정보를 점검한다.다음문서를 참조한다.</p>
+<p>1.256.7. 고장수리 및 시험<br/>1) 고장 부품을 교체한다.<br/>2) 시험 K20-3-U2600-HQ-T-804<br/>3) 수리 후 동일 고장기록의 발생여부를 확인한다.</p>
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+</body></html>

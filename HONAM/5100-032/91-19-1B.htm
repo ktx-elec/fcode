@@ -1,0 +1,100 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>91-19-1B : 객차 축전지 충전기 열감지</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "8.0_9";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-032 주요 보완 고장(MCF)" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>91-19-1B : 객차 축전지 충전기 열감지</h1>
+<p>7.9 91-19-1B : 객차 축전지 충전기 열감지</p>
+<p>7.9.1 참고 문서</p>
+<p>● K3-1-U2200-T-026 &#160;&#160;열차 화재감지</p>
+<p>● K3-1-U2200-T-027 &#160;&#160;객차 전기회로 [EC47, EC48]</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>7.9.2 회로도</p>
+<p>7.9.3 블록 다이어그램</p>
+<p>그림 20. 정보 인터페이스</p>
+<p>7.9.4 고장코드 출력 논리식</p>
+<p>91-19-1B = 1, if /IV_PSFI02 * IV_PSMA01 * /IV_CBSIFI01 * T2 = 1</p>
+<p>● IV_PSFI02(0) : 객차 축전지 충전기 열감지</p>
+<p>● IV_PSMA01(1) : 객실 주공기 압력 정상(5.5bar)이상 상태</p>
+<p>● IV_CBSIFI01(1) : 객실 배전반 열감지 전원공급 회로 차단기 CB ON</p>
+<p>7.9.5 검지 원칙</p>
+<p>● 화재 발생 시, 객차 주공기관 압력신호(<a href="javascript:TextPopup(this)" id="HotSpot32419" class="glossterm">IV-PSMA01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot32419', 'POPUP32419');
+//]]></script><span class="glosstext" id="POPUP32419" style="display: none;"> [VCU 입출력 신호]객실 메인공기압(RP) 정상 검지</span>)이 HIGH인 상태에서 축전지 충전기 열감지신호(IV-PSFI02)와 
+ 열감지 회로 전원공급 차단기(IV_CBSIFI01)가 LOW로 해당 객차의 VCU에 인지되면, TDCS는 해당 고장코드를 저장한다.</p>
+<p>7.9.6 고장의 결과</p>
+<p>● 객차에 해당 고장이 발생 시 91-19-1B 코드가 저장된다.</p>
+<p>● &quot;객차 축전지 충전기 열감지&quot; 메시지 현시 - DU2</p>
+<p>● R-PEFI-01 릴레이가 OFF 된다. 에어컨 제어전원 차단에 의해 Air-Con이 정지된다. 배기팬이 정지된다. VCU로 
+ 열발생 신호가 입력되고, 열감지 표시등이 점등되고, 운전실의 Alarm 신호가 발생한다.</p>
+<p>● 발생 위치 : T1 ~ T8 (중련 편성시 T1 ~ T16)</p>
+<p>7.9.7 진단</p>
+<p>● 열감지용 릴산 튜브가 파열된 것은 없는지 점검한다.</p>
+<p>● 압력스위치 PS-FI-02 의 개폐 값과 실제 압력을 지침서 K3-1-U2500-T-520 에 따라 점검한다.</p>
+<p>● R-PEFI-01 릴레이의 작동상태 및, PS-FI-02 및 PS-MA-01의 배선 상태를 점검한다.</p>
+<p>7.9.8 고장수리 및 시험</p>
+<p>● 수리</p>
+<p>릴산 튜브 점검 및 교체</p>
+<p>전기장치 확인 및 수리</p>
+<p>손상된 부품 교체</p>
+<p>● 아래 항목의 시험을 실시한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>객차 열감지</p>
+<p>● 수리 후 동일 고장 발생여부를 확인한다.</p>
+</body>
+</html>

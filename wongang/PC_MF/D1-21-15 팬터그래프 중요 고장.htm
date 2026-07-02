@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="1.0_13"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>D1-21-15 : 팬터그래프 중요 고장</title>
+<meta name="rh-index-keywords" content="D1-21-15"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+
+
+1.13. D1-21-15 : 팬터그래프 중요 고장<br/>1.13.1. 참고 문서<br/>1) K14-1-U2200-T-011 동력차<br/>2) K14-1-U2200-T-012 동력차 저전압 전기회로 [EC06]<br/>3) K14-1-U2200-T-041 견인 및 전기제동<br/>4) K14-1-U2200-T-071 공압 설비<br/>5) K14-1-U2200-T-081 데이터 관리 및 전송<br/>6) K14-1-U2400-T-410 전기장치 전반검수<br/>7) K14-1-U2400-T-450 전반검수 시험<br/>8) K14-1-U2500-T-402 열차진단제어장치<br/>9) K14-1-U2500-T-107 팬터그래프<br/>10) K14-1-U2600-T-104 팬터그래프<br/>11) KII-1-U3100-T-034 팬터그래프 유지보수 소프트웨어<br/>1.13.2. 회로도<p></p>
+<p>1.13.3. 블록 다이어그램</p>
+<p><br/>그림 1. 정보 인터페이스<br/>1.13.4. 고장코드 출력 논리식<br/>D1-21-15 = 1, if MVB(MJRFAIL=1) * (Select_PT)*T2 = 1<br/>1) MJRFAIL : 팬터그래프 중요고장<br/>2) Select_PT : 팬터그래프 선택위치의 팬터<br/>3) T2 : 2초 지연</p>
+<p>1.13.5. 검지 원칙<br/>팬터그래프 제어기에서 중요고장이 발생하는 경우, 차량 제어 회로 및 TDCS로는 중고장 신호가 전송된다. 특히, 팬터 정상상승 상태에서 주습판 마모에 의한 ADD 공압 파이프의 압력이 2.4Bar 미만으로 떨어질 때, 또는 R-PTFA-0의 ISO 계전기 부분이 여자(ON)되면서 MCB를 개방하며, 팬터그래프를 하강시킨다. 이때, 발생 고장의 상세정보는 MVB 통신을 통해 차량 TDCS로 전송된다.</p>
+<p>No.<br/>TDCS<br/>고장코드<br/>팬터그래프 제어기<br/>설명<br/>중고장 정보<br/>고장코드<br/>1<br/>51-21-09<br/>l_d_act_int_adm<br/> 5<br/>팬터 부적절한 팽창제어밸브의 상태<br/>2<br/>91-21-23<br/>l_d_com_tcms<br/> 20<br/>팬터그래프 제어기 통신 고장<br/>3<br/>51-21-10<br/>I_d_pres<br/> 27<br/>팬터 2개의 압력센서 차이로 발생한 압력 에러<br/>4<br/>51-21-24<br/>l_d_secu<br/> 23<br/>CRC 에러 또는 안전순서 에러<br/>5<br/>51-21-25<br/>l_d_crc_user_e2p<br/> 24<br/>사용자 위치의 CRC 에러<br/>6<br/>51-21-26<br/>l_d_crc_comp_e2p<br/> 25<br/>팬터그래프 파라미터 CRC 에러<br/>7<br/>51-21-11<br/>l_d_tarage<br/> 26<br/>전기적 변환장치 고장<br/>8<br/>51-21-13<br/>l_d_reg<br/> 28<br/>레귤레이션 에러<br/>9<br/>51-21-12<br/>l_d_add_tripped<br/> 6<br/>자동 드롭장치 트립<br/>10<br/>51-21-14<br/>l_d_p_surv<br/> 31<br/>잘못된 계산식레귤레이션 체크 에러</p>
+<p>1.13.6. 고장의 결과<br/>1) &quot;팬터그래프 중요고장&quot; 메시지 현시 - DU2<br/>2) 가선전압 0KV 현시 - DU1<br/>3) 팬터그래프 하강 현시 - DU2<br/>4) &quot;주회로 차단기 차단&quot; 램프점등 - DU1<br/>5) R-PTFA-01이 여자되며, 팬터그래프는 하강하고 MCB는 차단된다.<br/>6) 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>1.13.7. 진단 <br/>1) 팬터그래프 (보우의 마모, 혼의 파손, 공압 감시 회로) 점검 K14-1-U2500-T-107<br/>1) 사고 검지 장치 연결부의 공기 누설여부 점검<br/>2) 충격, 잘못된 안전 베이스, 금속 부스러기 등에 의하여 우연히 R-PTFA-01에 전원공급이 이루어지지 않았는지 점검<br/>3) 팬터그래프 제어기 공압 판넬에 설치 된 압력스위치 PS-CGCE-01(PS1) 점검</p>
+<p>1.13.8. 고장수리 및 시험<br/>1) 팬터그래프 수리 K14-1-U2600-T-104<br/>가) 보우 교체<br/>나) 손상된 부품들 교체<br/>다) 공압 공급 후 상태를 확인(KM13 특수공구를 사용하여 정적압상력 측정필요)<br/>라) 푸쉬버튼 PB-RSMCB-01을 취급하여 R-PTFA-01과 R-ISMCB-01을 재 활성화 한다.<br/>1) 팬터그래프 집전판 마모검지시험 K14-1-U2400-T-450<br/>2) 팬터그래프 동작관련시험 K14-1-U2500-T-107(압상력, 동작, 상승/하강시간, 공기누설, 유지력 측정, 상승높이제한)<br/>1) 수리 후 동일고장 발생여부를 확인한다. <br/>
+
+
+
+</p><p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

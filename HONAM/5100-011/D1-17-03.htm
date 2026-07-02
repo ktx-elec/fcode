@@ -1,0 +1,119 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>D1-17-03 : 열차 무선 전원차단</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "1.0_8";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-011 동력차 주요 고장(MF)" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>D1-17-03 : 열차 무선 전원차단</h1>
+<p>7.8 D1-17-03 : 열차 무선 전원차단</p>
+<p>7.8.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC02]</p>
+<p>● K3-1-U2200-T-025 &#160;&#160;열차 무선통신</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-401 &#160;&#160;열차무선장치</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2600-T-403 &#160;&#160;열차무선장치</p>
+<p>7.8.2 회로도</p>
+<p>7.8.3 블록 다이어그램</p>
+<p>그림 12. 열차무선 전원공급 개요도</p>
+<p>그림 13. 정보 인터페이스</p>
+<p>7.8.4 고장코드 출력 논리식</p>
+<p>D1-17-03 = 1, if /IC_CBSLRA01 * T1 = 1</p>
+<p>● IC_CBSLRA01(1) : TRS 전원공급 CB &quot;ON&quot;</p>
+<p>● T1 : 1초 지연</p>
+<p>7.8.5 검지 원칙</p>
+<p>열차 무선장치(TRS)의 전원공급 회로차단기(<a href="javascript:TextPopup(this)" id="HotSpot15606" class="glossterm">CB-SLRA-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot15606', 'POPUP15606');
+//]]></script><span class="glosstext" id="POPUP15606" style="display: none;"> [운전실 배전반]Circuit Breaker For Radio Power Supply</span>)가 트립된 경우 고장으로 검지한다.</p>
+<p>7.8.6 고장의 결과</p>
+<p>● 동력차에 해당 고장이 발생 시 D1-17-03 코드가 저장된다.</p>
+<p>● 열차무선을 통해 KTS - OIS 시스템으로 실시간 고장정보가 전송되지 않을 수 있다.</p>
+<p>● &quot;열차무선 전원차단&quot; 메시지 현시 - DU2</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.8.7 진단 </p>
+<p>● 운전실 배전반 <<?rh-glo_start class="glossterm" ?>CB-SLRA-01<?rh-glo_end ?>> 트립 상태 확인한다.</p>
+<p>CB 트립 된 경우 1차 재투입하여 정상동작 확인</p>
+<p>재 트립 될 경우 전원공급을 해당 장치에만 공급하여 이상여부를 확인한다.</p>
+<p>위 항의 해당장치 전원공급 이상발생 시 장치 교체 및 수리</p>
+<p>● 해당 장치만의 전원공급 정상 시 해당되는 차량제어 회로를 점검한다.</p>
+<p>TR-ISBA-01, <a href="javascript:TextPopup(this)" id="HotSpot1765" class="glossterm">R-ISBA-02</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot1765', 'POPUP1765');
+//]]></script><span class="glosstext" id="POPUP1765" style="display: none;"> [운전실 배전반]Relay For Battery Isolation</span>, RR-BACO-01, <a href="javascript:TextPopup(this)" id="HotSpot31972" class="glossterm">R-BACO-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot31972', 'POPUP31972');
+//]]></script><span class="glosstext" id="POPUP31972" style="display: none;"> [운전실 배전반]Relay For Battery Control</span></p>
+<p>● UHF VOICE RADIO 장치 및 VHF VOICE RADIO 장치의 입력 전원 라인 1124E의 전압이 정상인지 
+ 점검한다.</p>
+<p>● 필요시, UHF VOICE RADIO 장치 및 VHF VOICE RADIO 장치 점검</p>
+<p>☞ K3-1-U2600-T-403</p>
+<p>● 전원공급은 정상이나 통신이 되지 않을 때 : DU2의 고장 메시지를 확인하고 <a href="javascript:TextPopup(this)" id="HotSpot42396" class="glossterm">CCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot42396', 'POPUP42396');
+//]]></script><span class="glosstext" id="POPUP42396" style="display: none;"> [장치 용어]TDCS 중앙장치(Central Control Unit)</span> 와 KMDT420 간의 통신 라인 
+ 및 주기/비주기적 통신 상태를 확인한다.</p>
+<p>● 통신은 정상이나 통화가 되지 않을 때 : KMDT420과 GPS 안테나 간의 케이블을 확인한다. </p>
+<p>☞ K3-1-U2500-T-401</p>
+<p>● 필요시, 열차 무선 통신장치의 진단 및 분석을 위해 해당 특수공구를 이용한다.</p>
+<p>☞ KII-1-U3100-T-246 &#160;통신시스템 분석기(모토로라 R2600 시리즈)</p>
+<p>☞ KII-1-U3100-T-252 &#160;열차무선장치 진단장치 및 프로그램</p>
+<p>7.8.8 고장수리 및 시험</p>
+<p>● 고장부품을 교체한다.</p>
+<p>● 필요시, 아래의 시험을 실시한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2500-T-401</p>
+<p>무선통화 시험 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

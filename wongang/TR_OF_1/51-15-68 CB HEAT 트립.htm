@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="9.0_38"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>51-15-68 : CB HEAT 트립</title>
+<meta name="rh-index-keywords" content="51-15-68"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+<p>1.38. 51-15-68 : CB HEAT 트립<br/>1.38.1. 참고 문서<br/>1) K14-1-U2200-T-023 열차 편의설비<br/>2) K14-1-U2200-T-027 객차 전기회로 [EC18 ~ EC21]<br/>3) K14-1-U2400-T-450 전반검수 시험<br/>4) K14-1-U2500-T-809 공기조화장치<br/>5) K14-1-U2500-T-402 열차진단제어장치<br/>6) K14-1-U2600-T-804 객실 공기조화장치<br/>7) KII-1-U3100-T-004 HVAC 검증 소프트웨어<br/>8) 161511M01-10811452-E1350T001 IGBT형 난방 접촉기 부품 설명서(REDE200381)<br/>1.38.2. 회로도 <br/> <br/> </p>
+<p>1.38.3. 회로도 <br/> <br/> </p>
+<p>1.38.4. 블록 다이어그램</p>
+<p><br/>DI != DO : DI 신호와 DO 신호가 일치하지 않을 때, <br/>IDO &amp;&amp; DI : DO 신호가 없고 DI 신호는 들어올 때<br/>DI : DI 신호가 들어올 때 <br/>1.38.5. 고장코드 출력 논리식<br/>51-15-68 = 1, if HVAC_CB_HEAT_F * T1 = 1<br/>1) HVAC_CB_HEAT_F: 객차 HVAC가 통신으로 CB HEAT 트립 정보전송<br/>2) T1 : 1초 지연</p>
+<p>HVAC_CB_HEAT_F = HEATER CB TRIP * 1 TIMES<br/>1) HEATER CB TRIP : 히터 CB 트립시 동작하는 보조접점 입력<br/>2) TIMES : 횟수</p>
+<p>1.38.6. 검지 원칙<br/>HVAC가 난방 접촉기용 CB상태를 감시하여 CB HEAT 트립 고장을 VCU로 전송하면 VCU는 해당 장보를 CCU로 전송한다. CCU는 정보가 3초 이상 지속되면 51-15-68 고장을 검지하여 현시 및 저장한다.</p>
+<p>1.38.7. 고장의 결과 <br/>1) CB HEAT 트립 <br/>2) 난방 운전 정지<br/>3) 발생 위치 : T1 ~ T8 (중련 편성시 T1 ~ T16)</p>
+<p>1.38.8. 진단<br/>1) Laptop PC용 유지보수 프로그램을 이용하여 9.3.4항 입/출력 접점 확인다음문서를 참조한다.KII-1-U3100-T-004<br/>2) 점검 사항 :<br/>가) IGBT 타입, K-HEAT-01, K-HEAT-02 출력 점검(2601B, 2602B)<br/>나) IGBT 타입, K-HEAT-01, K-HEAT-02 입력 접점 점검(2552N, 2552P)<br/>다) IGBT 타입, K-HEAT-01, K-HEAT-02 점멸 상태 및 동작 점검</p>
+<p>기능<br/>LED<br/>조건<br/>히터 1 동작<br/>녹색 LED 점등<br/>에어컨제어기(ACU)로부터 히터동작신호(2601B선) 입력 및 670VDC 전원 (672A선) 입력<br/>녹색 LED 점멸<br/>과전류 동작 상태<br/>히터 1 고장<br/>적색 LED 점등<br/>670VDC 전원(672A선) 미입력 또는 저전압/과전압<br/>적색 LED 점멸 (1초)<br/>과전류 동작 중지<br/>적색 LED 점멸 (0.1초)<br/>IGBT 소손<br/>제어기 정상 동작<br/>황색 LED 점멸<br/>차량 72VDC 전원(2585A) 입력<br/>황색 LED 점등<br/>CPU 동작 이상 발생<br/>히터 2 동작<br/>녹색 LED 점등<br/>에어컨 제어기(ACU)로부터 히터동작신호(2602B선) 입력 및 670VDC 전원(672C선) 입력<br/>녹색 LED 점멸<br/>과전류 동작 상태<br/>히터 2 고장<br/>적색 LED 점등<br/>670VDC 전원(672A선) 미입력 또는 저전압/과전압<br/>적색 LED 점멸 (1초)<br/>과전류 동작 중지<br/>적색 LED 점멸 (0.1초)<br/>IGBT 소손</p>
+<p>라) IOM1 보드의 D1-11 또는 DI-12 LED &quot;ON&quot;, IOM1 보드의 DO-10 또는 DO-11 LED &quot;OFF&quot; 점검 <br/>3) 이상이 있는 경우, 공기조화장치 관련 구성품 탈거하여 점검 K14-1-U2600-T-804<br/>1.38.9. 고장수리 및 시험<br/>1) 난방 시험운전 K14-1-U2500-T-809<br/>1) 수리 후 동일 고장 발생여부를 확인한다.<br/>
+
+
+
+</p><p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+</body></html>

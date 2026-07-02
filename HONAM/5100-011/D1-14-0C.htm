@@ -1,0 +1,180 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>D1-14-0C : 모든 모터블럭 견인 PWM 채널이상 검지</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "1.0_5";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-011 동력차 주요 고장(MF)" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>D1-14-0C : 모든 모터블럭 견인 PWM 채널이상 검지</h1>
+<p>7.5 D1-14-0C : 모든 모터블럭 견인 <a href="javascript:TextPopup(this)" id="HotSpot31346" class="glossterm">PWM</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot31346', 'POPUP31346');
+//]]></script><span class="glosstext" id="POPUP31346" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> 채널이상 검지</p>
+<p>7.5.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC17, EC23, EC25]</p>
+<p>● K3-1-U2200-T-025 &#160;&#160;열차 무선통신</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2600-T-300 &#160;&#160;주 전력변환장치</p>
+<p>7.5.2 회로도 </p>
+<p>7.5.3 블록 다이어그램</p>
+<p>그림 6. MCCU_PWM 고장 블록 다이어그램</p>
+<p>그림 7. 정보 인터페이스</p>
+<p>7.5.4 고장코드 출력 논리식</p>
+<p>D1-14-0C = 1, if SB_KEY_ON * /( (/IC_CBPS01 + (IC_MCCUMFA01 * M_PWM_ERR1))</p>
+<p>* (/IC_CBPS02 + (IC_MCCUMFA02 * M_PWM_ERR2)) ) * ALL_MB_PWM_ERR * T10</p>
+<p>● IC_CBPS01(1) &#160;&#160;&#160;: MCCU1 전원공급 CB &quot;ON&quot;</p>
+<p>● IC_MCCUMFA01(1) : MCCU1 고장</p>
+<p>● M_PWM_ERR1(1)   : MCCU1으로부터 입력되는 <a href="javascript:TextPopup(this)" id="HotSpot20777" class="glossterm">PWM</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot20777', 'POPUP20777');
+//]]></script><span class="glosstext" id="POPUP20777" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> 값 이상</p>
+<p>● IC_CBPS02(1) &#160;&#160;&#160;: MCCU2 전원공급 CB &quot;ON&quot;</p>
+<p>● IC_MCCUMFA02(1) : MCCU2 고장</p>
+<p>● M_PWM_ERR2(1)   : MCCU2로부터 입력되는 <a href="javascript:TextPopup(this)" id="HotSpot49153" class="glossterm">PWM</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot49153', 'POPUP49153');
+//]]></script><span class="glosstext" id="POPUP49153" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> 값 이상</p>
+<p>● SB_KEY_ON(1) : SB 투입 동력차</p>
+<p>● ALL_MB_PWM_ERR(1) : 모든 모터블럭이 MVB로 <a href="javascript:TextPopup(this)" id="HotSpot32433" class="glossterm">PWM</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot32433', 'POPUP32433');
+//]]></script><span class="glosstext" id="POPUP32433" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> 채널이상 전송</p>
+<p>● T10 : 10초 지연</p>
+<p>MB_PWM_ERR = 1, if <a href="javascript:TextPopup(this)" id="HotSpot35692" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot35692', 'POPUP35692');
+//]]></script><span class="glosstext" id="POPUP35692" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> (MCCU_PWM_FT = 1), WHEN MCCU_PWM_FT = 4% > 
+ ∆Duty > 96%</p>
+<p>● MCCU_PWM_FT : MCCU_PWM 고장에 대한 내부 변수</p>
+<p>● ∆Duty : 제어기로 입력된 MCCU_PWM 신호의 Duty 비</p>
+<p>7.5.5 검지 원칙</p>
+<p>SB가 투입된 동력차에서 <a href="javascript:TextPopup(this)" id="HotSpot36103" class="glossterm">PWM</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot36103', 'POPUP36103');
+//]]></script><span class="glosstext" id="POPUP36103" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> 발생기인 MCCU1 및 MCCU2 중 1개 이상이 정상 동작하는 상태에서 모든 모터블럭이 
+ <a href="javascript:TextPopup(this)" id="HotSpot36187" class="glossterm">PWM</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot36187', 'POPUP36187');
+//]]></script><span class="glosstext" id="POPUP36187" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> 채널 이상 고장을 MVB를 통해 <a href="javascript:TextPopup(this)" id="HotSpot39245" class="glossterm">TDCS</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot39245', 'POPUP39245');
+//]]></script><span class="glosstext" id="POPUP39245" style="display: none;"> [장치 용어]열차 진단 및 제어장치(Train Diagnostic and Contorl System)</span> CCU로 전송하면 약 10초 지속된 경우 TDCS는 고장을 검지한다. 모터블럭은 
+ 입력되는 PWM의 값(MCCU_PWM)이 정상범위를 벗어난 경우(4% < Duty or Duty > 96%) 해당 
+ 채널 이상으로 검지하여 모터블럭과 <a href="javascript:TextPopup(this)" id="HotSpot34235" class="glossterm">CCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot34235', 'POPUP34235');
+//]]></script><span class="glosstext" id="POPUP34235" style="display: none;"> [장치 용어]TDCS 중앙장치(Central Control Unit)</span> 랙 간의 <a href="javascript:TextPopup(this)" id="HotSpot35866" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot35866', 'POPUP35866');
+//]]></script><span class="glosstext" id="POPUP35866" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> 통신을 통하여 CCU로 전송되고, CCU는 해당 고장코드를 저장한다.</p>
+<p>개별 모터블럭은 견인 <a href="javascript:TextPopup(this)" id="HotSpot38116" class="glossterm">PWM</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot38116', 'POPUP38116');
+//]]></script><span class="glosstext" id="POPUP38116" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> 고장 신호를 별도로 구분하지 않고 기동중 MCCU <a href="javascript:TextPopup(this)" id="HotSpot57785" class="glossterm">PWM</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot57785', 'POPUP57785');
+//]]></script><span class="glosstext" id="POPUP57785" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> 고장이 발생할 경우 아래와 같이 고장 
+ 신호를 전송하며, 이를 취합하여 TDCS에서 "모든 모터블럭 견인 <a href="javascript:TextPopup(this)" id="HotSpot7561" class="glossterm">PWM</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot7561', 'POPUP7561');
+//]]></script><span class="glosstext" id="POPUP7561" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> 채널 이상을 검지"를 하게 된다.</p>
+<p>7.5.6 고장의 결과</p>
+<p>● 동력차에 해당 고장이 발생 시 D1-14-0C 코드가 저장된다.</p>
+<p>● "모든 모터블럭 견인 <a href="javascript:TextPopup(this)" id="HotSpot25562" class="glossterm">PWM</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot25562', 'POPUP25562');
+//]]></script><span class="glosstext" id="POPUP25562" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> 채널 이상 검지" 메시지 현시 - DU2</p>
+<p><a href="javascript:TextPopup(this)" id="HotSpot36735" class="glossterm">PWM</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot36735', 'POPUP36735');
+//]]></script><span class="glosstext" id="POPUP36735" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> 채널 신호 이상시 견인이 불가능하다.</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>MB에서는 중 고장으로 처리하여 격리신호를 차량으로 전송</p>
+<p>● 고장 발생 시점에 대한 FAULT EVENT 및 FAULT TRACE DATA 기록</p>
+<p>● 컨버터 및 인버터 Gate 차단하고, 주 메인 컨텍터 OPEN(<a href="javascript:TextPopup(this)" id="HotSpot53455" class="glossterm">K-MK-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot53455', 'POPUP53455');
+//]]></script><span class="glosstext" id="POPUP53455" style="display: none;"> [모터블럭]Main Contactor 1</span>, <a href="javascript:TextPopup(this)" id="HotSpot32934" class="glossterm">K-MK-02</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot32934', 'POPUP32934');
+//]]></script><span class="glosstext" id="POPUP32934" style="display: none;"> [모터블럭]Main Contactor 2</span>) 시킨다.</p>
+<p>● 모터블럭 격리신호를 차량으로 전송한다.</p>
+<p>● 모터블럭 제어기 하단 IFU(Interface Unit)상 FAULT LED(RED) 및 ISO LED(Yellow)가 
+ 점등된다.</p>
+<p>● 모터블럭 제어기 하단 IFU(Interface Unit)상 RUN LED(Green)가 소등된다.</p>
+<p>7.5.7 진단</p>
+<p>● MCCU 에서의 점검 사항</p>
+<p>동력차 배전반의 <a href="javascript:TextPopup(this)" id="HotSpot43973" class="glossterm">CB-PS-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot43973', 'POPUP43973');
+//]]></script><span class="glosstext" id="POPUP43973" style="display: none;"> [운전실 배전반]Circuit Breaker 01 For Preset Speed</span>, <a href="javascript:TextPopup(this)" id="HotSpot37673" class="glossterm">CB-PS-02</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot37673', 'POPUP37673');
+//]]></script><span class="glosstext" id="POPUP37673" style="display: none;"> [운전실 배전반]Circuit Breaker 02 For Preset Speed</span> 상태를 확인한다.</p>
+<p>SR 보드 전면 판넬에 현시된 고장코드를 확인한다. </p>
+<p>☞ K3-1-U2600-T-408</p>
+<p>트립 시 재 투입하여 <a href="javascript:TextPopup(this)" id="HotSpot17436" class="glossterm">PWM</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot17436', 'POPUP17436');
+//]]></script><span class="glosstext" id="POPUP17436" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> 값을 확인한다.</p>
+<p>KTX-호남 EMCO의 유지보수 소프트웨어인 Winmonext를 이용하여 MC 보드 입/출력 <a href="javascript:TextPopup(this)" id="HotSpot45745" class="glossterm">PWM</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot45745', 'POPUP45745');
+//]]></script><span class="glosstext" id="POPUP45745" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> 값을 점검한다.</p>
+<p>☞ NM5584 유지보수 설명서(KTX-산천 EMCO) &#160;&#160;&#160;&#160;KII-1-U3100-T-006</p>
+<p>1242번 라인 및 1244 라인에서 전압을 점검하고 검지되면 주간제어기 모듈 장치 또는 MC 보드를 교체한다.</p>
+<p>● 모터블럭에서의 점검 사항</p>
+<p>FAULT TRACE DATA를 검토하여 관련 신호등의 외부 요인이 없는지 파악한다.</p>
+<p>☞ 주전력변환장치 고장분석용 프로그램 &#160;&#160;&#160;&#160;&#160;&#160;KII-1-U3100-T-025</p>
+<p>MB의 CN2 커넥터의 점검(핀 No. E1, E2, E3, F1, F2, F3)</p>
+<p>DIO1 BOARD의 P3 커넥터 점검(핀 No. 25, 26, 50, 51)</p>
+<p>DIO1 BOARD의 점검</p>
+<p>ACON BOARD의 점검</p>
+<p>MASTER BOARD 점검</p>
+<p>7.5.8 고장수리 및 시험</p>
+<p>진단 결과에 따라 필요시 해당 부분을 수정 보완 작업을 실시한 후 아래 순서에 의하여 확인 시험을 실시한다.</p>
+<p>● 모터블럭 제어 전원 인가 후 MCCU_PWM 고장 해제 확인(운전석 모니터)</p>
+<p>● 모터블럭 제어기 하단 IFU(Interface Unit)상 FAULT LED(RED) 및 ISO LED(Yellow)가 
+ 소등되는지 확인한다.</p>
+<p>● 모터블럭 제어기 하단 IFU(Interface Unit)상 RUN LED(Green)가 점등되는지 확인한다.</p>
+<p>● 차량 유지보수 매뉴얼에 따른 1인 제동 및 견인 확인 시험 </p>
+<p>☞ 전반검수 시험 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

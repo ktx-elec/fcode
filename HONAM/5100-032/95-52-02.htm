@@ -1,0 +1,164 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>95-52-02 : 객차용 인버터(CVCF) 고장</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "8.0_21";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-032 주요 보완 고장(MCF)" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>95-52-02 : 객차용 인버터(CVCF) 고장</h1>
+<p>7.21 95-52-02 : 객차용 인버터(<a href="javascript:TextPopup(this)" id="HotSpot57954" class="glossterm">CVCF</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot57954', 'POPUP57954');
+//]]></script><span class="glosstext" id="POPUP57954" style="display: none;"> [장치 용어]객실 인버터(Constant Variable Constant Frequency)</span>) 고장</p>
+<p>7.21.1 참고 문서</p>
+<p>● K3-1-U2200-T-027 &#160;&#160;객차 전기회로도 [EC02, EC03]</p>
+<p>● K3-1-U2200-T-061 &#160;&#160;보조 전력</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-304 &#160;&#160;저항기</p>
+<p>● K3-1-U2500-T-360 &#160;&#160;고압 접촉기</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2600-T-382 &#160;&#160;인버터</p>
+<p>7.21.2 회로도</p>
+<p>7.21.3 블록 다이어그램</p>
+<p>그림 38. 객차용 인버터(<a href="javascript:TextPopup(this)" id="HotSpot44513" class="glossterm">CVCF</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot44513', 'POPUP44513');
+//]]></script><span class="glosstext" id="POPUP44513" style="display: none;"> [장치 용어]객실 인버터(Constant Variable Constant Frequency)</span>) 고장 블록 다이어그램</p>
+<p>그림 39. 정보 인터페이스</p>
+<p>7.21.4 고장코드 출력 논리식</p>
+<p>95-52-02 = 1, if ((F_TCAR3 * /F_TCAR5) + (/F_TCAR3 * F_TCAR5)) * T3 
+ = 1</p>
+<p>F_TCAR3 = (IV_RMJF01_TCAR3 * IV_RMV01 * T2) + (/IV_KAUX01_TCAR3 * IV_RMV01 
+ * T60)</p>
+<p>F_TCAR5 = (IV_RMJF01_TCAR5 * IV_RMV01 * T2) + (/IV_KAUX01_TCAR5 * IV_RMV01 
+ * T60)</p>
+<p>● IV_RMJF01_TCAR3, IV_RMJF01_TCAR5(1) : 각각 T3호차와 T5호차에 장착된 객차용 인버터(<a href="javascript:TextPopup(this)" id="HotSpot17144" class="glossterm">CVCF</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot17144', 'POPUP17144');
+//]]></script><span class="glosstext" id="POPUP17144" style="display: none;"> [장치 용어]객실 인버터(Constant Variable Constant Frequency)</span>)가 
+ 중고장 검지 시 출력(IV_RMJF01)하는 상태정보</p>
+<p>● IV_KAUX01_TCAR3, IV_KAUX01_TCAR5(1) : 각각 T3호차와 T5호차에 장착된 객차용 인버터(<a href="javascript:TextPopup(this)" id="HotSpot49559" class="glossterm">CVCF</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot49559', 'POPUP49559');
+//]]></script><span class="glosstext" id="POPUP49559" style="display: none;"> [장치 용어]객실 인버터(Constant Variable Constant Frequency)</span>)의 
+ 출력정상 상태(IV_KAUX01)를 나타내는 상태정보</p>
+<p>● IV_RMV01(1) : 보조블럭 670VDC 정상출력 상태</p>
+<p>● Tx : x초</p>
+<p>7.21.5 검지 원칙</p>
+<p>입력전안 DC 670V가 정상으로 검지된 상태에서 동작명령 신호가 입력되면 충전 Contactor(CHK)를 투입하여 초기 
+ 충전을 실시한다. 충전전압이 정상으로 검지되면 Line Contactor(LK)를 투입한 뒤, 충전이 완료되면, 충전 Contactor(CHK)를 
+ 차단한다. 스위칭 소자를 구동하여 출력 전압이 AC 300V 이상으로 검지된 1초 후, 출력 Contactor(K-<a href="javascript:TextPopup(this)" id="HotSpot42552" class="glossterm">AUX</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot42552', 'POPUP42552');
+//]]></script><span class="glosstext" id="POPUP42552" style="display: none;"> [장치 용어]보조블럭(Auxiliary Block)</span>-01)를 
+ 투입한다.</p>
+<p>충전 Contactor(CHK) 투입 이후 설정시간이 경과할 때 까지 초기 충전 전압이 DC 600V 이상으로 검지되지 않으면, 
+ 충전 불량으로 기동을 중지하고 기동회로 고장을 검지한다. 인버터는 동작명령 신호가 차단될 경우, 공급되는 차 전원이 DC 50V 
+ 이하일 경우, 인버터의 고장을 검지 할 경우, 그리고 냉각고장 신호를 검지할 경우 스위칭 소자 구동을 중지한 후 Line Contactor(LK)와 
+ 출력 Contractor(K-<a href="javascript:TextPopup(this)" id="HotSpot33306" class="glossterm">AUX</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot33306', 'POPUP33306');
+//]]></script><span class="glosstext" id="POPUP33306" style="display: none;"> [장치 용어]보조블럭(Auxiliary Block)</span>-01)를 차단한다.</p>
+<p>T3 또는 T5의 K-<a href="javascript:TextPopup(this)" id="HotSpot49115" class="glossterm">AUX</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot49115', 'POPUP49115');
+//]]></script><span class="glosstext" id="POPUP49115" style="display: none;"> [장치 용어]보조블럭(Auxiliary Block)</span>-01의 출력이 나가지 않고 객차용 인버터 고장신호(IV_RMJF01)신호가 VCU로 인가 시, 
+ TDCS는 해당 고장 코드를 발생한다.</p>
+<p>7.21.6 고장의 결과</p>
+<p>● 다음의 항목의 경우 스위칭 소자의 구동을 중지하고 Line Contactor(LK)를 차단시키며 5초 후 재기동을 실시한다. 
+ 만일 3분 이내 동일한 고장이 3회 이상 발생하면 객차용 인버터 중고장으로 검지한다.</p>
+<p>입력 과전류 검지</p>
+<p>출력 과전압 검지</p>
+<p>출력 과전류 검지</p>
+<p>출력 과부하 검지</p>
+<p>Stack 과열 감지</p>
+<p>Gating 회로 고장</p>
+<p>기동 회로 이상</p>
+<p>입력 Fuse 융단 검지</p>
+<p>● 객차에 해당 고장이 발생 시 95-52-02 코드가 저장된다.</p>
+<p>● &quot;객차용 인버터 고장&quot; 메시지 현시 - DU2</p>
+<p>● 해당 인버터는 차단되고 정상인 객차용 인버터에서 연장 급전된다.</p>
+<p>● 발생 위치 : T3, T5 (중련 편성시 T13, T15)</p>
+<p>7.21.7 진단</p>
+<p>● 제어 공급 전원 CB-<a href="javascript:TextPopup(this)" id="HotSpot57398" class="glossterm">AUX</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot57398', 'POPUP57398');
+//]]></script><span class="glosstext" id="POPUP57398" style="display: none;"> [장치 용어]보조블럭(Auxiliary Block)</span>-02의 투입 상태 및 공급 전원(DC 72V) 상태를 점검한다.</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot30147" class="glossterm">R-MV-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot30147', 'POPUP30147');
+//]]></script><span class="glosstext" id="POPUP30147" style="display: none;"> [보조블럭]Relay 01 For 670Vdc Normal / [객차 배전반]670V Presence Relay 01</span> 접점 신호의 상태를 확인하여 DC 670V 전원의 공급 상태를 점검한다.</p>
+<p>● 퓨즈(AF1, AF2) 융단 상태를 점검하고, 필요시 교환한다.</p>
+<p>☞ K3-1-U2400-T-410</p>
+<p>☞ K3-1-U2600-T-382</p>
+<p>● 인버터 DC 670V 라인의 충전 Contactor(CHK)의 소손 및 작동 상태를 점검한다.</p>
+<p>☞ K3-1-U2500-T-360</p>
+<p>☞ K3-1-U2600-T-382</p>
+<p>● 인버터 DC 670V 라인의 충전 저항(CHR)의 소손 및 저항값을 점검한다.</p>
+<p>☞ K3-1-U2500-T-304</p>
+<p>☞ K3-1-U2600-T-382</p>
+<p>● 인버터 DC 670V 라인의 Line Contactor(LK)의 소손 및 작동 상태를 점검한다.</p>
+<p>☞ K3-1-U2500-T-360</p>
+<p>☞ K3-1-U2600-T-382</p>
+<p>● 인버터 DC 670V 라인의 출력 Contactor(K-<a href="javascript:TextPopup(this)" id="HotSpot16842" class="glossterm">AUX</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot16842', 'POPUP16842');
+//]]></script><span class="glosstext" id="POPUP16842" style="display: none;"> [장치 용어]보조블럭(Auxiliary Block)</span>-01)의 소손 및 작동 상태를 점검한다.</p>
+<p>☞ K3-1-U2500-T-360</p>
+<p>● 인버터 Controller의 고장여부 확인</p>
+<p>POW(Power Supply) 보드의 작동 상태를 점검하고 필요시 교환한다.</p>
+<p>DSP(CPU) 보드의 작동 상태를 점검하고 필요시 교환한다.</p>
+<p>DIO(Digital Input/Output) 보드의 작동 상태를 점검하고 필요시 교환한다.</p>
+<p>SEN(Sensor) 보드의 작동 상태를 점검하고 필요시 교환한다.</p>
+<p>7.21.8 고장수리 및 시험</p>
+<p>● 고장수리 유지보수 지침서 의거 고장부품 교체 &#160;&#160;&#160;K3-1-U2600-T-382</p>
+<p>● 아래의 항목에 대한 시험을 실시한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>객차 인버터 연장급전 시험</p>
+<p>주변압기 냉각송풍 및 오일펌프 작동 시험</p>
+<p>견인 시험</p>
+<p>● 수리 후 동일 고장 발생여부를 확인한다.</p>
+</body>
+</html>

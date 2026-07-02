@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="3.0_99"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>51-61-01 : VHF용 음성 무전기 장애</title>
+</head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+<p>1.100. 51-61-01 : VHF용 음성 무전기 장애<br/>1.100.1. 참고 문서<br/>1) K14-1-U2200-T-011 동력차<br/>2) K14-1-U2200-T-012 동력차 저전압 전기회로 [EC63]<br/>3) K14-1-U2200-T-025 열차 무선통신<br/>4) K14-1-U2200-T-081 데이터 관리 및 전송<br/>5) K14-1-U2400-T-410 전기장치 전반검수<br/>6) K14-1-U2400-T-450 전반검수 시험<br/>7) K14-1-U2500-T-404 열차무선장치<br/>8) K14-1-U2500-T-402 열차진단제어장치<br/>9) K14-1-U2600-T-404 열차무선장치<br/>1.100.2. 회로도 <br/> <br/> </p>
+<p><br/>1.100.3. 회로도 <br/> <br/> </p>
+<p><br/>1.100.4. 고장코드 출력 논리식<br/>51-61-01 = 1, if KB06_B3(0) * T25 = 1<br/>1) T25 : 25초 지연<br/>2) KB06_B3(0) : FRB 컨넥터의 KB06의 B3의 응답 데이터</p>
+<p>1.100.5. 검지 원칙<br/>ACS 서브랙의 VCI장치는 음성용 VHF 무전기와 데이터 통신을 한다. VCI장치는 음성용 VHF 무전기와 데이터 통신단절 현상이 25초 이상 지속되면 고장으로 검지한다.</p>
+<p>1.100.6. 고장의 결과<br/>1) 동력차에 해당 고장이 발생 시 51-61-01 코드가 저장된다.<br/>2) MCU장치로 VHF 무전기 제어가 안 된다.<br/>3) 음성용 VHF 무전기를 통해 음성 통화가 안 될 수 있다.<br/>4) &quot;VHF용 음성 무전기 장애&quot; 메시지 현시 - DU2<br/>5) 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>1.100.7. 진단<br/>1) 운전실 배전반(CB-SLRA-01) 트립 상태 확인한다.<br/>가) CB 트립 된 경우 1차 재투입하여 정상동작 확인<br/>나) 재 트립 될 경우 전원공급을 해당 장치에만 공급하여 이상여부를 확인한다.<br/>다) 위 항의 해당 장치 전원공급 이상발생 시 장치 교체 및 수리<br/>2) 해당 장치만의 전원공급 정상 시 해당되는 차량제어 회로를 점검한다.<br/>3) VOICE RADIO장치의 입력 전원라인 1124E의 전압이 정상인지 점검한다.<br/>4) 전원공급은 정상이나 통신이 되지 않을 때 : DU2의 고장 메시지를 확인하고 CCU 와 ACS 간의 통신라인 및 주기/비주기적 통신 상태를 확인한다.<br/>5) 음성용 VHF 무전기의 음성 통화를 확인한다.음성 통화 이상이 없을 경우 : 음성 VHF 무전기와 ACS-VCI 간 케이블을 확인 한다.<br/>1) 필요시, 열차 무선 통신장치의 진단 및 분석을 위해 해당 특수공구를 이용한다.통신시스템 분석기(모토로라 R2600 시리즈) KII-1-U3100-T-246 열차무선장치 진단장치 및 프로그램 KII-1-U3100-T-252</p>
+<p>1.100.8. 고장수리 및 시험<br/>1) 고장부품을 교체한다.<br/>2) 필요시, 아래의 시험을 실시한다.<br/>가) 무선통화 시험<br/>나) MCU를 통한 음성 VHF 무전기 음성 조작 시험<br/>3) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

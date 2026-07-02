@@ -1,0 +1,136 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>D1-23-01 : 변압기 1차 측 과부하</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "1.0_14";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-011 동력차 주요 고장(MF)" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>D1-23-01 : 변압기 1차 측 과부하</h1>
+<p>7.14 D1-23-01 : 변압기 1차 측 과부하</p>
+<p>7.14.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC10]</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-042 &#160;&#160;동력차 동력 및 보조회로 [EC85]</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2300-T-300 &#160;&#160;배선</p>
+<p>● K3-1-U2300-T-302 &#160;&#160;연결 작업</p>
+<p>● K3-1-U2300-T-305 &#160;&#160;절연유</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-306 &#160;&#160;주변압기</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2600-T-306 &#160;&#160;주 변압기</p>
+<p>● K3-1-U2600-T-360 &#160;&#160;25KV 회로 차단기</p>
+<p>7.14.2 회로도</p>
+<p>7.14.3 블록 다이어그램</p>
+<p>그림 20. 블록 다이어그램</p>
+<p>그림 21. 정보 인터페이스</p>
+<p>7.14.4 고장코드 출력 논리식</p>
+<p>D1-23-01 = 1, if IC_RHVOC01 * T1 = 1</p>
+<p>● IC_RHVOC01 : 주변압기 1차측 과부하</p>
+<p>● T1 : 1초 지연</p>
+<p>7.14.5 검지 원칙</p>
+<p>각 동력차에서 MCB를 거쳐 MTF로 들어가는 25KV고압 라인에 위치한 전류 변압기 CT-HV-01은 MTF 1차 권선에 
+ 흐르는 전류를 350/1A의 비율로 감시한다. 과전류가 발생한 경우, R-HVOC-01이 여자(ON)되고 <a href="javascript:TextPopup(this)" id="HotSpot7820" class="glossterm">R-HVOC-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot7820', 'POPUP7820');
+//]]></script><span class="glosstext" id="POPUP7820" style="display: none;"> [보조블럭]Relay 1 For High Voltage Over Current</span> 계전기의 
+ 보조접점이 "ON" 이 되면서 RR-HVOC-01을 여자 시키며, <a href="javascript:TextPopup(this)" id="HotSpot57926" class="glossterm">IC-RHVOC01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot57926', 'POPUP57926');
+//]]></script><span class="glosstext" id="POPUP57926" style="display: none;"> [CCU 입출력 신호]변압기 1차측 25KV 과전류 검지</span> 입력 신호가 1이 된다.</p>
+<p>7.14.6 고장의 결과</p>
+<p>● 동력차에 해당 고장이 발생 시 D1-23-01 코드가 저장된다.</p>
+<p>● &quot;변압기 1차측 과전류&quot; 메시지 현시 - DU2</p>
+<p>● 정상(비상) 팬터 사용시, 반대편(현위치) 동력차인 경우 &quot;주회로 차단기 차단&quot; 램프점등 - DU1</p>
+<p>● 현위치(반대편) 동력차인 경우 &quot;주회로 차단기 개방&quot; 램프 점등 - DU1</p>
+<p>● 견인력차단 (MBTT) 점등 - DU1</p>
+<p><a href="javascript:TextPopup(this)" id="HotSpot19016" class="glossterm">MCB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot19016', 'POPUP19016');
+//]]></script><span class="glosstext" id="POPUP19016" style="display: none;"> [동력차 옥상]Main Circuit Breaker</span> 투입 후 주변압기 1차측에 과부하가 검지되면 <a href="javascript:TextPopup(this)" id="HotSpot47826" class="glossterm">R-HVOC-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot47826', 'POPUP47826');
+//]]></script><span class="glosstext" id="POPUP47826" style="display: none;"> [보조블럭]Relay 1 For High Voltage Over Current</span> 이 여자되고 그 보조접점이 RR-HVOC-01이 여자(ON) 
+ 되면서 <a href="javascript:TextPopup(this)" id="HotSpot12632" class="glossterm">MCB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot12632', 'POPUP12632');
+//]]></script><span class="glosstext" id="POPUP12632" style="display: none;"> [동력차 옥상]Main Circuit Breaker</span> 차단시킴. RR-HVOC-01이 여자(ON)되면서 보조접점에 의하여 R-ISHV-01이 여자(ON) 되어ISW-HV-01이 
+ 작동된다.</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.14.7 진단</p>
+<p>● DU2에 고장코드 D1-23-01가 저장되어 있는지 점검한다.</p>
+<p>● 고장코드 D1-23-03 (주변압기 압력 완해변의 작동)이 있으면, 이 고장코드의 진단을 실시한다.</p>
+<p>● 또한 보조전원장치 고장(IC-AUXIS012)의 입력 과전류 및 접지 고장(IC-RRCFA- 01)의 고장이 검지되었는지를 
+ 검사한다.</p>
+<p>● 주변압기에 결선된 선을 모두 분리하고, 주변압기 단자간 저항치를 측정하여</p>
+<p>기준치와 비교한다.</p>
+<p>☞ K3-1-U2500-T-306</p>
+<p>● 주변압기의 1, 2차 권선과 주변압기 프레임 사이의 접지고장을 점검한다.</p>
+<p>● 주변압기 연결부-배선-션트 및 저전압 단자를 점검한다.</p>
+<p>☞ 배선 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2300-T-300</p>
+<p>☞ 연결 작업 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2300-T-302</p>
+<p>● 주변압기 오일 누유 여부 점검 및 절연상태를 측정한다.</p>
+<p>☞ K3-1-U2500-T-306</p>
+<p>☞ 절연유 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2300-T-305</p>
+<p>7.14.8 고장수리 및 시험</p>
+<p>● 수리</p>
+<p>손상된 부품 교체</p>
+<p>PB-RSMCB-01을 취급 R-ISMCB, <a href="javascript:TextPopup(this)" id="HotSpot43999" class="glossterm">R-PTFA-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot43999', 'POPUP43999');
+//]]></script><span class="glosstext" id="POPUP43999" style="display: none;"> [운전실 배전반]Relay 01 For Pantograph Failure</span>, R-ISHV-01를 재 활성화 한다.</p>
+<p>● 아래 항목의 시험을 실시한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>주 변압기 냉각송품 및 오일펌프 모터</p>
+<p>주 변압기 송풍기</p>
+<p>견인 시험</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

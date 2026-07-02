@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="8.0_8"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>91-19-11 : 객차 축전지 충전기 고장</title>
+<meta name="rh-index-keywords" content="91-19-11"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+1.8. 91-19-11 : 객차 축전지 충전기 고장<br/>1.8.1. 참고 문서<br/>1) K14-1-U2200-T-027 객차 전기회로도 [EC06, EC07, EC08, EC08-1]<br/>2) K14-1-U2200-T-061 보조 전력<br/>3) K14-1-U2400-T-410 전기장치 전반검수<br/>4) K14-1-U2400-T-450 전반검수 시험<br/>5) K14-1-U2500-T-402 열차진단제어장치<br/>6) K14-1-U2600-T-201 배터리 충전기<br/>7) KII-1-U3100-T-021 축전지 충전기 진단시험기<br/>1.8.2. 회로도 <br/> <br/> <p></p>
+<p>1.8.3. 회로도 <br/> <br/> </p>
+<p>1.8.4. 블록 다이어그램 <br/> <br/> </p>
+<p><br/>그림 15. 차량 보조전원장치 다이어그램</p>
+<p><br/>그림 16. 차량 ↔ 충전기 인터페이스</p>
+<p><br/>그림 17. 객차 축전지 충전기 고장 검지 다이어그램</p>
+<p>그림 18. 객차 축전지 충전기 고장 블록 다이어그램</p>
+<p>그림 19. 정보 인터페이스<br/>1.8.5. 회로도 <br/> <br/> </p>
+<p><br/>그림 20. 차량 보조전원장치 다이어그램</p>
+<p><br/>그림 21. 차량 ↔ 충전기 인터페이스 블록 다이어그램</p>
+<p><br/>그림 22. 객차 축전지 충전기 고장 검지 다이어그램</p>
+<p><br/>그림 23. 객차 축전지 충전기 고장 블록 다이어그램<br/>1.8.6. 고장코드 출력 논리식 <br/> <br/> </p>
+<p>91-19-11 = 1, if((IV_BCHFA01 * IV_BCHFA02 * IV_BCHFA03 * IV_BCHFA04 * IV_BCHFA05) + (OV_PCRCMD01 * /IV_BCOK01 * T20)) * T3 = 1<br/>1) IV_BCHFA01 ~ 05(1) : 객차 축전지 충전기 모듈 1 ~ 5 각각에 대한 고장<br/>2) OV_PCRCMD01(1) : 보조블럭에 의한 670VDC 정상출력 상태(IV_RMV01 = 1)에서TDCS VCU에 의해 Start &quot;ON&quot; 출력 상태<br/>3) IV_BCOK01(1) : 객차 축전지 충전기 정상출력 상태<br/>4) T3 : 3초 지연<br/>1.8.7. 고장코드 출력 논리식 <br/> <br/> </p>
+<p>91-19-11 = if ((IV_BCHFA01 * IV_BCHFA02 * IV_BCHFA03 * IV_BCHFA04 * IV_BCHFA05) + ((OV_PCRCMD01_TCAR2 + K-AUXTR-01_TCAR2) * T20 * /IV_BCOK01(1) )) = 1<br/>IV_BCOK01(1) = if ((IV_BCHFA01 + IV_BCHFA02 + IV_BCHFA03 + IV_BCHFA04 + IV_BCHFA05) &lt; 2 ) = 1<br/>: 객차 충전기 모듈 1∼ 5개중 2개 미만 고장인 경우 충전기 정상 출력<br/>1) IV_BCHFA01 ∼ 05(1) : 객차 축전지 충전기 모듈 1∼5 각각에 대한 고장<br/>2) OV_PCRCMD01(1) : TDCS VCU에 의해 충전기 Start 출력<br/>3) IV_BCOK01(1) : 객차 축전지 충전기 정상 출력 상태(2개 모듈 미만 고장인 경우)<br/>4) K-AUXTR-01(1): 보조 블럭에 의한 670VDC 정상출력 신호<br/>5) Tx : x초 지연</p>
+<p>1.8.8. 검지 원칙 <br/> <br/> </p>
+<p>객차 축전지 충전기 모듈 5개가 모두 고장 상태가 3초 이상 지속되거나, 670VDC가 정상 출력상태에서 VCU가 충전기 기동 출력을 한 후 20초 이상 충전기 정상 출력신호가 없으면 고장이 검지된다. <br/>객차 충전기 고장은 모듈 2대 이상에서 승강문 바이패스 고장이 발생할 경우 충전기를 차단시켜 출력OK신호가 나오지 않으므로 차량이 이를 검지하여 발생시킨다.<br/>따라서, 객차 충전기의 고장 전 모듈 고장이 먼저 발생되는 것이 정상이다. 모듈의 고장이 발생하지 않는 상황에서 객차 충전기 고장이 발생하는 원인은 다음과 같다. <br/>1) 충전기 외부조건<br/>가) 축전지 과전류 발생시(축전지 입력단 Fuse 융단 또는 CB-SIBA-01 트립시)<br/>나) 입력전원 750V 이상시<br/>다) 입력전원 620V 이하시<br/>라) 제어전압 90V 이상시<br/>마) 제어전압 50V 이하시<br/>1) 충전기 내부조건 <br/>가) Relay Board 고장시<br/>나) Connector 불량시<br/>1.8.9. 검지 원칙 <br/> <br/> </p>
+<p>객차 축전지 충전기 모듈 5개가 모두 고장 상태가 3초 이상 지속되거나, 객차 축전지 충전기 모듈 5개 중 2개 이상이 고장인 경우거나, 670VDC가 정상 출력상태에서 VCU가 충전기 기동 출력을 한 후 20초 동안 축전지 충전기가 정상 신호가 없으면 고장이 검지된다. <br/>객차 충전기 고장은 모듈 5대 중 2개 모듈 이상 고장이 발생할 경우 충전기 고장으로 판단하여 출력 OK 신호를 LOW로 출력하여 충전기 고장을 발생시킨다.<br/>따라서 객차 충전기의 고장 전 모듈 5개의 고장이 먼저 발생되는 것이 정상이다.모듈의 고장이 발생하지 않는 상황에서 객차 충전기 고장이 발생하는 원인은 다음과 같다.<br/>1) 충전기 외부조건<br/>가) 축전지 입·출력 스위치 OFF시 (축전지 입력단 Fuse 융단 시)<br/>나) 입력전원 720V 이상 시<br/>다) 입력전원 620V 이하 시<br/>라) 제어전압 90V 이상 시<br/>마) 제어전압 50V 이하 시<br/>2) 충전기 내부조건 <br/>가) Relay Board 고장 시<br/>나) Connector 불량 시</p>
+<p>1.8.10. 고장의 결과<br/>1) 객차에 해당 고장이 발생 시 91-19-11 코드가 저장된다.<br/>2) &quot;객차 축전지 충전기 고장&quot; 메시지 현시 - DU2<br/>3) 해당차호의 축전지 충전이 저하된다.<br/>4) 객차 축전지 충전기는 각 모듈의 상태를 CCU로 출력하고 모듈 2개 이상 고장 시 해당 객차의 충전기 고장으로 기록한다.<br/>5) 충전기 내부 소자에 이상이 없다면 입력전압 또는 제어전원은 정상조건에 들어오면 재 기동한다.<br/>6) 발생 위치 : T2, T7 (중련 편성시 T12, T17)<br/>1.8.11. 진단 <br/>1) VCU에서 IV_BCOK01 출력여부를 확인, 비정상이면 제어스위치를 차단하고<br/>2) 축전지 충전기함 내부에 이상여부를 (냄새, 단선 등) 확인<br/>3) 커넥터 핀 연결 상태확인 (핀이 밀린 흔적)<br/>4) 예비충전기 정상여부를 확인 <br/>가) 5개 모듈 고장 발생시모듈 고장 코드(51-19-13, 또는 51-19-14, 또는 51-19-15, 또는 51-19-16, 또는 51-19-17) 설명서 참조<br/>나) 모듈 고장 없이 객차 충전기 고장 발생시<br/>(1) 축전지 과전류 발생시(축전지 입력단 Fuse 융단 또는 CB-SIBA-01 트립시)<br/>(2) Relay Board 확인<br/>(3) 커넥터 확인<br/>(4) 입력전원 정상여부 확인<br/>(5) 제어전원 정상여부 확인<br/>5) 필요시, 고장발생 모듈 Control Board와 노트북을 연결하여 축전지 충전기 모니터링 프로그램 TDView를 이용하여 Trace Data를 다운받아 어떤 고장이 발생하였는지 확인한다. KII-1-U3100-1-T-021</p>
+<p>1.8.12. 고장수리 및 시험<br/>1) 고장부품 교체 K14-1-U2600-T-381<br/>2) 충전기 기동 후 모듈의 정상 동작을 확인한다.(LED38, LED39, LED40 &quot;OFF&quot;시 정상작동 중임, 고장코드 51-19-13, 또는 51-19-14, 또는 51-19-15, 또는 51-19-16, 또는 51-19-17의 그림 참조)<br/>3) 객차 축전지 충전기 및 모듈교체 후 시험 K14-1-U2600-T-381<br/>4) 객차 축전지 충전기 시험 K14-1-U2400-T-450<br/>5) 수리 후 동일 고장 발생여부를 확인한다.<br/>
+
+
+
+</p><p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

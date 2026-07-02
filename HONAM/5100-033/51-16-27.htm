@@ -1,0 +1,119 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>51-16-27 : (DCU Master/Slave) 12V 전원공급 고장</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "9.0_46";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-033 기타 고장(OF) - 1/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>51-16-27 : (DCU Master/Slave) 12V 전원공급 고장</h1>
+<p>7.46 51-16-27 : (<a href="javascript:TextPopup(this)" id="HotSpot48693" class="glossterm">DCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot48693', 'POPUP48693');
+//]]></script><span class="glosstext" id="POPUP48693" style="display: none;"> [장치 용어]승강문 제어장치(Door Control Unit)</span> Master/Slave) 12V 전원공급 고장</p>
+<p>7.46.1 참고 문서</p>
+<p>● K3-1-U2200-T-021 &#160;&#160;열차 승강문</p>
+<p>● K3-1-U2200-T-027 &#160;&#160;객차 전기회로 [EC26, EC27, EC28]</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-181 &#160;&#160;승강문</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2600-T-180 &#160;&#160;승강문</p>
+<p>● KII-1-U3100-T-032 &#160;승강문 진단 소프트웨어</p>
+<p>7.46.2 회로도</p>
+<p>7.46.3 블록 다이어그램</p>
+<p>7.46.4 고장코드 출력 논리식</p>
+<p>51-16-27 = 1, if DCU_F_POW_SUP_12 * T10 = 1</p>
+<p>● DCU_F_POW_SUP_12(1) : DCU가 12V 전원공급 고장 MVB로 전송한 정보</p>
+<p>● T10 : 10초 지연</p>
+<p>IF <a href="javascript:TextPopup(this)" id="HotSpot28783" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot28783', 'POPUP28783');
+//]]></script><span class="glosstext" id="POPUP28783" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span>(F_POW_SUP_12 = 1), THEN DCU_F_POW_SUP_12 = 1</p>
+<p>● F_POW_SUP_12(M) : <a href="javascript:TextPopup(this)" id="HotSpot37530" class="glossterm">DCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot37530', 'POPUP37530');
+//]]></script><span class="glosstext" id="POPUP37530" style="display: none;"> [장치 용어]승강문 제어장치(Door Control Unit)</span>(MASTER)의 12V DC 전원공급 고장검지 내부변수</p>
+<p>● F_POW_SUP_12(S) : <a href="javascript:TextPopup(this)" id="HotSpot45288" class="glossterm">DCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot45288', 'POPUP45288');
+//]]></script><span class="glosstext" id="POPUP45288" style="display: none;"> [장치 용어]승강문 제어장치(Door Control Unit)</span>(SLAVE)의 12V DC 전원공급 고장검지 내부변수</p>
+<p>7.46.5 검지 원칙</p>
+<p>Door Control Unit가 내부 공급전압을 점검하여 내부손상으로 12V DC전압 공급이 불가 하거나 전압이 +10V 
+ DC 미만 또는 +14 초과 하면 F_POW_SUP_12 변수가 1이 되어 통신으로 TDCS로 전송되고, TDCS는 고장코드 
+ 51-16-27을 기록한다.</p>
+<p>7.46.6 고장의 결과</p>
+<p>● 고장코드 51-16-27을 기록</p>
+<p>● 내부손상으로 12V DC전압 공급이 불가 시, 도어 열림/닫힘 동작은 정상적으로 스위치 작동하나 도어측 장애감지센서 미 
+ 작동으로 장애감지가 작동되지 않는다.</p>
+<p>● 발생 위치 : T1 ~ T8 (중련 편성시 T1 ~ T16)</p>
+<p>7.46.7 진단 </p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot46764" class="glossterm">DCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot46764', 'POPUP46764');
+//]]></script><span class="glosstext" id="POPUP46764" style="display: none;"> [장치 용어]승강문 제어장치(Door Control Unit)</span> 내부의 물리적 손상을 점검한다.</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot45033" class="glossterm">DCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot45033', 'POPUP45033');
+//]]></script><span class="glosstext" id="POPUP45033" style="display: none;"> [장치 용어]승강문 제어장치(Door Control Unit)</span> 적색 LED 점등, 등</p>
+<p>● 진단 소프트웨어(HARDI)를 이용하여 12V 전원출력을 확인한다.</p>
+<p>☞ KII-1-U3100-T-032</p>
+<p>● 12V DC 전압 출력이 안될 때는 DCU를 교체한다.</p>
+<p>☞ K3-1-U2600-T-180</p>
+<p>☞ K3-1-U2500-T-181</p>
+<p>7.46.8 고장수리 및 시험</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot41989" class="glossterm">DCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot41989', 'POPUP41989');
+//]]></script><span class="glosstext" id="POPUP41989" style="display: none;"> [장치 용어]승강문 제어장치(Door Control Unit)</span> 교체 후 자가 진단(HARDI PROGRAM)을 실시한다.</p>
+<p>☞ KII-1-U3100-T-032</p>
+<p>● 해당 객차에서 도어의 개별 작동 버튼으로 열림/닫힘 행정을 반복하여 시험한다.</p>
+<p>● 운전실에서 일괄 제어하여 작동에 정상적으로 차량에 현시되는지 확인한다.</p>
+<p>● 고장진단에 따른 시험 실시 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2600-T-180</p>
+<p>● 수리 후 동일 고장 발생여부를 확인한다.</p>
+</body>
+</html>

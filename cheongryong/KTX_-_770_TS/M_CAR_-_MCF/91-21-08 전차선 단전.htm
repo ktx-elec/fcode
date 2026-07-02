@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../../gate-check.js" data-root="../../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content="../.."/>
+	<meta name="gCommonRootRelPath" content="../.."/>
+  <meta name="gTopicId" content="1.7.0_10"/>
+  <script type="text/javascript" src="../../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../../template/single_page/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+    <meta charset="UTF-8"/>
+    <title>91-21-08: 전차선 단전</title>
+    <meta name="rh-index-keywords" content="91-21-08"/>
+  </head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX - 770 TS">
+        <span>KTX - 770 TS</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+    <p>
+      <br/>
+      1.10. 91-21-08: 전차선 단전
+      <br/>
+      1.10.1. 회로도</p>
+    <p> </p>
+    <p>1.10.2. 블록 다이아그램</p>
+    <p> </p>
+    <p>1.10.3. 고장검지 로직
+      <br/>
+      91-21-08 = 1, if (IC_RCOPT01 + IC_RCOPT02 + IC_RCOPT11 + IC_RCOPT12) * /IV_RRSE01 * MR_OV7 * IV_PSRGAUX01 * IC_CBPT01 * /IV_RPTFA01 * IC_SWSY01 * IC_SWSY04 * /IC_SECT01 * /IC_SECT02 * T15 = 1
+      <br/>
+      1) IC_RCOPT01, IC_RCOPT02, IC_RCOPT11, IC_RCOPT12(1) : 팬터 상승 선택
+      <br/>
+      2) IV_RRSE01(1) : 팬터상승 선택된 차량의 가선정상검지
+      <br/>
+      3) MR_0V7(1) : 주공기 압력 7.0 이상
+      <br/>
+      4) IV_PSRGAUX01(1) : 팬터상승 선택된 차량의 보조공기통 압력 7.0 이상
+      <br/>
+      5) IC_CBPT01(1) : 제어회로 전원공급 CB &quot;ON&quot;
+      <br/>
+      6) IV_RPTFA01(1) : 팬터 상승될 차량 팬터 고장
+      <br/>
+      7) IC_SWSY01, IC_SWSY04(1) : 전체 편성 안전스위치 &quot;ON&quot; 상태
+      <br/>
+      8) IC_SECT01, IC_SECT02(1) :  절연구간 제어상태 
+      <br/>
+      9) T15 : 15초 지연</p>
+    <p>1.10.4. 검지원칙
+      <br/>
+      팬터선택기 위치가 &quot;O&quot; 이외 위치에 있는 상태에서 가선전압 정상검지(RR-SE-01) 릴레이가 동작하지 않고, 차량의 주공기 압력이 7.0Bar 이상이고, 보조공기통압력이 7.0Bar 이상이고, 팬터 선택된 반대 부수제어차의 팬터상승 회로 전원공급 차단기(CB-PT-01)이 트립상태가 아니고, 팬터 마모에 의한 고장(R-PTFA-01)이 아니고, 안전스위치가 정상위치(SW-SY-01, SW-SY-04)이고, 차상신호장치 에 의한 절연구간 처리 신호(IC-SECT01, IC-SECT02)가 LOW인 상태가 30초 이상 지속되는 경우 CCU는 가선단전으로 간주하여 고장을 검지하여 현시 및 저장한다.</p>
+    <p>1.10.5. 고장의 결과
+      <br/>
+      1) 정상적인 가선검지 상태에서 MCB 투입이후, 가선전압이 검지되지 않아 MCB 개방됨.
+      <br/>
+      2) 해당 고장이 발생 시 91-21-08 코드가 저장된다.
+      <br/>
+      3) &quot;전차선 단전&quot; 메시지 현시 - DU2
+      <br/>
+      4) 발생 위치 : 객차2, 객차5 (중련 편성 시 객차2, 객차5, 객차8, 객차11)</p>
+    <p>1.10.6. 진단
+      <br/>
+      1) 정상 가선선택 조건에서 가선전압이 없이 15초 이상 MCB 개방상태 여부 정검
+      <br/>
+      2) 가선상태 정상이라면, 
+      <br/>
+      가) 계기용 변압기 상태 점검절연 계기용 변압기(PT-SE-02), 및 R-SE-01 릴레이 상태 점검
+      <br/>
+      나) 주회로 차단기 상태 점검</p>
+    <p>1.10.7. 고장수리 및 시험
+      <br/>
+      1) 고장부품을 교체한다.
+      <br/>
+      가) 25KV 고압모듈박스 내부의 계기용 변압기 
+      <br/>
+      나) 25KV 고압모듈박스 내부의 주회로 차단기 
+      <br/>
+      2) 견인 시험 
+      <br/>
+      3) 수리 후 동일고장 발생여부를 확인한다.</p>
+    <p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+  
+</body></html>

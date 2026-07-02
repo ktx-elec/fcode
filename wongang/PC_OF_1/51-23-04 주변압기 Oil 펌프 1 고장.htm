@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="3.0_97"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>51-23-04 : 주변압기 Oil 펌프 1 고장</title>
+<meta name="rh-index-keywords" content="51-23-04"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+<p>1.98. 51-23-04 : 주변압기 Oil 펌프 1 고장<br/>1.98.1. 참고 문서<br/>1) K14-1-U2200-T-011 동력차<br/>2) K14-1-U2200-T-012 동력차 저전압 전기회로 [EC30]<br/>3) K14-1-U2200-T-041 견인 및 전기제동<br/>4) K14-1-U2200-T-081 데이터 관리 및 전송<br/>5) K14-1-U2300-T-300 배선<br/>6) K14-1-U2300-T-302 연결 작업<br/>7) K14-1-U2300-T-305 절연유<br/>8) K14-1-U2400-T-410 전기장치 전반검수<br/>9) K14-1-U2400-T-450 전반검수 시험<br/>10) K14-1-U2500-T-103 주변압기<br/>11) K14-1-U2500-T-402 열차진단제어장치<br/>12) K14-1-U2600-T-108 주 변압기<br/>13) K14-1-U2600-T-110 주 변압기 오일펌프<br/>1.98.2. 회로도</p>
+<p>1.98.3. 블록 다이어그램</p>
+<p><br/>그림 8. 차량 내 주변압기 냉각회로 전원 공급 개요도</p>
+<p>그림 9. 주변압기 내부 냉각회로 전원 공급 결선 개요도</p>
+<p>1.98.4. 고장코드 출력 논리식<br/>51-23-04 = 1, if (MB1_OilPump1_FT + MB2_OilPump1_FT) * T1 = 1<br/>1) MB1_OilPump1_FT(1) : MB1 오일펌프 고장<br/>2) MB2_OilPump1_FT(1) : MB2 오일펌프 고장<br/>3) T1 : 1초 지연</p>
+<p>MB1_OilPump1_FT + MB2_OilPump1_FT = 1, if MVB (OilPump1_FT = 1), WHEN OILPUMP_FT1 = OIL_PUM_FT1 = 1<br/>1) OILPUMP_FT1 : 변압기 오일펌프1 이상검지 고장에 대한 내부 변수<br/>2) OIL_PUM_FT1 : 제어기로 입력된 변압기 오일펌프1 고장 신호</p>
+<p>1.98.5. 검지 원칙<br/>주변압기에 설치된 오일펌프1이 고장 나는 경우에 주변압기 오일펌프1 고장이 검지된다. 이 고장신호는 모터블럭과 CCU 랙 간의 MVB 통신을 통하여 TDCS로 전송되고, TDCS는 해당 고장코드를 저장한다.</p>
+<p>1.98.6. 고장의 결과<br/>1) 동력차에 해당 고장이 발생 시 51-23-04 코드가 저장된다.<br/>2) &quot;주변압기 오일펌프 1 고장&quot; 메시지 현시 - DU2<br/>3) 견인력이 75%로 제한된다.<br/>4) 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)<br/>5) MB에서는 경고장 또는 중고장 처리를 하지 않고 TDCS로 본 이상검지 코드 신호만 전송하게 되며, 오일펌프 1개 고장에 따른 견인력 제한을 수행한다.(참조: &quot;54-23-08 :주변압기 동력차 모터블럭 견인력 제한 고장코드&quot; 내용 중 &quot;오일펌프 1대 고장에 의한 견인력 제한&quot;) <br/>1.98.7. 진단 <br/>1) 모터블럭에서 점검 사항<br/>가) FAULT TRACE DATA를 검토하여 관련 신호등의 외부 요인이 없는지 파악한다.주전력변환장치 고장분석용 프로그램 KII-1-U3100-T-025<br/>가) 오일펌프1 점검<br/>(1) MB의 CN1 점검(핀 No. : M3)<br/>(2) DIO1 BOARD의 P3 커넥터 점검(핀 No. : 4)<br/>(3) ACON BOARD 점검 및 교체<br/>(4) MASTER BOARD 점검 및 교체<br/>1) 전기회로에서 점검 사항<br/>가) RT-OI-01 접점의 동작 및 배선 상태를 점검한다.<br/>나) TT-MT-01 접점의 동작 및 배선 상태를 점검한다.<br/>가) R-OI-01 접점의 동작 및 배선 상태를 점검한다.배선 K14-1-U2300-T-300연결 작업 K14-1-U2300-T-302<br/>다) RR-OI-01의 동작 상태를 점검한다.<br/>라) 52KVA INVERTER 3의 제어 전원측 CB-VTINV-01의 트립 여부를 확인한다.<br/>나) 보조블럭 내부의 52KVA INVERTER 3의 입력 전원측 FU-AFU-03의 상태를 확인한다. K14-1-U2400-T-410<br/>다) 52KVA INVERTER 3에서 AC380V 출력여부 점검한다.<br/>라) K-OI-12 접촉기 투입여부를 확인한다.<br/>마) 오일펌프 작동음 청취해 본다. K14-1-U2600-T-108<br/>바) 오일펌프 교환시 K14-1-U2600-T-110</p>
+<p>1.98.8. 고장수리 및 시험<br/>진단 결과에 따라 필요시 해당 부분을 수정 보완 작업을 실시한 후 아래 순서에 의하여 확인 시험을 실시한다.<br/>1) 모터블럭 제어 전원 인가 후 &quot;주변압기 Oil펌프1 고장&quot; 검지 해제 확인(운전석 모니터)<br/>2) 모터블럭 제어기 하단 IFU(Interface Unit)상 FAULT LED(RED) 및 ISO LED(Yellow)가 소등되는지 확인한다.<br/>3) 모터블럭 제어기 하단 IFU(Interface Unit)상 RUN LED(Green)가 점등되는지 확인한다.<br/>4) 아래 항목의 시험을 실시한다. K14-1-U2400-T-450<br/>가) 주 변압기 냉각송품 및 오일펌프 모터<br/>나) 주 변압기 송풍기<br/>다) 견인 시험<br/>5) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+
+</body></html>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="3.0_42"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>51-13-22 : ATESS 카세트 메모리 Full 상태</title>
+<meta name="rh-index-keywords" content="51-13-22"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+1.42. 51-13-22 : ATESS 카세트 메모리 Full 상태<br/>1.42.1. 참고 문서<br/>1) K14-1-U2200-T-011 동력차<br/>2) K14-1-U2200-T-012 동력차 저전압 전기회로 [EC53]<br/>3) K14-1-U2200-T-025 열차 무선통신<br/>4) K14-1-U2200-T-081 데이터 관리 및 전송<br/>5) K14-1-U2400-T-410 전기장치 전반검수<br/>6) K14-1-U2400-T-450 전반검수 시험<br/>7) K14-1-U2500-T-402 열차진단제어장치<br/>8) K14-1-U2500-T-404 속도계 및 속도연산장치<br/>9) K14-1-U2600-T-408 속도연산장치<br/>1.42.2. 회로도<p></p>
+<p>1.42.3. 블록 다이어그램</p>
+<p>1.42.4. 고장코드 출력 논리식<br/>51-13-22 = 1, if SB_KEY_ON * MEMORY_LIMIT_REACH * T1 = 1<br/>1) SB_KEY_ON(1) : SB 투입 동력차<br/>2) MEMORY_LIMIT_REACH(1) : 카세트메모리 FULL<br/>3) T1 : 1초 지연</p>
+<p>IF MVB(Memory Limit Reached = 1), THEN MEMORY_LIMIT_REACH = 1<br/>1) Memory Limit Reached : 카세트 메모리 상태 내부 변수0 : 메모리 한계 미도달1 : 메모리 한계 도달 (잔여 메모리 20% 미만)<br/>1.42.5. 검지 원칙 <br/>1) SB가 투입된 동력차에서 카세트의 잔여 메모리가 20% 미만일 때 Memory Limit Reached 변수가 1이 되어 통신으로 TDCS로 전송되고, TDCS는 고장코드 51-13-22를 기록한다. <br/>2) 고장의 결과<br/>3) 카세트의 잔여 메모리가 20% 미만이다. <br/>4) 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>1.42.6. 진단 <br/>1) CJRU 카드에서 카세트의 메모리 용량을 점검한다.<br/>2) 만약 카세트의 메모리 용량이 80% 이상이면 카세트를 교체한다.<br/>3) MVA 소프트웨어로 ATESS 내부 결함 기록을 조사한다.<br/>1) 만약 카세트의 메모리 용량이 80% 미만이면, K7EN 카드를 점검 및 교체한다. K14-1-U2500-T-400, K14-1-U2600-T-408</p>
+<p>1.42.7. 고장수리 및 시험<br/>1) MVA 소프트웨어로 ATESS 내부 결함 기록을 삭제한다.<br/>1) 아래 항목의 시험을 실시한다. K14-1-U2400-T-450<br/>가) TSL<br/>나) 운전자 경계장치<br/>2) 수리 후 동일고장 발생여부를 확인한다.<br/>
+
+
+
+
+</p><p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

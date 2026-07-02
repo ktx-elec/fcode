@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="2.0_5"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>91-13-0B : 속도 지시계 고장</title>
+<meta name="rh-index-keywords" content="91-13-0B"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+1.5. 91-13-0B : 속도 지시계 고장<br/>1.5.1. 참고 문서<br/>1) K14-1-U2200-T-011 동력차<br/>2) K14-1-U2200-T-012 동력차 저전압 전기회로 [EC52]<br/>3) K14-1-U2200-T-025 열차 무선통신<br/>4) K14-1-U2200-T-041 견인 및 전기제동<br/>5) K14-1-U2200-T-081 데이터 관리 및 전송<br/>6) K14-1-U2400-T-410 전기장치 전반검수<br/>7) K14-1-U2400-T-450 전반검수 시험<br/>8) K14-1-U2500-T-402 열차진단제어장치<br/>9) K14-1-U2600-T-408 속도연산장치<br/>10) K14-1-U2600-T-409 속도 지령장치<br/>11) K14-1-U2600-T-406 속도계<br/>1.5.2. 회로도<p></p>
+<p><br/>1.5.3. 블록 다이어그램</p>
+<p>그림 8. 정보 인터페이스<br/>1.5.4. 고장코드 출력 논리식<br/>91-13-0B = 1, if SB_KEY_ON * (/IC_CBIV03 + (IC_CBIV03 * /IC_CBSIIV01)) * T2 = 1<br/>1) SB_KEY_ON(1) : SB 투입 동력차<br/>2) IC_CBIV03(1) : 속도지시계 전원공급 CB &quot;ON&quot;<br/>3) IC_CBSIIV01(1) : 속도지시계 정상<br/>4) T2 : 2초 지연</p>
+<p>1.5.5. 검지 원칙<br/>SB 투입된 동력차의 속도지시계 전원공급 회로차단기(CB-IV-03)이 트립 되거나, 전원공급 회로차단기는 정상 투입되어 있으나 속도지시계 내부의 고장에 의한 고장(CB-SIIV-01)이 발생한 경우 CCU는 &quot;속도지시계 고장&quot;을 검지하여 현시 및 내부에 저장한다.</p>
+<p>1.5.6. 고장의 결과<br/>1) 동력차에 해당 고장이 발생 시 91-13-0B 코드가 저장된다.<br/>2) &quot;속도 지시계 고장&quot; 메시지 현시 - DU2<br/>3) 속도 지시계가 동작을 하지 않는다.<br/>4) 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)<br/>1.5.7. 진단 <br/>1) 후부 동력차의 속도와 비교한다.<br/>2) CB-IV-03 트립여부 점검<br/>3) SW-IV-01 &quot;ON&quot; 위치 여부 확인<br/>4) CB-SIIV-01 트립여부 점검<br/>5) 해당동력차 ATESS 랙에 ODMV 시뮬레이터 소프트웨어를 이용하여, 시뮬레이션 속도가 속도지시계에 현시되는지 확인</p>
+<p>1.5.8. 고장수리 및 시험<br/>1) MVA 소프트웨어로 ATESS 내부 결함 기록을 삭제한다.<br/>1) 아래 항목의 시험을 실시한다. K14-1-U2400-T-450<br/>가) 속도계 및 속도연산 장치<br/>나) 견인 시험<br/>2) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

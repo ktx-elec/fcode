@@ -1,0 +1,102 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>D1-17-1C : 비상제동 전원공급 CB 트립</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "1.0_10";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-011 동력차 주요 고장(MF)" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>D1-17-1C : 비상제동 전원공급 CB 트립</h1>
+<p>7.10 D1-17-1C : 비상제동 전원공급 CB 트립</p>
+<p>7.10.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC36]</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-420 &#160;&#160;공압장치 검수</p>
+<p>● K3-1-U2500-T-520 &#160;&#160;제동장치 및 공압계통</p>
+<p>7.10.2 회로도</p>
+<p>7.10.3 블록 다이어그램</p>
+<p>그림 15. 정보 인터페이스</p>
+<p>7.10.4 고장코드 출력 논리식</p>
+<p>D1-17-1C = 1, if SB_KEY_ON * /IC_CBBK04 * /IC_REB01 * T1 = 1</p>
+<p>● SB_KEY_ON(1) : SB 투입 동력차</p>
+<p>● IC_CBBK04(1) : 비상제동회로 전원공급 CB &quot;ON&quot;</p>
+<p>● IC_REB01(0) : 비상제동</p>
+<p>● T1 : 1초 지연</p>
+<p>7.10.5 검지 원칙</p>
+<p>SB가 투입된 동력차에서 차량의 비상제동 회로의 전원공급 회로차단기(<a href="javascript:TextPopup(this)" id="HotSpot33864" class="glossterm">CB-EB-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot33864', 'POPUP33864');
+//]]></script><span class="glosstext" id="POPUP33864" style="display: none;"> [운전실 배전반]Circuit Breaker 01 For Emergency Brake Control</span>)가 트립되고, 이에 의해 비상제동이 체결된 
+ 경우 CCU는 "비상제동 전원공급 CB 트립" 고장을 검지한다.</p>
+<p>7.10.6 고장의 결과</p>
+<p>● 동력차에 해당 고장이 발생 시 D1-17-1C 코드가 저장된다.</p>
+<p>● &quot;비상제동 전원공급 CB 트립&quot; 메시지 현지 - DU2</p>
+<p>● &quot;비상제동 체결&quot; 점등 - DU1</p>
+<p>● &quot;CB CUT 표시등&quot; 점등 - DU2</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.10.7 진단 </p>
+<p>● 비상제동 회로차단기 CB-EB-01이 트립되어 있는가 확인한다.</p>
+<p>● 회로차단기 <a href="javascript:TextPopup(this)" id="HotSpot49057" class="glossterm">CB-EB-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot49057', 'POPUP49057');
+//]]></script><span class="glosstext" id="POPUP49057" style="display: none;"> [운전실 배전반]Circuit Breaker 01 For Emergency Brake Control</span> 전단의 1107R선에 정상적으로 전원 인가되는지 확인한다.</p>
+<p>● 1107R 선의 전원이 정상인 경우 CB-EB-01을 재투입시 재트립 되면 다음과 같이 확인한다.</p>
+<p>BL 및 ABL이 중립 또는 B 위치에서 SW-EBIS-01을 ISO 위치로 하여 비상제동이 완해 되는지 확인한다.</p>
+<p>● 필요시, 제동장치 검사는 K3-1-U2500-T-520 에 따른다.</p>
+<p>7.10.8 고장수리 및 시험</p>
+<p>● 비상제동 체결 및 완해하여 &quot;비상제동 체결&quot; 램프(DU1)가 소등되는지 확인한다.</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>93-41-04 : 제동장치 고장상태</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "8.0_18";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-032 주요 보완 고장(MCF)" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>93-41-04 : 제동장치 고장상태</h1>
+<p>7.18 93-41-04 : 제동장치 고장상태</p>
+<p>7.18.1 참고 문서</p>
+<p>● K3-1-U2200-T-027 &#160;&#160;객차 전기회로 [EC29 ~ EC37]</p>
+<p>● K3-1-U2200-T-051 &#160;&#160;기계 제동</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-420 &#160;&#160;공압장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2600-T-528 &#160;&#160;제동 제어, 작동 장치(제동 중계밸브 포함)</p>
+<p>7.18.2 회로도</p>
+<p>7.18.3 블록 다이어그램</p>
+<p>그림 31. 제동장치 제어 개요도</p>
+<p>그림 32. 제동장치 고장상태 블록다이어그램</p>
+<p>그림 33. 정보 인터페이스</p>
+<p>7.18.4 고장코드 출력 논리식</p>
+<p>93-41-04 = 1if /IV_ECUOKx * T5 = 1</p>
+<p>● IV_ECUOK01, IV_ECUOK02(1) : 객차 제동장치 동작 정상상태</p>
+<p>● T5 : 5초 지연</p>
+<p>7.18.5 검지 원칙</p>
+<p>ECU는 제동레버에 의한 제동 지령을 수신하여 자차제동압력을 제어하고 MB의 회생달성값에 따라 BBCU로부터 수신한 공기제동 
+ 감쇄지령을 반영하여 제동공기 압력을 제어한다. 또한 해당 대차 및 인접 대차로부터 차축속도를 입력 받아 각 차축의 속도차 및 
+ 감속도를 연산하여 활주 검지시 활주제어를 실시한다. ECU에서 IV-ECUOK1 신호 또는 IV-ECUOK02 신호가 비인가 
+ 혹은 <a href="javascript:TextPopup(this)" id="HotSpot19511" class="glossterm">ECU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot19511', 'POPUP19511');
+//]]></script><span class="glosstext" id="POPUP19511" style="display: none;"> [장치 용어]제동제어장치(Electric Control Unit)</span> 전원 모듈에 전원 공급이 차단이 되어 IV-ECUOK01 또는 IV-ECUOK02의 신호가 LOW가 되면 해당 고장코드가 
+ 저장된다.</p>
+<p>7.18.6 고장의 결과</p>
+<p>● 객차에 해당 고장이 발생 시 93-41-04 코드가 저장된다.</p>
+<p>● &quot;제동장치 고장&quot; 메시지 현시 - DU2</p>
+<p>● 제동레버에 의한 제동지령을 수신하여 자차 제동압력을 제어할 수 없다.</p>
+<p>● 활주 방지 제어를 할 수 없다.</p>
+<p>● 발생 위치 : T1 ~ T8 (중련 편성시 T1 ~ T16)</p>
+<p>7.18.7 진단</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot22336" class="glossterm">CB-BK-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot22336', 'POPUP22336');
+//]]></script><span class="glosstext" id="POPUP22336" style="display: none;"> [운전실 배전반]Circuit Breaker 01 Braking Mode / [객차 배전반]Circuit Breaker For BCU Power Supply 01</span>, CB-BK-02의 투입 상태 및 입력 전압 상태 점검</p>
+<p>● VCU에 IC-ECUOK1 또는 IC-ECUOK2 신호검출 여부 확인</p>
+<p>● ECU의 전원 모듈 카드의 점검 및 교체</p>
+<p>● ECU의 CPU 카드의 점검 및 교체</p>
+<p>● ECU의 IF2 카드의 점검 및 교체</p>
+<p>☞ K3-1-U2600-T-528</p>
+<p>7.18.8 고장수리 및 시험</p>
+<p>● 교체 후 시험 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2600-T-528</p>
+<p>● 아래 항목의 시험을 실시한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>활주방지시험</p>
+<p>제동장치시험</p>
+<p>견인 시험</p>
+<p>● 수리 후 동일 고장 발생여부를 확인한다.</p>
+</body>
+</html>

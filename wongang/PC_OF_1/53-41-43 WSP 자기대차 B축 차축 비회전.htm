@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="3.0_142"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>53-41-43 : WSP 자기대차 B축 차축 비회전</title>
+<meta name="rh-index-keywords" content="53-41-43"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+
+
+<p>1.143. 53-41-43 : WSP 자기대차 B축 차축 비회전 <br/> <br/> </p>
+<p>1.143.1. 참고문서<br/>1) K14-1-U2200-T-012 동력차 저전압 전기회로 [EC37, EC38]<br/>2) K14-1-U2200-T-041 견인 및 전기 제동<br/>3) K14-1-U2400-T-410 전기장치 전반 검수<br/>4) K14-1-U2400-T-450 전반검수 시험<br/>5) K14-1-U2500-T-402 열차진단제어장치<br/>6) K14-1-U2500-T-603 제동장치 및 공압계통<br/>7) K14-1-U2600-T-632 활주방지용 센서<br/>1.143.2. 회로도<br/> <br/>1.143.3. 블록 다이어그램</p>
+<p>그림 44. 속도 입력 개요도</p>
+<p>1.143.4. 고장코드 출력 논리식<br/>D1-46-01 = 1 if, ((/SPD_OV160 * (WSPx_NONROT_A1 * WSPx_NONROT_A2) + (WSPx_NONROT_B1 * WSPx_NONROT_B2) * /BGCUTx * /SAVED_BGCUTx)+ (SPD_ OV160 * (PRE_NONROTx + ((WSPx_NONROT_A1 * WSPx_NONROT_A2) + (WSPx_ NONROT_B1 * WSPx_NONROT_B2) * /BGCUTx * /SAVED_BGCUTx)))) * T5 = 1<br/>1) BGCUTx(1) : x번 대차 차단<br/>2) SAVED_BGCUTx(1) : x번 대차 차단상태가 이미 기록되어 있는 경우<br/>3) SPD_OV160(1) : 열차속도 160km/h 이상<br/>4) PRE_NONROTx(1) : x번 대차 비회전 이미 검지된 상태<br/>5) WSPx_NONROT_A1(1) : 제동장치가 MVB로 x번 자기대차 A축 비회전 고장전송<br/>6) WSPx_NONROT_A2(1) : 제동장치가 MVB로 x번 인접대차 A축 비회전 고장전송<br/>7) WSPx_NONROT_B1(1) : 제동장치가 MVB로 x번 자기대차 B축 비회전 고장전송<br/>8) WSPx_NONROT_B2(1) : 제동장치가 MVB로 x번 인접대차 B축 비회전 고장전송<br/>9) T5 : 5초 지연<br/>* 단, 객차에서 대차를 담당하는 제동장치와 통신 고장인 경우는 해당 제동장치의 통신 정보는 사용하지 않음.</p>
+<p>WSPx_NONROT_x = 1, IF MVB ( nrd =1), WHEN [(speed_std &lt; 40 km/h) * {(speed1 &lt; speed_std*0.85) + (speed2 &lt; speed_std*0.85) + (speed3 &lt; speed_std*0.85) + (speed4 &lt; speed_std*0.85) } * (nrd_cnt &gt; 20*28)]<br/>1) speed_std : 차량 주행속도<br/>2) speed1 : 자기대차 A축 속도<br/>3) speed2 : 자기대차 B축 속도<br/>4) speed3 : 인접대차 A축 속도<br/>5) speed4 : 인접대차 B축 속도<br/>6) nrd : 축 속도 비회전 검지 플래그<br/>7) nrd_cnt : 축 속도 비회전 검지 카운터<br/>1.143.5. 검지 원칙<br/>입력되는 4축 [해당대차의 2개 축, 인접대차의 2개 축]의 속도를 연산하여 40km/h 이상의 주행속도에서 해당 축 속도가 기준속도의 85% 이하 상태가 28초(객차 10초) 이상 지속되어 비회전으로 검지한다면 해당대차의 고착을 판단하고, 이 신호를 통신으로 TDCS로 전송한다. TDCS는 이 신호를 받아 해당 대차가 차단되어 있지 않은 상태 일때 고장코드 53-41-43을 저장한다. 두 대의 WSP는 하나의 대차 속도센서를 감시하며, 직접적으로 대차를 제어하는 WSP는 해당대차의 축 비회전을 감시하고, 직접적인 제어를 하지 않는 WSP는 인접대차의 축 비회전을 감시한다. 두 WSP가 전송하는 해당대차 축 비회전과 인접대차 축 비회전이 동시에 SET 되면 고장을 검지한다. 단, 통신 정상인 WSP의 축 비회전 정보만 사용한다.</p>
+<p>1.143.6. 고장의 결과<br/>1) 객차에 해당 고장이 발생 시 53-41-43 코드가 저장된다.<br/>2) &quot;대차 비회전&quot; 메시지 현시 - DU2<br/>3) 기계적 고장 램프 점등 - DU1<br/>4) 발생 위치 : T1 ~ T8 (중련 편성시 T1 ~ T16)</p>
+<p>1.143.7. 진단<br/>1) 해당 차량의 차륜에 회전이 안 되어 차륜 답면 찰상 여부를 확인<br/>2) 해당 차축의 센서연결 커넥터의 접합여부를 확인 (핀 밀림 등)<br/>3) 속도센서의 저항치를 측정하여 단선(∞) 또는 단락(0) 여부확인<br/>4) 고장발생 위치에 따라 객차 활주방지용 센서(PHS7-2C), 또는/그리고 객차 6번 차축 센서(PHS7-HYS2C)를 차량에서 분리하여 점검한다.<br/>5) 센서 내부 점검 및 이물질 제거<br/>가) 센서 점검 및 교체 K14-1-U2600-T-523, K14-1-U2600-T-405휴대용 제동시험기 KII-1-U3100-T-601</p>
+<p><br/>그림 45. 속도 센서 내부 블록 다이어그램</p>
+<p>나) 검지간극 측정 및 조정 K14-1-U2600-T-632<br/>가) 특히, 객차 6번 차축 센서(PHS7-HYS2C)는 T1호 객차 3위 대차 2위 축 및 T8호 객차 11위 대차 1위축에 ATESS 센서와 함께 축상에 취부 되어 있다.<br/>6) WSP IF2 Board 점검 및 교체 K14-1-U2500-T-603, K14-1-U2600-T-631<br/>7) 필요시, 모니터링 프로그램을 이용하여 고장기록 및 상태 DATA 점검다음문서를 참조한다. KII-1-U3100-1-T-028</p>
+<p><br/>SIG No<br/>USAGE<br/>Pin Number<br/>Color of Internal Wire<br/>Vcc<br/>(+)<br/>GROUND<br/>(-)<br/>SIG-OUT<br/>SHIELD<br/>S1<br/>BCU1<br/>A<br/>B<br/>C<br/>D<br/>RED=Vcc(+)<br/>Blue=GROUND<br/>WHITE=SIG-OUT<br/>S2<br/>BCU2<br/>E<br/>F<br/>G<br/>H</p>
+<p>표 9. 객차 속도 센서(PHS7-2C) 핀 배열표</p>
+<p>SIG No<br/>USAGE<br/>Pin Number<br/>Color of Internal Wire<br/>Vcc<br/>(+)<br/>GROUND<br/>(-)<br/>SIG-OUT<br/>SHIELD<br/>S1<br/>BCU1<br/>A<br/>B<br/>C<br/>D<br/>RED=Vcc(+)<br/>Blue=GROUND<br/>WHITE=SIG-OUT<br/>S2<br/>BCU2<br/>E<br/>F<br/>G<br/>H</p>
+<p>표 10. 객차 6번 차축 센서(PHS7-HYS2C) 핀 배열표<br/>고장코드 53-41-3C, 53-41-3D, 53-41-3E, 53-41-3F 가 존재할 가능성이 있으니 연계하여 점검한다.<br/>1.143.8. 고장수리 및 시험<br/>1) 센서 교체 K14-1-U2600-T-632<br/>가) 활주 방지용 센서<br/>2) 아래의 항목의 시험을 실시한다. K14-1-U2400-T-450<br/>가) 견인시험<br/>나) 전반검수 시험<br/>1) 40km/h 이상 차량속도로 28초(객차 10초) 이상 주행시 이상이 없으면 정상<br/>2) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

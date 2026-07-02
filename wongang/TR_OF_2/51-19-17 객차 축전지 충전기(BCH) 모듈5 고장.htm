@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="10.0_8"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>51-19-17 : 객차 축전지 충전기(BCH) 모듈5 고장</title>
+<meta name="rh-index-keywords" content="51-19-17"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+<p>1.6. 51-19-17 : 객차 축전지 충전기(BCH) 모듈5 고장<br/>1.6.1. 참고 문서<br/>1) K14-1-U2200-T-027 객차 전기회로 [EC08, EC08-1]<br/>2) K14-1-U2200-T-061 보조 전력<br/>3) K14-1-U2400-T-410 전기장치 전반검수<br/>4) K14-1-U2400-T-450 전반검수 시험<br/>5) K14-1-U2500-T-402 열차진단제어장치<br/>6) K14-1-U2600-T-201 축전지 충전기<br/>7) KII-1-U3100-T-021 축전지 충전기 진단시험기<br/>1.6.2. 회로도 <br/> <br/> </p>
+<p><br/>1.6.3. 회로도 <br/> <br/> </p>
+<p><br/>1.6.4. 블록 다이어그램 <br/> <br/> </p>
+<p><br/>그림 17. 10kW 모듈 다이어그램(산천Ⅰ, Ⅱ)<br/>그림은 모듈의 기본 다이어그램이며, 각종 데이타를 검지하는 센서류를 나타내고 있다.</p>
+<p>그림 18. 객차 축전지 충전기 모듈 5 고장 검지 다이어그램(산천Ⅰ, Ⅱ)</p>
+<p>그림 19. 객차 축전지 충전기 모듈 5 고장 블록 다이어그램(1)(산천Ⅰ, Ⅱ)</p>
+<p>그림 20. 객차 축전지 충전기 모듈 5 고장 블록 다이어그램(2)(산천Ⅰ, Ⅱ)<br/>1.6.5. 블록 다이어그램 <br/> <br/> </p>
+<p><br/>그림 9. 10kW 모듈 다이어그램( )<br/>그림은 모듈의 기본 다이어그램이며, 각종 데이터를 검지하는 센서류를 나타내고 있다.</p>
+<p>그림 21. 객차 축전지 충전기 모듈 5 고장 검지 다이어그램( )<br/>1.6.6. 고장코드 출력 논리식<br/>51-19-17 = 1, if IV_BCHFA05 * T3 = 1<br/>1) IV_BCHFA05(1) : 객차 축전지 충전기 모듈 5 고장<br/>2) T3 : 3초 지연<br/>1.6.7. 검지 원칙<br/>객차 축전지 충전기 모듈5 고장신호가 HIGH이면 고장코드 51-19-17이 저장된다. 객차에는 축전지의 전압을 일정하게 안정시키고 유지시켜 주는 축전지 충전기가 설치되어 있다. (유지전압 : 72V ~ 83V) 축전지 충전기의 내부는 10kW 모듈 충전기 5개로 구성되어 있다. 각 모듈에서 중고장이 발생할 경우 고장신호를 차량으로 전송하고 모듈은 정지하게 된다.<br/>모듈 고장에 해당하는 중고장은 다음과 같다.</p>
+<p>분류<br/>고장명<br/>후속조치사항<br/>강제 Reset 여부<br/>비고<br/>경고장<br/>입력 과전류<br/>25A 이상<br/>(산천Ⅰ, Ⅱ)<br/>30A 이상<br/>( )<br/>충전기<br/>정지제어<br/>강제 Reset 가능<br/>3분 3회 발생시 중고장<br/>2회이내 고장은 자동 재기동<br/>전체 출력 과전류<br/>(180A)<br/>충전기<br/>정지제어<br/>강제 Reset 가능<br/>3분 3회 발생시 중고장 <br/>2회이내 고장은 자동 재기동<br/>DRV Fault<br/>(IGBT Gate Fault)<br/>충전기<br/>정지제어<br/>강제 Reset 불가능<br/>3분 3회 발생시 중고장<br/>2회이내 고장은 자동 재기동<br/>중고장<br/>컨텍터 소손<br/>충전기<br/>정지제어<br/>강제 Reset 불가능<br/>완전 정지 제어</p>
+<p>표 5. 모듈고장 발생조건<br/>1.6.8. 고장의 결과<br/>1) 객차에 해당 고장이 발생 시 51-19-17 코드가 저장된다.<br/>2) &quot;축전지 충전기 모듈5 고장&quot; 메시지 현시 - DU2<br/>3) 발생 위치 : T2, T7 (중련 편성시 T12, T17)<br/>1.6.9. 진단 <br/> <br/> </p>
+<p>1) 고장현시 메시지를 확인<br/>2) SW-REBC-01을 취급하여 축전지 충전기를 Reset 한다.<br/>3) 전기회로에서의 진단.<br/>가) ISW-BA-01 차단기 투입 및 연결 상태를 확인한다.<br/>나) CB-SIBA-01의 투입 및 작동 상태를 확인한다.<br/>다) 만약 CB-SIBA-01이 트립되어 있으면, FU-BA-01의 상태를 점검한다. <br/>라) D-BA-01 다이오드의 상태를 점검한다.<br/>마) FU-CHBA-01의 상태를 점검한다.<br/>4) 충전기 모듈 5 고장여부 점검<br/>가) LED 확인고장발생 모듈 Control Board의 LED를 점검한다.<br/>(1) LED14 &quot;OFF&quot; : 5번 모듈 고장<br/>(2) LED11 &quot;OFF&quot; : Reset 가능한 중고장 발생(입력 과전류, 전체출력 과전류)<br/>(3) LED30 &quot;ON&quot;, LED31 &quot;ON&quot;, LED38 &quot;ON&quot; : Reset 불가능한 중고장 발생(DRV 고장)<br/>(4) LED27 &quot;ON&quot; : 퓨즈고장 발생시</p>
+<p>가) Trace Data 확인LED만으로 확인이 곤란할 경우, 고장발생 모듈 Control Board와 노트북을 연결하여 축전지 충전기 모니터링 프로그램 TDView를 이용하여 Trace Data를 다운받아 어떤 고장이 발생하였는지 확인한다.다음문서를 참조한다. KII-1-U3100-1-T-021<br/>5) 증상별 고장 점검 사항<br/>가) 과전류 고장<br/>(1) 전류센서 점검<br/>(2) 연결커넥터 점검<br/>(3) Control Board 점검<br/>가) DRV 고장<br/>(1) IGBT 점검<br/>(2) Switching TR 점검<br/>(3) GDU 점검<br/>(4) Control Board 점검<br/>나) 퓨즈 고장<br/>(1) 퓨즈 점검<br/>(2) 커넥터 점검<br/>(3) Control Board 점검</p>
+<p>1.6.10. 진단 <br/> <br/> </p>
+<p>1) 고장현시 메시지를 확인<br/>2) PB-REBC-01을 취급하여 축전지 충전기를 Reset 한다.<br/>3) 전기회로에서의 진단<br/>가) ISW-BA-01 차단기 투입 및 연결 상태를 확인한다.<br/>나) CB-SIBA-01의 투입 및 작동 상태를 확인한다.<br/>다) 만약 CB-SIBA-01이 트립되어 있으면, FU-BA-01의 상태를 점검한다. <br/>라) D-BA-01 다이오드의 상태를 점검한다.<br/>마) FU-CHBA-01의 상태를 점검한다.<br/>4) 충전기 모듈 5 고장 여부 점검<br/>가) LED 확인고장발생 모듈 Control Board의 LED를 점검한다.<br/>(1) L28 &quot;ON&quot; : 5번 모듈 중고장<br/>(2) LD5 &quot;ON&quot; : 충전기 정상 출력 시<br/>(3) L47 &quot;ON&quot; : 충전기 START 신호 입력 시<br/>(4) L27 &quot;ON&quot; : 퓨즈고장 발생 시<br/>기타 고장 및 상태표시 LED는 아래 표와 같다.</p>
+<p>가) Trace Data 확인LED 만으로 확인이 곤란할 경우, 축전지 충전기 박스외부에 있는 모니터링용 커넥터(CN4)에 노트북을 연결하여 “ 선 축전지 충전기 모니터링” 프로그램을 이용하여 Trace Data를 다운받아 어떤 고장이 발생하였는지 확인한다.축전지 충전기 진단시험기 KII-1-U3100-1-T-021<br/>5) 증상별 고장 점검 사항<br/>나) 과전류 고장<br/>(1) 전류센서 점검<br/>(2) 연결커넥터 점검<br/>(3) Control Board 점검</p>
+<p>다) DRV 고장<br/>(4) IGBT 점검<br/>(5) Switching TR 점검<br/>(6) GDU 점검<br/>(7) Control Board 점검<br/>라) 퓨즈 고장<br/>(8) 퓨즈 점검<br/>(9) 커넥터 점검<br/>(10) Control Board 점검<br/>1.6.11. 고장수리 및 시험<br/>1) 충전기 모듈 5를 교체한다. K14-1-U2600-T-201<br/>1) 충전기 기동 후 모듈의 정상동작을 확인한다.산천Ⅰ, Ⅱ : LED14 &quot;ON&quot;시 정상동작 중임 : LED LD5 &quot;ON&quot;시 정상동작 중임<br/>2) 객차 축전지 충전기 및 모듈교체 후 시험 K14-1-U2600-T-201<br/>3) 객차 축전지 충전기 시험 K14-1-U2400-T-450<br/>1) 수리 후 동일 고장 발생여부를 확인한다.</p>
+
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+
+</body></html>

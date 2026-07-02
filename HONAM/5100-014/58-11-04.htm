@@ -1,0 +1,100 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>58-11-04 : 슬레이브 CCU 고장</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "4.0_77";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-014 동력차 기타 고장(OF) - 2/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>58-11-04 : 슬레이브 CCU 고장</h1>
+<p>7.77 58-11-04 : 슬레이브 <a href="javascript:TextPopup(this)" id="HotSpot37410" class="glossterm">CCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot37410', 'POPUP37410');
+//]]></script><span class="glosstext" id="POPUP37410" style="display: none;"> [장치 용어]TDCS 중앙장치(Central Control Unit)</span> 고장</p>
+<p>7.77.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC69]</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>7.77.2 회로도</p>
+<p>7.77.3 블록 다이어그램</p>
+<p>7.77.4 고장코드 출력 논리식</p>
+<p>58-11-04 = 1, if SLAVE_CCU_F * T2 = 1</p>
+<p>● SLAVE_CCU_F : 슬레이브 <a href="javascript:TextPopup(this)" id="HotSpot35076" class="glossterm">CCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot35076', 'POPUP35076');
+//]]></script><span class="glosstext" id="POPUP35076" style="display: none;"> [장치 용어]TDCS 중앙장치(Central Control Unit)</span> 고장</p>
+<p>● T2 : 2초 지연</p>
+<p>7.77.5 검지 원칙</p>
+<p>슬레이브 <a href="javascript:TextPopup(this)" id="HotSpot16376" class="glossterm">CCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot16376', 'POPUP16376');
+//]]></script><span class="glosstext" id="POPUP16376" style="display: none;"> [장치 용어]TDCS 중앙장치(Central Control Unit)</span> 고장시 해당 고장코드가 저장된다.</p>
+<p>7.77.6 고장의 결과</p>
+<p>● 동력차에 해당 고장이 발생 시 58-11-04 코드가 저장된다.</p>
+<p>● "슬레이브 <a href="javascript:TextPopup(this)" id="HotSpot43910" class="glossterm">CCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot43910', 'POPUP43910');
+//]]></script><span class="glosstext" id="POPUP43910" style="display: none;"> [장치 용어]TDCS 중앙장치(Central Control Unit)</span> 고장" 메시지 현시 - DU2</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.77.7 진단</p>
+<p>● 해당 동력차의 CCU2 장치 PS72V 카드의 LED &quot;ON&quot; 상태를 점검한다.</p>
+<p>● 해당 동력차의 CCU2 장치 VCPU2 카드의 RUN LED &quot;ON&quot; 상태를 점검한다.</p>
+<p>● CCU2 고장램프 점검 및 해당 부품교체 후 Reset</p>
+<p>7.77.8 고장수리 및 시험</p>
+<p>● 고장부품을 교체한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2500-T-409</p>
+<p>● 필요시, 아래의 시험을 실시한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>제동장치시험</p>
+<p>견인 시험</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

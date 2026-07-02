@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="8.0_4"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>91-18-06 : 남자 화장실 화재감지</title>
+<meta name="rh-index-keywords" content="91-18-06"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+
+1.4. 91-18-06 : 남자 화장실 화재감지<br/>1.4.1. 참고 문서<br/>1) K14-1-U2200-T-026 열차 화재감지<br/>2) K14-1-U2200-T-027 객차 전기회로 [EC47, EC48]<br/>3) K14-1-U2400-T-410 전기장치 전반검수<br/>4) K14-1-U2400-T-450 전반검수 시험<br/>5) K14-1-U2500-T-808 방송/비디오, 인터콤, 알람장치<br/>6) K14-1-U2500-T-402 열차진단제어장치<br/>7) KII-1-U3100-T-033 화재감지기 진단 소프트웨어<br/>1.4.2. 회로도 <br/> <br/> <p></p>
+<p><br/>1.4.3. 회로도 <br/> <br/> </p>
+<p><br/>1.4.4. 블록 다이어그램</p>
+<p><br/>그림 7. 정보 인터페이스<br/>1.4.5. 고장코드 출력 논리식<br/>91-18-06 = 1, if TCAR_FDUx_FIRE_MTOIL * T1 = 1<br/>1) TCAR_FDUx_FIRE_MTOIL(1) : 객실 화재감지기(FDU)가 RS-485 통신으로 남자 화장실 화재감지 상태를 전송한 상태<br/>2) T1 : 1초 지연</p>
+<p>1.4.6. 검지 원칙<br/>1) 화재감지장치(FDU)로부터 남자 화장실 화재감지 정보가 RS-485 통신으로 TDCS에 전송되고, TDCS는 고장코드 91-18-06를 저장한다.<br/>2) 수신기에 전원이 투입되면 약 10분간의 주차 모드를 거쳐 감지기에 DC24V가 공급되면 대기전류 70μA가 흐른다. 감지기에 연기 또는 열감지가 이루어지면, 공급된 DC24V에 경보전류 60mA가 흐른다. 수신기의 감지부에서 경보전류 60mA를 감지하여 제어부로 입력한 후 제어모드는 축적모드로 전환하고, 감지기를 초기화 한다. 다음 주기 내에 다시 경보전류 60mA를 감지하면 화재로 인식하여 화재 출력을 한다.LED 표시기와 LCD 표시기에 이 모든 동작을 표시하고 내부 메모리에 기록을 한다. VCU로부터 차량번호와 현재시각을 수신 받아 LCD 표시기에 표시하고, 내부처리에 사용한다.<br/>3) 주차 모드열차가 여름철에 장시간 주차 할 경우 객실의 온도상승이 발생하면, 차량 기동시 화재오인의 원인이 될 수 있어, 차량기동 후 냉방설비가 가동하여 객실 온도를 하강시키는 시간을 감안하여 차량 기동 후 약 10분 후에 화재감지장치를 정상작동 시킨다. 이때 10분간의 수신기 동작 모드를 주차모드라 한다.<br/>4) 축적 모드감지기의 오동작이나, 일시적인 외부의 영향으로 감지기가 화재로 인식을 할 경우를 대비하여 감지기가 두 번 연속하여 화재를 인식할 경우에만 화재발생으로 처리한다. 이때 첫 번째 화재신호가 발생하면 수신기의 동작모드를 축적모드로 전환하고, 감지기를 초기화하여 두 번째 화재신호를 기다린다. 일정시간(5~20초) 내에 화재신호가 발생하면, 축적모드에서 화재 발생으로 처리한다. 물론 일정 시간애에 화재신호가 발생하지 않으면 축적모드는 해제된다.</p>
+<p>그림 8. 화재감지장치의 기본 구성<br/>5) 표시등 상태표시<br/>가) 전원 표시입력전원 DC 72V와 사용전원 DC 24V 및 DC 3.3V가 인가될 때 점등한다.<br/>나) 동작 표시수신기가 정상동작 시 점멸하여 표시한다.<br/>다) 축적모드 표시수신기가 축적모드 동작 시 점등한다.<br/>라) 주차모드 표시수신기가 주차모드 동작 시 점등한다.<br/>마) 화재 표시수신기가 화재감지 시 점등한다.<br/>바) 고장 표시화재감지장치의 고장검지 시 점등한다.<br/>사) 감지기 표시<br/>(1) 축적모드 시 해당감지기를 느린 점멸로 표시한다.<br/>(2) 수신기가 화재감지 시 해당 감지기를 점등한다.<br/>(3) 감지기 고장 시 해당 감지기를 빠른 점멸로 표시한다.<br/>아) 초기화 표시초기화 스위치의 동작 시 점등한다.<br/>자) RS-485(P1) 표시TDCS와 연결되어 RS-485 통신포트가 정보의 송.수신 시 점등한다.<br/>차) USB(P2) 표시진단포트로 외부기기와 연결되어 USB 통신포트가 정보의 송.수신 시 점등한다.<br/>카) 표시등 동작 흐름도수신기 전면판의 LED 표시등의 동작 흐름도는 아래와 같다.</p>
+<p><br/>※ 주의<br/>1. 고장발생시 감지기 표시등의 빠른 점멸은 감지기의 고장시에만 적용된다.<br/>2. 화재복귀는 수신기 전면판의 복귀스위치를 조작하였을 때를 의미한다.<br/>3. 초기화 표시등은 수신기 전면판의 초기화 스위치를 조작하였을 때에만 점등한다.<br/>4. 감지기 표시등은 해당 감지기별로 각각 개별 동작을 한다.</p>
+<p>1.4.7. 고장의 결과<br/>1) 객차에 해당 고장이 발생 시 91-18-06 코드가 저장된다.<br/>2) &quot;남자 화장실 화재감지&quot; 메시지 현시 - DU2<br/>3) VCU로 화재발생 신호가 입력되고, 화재감지 표시등이 점등되며, 운전실에 Alarm 신호가 발생한다.<br/>4) 발생 위치 : T1 ~ T8 (중련 편성시 T1 ~ T16)</p>
+<p>1.4.8. 진단<br/>1) CB-RCFI-01 이 트립 되었는지 확인한다.<br/>2) 화재감지기(S1, S2, S3, S4)의 상태가 양호한지 점검한다.<br/>정상표시 : 약 9초 마다 점멸<br/>화재감지 표시 : 점등, 축적모드에서 &quot;ON/OFF&quot;<br/>1) 필요시, 화재감지기 진단 소프트웨어를 이용하여 기록 정보를 점검한다. 다음문서를 참조한다. KII-1-U3100-T-033<br/>2) 객차 화재감지시, 방송장치 기능 점검 K14-1-U2500-T-808</p>
+<p>1.4.9. 고장수리 및 시험<br/>1) 고장부품을 교체한다.<br/>1) 시험 K14-1-U2400-T-450<br/>2) 수리 후 동일 고장기록 발생여부를 확인한다. <br/>
+
+
+
+</p><p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

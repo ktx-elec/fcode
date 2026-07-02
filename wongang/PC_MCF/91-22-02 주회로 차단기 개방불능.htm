@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="2.0_30"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>91-22-02 : 주회로 차단기 개방불능</title>
+<meta name="rh-index-keywords" content="91-22-02"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+
+<p>1.29. 91-22-02 : 주회로 차단기 개방불능<br/>1.29.1. 참고 문서<br/>1) K14-1-U2200-T-011 동력차<br/>2) K14-1-U2200-T-012 동력차 저전압 전기회로 [EC11]<br/>3) K14-1-U2200-T-025 열차 무선통신<br/>4) K14-1-U2200-T-041 견인 및 전기제동<br/>5) K14-1-U2200-T-081 데이터 관리 및 전송<br/>6) K14-1-U2400-T-410 전기장치 전반검수<br/>7) K14-1-U2400-T-450 전반검수 시험<br/>8) K14-1-U2500-T-106 주회로 차단기 및 피뢰기<br/>9) K14-1-U2500-T-402 열차진단제어장치<br/>10) K14-1-U2600-T-103 주회로 차단기<br/>1.29.2. 회로도 <br/> <br/> </p>
+<p><br/>1.29.3. 회로도 <br/> <br/> </p>
+<p><br/>1.29.4. 블록 다이어그램</p>
+<p>그림 41. 주회로 차단기 개방불능 블록 다이어그램</p>
+<p>그림 42. 정보 인터페이스<br/>1.29.5. 고장코드 출력 논리식<br/>91-22-02 = 1, if NOT_SR_MODE * ((NO_SELECT_PT * PREV_PANT_UP * IC_MCB) + (/IC_LSMCB01 * /IC_LSMCB02 * /NO_SELECT_PT * PREV_PANT_UP * IC_MCB) + (IC_RISMCB * /NO_SELECT_PT * PREV_PANT_UP * IC_MCB)) * T3 = 1<br/>1) NOT_SR_MODE(1) : 서비스 리텐션 모드 아닌 경우<br/>2) NO_SELECT_PT(1) : 팬터선택 스위치 &quot;O&quot; 위치<br/>3) PREV_PANT_UP(1) : 이전 팬터선택 중립 이외 위치<br/>4) IC_MCB(1) : MCB 투입 상태<br/>5) IC_LSMCB01, IC_LSMCB02(1) : 주회로 차단기 투입 스위치 &quot;ON&quot; 상태<br/>6) IC_RISMCB(1) : 주회로 차단기 차단 상태<br/>7) T4 : 4초 지연</p>
+<p>1.29.6. 검지 원칙<br/>아래와 같은 고장 검지 시 4초 이상 주회로 차단기가 개방되지 않는 경우<br/>1) 이전에 팬터가 상승된 상태에서 팬터 선택을 중립으로 하였으나 주회로 차단기가 투입 유지되는 경우<br/>2) 팬터선택기 중립위치 아닌 상태에서 주회로 차단기 투입 스위치를 &quot;OFF&quot; 하였으나 주회로 차단기 투입 유지되는 경우<br/>3) 팬터선택기 중립위치 아닌 상태에서 주회로 차단기 차단 발생된 상태에서 주회로 차단기 투입 유지되는 경우</p>
+<p>1.29.7. 고장의 결과<br/>1) 동력차에 해당 고장이 발생 시 91-22-02 코드가 저장된다.<br/>2) &quot;주회로 차단기 개방불능&quot; 메시지 현시 - DU2<br/>3) 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)<br/>1.29.8. 진단 <br/>1) SW-MCB-01로 개방명령 시 4초 이상 개방불능 시<br/>2) PSTK에서 MCB 개방명령 시 4초 이상 개방불능 시<br/>3) SW-PT-01 이 &quot;0&quot; 위치에서 4초 이상 MCB 개방불능 시 <br/>1) 주회로 차단기 상태 점검 및 동작검사 K14-1-U2500-T-106</p>
+<p>1.29.9. 고장수리 및 시험<br/>1) 고장부품을 교체한다.<br/>가) 주회로 차단기 <br/>2) 견인 시험<br/>3) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

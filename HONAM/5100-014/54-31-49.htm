@@ -1,0 +1,118 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>54-31-49 : (MB1-MB8) 인버터 IV 스택 과온 고장</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "4.0_38";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-014 동력차 기타 고장(OF) - 2/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>54-31-49 : (MB1-MB8) 인버터 IV 스택 과온 고장</h1>
+<p>7.38 54-31-49 : (MB1-MB8) 인버터 IV 스택 과온 고장</p>
+<p>7.38.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC23 ~ EC26]</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-042 &#160;&#160;동력차 동력 및 보조회로 [EC85]</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2600-T-300 &#160;&#160;주전력변환장치</p>
+<p>● 161511M01-11412000-E1350T001 &#160;&#160;&#160;&#160;부품설명서 - 주전력변환장치 
+ 제어기</p>
+<p>● 161511M01-11412300-E5330X001 &#160;&#160;&#160;&#160;검사 및 시험기준서 - 
+ 주전력변환장치</p>
+<p>7.38.2 회로도</p>
+<p>7.38.3 블록 다이어그램</p>
+<p>7.38.4 고장코드 출력 논리식</p>
+<p>54-31-49 = 1, if IV_OT_FT * T1 = 1</p>
+<p>● IV_OT_FT(1) : 인버터 IU 스택 과온 고장</p>
+<p>● T1 : 1초 지연</p>
+<p>IV_OT_FT = 1, when IV_TH = IOTH2 &gt; 85℃</p>
+<p>● IV_TH : 인버터 IV 스택 과온 고장에 대한 내부 변수</p>
+<p>● IOTH2 : 인버터 IV 스택에 설치된 온도센서</p>
+<p>7.38.5 검지 원칙</p>
+<p>인버터 IV 스택에 설치된 온도센서의 접점은 스택의 온도가 일정 온도(85℃) 이상으로 상승하면 동작한다. 따라서 온도센서의 
+ 접점을 읽어서 스택 과온을 제어기 유니트에서 검지한다. 이 고장신호는 3분 2회 고장시 통신을 통하여 TDCS로 전송되고, TDCS는 
+ 고장코드 54-31-49를 저장한다.</p>
+<p>7.38.6 고장의 결과</p>
+<p>MB에서는 경고장으로 처리하여 자동 재기동 실시</p>
+<p>● 고장 발생 시점에 대한 FAULT EVENT 및 FAULT TRACE DATA 기록 후 3분 2회 고장시 TDCS로 전송</p>
+<p>● 컨버터 및 인버터 Gate 차단하고 주 메인 컨텍터 OPEN(<a href="javascript:TextPopup(this)" id="HotSpot45607" class="glossterm">K-MK-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot45607', 'POPUP45607');
+//]]></script><span class="glosstext" id="POPUP45607" style="display: none;"> [모터블럭]Main Contactor 1</span>, <a href="javascript:TextPopup(this)" id="HotSpot13174" class="glossterm">K-MK-02</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot13174', 'POPUP13174');
+//]]></script><span class="glosstext" id="POPUP13174" style="display: none;"> [모터블럭]Main Contactor 2</span>) 시킨다.</p>
+<p>● MB에서는 자동 재기동을 실시</p>
+<p>● 자동 재기동을 실시 후 3분내 3회 이상 고장 발생시 중고장으로 처리</p>
+<p>● 중고장이 발생할 경우 모터블럭 제어기 하단 IFU(Interface Unit)상 FAULT LED(RED)가 점등된다.</p>
+<p>● 모터블럭 제어기 하단 IFU(Interface Unit)상 RUN LED(Green)가 소등된다.</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.38.7 진단</p>
+<p>● FAULT TRACE DATA를 검토하여 관련 전압 전류 변동 등의 외부 요인이 없는지 파악한다. </p>
+<p>☞ 주전력변환장치 고장분석용 프로그램 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;KII-1-U3100-T-025</p>
+<p>● IOTH2 점검</p>
+<p>● DIO2 BOARD의 P3 커넥터 점검(핀 No. : 7)</p>
+<p>● DIO2 BOARD 점검</p>
+<p>● ACON BOARD 점검</p>
+<p>● MASTER BOARD 점검</p>
+<p>7.38.8 고장수리 및 시험</p>
+<p>진단 결과에 따라 필요시 해당 부분을 수정 보완 작업을 실시한 후 아래 순서에 의하여 확인 시험을 실시한다.</p>
+<p>● 모터블럭 제어 전원 인가 후 인버터 IV 스택 과온 고장 해제 확인(운전석 모니터)</p>
+<p>● 모터블럭 제어기 하단 IFU(Interface Unit)상 FAULT LED(RED)가 소등되는지 확인한다.</p>
+<p>● 모터블럭 제어기 하단 IFU(Interface Unit)상 RUN LED(Green)가 점등되는지 확인한다.</p>
+<p>● 단독 제동시험 및 견인 시험 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>91-41-0E : 공기현수장치 고장</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "8.0_16";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-032 주요 보완 고장(MCF)" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>91-41-0E : 공기현수장치 고장</h1>
+<p>7.16 91-41-0E : 공기현수장치 고장</p>
+<p>7.16.1 참고 문서</p>
+<p>● K3-1-U2200-T-027 &#160;&#160;객차 전기회로 [EC46]</p>
+<p>● K3-1-U2200-T-071 &#160;&#160;공압 설비</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2500-T-640 &#160;&#160;공압현수장치</p>
+<p>● K3-1-U2600-T-641 &#160;&#160;공기현수장치 교환</p>
+<p>7.16.2 회로도</p>
+<p>7.16.3 블록 다이어그램</p>
+<p>그림 29. 정보 인터페이스</p>
+<p>7.16.4 고장코드 출력 논리식</p>
+<p>91-41-0E = 1, if SPD_OV270 * (IV_PSSUx) * T5 = 1</p>
+<p>● SPD_0V270 : 열차속도 270 초과상태</p>
+<p>● IV_PSSUx(1) : 해당 대차x 공기현수장치 (IV_PSSU01, IV_PSSU02) 고장 상태</p>
+<p>● T5 : 5초 지연</p>
+<p>7.16.5 검지 원칙</p>
+<p>열차 속도 270Km/h 초과 상태에서 VCU로 Air Suspension 01의 압력이 2Bar 이하 신호(<a href="javascript:TextPopup(this)" id="HotSpot42843" class="glossterm">IV-PSSU01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot42843', 'POPUP42843');
+//]]></script><span class="glosstext" id="POPUP42843" style="display: none;"> [VCU 입출력 신호]객실 AIR-BAG 고장</span> 
+ =1) 또는 Air Suspension 02의 압력이 2Bar 이하 신호(<a href="javascript:TextPopup(this)" id="HotSpot45462" class="glossterm">IV-PSSU02</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot45462', 'POPUP45462');
+//]]></script><span class="glosstext" id="POPUP45462" style="display: none;"> [VCU 입출력 신호]객실 AIR-BAG 고장</span> =1)가 5초 이상 계속 인가되면 
+ 해당 고장코드 91-41-0E를 저장한다.</p>
+<p>7.16.6 고장의 결과</p>
+<p>● 객차에 해당 고장이 발생 시 91-41-0E 코드가 저장된다.</p>
+<p>● &quot;공기 현수장치 고장&quot; 고장 메시지 현시 - DU2</p>
+<p>● 발생 위치 : T1 ~ T8 (중련 편성시 T1 ~ T16)</p>
+<p>7.16.7 진단 </p>
+<p>● 고장난 현수장치의 압력 측정구 TP-PE-SU-01 또는 TP-PE-SU-02에 압력계를 연결하여 에어스프링의 압력을 
+ 점검한다.</p>
+<p>● 에어스프링이 외관상 절단되거나 충격을 받은 흔적이 없는지 점검한다.</p>
+<p>☞ K3-1-U2500-T-640</p>
+<p>● 공압현수장치(연결부위, 호스, 밸브, 레벨링 밸브, 등)에 공기가 누설되는 곳은 없는지 점검한다.</p>
+<p>☞ K3-1-U2500-T-640, K3-1-U2200-T-071</p>
+<p>● 압력이 낮은 스프링의 압력스위치 <a href="javascript:TextPopup(this)" id="HotSpot34319" class="glossterm">PS-SU-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot34319', 'POPUP34319');
+//]]></script><span class="glosstext" id="POPUP34319" style="display: none;"> [객실단부]Suspension 01 Pressure Switch</span> 또는 PS-SU-02의 작동상태 점검 및 배선 상태 점검한다.</p>
+<p>● CB-SU-01의 투입 상태 및 입력 전압 상태 점검</p>
+<p>7.16.8 고장수리 및 시험</p>
+<p>● 에어스프링의 조정 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2500-T-640</p>
+<p>● 고장부품 교체 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2600-T-641</p>
+<p>● 수리완료 후 비누거품으로 누설부위가 없는지 확인한다.</p>
+<p>● 수리 후 동일 고장 발생여부를 확인한다.</p>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="3.0_30"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>51-12-32 : PSTK 알람메시지1 : Odometer 시스템 고장</title>
+<meta name="rh-index-keywords" content="51-12-32"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+<p>1.30. 51-12-32 : PSTK 알람메시지1 : Odometer 시스템 고장<br/>1.30.1. 참고 문서<br/>1) K14-1-U2200-T-011 동력차<br/>2) K14-1-U2200-T-012 동력차 저전압 전기회로 [EC56]<br/>3) K14-1-U2200-T-025 열차 무선통신<br/>4) K14-1-U2200-T-081 데이터 관리 및 전송<br/>5) K14-1-U2400-T-410 전기장치 전반검수<br/>6) K14-1-U2400-T-450 전반검수 시험<br/>7) K14-1-U2500-T-402 열차진단제어장치<br/>8) K14-1-U2500-T-403 신호장치 및 신호현시장치<br/>9) K14-1-U2600-T-403 신호장치 및 센서<br/>1.30.2. 회로도</p>
+<p>1.30.3. 블록 다이어그램</p>
+<p>1.30.4. 고장코드 출력 논리식<br/>51-12-32 = 1, if PSTK_MSG1_ODO_DEF * T2 = 1<br/>1) PSTK_MSG1_ODO_DEF(1) : PSTK가 ODO 고장 메시지 MVB로 전송<br/>2) T2 : 2초 지연</p>
+<p>PSTK_MSG1_ODO_DEF = 1, IF MVB(MSG1_ODO_DEF = 1) WHEN [ODO_STATE = 1]<br/>1) MSG1_ODO_DEF : 알람 메시지1 Odometer 시스템 결함 내부 변수0 : 정상1 : 결함 검지<br/>2) ODO_STATE : Odometer 시스템 상태 내부 변수0 : Odometer 시스템 정상1 : Odometer 시스템 결함<br/>1.30.5. 검지 원칙 <br/>Odometer 시스템을 구성하고 있는 도플러 레이더, 휠 센서, 또는 ODMV 카드에 이상있거나, 배선에 문제가 있어 속도 정보가 전달이 되지 않을 때 ODO_STATE 변수가 1이 되어 통신으로 TDCS로 전송되고, TDCS는 고장코드 51-12-15를 기록한다. 이때 MSG1_ODO_DEF 변수가 1이 되어 통신으로 TDCS로 전송되고, TDCS는 고장코드 51-12-32를 기록한다.</p>
+<p>1.30.6. 고장의 결과<br/>1) 속도를 계산하여 주변 장치로 속도 정보를 송신할 수 없다.<br/>2) 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>1.30.7. 진단 <br/>1) ODMV 카드 전면에 적색 LED가 &quot;ON&quot; 인지 점검한다. K14-1-U2200-T-081, K14-1-U2500-T-403<br/>1) PCSAM 소프트웨어로 PSTK 내부 결함 기록을 조사한다.<br/>2) 도플러 레이더 와 ODMV 카드의 연결 및 작동 상태 점검 및 교체<br/>3) 휠 센서와 ODMV 카드의 연결 및 작동 상태 점검 및 교체<br/>2) 해당 센서의 설치상태를 점검한다. K14-1-U2600-T-403</p>
+<p>1.30.8. 고장수리 및 시험<br/>1) 고장부품을 교체한다. K14-1-U2600-T-403<br/>2) ATS/ATC/ATP 시험 K14-1-U2400-T-450<br/>3) 수리 후 동일고장 발생여부를 확인한다.<br/>
+
+
+
+
+
+</p><p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

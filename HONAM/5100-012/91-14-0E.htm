@@ -1,0 +1,94 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>91-14-0E : 제동레버 지령라인 이상</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "2.0_11";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-012 동력차 주요 보완 고장(MCF)" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+<h1>91-14-0E : 제동레버 지령라인 이상</h1>
+<p>7.11 91-14-0E : 제동레버 지령라인 이상</p>
+<p>7.11.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC15]</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>7.11.2 회로도</p>
+<p>7.11.3 블록 다이어그램</p>
+<p>그림 15. 제동레버 지령라인 이상 블록 다이어그램</p>
+<p>그림 16. 정보 인터페이스</p>
+<p>7.11.4 고장코드 출력 논리식</p>
+<p>91-14-0E = 1, if /IC_SWECMB01 * /IC_RBK03 * /IC_RBK04 * IC_BLBK * T2 
+ = 1</p>
+<p>● IC_SWECMB01(1) : 전기제동 차단 스위치 차단 위치</p>
+<p>● IC_RBK03(1) : 공기제동간 제동위치1</p>
+<p>● IC_RBK04(1) : 공기제동간 제동위치2</p>
+<p>● IC_BLBK(1) : 공기제동간 제동명령 인통라인 제동위치</p>
+<p>● T2 : 2초 지연</p>
+<p>7.11.5 검지 원칙</p>
+<p>운전실 점유 후 전기제동 차단 스위치가 차단위치에 있지 않은 상태에서 공기제동간 제동위치 아니고 공기제동간에 의한 제동명령 
+ 인통라인 정보가 제동위치로 2초이상 인가되면 고장이 검지된다. &#160;</p>
+<p>7.11.6 고장의 결과</p>
+<p>● 동력차에 해당 고장이 발생 시 91-14-0E 코드가 저장된다.</p>
+<p>● 제동체결 수행 됨.</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC4)</p>
+<p>7.11.7 진단 </p>
+<p>● 견인제동 전기회로 배선 상태점검 : REC40002HS0 참조</p>
+<p>7.11.8 고장수리 및 시험</p>
+<p>● 배선 불량인 경우 배선작업 수행한다.</p>
+<p>● 수리 후 운전실 점유 상태에서 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

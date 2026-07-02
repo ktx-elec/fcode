@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="3.0_70"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>51-15-2B : 운전실 HVAC 외기 플랩 이상</title>
+<meta name="rh-index-keywords" content="51-15-2B"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+<p>1.70. 51-15-2B : 운전실 HVAC 외기 플랩 이상<br/>1.70.1. 참고 문서<br/>1) K14-1-U2200-T-011 동력차<br/>2) K14-1-U2200-T-012 동력차 저전압 전기회로 [EC46, EC47]<br/>3) K14-1-U2200-T-081 데이터 관리 및 전송<br/>4) K14-1-U2400-T-410 전기장치 전반검수<br/>5) K14-1-U2400-T-450 전반검수 시험<br/>6) K14-1-U2500-T-402 열차진단제어장치<br/>7) K14-1-U2500-T-809 공기조화장치<br/>8) K14-1-U2600-T-803 운전실 공기조화장치<br/>9) KII-1-U3100-T-004 HVAC 검증 소프트웨어<br/>1.70.2. 회로도</p>
+<p><br/>1.70.3. 블록 다이어그램</p>
+<p><br/>DI != DO : DI 신호와 DO 신호가 일치하지 않을 때, <br/>IDO &amp;&amp; DI : DO 신호가 없고 DI 신호는 들어올 때<br/>DI : DI 신호가 들어올 때 <br/>1.70.4. 고장코드 출력 논리식<br/>51-15-2B = 1, if HVAC_FRESH_AIR_FLAP_F * T2 = 1<br/>1) HVAC_FRESH_AIR_FLAP_F(1) : 외기 플랩 이상<br/>2) T2 : 2초 지연</p>
+<p>HVAC_FRESH_AIR_FLAP_F = (MV-FADC-01 &amp; MV-DRDC-01) * (/S-FADC-01*S-DRDC-01) * (3M * 3 TIMES)<br/>1) MV-FADC-01 &amp; MV-DRDC-01 : 외기 및 드레인 플랩 닫힘 명령<br/>2) S-FADC-01 : 외기 플랩 닫힘 입력<br/>3) S-DRDC-01 : 드레인 플랩 닫힘 입력<br/>4) M : 분<br/>5) TIMES : 횟수</p>
+<p>1.70.5. 검지 원칙<br/>MV-FADC-01 &amp; MV-DRDC-01 명령 후 S-DRDC-01 입력 값이 HVAC 제어기에 검지되며, S-FADC-01 입력 값이 HVAC 제어기에 검지되지 않는 경우가 3분 3회 연속으로 발생하면 알람을 발생한다. 이 고장신호는 통신을 통하여 TDCS로 전송되고, TDCS는 고장코드 51-15-2B를 저장한다.</p>
+<p>1.70.6. 고장의 결과<br/>1) 외기 센서 고장, 공압 부족<br/>2) 외기 및 드레인 플랩 차단 운전 정지<br/>1.70.7. 진단 <br/>1) Laptop PC용 유지보수 프로그램을 이용 7.70.4항 외기플랩 센서입력 접점 확인HVAC 검증 소프트웨어 KII-1-U3100-T-004<br/>2) 점검 사항:<br/>가) MV-FADC-01 &amp; MV-DRDC-01(외기 플랩 및 드레인 출력 전자밸브) 점검(1494)<br/>나) S-FADC-01(외기 플랩 센서) 점검(1492J)<br/>다) IOM 보드의 DO-03 LED &quot;ON&quot;, DI-08 LED &quot;ON&quot; 점검 K14-1-U2500-T-809<br/>3) 필요시, 공기조화장치 관련 구성품 탈거하여 점검 K14-1-U2600-T-803</p>
+<p>1.70.8. 고장수리 및 시험 <br/>1) 기밀시험, 진공, 냉매충진 필요시 K14-1-U2600-T-803<br/>2) 증발기 송풍기 모터 및 플랩작동 K14-1-U2500-T-809<br/>3) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

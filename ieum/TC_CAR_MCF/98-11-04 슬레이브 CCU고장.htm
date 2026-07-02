@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="2.0_50"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/emu260/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>98-11-04: 슬레이브 CCU고장</title>
+<meta name="rh-index-keywords" content="98-11-04"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-이음 고장코드">
+        <span>KTX-이음 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+<p>1.48. 98-11-04: 슬레이브 CCU고장<br/>1.48.1. 회로도</p>
+<p>1.48.2. 블록 다이아그램</p>
+<p><br/>1.48.3. 고장검지 로직<br/>98-11-04 = 1 if SLAVE_CCU_F * T3 = 1<br/>1) SLAVE_CCU_F : 슬레이브 CCU 고장<br/>2) T3 : 3초 지연</p>
+<p>1.48.4. 검지원칙<br/>슬레이브 CCU 고장 시 해당 고장코드가 저장된다.</p>
+<p>1.48.5. 고장의 결과<br/>1) 부수제어차에 해당 고장이 발생 시 98-11-04 코드가 저장된다.<br/>2) &quot;슬레이브 CCU 고장&quot; 메시지 현시 - DU2<br/>3) 발생 위치 : TC1, TC2 (중련 편성 시 TC1, TC2, TC3, TC4)</p>
+<p>1.48.6. 진단<br/>1) 해당 제어차의 CCU2 장치 PS72V 카드의 LED &quot;ON&quot; 상태를 점검한다.<br/>2) 해당 제어차의 CCU2 장치 VCPU2 카드의 RUN LED &quot;ON&quot; 상태를 점검한다.<br/>3) CCU2 고장램프 점검 및 해당 부품교체 후 Reset</p>
+<p>1.48.7. 고장수리 및 시험<br/>1) 고장부품을 교체한다.<br/>2) 필요 시, 아래의 시험을 실시한다.<br/>가) 제동장치시험<br/>나) 견인 시험<br/>3) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+
+</body></html>

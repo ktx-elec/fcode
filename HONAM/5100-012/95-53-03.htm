@@ -1,0 +1,137 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>95-53-03 : 52KVA 인버터 3 고장</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "2.0_38";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-012 동력차 주요 보완 고장(MCF)" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>95-53-03 : 52KVA 인버터 3 고장</h1>
+<p>7.38 95-53-03 : 52KVA 인버터 3 고장</p>
+<p>7.38.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;&#160;동력차 저전압 전기회로 [EC31]</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-061 &#160;&#160;&#160;보조 전력</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-304 &#160;&#160;&#160;저항기</p>
+<p>● K3-1-U2500-T-360 &#160;&#160;&#160;고압 접촉기</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2600-T-383 &#160;&#160;&#160;보조 전력변환장치</p>
+<p>7.38.2 회로도</p>
+<p>7.38.3 블록 다이어그램</p>
+<p>그림 55. 52KVA 인버터 3 고장 블록 다이어그램</p>
+<p>그림 56. 정보 인터페이스</p>
+<p>7.38.4 고장코드 출력 논리식</p>
+<p>95-53-03 = 1, if IC_RMJF03 * T1 = 1</p>
+<p>● IC_RMJF03(1) : 52KVA 인버터 3 중고장</p>
+<p>● T1 : 1초 지연</p>
+<p>7.38.5 검지 원칙</p>
+<p>INVERTER 정상조건에서 670V 정상신호가 인가되면 기동 CONTACTOR ACHK 제어용 신호를 출력하고 이후, 초기 
+ 충전전압 정상이 검지되면, LINE CONTACTOR ALK 제어용 신호를 출력하고, 기동 CONTACTOR 제어용 신호를 &quot;OFF&quot; 
+ 시킨다. 단 기동 CONTACTOR 제어용 신호 출력 1초 후, 초기 충전전압이 620V 이상으로 검지되지 않으면, 기동회로 
+ 이상으로 검지하여 INVERTER 제어를 중지하고 기동 CONTACTOR 제어용 신호를 &quot;OFF&quot; 시킨다.</p>
+<p>아래의 항목의 고장 검지시는 GATING 제어를 중지하고 5초후, GATING 제어를 재기하며, 30초 이내에 고장이 발생하면 
+ INVERTER 고장으로 검지하여 INVERTER를 차단시킨다.</p>
+<p>● 입력 과전류 (140A± 5% 이상시 검지)</p>
+<p>● 출력 과전류 (111A± 5% 이상시 검지)</p>
+<p>● STACK 과열 (110℃± 10% 이상시 검지, 검지시 20초 이상 경과시 시스템 정지)</p>
+<p>● 제어기 고장 검지시</p>
+<p>● 기동회로 이상 검지시</p>
+<p>52KVA 인버터 3에 고장이 발생하면 52KVA 인버터의 OUTPUT SIGNAL 모듈에서 고장 신호가 출력되어 <a href="javascript:TextPopup(this)" id="HotSpot21449" class="glossterm">R-MJF-03</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot21449', 'POPUP21449');
+//]]></script><span class="glosstext" id="POPUP21449" style="display: none;"> [보조블럭]Relay For 52kVA Inverter 3 Major Fault</span> 
+ 릴레이를 여자 시키고, CCU는 이 고장신호(IC_RMJF03)를 인지하여, 해당 고장코드를 저장한다.</p>
+<p>7.38.6 고장의 결과</p>
+<p>● 동력차에 해당 고장이 발생 시 95-53-03 코드가 저장된다.</p>
+<p>● &quot;52KVA 인버터3 고장&quot; 메시지 현시 - DU2</p>
+<p>● 연장급전</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.38.7 진단</p>
+<p>● MTF/<a href="javascript:TextPopup(this)" id="HotSpot3494" class="glossterm">AUX</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot3494', 'POPUP3494');
+//]]></script><span class="glosstext" id="POPUP3494" style="display: none;"> [장치 용어]보조블럭(Auxiliary Block)</span> 냉각용 모터 1번이 정지되었는지 점검한다.</p>
+<p>● 52KVA 인버터 제어 전압 CB-VTINV-02의 투입 상태 및 공급 전압을 점검한다.</p>
+<p>● 보조블럭 내부의 제어 전압 CB-AINV-03의 투입 상태 및 공급 전압을 점검한다.</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot52406" class="glossterm">R-MV-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot52406', 'POPUP52406');
+//]]></script><span class="glosstext" id="POPUP52406" style="display: none;"> [보조블럭]Relay 01 For 670Vdc Normal / [객차 배전반]670V Presence Relay 01</span> 또는 <a href="javascript:TextPopup(this)" id="HotSpot24321" class="glossterm">R-MV-02</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot24321', 'POPUP24321');
+//]]></script><span class="glosstext" id="POPUP24321" style="display: none;"> [보조블럭]Relay 01 For 671Vdc Normal</span> 릴레이의 여자 상태 및 관련 보조접점의 "ON" 여부를 점검한다.</p>
+<p>● 인버터 입력 고전압 퓨즈 FU-AFU-03의 융단 여부를 점검한다.</p>
+<p>☞ K3-1-U2400-T-410</p>
+<p>● K-ACHK-03 및 <a href="javascript:TextPopup(this)" id="HotSpot42129" class="glossterm">K-ALK-03</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot42129', 'POPUP42129');
+//]]></script><span class="glosstext" id="POPUP42129" style="display: none;"> [보조블럭]Contactor 1 For AUX 52kVA Inverter</span> 컨텍터의 작동 상태 및 소손 상태를 점검한다.</p>
+<p>☞ K3-1-U2500-T-360</p>
+<p>● Z-ACHR-03 저항의 소손 상태 및 저항 값을 Z-ACHR-01과 비교한다.</p>
+<p>☞ K3-1-U2500-T-304</p>
+<p>● MTF/<a href="javascript:TextPopup(this)" id="HotSpot32943" class="glossterm">AUX</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot32943', 'POPUP32943');
+//]]></script><span class="glosstext" id="POPUP32943" style="display: none;"> [장치 용어]보조블럭(Auxiliary Block)</span> 냉각용 모터 1번 VF-MT-01, VF-<a href="javascript:TextPopup(this)" id="HotSpot51488" class="glossterm">AUX</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot51488', 'POPUP51488');
+//]]></script><span class="glosstext" id="POPUP51488" style="display: none;"> [장치 용어]보조블럭(Auxiliary Block)</span>-01의 권선의 절연 상태를 점검한다.</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot32957" class="glossterm">R-MJF-03</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot32957', 'POPUP32957');
+//]]></script><span class="glosstext" id="POPUP32957" style="display: none;"> [보조블럭]Relay For 52kVA Inverter 3 Major Fault</span> 계전기 여자 되었는지 점검한다.</p>
+<p>7.38.8 고장수리 및 시험</p>
+<p>● 고장부품을 교체한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2600-T-383</p>
+<p>● 필요시, 다음 항목의 시험을 추가한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>단독 제동 시험</p>
+<p>견인 시험</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

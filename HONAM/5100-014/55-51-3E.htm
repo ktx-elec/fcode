@@ -1,0 +1,138 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>55-51-3E : (AUX1 Group1-AUX4 Group2) 냉각팬 고장</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "4.0_69";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-014 동력차 기타 고장(OF) - 2/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>55-51-3E : (AUX1 Group1-AUX4 Group2) 냉각팬 고장</h1>
+<p>7.69 55-51-3E : (AUX1 Group1-AUX4 Group2) 냉각팬 고장</p>
+<p>7.69.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC28, EC29]</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-042 &#160;&#160;동력차 동력 및 보조회로 [EC85, EC86]</p>
+<p>● K3-1-U2200-T-061 &#160;&#160;보조 전력</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2500-T-302 &#160;&#160;전력반도체소자</p>
+<p>● K3-1-U2600-T-362 &#160;&#160;냉각팬용 전동기</p>
+<p>● K3-1-U2600-T-383 &#160;&#160;보조 전력변환장치</p>
+<p>7.69.2 회로도</p>
+<p>그림 55. 보조블럭 1군 제어기</p>
+<p>그림 56. 보조블럭 2군 제어기</p>
+<p>7.69.3 블록 다이어그램</p>
+<p>그림 57. SENSOR Board Block Diagram</p>
+<p>그림 58. MON & <a href="javascript:TextPopup(this)" id="HotSpot22177" class="glossterm">TCN</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot22177', 'POPUP22177');
+//]]></script><span class="glosstext" id="POPUP22177" style="display: none;"> [장치 용어]Train Communication Network의 약어로 차량네트워크의 국제 표준으로 최근 많이 사용하는 차량 네트워크이다. TCN은 차량 내에 인터페이스 되는 제어기기 사이에 연결되는 MVB와 차량과 차량사이에 연결되는 WTB의 구성을 TCN라 정의한다.</span> Board Block Diagram</p>
+<p>7.69.4 고장코드 출력 논리식</p>
+<p>55-51-3E = 1, if VFF * T1 = 1</p>
+<p>● VFF(1) : <a href="javascript:TextPopup(this)" id="HotSpot39784" class="glossterm">AUX</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot39784', 'POPUP39784');
+//]]></script><span class="glosstext" id="POPUP39784" style="display: none;"> [장치 용어]보조블럭(Auxiliary Block)</span> 냉각팬 고장</p>
+<p>● T1 : 1초 지연</p>
+<p>VFF = 1, if COOLING FAN OF AUX1 Group 1 IS ABNORMAL</p>
+<p>● COOLING FAN : 냉각 팬</p>
+<p>7.69.5 검지 원칙</p>
+<p>1) 고장 내용</p>
+<p>LED 현시 : FAN 미 동작시 DIN2 보드 VFF LED 현시, FAN 동작시 VFF 미 현시</p>
+<p>보조전력변환장치 주행시 냉각팬이 일정속도 이하로 발생시 FAN 내부에 설치된 스위치에 의해 FAN 미동작시 접점신호가 DIN 
+ Board로 전송하여 LED 현시를 한다.</p>
+<p>2) 고장 검지시 제어 시퀀스 전송 경로</p>
+<p>상기 조건으로 1군 중고장시 제어기를 통해 <a href="javascript:TextPopup(this)" id="HotSpot29555" class="glossterm">TCN</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot29555', 'POPUP29555');
+//]]></script><span class="glosstext" id="POPUP29555" style="display: none;"> [장치 용어]Train Communication Network의 약어로 차량네트워크의 국제 표준으로 최근 많이 사용하는 차량 네트워크이다. TCN은 차량 내에 인터페이스 되는 제어기기 사이에 연결되는 MVB와 차량과 차량사이에 연결되는 WTB의 구성을 TCN라 정의한다.</span> NETWORK 차량 <a href="javascript:TextPopup(this)" id="HotSpot22046" class="glossterm">CCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot22046', 'POPUP22046');
+//]]></script><span class="glosstext" id="POPUP22046" style="display: none;"> [장치 용어]TDCS 중앙장치(Central Control Unit)</span>, <a href="javascript:TextPopup(this)" id="HotSpot21438" class="glossterm">DU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot21438', 'POPUP21438');
+//]]></script><span class="glosstext" id="POPUP21438" style="display: none;"> [장치 용어]TDCS 화면장치(Display Unit)</span> 고장 상태 네트워크 전송</p>
+<p>7.69.6 고장의 결과</p>
+<p>● 경고장</p>
+<p>● MON <a href="javascript:TextPopup(this)" id="HotSpot28648" class="glossterm">TCN</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot28648', 'POPUP28648');
+//]]></script><span class="glosstext" id="POPUP28648" style="display: none;"> [장치 용어]Train Communication Network의 약어로 차량네트워크의 국제 표준으로 최근 많이 사용하는 차량 네트워크이다. TCN은 차량 내에 인터페이스 되는 제어기기 사이에 연결되는 MVB와 차량과 차량사이에 연결되는 WTB의 구성을 TCN라 정의한다.</span> 네트워크 <a href="javascript:TextPopup(this)" id="HotSpot12022" class="glossterm">TCN</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot12022', 'POPUP12022');
+//]]></script><span class="glosstext" id="POPUP12022" style="display: none;"> [장치 용어]Train Communication Network의 약어로 차량네트워크의 국제 표준으로 최근 많이 사용하는 차량 네트워크이다. TCN은 차량 내에 인터페이스 되는 제어기기 사이에 연결되는 MVB와 차량과 차량사이에 연결되는 WTB의 구성을 TCN라 정의한다.</span> NETWORK로 경고장</p>
+<p>● 수리 후 TDCS에 동일 고장기록 발생여부 확인</p>
+<p>7.69.7 진단 </p>
+<p>● Test Monitoring Program으로 중고장 처리 격리 고장 기록을 조사한다.</p>
+<p>☞ 보조블럭 진단 시험기 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;KII-1-U3100-T-020</p>
+<p>● FULL 모드 동작조건인 30km/h 접점신호인 <a href="javascript:TextPopup(this)" id="HotSpot27264" class="glossterm">R-IV-03</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot27264', 'POPUP27264');
+//]]></script><span class="glosstext" id="POPUP27264" style="display: none;"> [운전실 배전반]Relay For Train Speed 3</span> 접점을 주행속도 30km/h 모의 주행조건 상태에서 보조인버터 
+ 60Hz 동작시 FAN 동작 여부를 확인</p>
+<p>● Half Mode시/ Full Mode시의 조건을 확인하여 주행 중에 Fan VFF LED 계속 현시하면 FAN 점검 
+ 확인을 한다.</p>
+<p>● 중고장 처리 SW-<a href="javascript:TextPopup(this)" id="HotSpot12314" class="glossterm">AUX</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot12314', 'POPUP12314');
+//]]></script><span class="glosstext" id="POPUP12314" style="display: none;"> [장치 용어]보조블럭(Auxiliary Block)</span>-01을 통하여 제어전원 RESET 한다.</p>
+<p>● 냉각팬용 전동기의 점검</p>
+<p>☞ K3-1-U2600-T-362</p>
+<p>7.69.8 고장수리 및 시험</p>
+<p>● 하드웨어, 또는 제어기 문제시 고장수리 교체 후 제어전원 시험을 한다.</p>
+<p>● 제어전원 시험시에는 Test Mode로 시험을 진행한다.</p>
+<p>※ 고압 미 투입 여부 절대 확인</p>
+<p>● Test Mode 시 정상적인 시퀀스 여부를 확인한다.</p>
+<p>● Test Mode 시퀀스 시험 완료 후 고압투입 후 Normal Mode로 시험을 추진한다.</p>
+<p>● 장치내 정상상태 여부 확인 후 차량 정적 및 동적 시험을 수행한다.</p>
+<p>● 적용 문서</p>
+<p>검사 및 시험기준서 - 보조전력변환장치 &#160;161511M01-11421000-P3100X001</p>
+<p>부품설명서 - 보조전력변환장치 제어기 161511M01-11421U00-E1350T008</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

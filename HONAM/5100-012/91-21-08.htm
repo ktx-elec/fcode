@@ -1,0 +1,136 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>91-21-08 : 전차선 단전</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "2.0_26";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-012 동력차 주요 보완 고장(MCF)" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>91-21-08 : 전차선 단전</h1>
+<p>7.26 91-21-08 : 전차선 단전</p>
+<p>7.26.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC08, EC10]</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-307 &#160;&#160;접지스위치 및 계기용 변압기</p>
+<p>● K3-1-U2500-T-363 &#160;&#160;주회로 차단기 및 피뢰기</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2600-T-363 &#160;&#160;주회로 차단기</p>
+<p>7.26.2 회로도</p>
+<p>7.26.3 블록 다이어그램</p>
+<p>그림 37. 전차선 단전 블록 다이어그램</p>
+<p>그림 38. 정보 인터페이스</p>
+<p>7.26.4 고장코드 출력 논리식</p>
+<p>91-21-08 = 1, if (IC_RCOPT01 + IC_RCOPT02 + IC_RCOPT11 + IC_RCOPT12) 
+ * /IC_RRSE01 * MR_OV7 * IC_PSRGAUX01 * IC_CBPT01 * /IC_RPTFA01 * IC_SWSY01 
+ * IC_SWSY04 * /IC_SECT01 * /IC_SECT02 * T15 = 1</p>
+<p>● IC_RCOPT01, IC_RCOPT02, IC_RCOPT11, IC_RCOPT12(1) : 팬터 상승 선택</p>
+<p>● IC_RRSE01(1) : 팬터상승 선택된 동력차 가선정상검지</p>
+<p>● MR_0V7(1) : 주공기 압력 7.0 이상</p>
+<p>● IC_PSRGAUX01(1) : 팬터상승 선택된 동력차 보조공기통 압력 7.0 이상</p>
+<p>● IC_CBPT01(1) : 팬터상승될 반대 동력차 팬터 제어회로 전원공급 CB &quot;ON&quot;</p>
+<p>● IC_RPTFA01(1) : 팬터 상승될 동력차 팬터 고장</p>
+<p>● IC_SWSY01, IC_SWSY04(1) : 전체 편성 안전스위치 &quot;ON&quot; 상태</p>
+<p>● IC_SECT01, IC_SECT02(1) : PSTK 절연구간 제어상태</p>
+<p>● T15 : 15초 지연</p>
+<p>7.26.5 검지 원칙</p>
+<p>팬터선택기 위치가 "O" 이외 위치에 있는 상태에서 가선전압 정상검지(<a href="javascript:TextPopup(this)" id="HotSpot30827" class="glossterm">RR-SE-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot30827', 'POPUP30827');
+//]]></script><span class="glosstext" id="POPUP30827" style="display: none;"> [보조블럭]Relay For Sensing Current Fault Repetition 01</span>) 릴레이가 동작하지 
+ 않고, 차량의 주공기 압력이 7.0Bar 이상이고, 보조공기통 압력이 7.0Bar 이상이고, 팬터 선택된 반대 동력차의 팬터상승 
+ 회로 전원공급 차단기(<a href="javascript:TextPopup(this)" id="HotSpot20605" class="glossterm">CB-PT-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot20605', 'POPUP20605');
+//]]></script><span class="glosstext" id="POPUP20605" style="display: none;"> [운전실 배전반]Circuit Breaker For Pantograph Control</span>)이 트립상태가 아니고, 팬터 마모에 의한 고장(<a href="javascript:TextPopup(this)" id="HotSpot40889" class="glossterm">R-PTFA-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot40889', 'POPUP40889');
+//]]></script><span class="glosstext" id="POPUP40889" style="display: none;"> [운전실 배전반]Relay 01 For Pantograph Failure</span>)이 아니고, 안전스위치가 
+ 정상위치(<a href="javascript:TextPopup(this)" id="HotSpot15593" class="glossterm">SW-SY-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot15593', 'POPUP15593');
+//]]></script><span class="glosstext" id="POPUP15593" style="display: none;"> [운전실 배전반]Switch For Safety</span>, SW-SY-04)이고, 차상신호장치에 의한 절연구간 처리 신호(<a href="javascript:TextPopup(this)" id="HotSpot25827" class="glossterm">IC-SECT01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot25827', 'POPUP25827');
+//]]></script><span class="glosstext" id="POPUP25827" style="display: none;"> [CCU 입출력 신호]신호장치(PSTK) 절연구간 1</span>, <a href="javascript:TextPopup(this)" id="HotSpot29151" class="glossterm">IC-SECT02</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot29151', 'POPUP29151');
+//]]></script><span class="glosstext" id="POPUP29151" style="display: none;"> [CCU 입출력 신호]신호장치(PSTK) 절연구간 2</span>)가 
+ LOW인 상태가 15초 이상 지속되는 경우 CCU는 가선단전으로 간주하여 고장을 검지하여 현시 및 저장한다.</p>
+<p>7.26.6 고장의 결과</p>
+<p>● 정상적인 가선검지 상태에서 <a href="javascript:TextPopup(this)" id="HotSpot41776" class="glossterm">MCB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot41776', 'POPUP41776');
+//]]></script><span class="glosstext" id="POPUP41776" style="display: none;"> [동력차 옥상]Main Circuit Breaker</span> 투입이후, 가선전압이 검지되지 않아 <a href="javascript:TextPopup(this)" id="HotSpot17162" class="glossterm">MCB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot17162', 'POPUP17162');
+//]]></script><span class="glosstext" id="POPUP17162" style="display: none;"> [동력차 옥상]Main Circuit Breaker</span> 개방됨.</p>
+<p>● 동력차에 해당 고장이 발생 시 91-21-08 코드가 저장된다.</p>
+<p>● &quot;전차선 단전&quot; 메시지 현시 - DU2</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.26.7 진단 </p>
+<p>● 정상 가선선택 조건에서 가선전압이 없이 15초 이상 <a href="javascript:TextPopup(this)" id="HotSpot24190" class="glossterm">MCB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot24190', 'POPUP24190');
+//]]></script><span class="glosstext" id="POPUP24190" style="display: none;"> [동력차 옥상]Main Circuit Breaker</span> 개방상태 여부 정검</p>
+<p>● 가선상태 정상이라면,</p>
+<p>계기용 변압기 상태 점검</p>
+<p>☞ K3-1-U2500-T-307</p>
+<p>절연 계기용 변압기(<a href="javascript:TextPopup(this)" id="HotSpot23468" class="glossterm">PT-SE-02</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot23468', 'POPUP23468');
+//]]></script><span class="glosstext" id="POPUP23468" style="display: none;"> [동력차 옥상]Isolation Sensing Transformer</span>), 및 R-SE-01 릴레이 상태 점검</p>
+<p>주회로 차단기 상태 점검</p>
+<p>☞ K3-1-U2500-T-363</p>
+<p>7.26.8 고장수리 및 시험</p>
+<p>● 고장부품을 교체한다.</p>
+<p>계기용 변압기 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2500-T-307</p>
+<p>주회로 차단기 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2600-T-363</p>
+<p>● 견인 시험 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

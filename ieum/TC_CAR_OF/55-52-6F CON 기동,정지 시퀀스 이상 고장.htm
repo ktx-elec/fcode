@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="3.0_384"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/emu260/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>55-52-6F: CON 기동/정지 시퀀스 이상 고장</title>
+<meta name="rh-index-keywords" content="55-52-6F"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-이음 고장코드">
+        <span>KTX-이음 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+<p>1.40. 55-52-6F: CON 기동/정지 시퀀스 이상 고장<br/>1.40.1. 회로도</p>
+<p><br/>1.40.2. 블록 다이아그램</p>
+<p>1.40.3. 고장검지 로직<br/>55-51-6F = 1 if /CON_COM_FLT * SEQF * T1 = 1<br/>1) CON_COM_FLT(1) : CON 통신 고장<br/>2) SEQF(1) ; CON 기동/정지 시퀀스 이상 고장<br/>3) T1 : 1초 지연</p>
+<p>1.40.4. 검지원칙<br/>1) 고장 내용<br/>가) 검지장치 : CON 제어기<br/>나) LED 현시 : SEN2 보드의 SEQF 붉은색 현시<br/>다) 기동조건이 만족되면 MCB 투입(RUN) 신호에 의해 CON은 기동동작을 실시한다. 기동절차에 따라 각종 접촉기(LK3, CHK2, LK2) 동작 및 전압을 확인하고 컨버터 PWM 스위칭을 동작한 후 출력접촉기(COK)를 동작하여 기동을 완료한다. 이러한 기동동작 중에 접촉기의 동작여부를 확인하는 보조접점신호나 전압검지 상태가 비정상인 경우 시퀀스 고장을 검지하고 주회로 접촉기 및 Gate Enable 신호를 &quot;OFF&quot; 시켜 보조전원장치(CON)를 기동정지 시킨다.<br/>2) 고장 검지 시 제어 시퀀스 전송 경로상기 조건으로 고장 시 제어기 MON 보드를 통해 TCN NETWORK 차량 CCU, DU 고장 상태 네트워크 전송한다.</p>
+<p>1.40.5. 고장의 결과<br/>1) 부수차에 해당 고장이 발생 시 55-52-6F 코드가 저장된다.<br/>2) 1회 경고장 자동 재기동, 3분 3회 차단 격리(중고장) <br/>3) MON TCN 네트워크 TCN NETWORK로 1회 경고장 및 중고장 전송<br/>4) 발생 위치 : TC1, TC2 (중련 편성 시 TC1, TC2, TC3, TC4)</p>
+<p>1.40.6. 진단<br/>1) Test Monitoring Program으로 경고장, 중고장 처리 격리고장 기록을 조사한다.<br/>2) CON 입력 단로기(IDS2) 투입여부 확인<br/>1) 접촉기(LK3, CHK2, LK2, COK) 상태를 점검<br/>2) 컨버터 출력전압센서(DCPT2) 상태를 점검<br/>3) 센서 및 제어기<br/>가) DCPT2 상태를 점검한다.<br/>나) DSP2, SEN2, DIN2, DOUT2 보드상태를 점검한다.<br/>4) 중고장 시 CB-APS-01, CB-APS-02를 동시에 OFF 후 ON하여 제어전원 RESET한 후에 운전대의 RESET 스위치를 취급하여 중고장을 해제한다.<br/>1.40.7. 고장수리 및 시험<br/>1) 하드웨어, 또는 제어기 문제시 고장수리 교체 후 제어전원 시험을 한다.<br/>2) 제어전원 시험 시에는 Test Mode로 시험을 진행한다.※ 고압 미 투입 여부 절대 확인<br/>3) Test Mode 시 정상적인 시퀀스 여부를 확인한다.<br/>4) Test Mode 시퀀스 시험 완료 후 고압투입 후 Normal Mode로 시험을 추진한다.<br/>5) 장치 내 정상상태 여부 확인 후 차량 정적 및 동적 시험을 수행한다.<br/>6) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+</body></html>

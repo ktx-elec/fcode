@@ -1,0 +1,129 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>55-52-1B : CVCF OVLD 검지(과부하)</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "10.0_77";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-034 기타 고장(OF) - 2/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>55-52-1B : CVCF OVLD 검지(과부하)</h1>
+<p>7.77 55-52-1B : <a href="javascript:TextPopup(this)" id="HotSpot45139" class="glossterm">CVCF</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot45139', 'POPUP45139');
+//]]></script><span class="glosstext" id="POPUP45139" style="display: none;"> [장치 용어]객실 인버터(Constant Variable Constant Frequency)</span> OVLD 검지(과부하)</p>
+<p>7.77.1 참고 문서</p>
+<p>● K3-1-U2200-T-027 &#160;&#160;객차 전기회로 [EC02, EC03]</p>
+<p>● K3-1-U2200-T-061 &#160;&#160;보조 전력</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-302 &#160;&#160;전력 반도체소자</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치 </p>
+<p>● K3-1-U2600-T-382 &#160;&#160;인버터</p>
+<p>7.77.2 회로도</p>
+<p>7.77.3 블록 다이어그램</p>
+<p>그림 73. MON & <a href="javascript:TextPopup(this)" id="HotSpot25437" class="glossterm">TCN</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot25437', 'POPUP25437');
+//]]></script><span class="glosstext" id="POPUP25437" style="display: none;"> [장치 용어]Train Communication Network의 약어로 차량네트워크의 국제 표준으로 최근 많이 사용하는 차량 네트워크이다. TCN은 차량 내에 인터페이스 되는 제어기기 사이에 연결되는 MVB와 차량과 차량사이에 연결되는 WTB의 구성을 TCN라 정의한다.</span> Board 블록 다이어그램</p>
+<p>7.77.4 고장코드 출력 논리식</p>
+<p>55-52-1B = 1, if CVCF_F_OVLD * T1 = 1</p>
+<p>● CVCF_F_OVLD(1) : CVCF가 MVB로 전송한 과부하 고장정보</p>
+<p>● T1 : 1초 지연</p>
+<p>CVCF_F_OVLD = 1, if OUTPUT CURRENT OF <a href="javascript:TextPopup(this)" id="HotSpot26998" class="glossterm">CVCF</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot26998', 'POPUP26998');
+//]]></script><span class="glosstext" id="POPUP26998" style="display: none;"> [장치 용어]객실 인버터(Constant Variable Constant Frequency)</span> IS 150% OF RATED CURRENT 
+ AND </p>
+<p>THE CURRENT FLOWS FOR 60 SECONDS</p>
+<p>7.77.5 검지 원칙</p>
+<p>1) 고장 내용</p>
+<p>객차인버터 장치의 출력부에 출력되는 전류를 ACCT Sensor에 의해 출력전류를 검지하고, 검지된 전류는 Sensor Board로 
+ 보내져 설정된 전류값과 비교하여 설정된 값보다 120% 높은 전류이며 1분 이상이면 주회로 컨텍터 및 Gate Enable신호를 
+ &quot;OFF&quot; 시켜 객차인버터 장치를 기동정지 시킨다.</p>
+<p>* 출력 과부하 Set값 : 150% 1분 이내</p>
+<p>2) 고장 검지 시 제어 시퀀스 전송 경로</p>
+<p>상기 조건으로 1군 중고장시 제어기를 통해 <a href="javascript:TextPopup(this)" id="HotSpot28447" class="glossterm">TCN</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot28447', 'POPUP28447');
+//]]></script><span class="glosstext" id="POPUP28447" style="display: none;"> [장치 용어]Train Communication Network의 약어로 차량네트워크의 국제 표준으로 최근 많이 사용하는 차량 네트워크이다. TCN은 차량 내에 인터페이스 되는 제어기기 사이에 연결되는 MVB와 차량과 차량사이에 연결되는 WTB의 구성을 TCN라 정의한다.</span> NETWORK 차량 <a href="javascript:TextPopup(this)" id="HotSpot42393" class="glossterm">CCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot42393', 'POPUP42393');
+//]]></script><span class="glosstext" id="POPUP42393" style="display: none;"> [장치 용어]TDCS 중앙장치(Central Control Unit)</span>, <a href="javascript:TextPopup(this)" id="HotSpot11353" class="glossterm">DU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot11353', 'POPUP11353');
+//]]></script><span class="glosstext" id="POPUP11353" style="display: none;"> [장치 용어]TDCS 화면장치(Display Unit)</span> 고장 상태 네트워크 전송</p>
+<p>7.77.6 고장의 결과</p>
+<p>● 1회 경고장 자동 재기동, 3분 3회 차단 격리</p>
+<p>● MON <a href="javascript:TextPopup(this)" id="HotSpot31892" class="glossterm">TCN</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot31892', 'POPUP31892');
+//]]></script><span class="glosstext" id="POPUP31892" style="display: none;"> [장치 용어]Train Communication Network의 약어로 차량네트워크의 국제 표준으로 최근 많이 사용하는 차량 네트워크이다. TCN은 차량 내에 인터페이스 되는 제어기기 사이에 연결되는 MVB와 차량과 차량사이에 연결되는 WTB의 구성을 TCN라 정의한다.</span> 네트워크 <a href="javascript:TextPopup(this)" id="HotSpot35584" class="glossterm">TCN</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot35584', 'POPUP35584');
+//]]></script><span class="glosstext" id="POPUP35584" style="display: none;"> [장치 용어]Train Communication Network의 약어로 차량네트워크의 국제 표준으로 최근 많이 사용하는 차량 네트워크이다. TCN은 차량 내에 인터페이스 되는 제어기기 사이에 연결되는 MVB와 차량과 차량사이에 연결되는 WTB의 구성을 TCN라 정의한다.</span> NETWORK로 1회 경고장 및 중고장 전송</p>
+<p>● 발생 위치 : T3, T5</p>
+<p>7.77.7 진단 </p>
+<p>● Test Monitoring Program으로 중고장 처리 격리 고장 기록을 조사한다.</p>
+<p>☞ KII-1-U3100-T-022</p>
+<p>● 출력단 부하의 HVAC, 히터 점검 및 확인한다.</p>
+<p>● 출력단 전류 센서 ACCT를 확인한다.</p>
+<p>☞ K3-1-U2600-T-382</p>
+<p>● 제어전원 RESET</p>
+<p>7.77.8 고장수리 및 시험</p>
+<p>● 하드웨어, 또는 제어기 문제시 고장수리 교체 후 제어전원 시험을 한다.</p>
+<p>● 제어전원 시험시에는 Test Mode로 시험을 진행한다.</p>
+<p>※ 고압 미 투입 여부 절대 확인</p>
+<p>● Test Mode 시 정상적인 시퀀스 여부를 확인한다.</p>
+<p>● Test Mode 시퀀스 시험 완료 후 고압투입 후 Normal Mode로 시험을 추진한다.</p>
+<p>● 장치내 정상상태 여부 확인 후 차량 정적 및 동적 시험을 수행한다.</p>
+<p>● 적용 문서</p>
+<p>검사 및 시험기준서_객차용 인버터 &#160;&#160;&#160;&#160;161511M01-1X423000-P3100X001 
+ </p>
+<p>부품설명서_객차용 인버터 제어기 &#160;&#160;&#160;&#160;&#160;161511M01-1X4233F0-E1350T001 
+ </p>
+<p>● 수리 후 동일 고장 발생여부를 확인한다.</p>
+</body>
+</html>

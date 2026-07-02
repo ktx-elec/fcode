@@ -1,0 +1,152 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>54-31-28 : (MB1-MB8) MK2 컨텍터 고장</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "4.0_6";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-014 동력차 기타 고장(OF) - 2/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>54-31-28 : (MB1-MB8) MK2 컨텍터 고장</h1>
+<p>7.6 54-31-28 : (MB1-MB8) MK2 컨텍터 고장</p>
+<p>7.6.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC23 ~ EC26]</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-042 &#160;&#160;동력차 동력 및 보조회로 [EC85]</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-360 &#160;&#160;고압접촉기</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2600-T-300 &#160;&#160;주전력변환장치</p>
+<p>● 161511M01-11412000-E1350T001 &#160;&#160;&#160;&#160;부품설명서 - 주전력변환장치 
+ 제어기</p>
+<p>● 161511M01-11412300-E5330X001 &#160;&#160;&#160;&#160;검사 및 시험기준서 - 
+ 주전력변환장치</p>
+<p>7.6.2 회로도</p>
+<p>7.6.3 블록 다이어그램</p>
+<p>7.6.4 고장코드 출력 논리식</p>
+<p>54-31-28 = 1 = 1, if MK2_FT * T1 = 1</p>
+<p>● MK2_FT(1) : MK2 컨텍터 고장</p>
+<p>● T1 : 1초 지연</p>
+<p>MK2_FT = 1, when MK2_FT = (MK2_C = 0) &amp; MK1_R = 1</p>
+<p>● MK2_FT : 주컨텍터(<a href="javascript:TextPopup(this)" id="HotSpot20336" class="glossterm">K-MK-02</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot20336', 'POPUP20336');
+//]]></script><span class="glosstext" id="POPUP20336" style="display: none;"> [모터블럭]Main Contactor 2</span>) 고장에 대한 내부 변수</p>
+<p>● MK2_C : 제어기로 입력된 주컨텍터(<a href="javascript:TextPopup(this)" id="HotSpot7983" class="glossterm">K-MK-02</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot7983', 'POPUP7983');
+//]]></script><span class="glosstext" id="POPUP7983" style="display: none;"> [모터블럭]Main Contactor 2</span>) 보조접점 신호</p>
+<p>● MK1_R : 제어기로 입력된 주컨텍터 동작 지령 신호</p>
+<p>7.6.5 검지 원칙</p>
+<p>주컨텍터(<a href="javascript:TextPopup(this)" id="HotSpot38986" class="glossterm">K-MK-02</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot38986', 'POPUP38986');
+//]]></script><span class="glosstext" id="POPUP38986" style="display: none;"> [모터블럭]Main Contactor 2</span>)의 CLOSE 접점을 지령과 비교하여 컨텍터 고장을 검지한다. 이 고장신호는 3분 2회 고장시 통신을 
+ 통하여 TDCS로 전송되고, TDCS는 고장코드 54-31-28을 저장한다.</p>
+<p>7.6.6 고장의 결과</p>
+<p>MB에서는 경고장으로 처리하여 자동 재기동 실시</p>
+<p>● 고장 발생 시점에 대한 FAULT EVENT 및 FAULT TRACE DATA 기록 후 3분 2회 고장시 TDCS로 전송</p>
+<p>● 컨버터 및 인버터 Gate 차단하고 주 메인 컨텍터 OPEN(<a href="javascript:TextPopup(this)" id="HotSpot35813" class="glossterm">K-MK-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot35813', 'POPUP35813');
+//]]></script><span class="glosstext" id="POPUP35813" style="display: none;"> [모터블럭]Main Contactor 1</span>, <a href="javascript:TextPopup(this)" id="HotSpot51226" class="glossterm">K-MK-02</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot51226', 'POPUP51226');
+//]]></script><span class="glosstext" id="POPUP51226" style="display: none;"> [모터블럭]Main Contactor 2</span>)시킨다.</p>
+<p>● MB에서는 자동 재기동을 실시</p>
+<p>● 자동 재기동을 실시 후 3분내 3회 이상 고장 발생시 중고장으로 처리</p>
+<p>● 중고장이 발생할 경우 모터블럭 제어기 하단 IFU(Interface Unit)상 FAULT LED(RED)가 점등된다.</p>
+<p>● 모터블럭 제어기 하단 IFU(Interface Unit)상 RUN LED(Green)가 소등된다.</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.6.7 진단</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot24608" class="glossterm">K-MKR-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot24608', 'POPUP24608');
+//]]></script><span class="glosstext" id="POPUP24608" style="display: none;"> [모터블럭]Contactor For Main Contactor Relay</span> 점검(선번 : MK1RA, 단자 No. : A1)</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot11795" class="glossterm">K-MK-02</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot11795', 'POPUP11795');
+//]]></script><span class="glosstext" id="POPUP11795" style="display: none;"> [모터블럭]Main Contactor 2</span> 점검(선번 : P72BX, 단자 No. : A1) 코일저항 측정 48.4Ω± 8%</p>
+<p>☞ K3-1-U2500-T-360</p>
+<p>● 주전력변환장치 주접촉기 외관검사</p>
+<p>① 아크슈트를 빼서 다음사항을 확인한다.</p>
+<p>잠금장치가 스토퍼에 올바르게 닿아 있는지 확인한다.</p>
+<p>브라이드에 다른 움직임이 있는지 확인한다.</p>
+<p>② 아크슈트를 분리한다.</p>
+<p>다음 사항을 확인한다.</p>
+<p>큰 아크로 패인 자국(깊이)이 있는지 확인한다.</p>
+<p>커버 안쪽 면의 마찰 흔적이 있으면 접촉기를 교환한다.</p>
+<p>접촉부분의 용손, 균열, 바닥 혼 블레이드의 아크를 확인한다.</p>
+<p>‣ 흔적이 있으면, 아크슈트를 교환한다.</p>
+<p>주접촉편 마모측정-주접점부가 열린 상태에서 14 ~ 16.5mm GO, NO－GO 게이지를 이용하여 기준범위 안에 들어가는지 
+ 확인한다.16mm가 통과하면 접촉편을 교환</p>
+<p>③ 다음 현상이 있는지 살펴본다.</p>
+<p>절연부(애자) 및 플렌지(가장자리 옆구리)의 열화 흔적</p>
+<p>용손, 균열 또는 로울러의 분실</p>
+<p>스프링 및 스프링 고정장치(중앙 스터드 볼트 접시머리의 마모로 인한 구멍의 결함)의 변형 또는 균열(스프링 축의 어긋남)</p>
+<p>‣ 결함이 있으면 접촉기를 교환한다.</p>
+<p>④ 접촉편 홀더 레버 핀(축)들의 올바른 안전성 고정성(너트, 코터 핀, 스프링 핀 또는 원형 핀의 유무)을 확인한다.</p>
+<p>⑤ 접촉편에 아크 또는 발열 흔적이 있는지 확인한다.</p>
+<p>● RELAY-P3 커넥터 점검(핀 No. : 3)</p>
+<p>● RELAY BOARD 점검</p>
+<p>● DIO2-P3 커넥터 점검(핀 No. : 4)</p>
+<p>● DIO2 BOARD 점검</p>
+<p>● ACON BOARD 점검</p>
+<p>● MASTER BOARD 점검</p>
+<p>● 모니터링 프로그램 TD Viewer를 이용하여 Trace Data 점검</p>
+<p>☞ 주전력변환장치 고장분석용 프로그램 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;KII-1-U3100-T-025</p>
+<p>7.6.8 고장수리 및 시험</p>
+<p>진단 결과에 따라 필요시 해당 부분을 수정 보완 작업을 실시한 후 아래 순서에 의하여 확인 시험을 실시한다.</p>
+<p>● 모터블럭 제어 전원 인가 후 MK2 컨텍터 고장 해제 확인(운전석 모니터)</p>
+<p>● 모터블럭 제어기 하단 IFU(Interface Unit)상 FAULT LED(RED)가 소등되는지 확인한다.</p>
+<p>● 모터블럭 제어기 하단 IFU(Interface Unit)상 RUN LED(Green)가 점등되는지 확인한다.</p>
+<p>● 단독 제동시험 및 견인 시험 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

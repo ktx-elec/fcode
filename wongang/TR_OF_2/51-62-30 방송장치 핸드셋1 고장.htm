@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="10.0_24"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>51-62-30 : 방송장치 핸드셋1 고장</title>
+<meta name="rh-index-keywords" content="51-62-30"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+1.17. 51-62-30 : 방송장치 핸드셋1 고장<br/>1.17.1. 참고 문서<br/>1) K14-1-U2200-T-024 열차 방송장치<br/>2) K14-1-U2200-T-027 객차 전기회로 [EC40, EC41, EC42]<br/>3) K14-1-U2400-T-410 전기장치 전반검수<br/>4) K14-1-U2400-T-450 전반검수 시험<br/>5) K14-1-U2500-T-808 방송/비디오, 인터콤, 알람장치<br/>6) K14-1-U2500-T-402 열차진단제어장치<br/>1.17.2. 회로도 <br/> <br/> <p></p>
+<p><br/>1.17.3. 회로도 <br/> <br/> </p>
+<p><br/>1.17.4. 회로도 <br/> <br/> </p>
+<p><br/>1.17.5. 블록 다이어그램</p>
+<p>1.17.6. 고장코드 출력 논리식<br/>51-62-30 = 1, if PA_HANDSET1_FT * T1 = 1<br/>1) PA_HANDSET1_FT(1) : 방송장치 핸드셋 1 고장<br/>2) T1 : 1초 지연<br/>1.17.7. 검지 원칙<br/>1) 핸드셋과 PACR(SSP 카드)간의 고속데이터 전송링크를 통한 패킷의 데이터가 일정시간(약 1초 이상)동안 수신되지 않거나 손상되었을 때 해당 핸드셋과 동축케이블로 연결된 방송 제어랙 내의 좌측 SSP 카드가 고장유무를 판단하고 MSP 카드로 고장정보를 전달한다.<br/>2) MSP 카드로 고장정보가 전달되어지면 해당 채널의 모든 데이터를 초기화하고 PA CPU 카드로 전달한다.<br/>3) PA CPU 카드로 고장정보가 전달되어지면 TDCS로 고장보고를 한다.</p>
+<p>1.17.8. 고장의 결과<br/>1) 방송 제어랙 내의 좌측 SSP 카드 S3 램프 점멸<br/>2) 방송 제어랙 내의 PA CPU 카드 S14 램프 점멸<br/>3) TDCS로 해당장치 고장보고<br/>4) 해당 채널의 모든 데이터를 초기화<br/>가) 해당 장치의 기관사의 승무원 호출 및 통화 불가<br/>나) 해당 장치의 기관사의 다른 운전실 호출 및 통화 불가<br/>다) 해당 장치의 기관사의 대승객 육성방송 불가<br/>5) 발생 위치 : T1 ~ T8 (중련 편성시 T1 ~ T16)</p>
+<p>1.17.9. 진단<br/>1) 핸드셋의 동작 확인<br/>가) 핸드셋에 전원이 공급되는지 점검(핸드셋의 전원램프 확인)<br/>나) 배전반 핸드셋 전원 차단 스위치(CB-TH-01) 점검<br/>다) 핸드셋의 단품 기능 확인(짧은 동축케이블을 이용한 자가진단)<br/>2) 방송 제어랙 내의 좌측 SSP 카드의 동작 확인<br/>가) SSP 카드의 단품 기능 확인(짧은 동축케이블을 이용한 자가진단)<br/>3) 핸드셋과 SSP 카드의 자가진단에 이상이 없을 시 동축케이블 확인<br/>가) 해당 동축케이블을 통한 핸드셋 자가진단을 실시한다.다음문서를 참조한다. K14-1-U2500-T-808 (필요시)<br/>1.17.10. 고장수리 및 시험<br/>1) 수리<br/>가) 핸드셋 교체<br/>나) 방송 제어랙 내의 해당 SSP 카드 교체<br/>다) 동축케이블(2420, 2421) 재작업<br/>1) 수리 후 동작시험<br/>가) 방송 제어랙 내의 좌측 SSP 카드 S1 램프 점등, S3 램프 점멸(고속) 확인 <br/>나) 방송 제어랙 내의 PA CPU 카드 S14 램프 소등 확인<br/>3) 아래의 항목을 시험한다. K14-1-U2500-T-808<br/>가) 운전실과 객실승무원 통화 확인<br/>나) 운전실과 다른 운전실의 승무원간 통화 확인<br/>다) 운전실에서의 대승객 육성방송 확인<br/>4) 수리 후 TDCS에 동일고장 기록 발생유무 확인</p>
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

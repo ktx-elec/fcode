@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="1.0_11"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>D1-18-03 : 동력차 배전반 열감지</title>
+<meta name="rh-index-keywords" content="D1-18-03"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+
+<p>1.11. D1-18-03 : 동력차 배전반 열감지 <br/>1.11.1. 참고 문서<br/>1) K14-1-U2200-T-011 동력차<br/>2) K14-1-U2200-T-012 동력차 저전압 전기회로 [EC10]<br/>3) K14-1-U2200-T-026 열차 화재감지<br/>4) K14-1-U2200-T-041 견인 및 전기제동<br/>5) K14-1-U2200-T-081 데이터 관리 및 전송<br/>6) K14-1-U2400-T-410 전기장치 전반검수<br/>7) K14-1-U2400-T-450 전반검수 시험<br/>8) K14-1-U2500-T-402 열차진단제어장치<br/>1.11.2. 회로도</p>
+<p>1.11.3. 블록 다이어그램</p>
+<p>그림 2. 정보 인터페이스<br/>1.11.4. 고장코드 출력 논리식<br/>D1-18-03 = 1, if IC_RMRPS01 * IC_RHEAT01 * IC_PSHEAT01 * /IC_RMBHEAT01 * /IC_RMBHEAT02 * /IC_RAUXHEAT01 * T1 = 1<br/>1) IC_RMRPS01(1) : 주공기압 7.0 Bar 이상<br/>2) IC_RHEAT01(1) : 배전반 열감지1<br/>3) IC_PSHEAT01(1) : 배전반 열감지2<br/>4) IC_RMBHEAT01(1) : 모터블럭1 열감지1<br/>5) IC_RMBHEAT02(1) : 모터블럭2 열감지2<br/>6) IC_RAUXHEAT01(1) : 보조블럭 열감지<br/>7) T1 : 1초 지연<br/>1.11.5. 검지 원칙<br/>차량의 주공기 압력이 정상(7.0 Bar 이상) 상태에서 동력차 배전반의 닐산튜브에 의한 열감지 신호가 인가되고, 모터블럭 닐산튜브 열감지 및 보조블럭 닐산튜브 열감지가 아닌 경우 CCU는 배전반 열감지를 검지한다. <br/>1) 주공기관(MR) 압력 &gt; 7 Bar±2, PS-MA-01 = 1이면 IC-RMRPS01 = 1이고 R-MRPS-01은 여자(ON)된다.<br/>2) CB-PSHE-01 이 투입(ON)되어 R-HEAT-01 라인에 72V 공급한다.<br/>3) 열감지 압력 스위치 PS-HEAT-01의 보조접점이 2.8 Bar ± 0.15 이하에서 &quot;ON&quot; 된다.<br/>4) 이때, 모터블럭1, 2의 K-MBHEAT-01과 보조블럭의 R-AUXHEAT-01은 모두 소자 (OFF) 되어 있다.<br/>5) 위의 조건이 만족되면, IC-PSHEAT-01 = 1이 되고, R-HEAT-01이 여자(ON)된다.<br/>6) R-HEAT-01의 보조접점이 &quot;ON&quot; 되면서 IC-RHEAT-01 = 1이 된다.</p>
+<p>1.11.6. 고장의 결과<br/>1) 동력차에 해당 고장이 발생 시 D1-18-03 코드가 저장된다.<br/>2) &quot;(동력차)배전반 열감지&quot; 메시지 현시 - DU2<br/>3) &quot;열감지 램프&quot; 점등 - DU1<br/>4) 정상(비상) 팬터 사용시, 반대편(현위치) 동력차인 경우 &quot;주회로 차단기 차단&quot; 램프점등 - DU1<br/>5) 현 위치(반대편) 동력차인 경우 &quot;주회로 차단기 개방&quot; 램프 점등 - DU1<br/>6) &quot;지붕라인 25KV 분리 스위치(ISW-HV-01) 개방&quot; 램프점등 - DU2<br/>7) 모터블럭 차단 현시 - DU1<br/>8) 견인력차단 (MBTT) 점등 -DU1<br/>가) 주공기압이 정상상태에서 동력차 배전반 열감지 공압회로의 압력이 2.8Bar 미만이면, R-HEAT-01 여자(ON)시 보조접점이 R-ISMCB-01을 여자(ON)시키고, R-HEAT-01의 보조접점과 R-ISMCB-01의 보조접점이 &quot;OFF&quot; 되어 MCB를 차단시킴. R-HEAT-01이 여자(ON) 되면서 보조접점에 의하여 R-ISHV-01이 여자(ON) 되어, ISW-HV-01 이 &quot;OFF&quot; 된다.<br/>9) 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)<br/>1.11.7. 진단 <br/>1) CCU에 고장코드 D1-18-03이 저장되어 있는지 점검한다.<br/>2) 배전반에 화재의 징후(탄 냄새, 릴산 튜브의 공기누설)를 확인한다.<br/>3) 접촉기, 콘덴서, 전선, 터미널 함, 고압 터미널 등과 같은 고압 장치 누전, 아크 흔적을 확인한다.<br/>4) 블럭 내외부의 통로에서 릴산튜브 절손 여부 확인<br/>5) 릴산튜브 연결부에서의 공기누설 여부 확인<br/>6) 계전기 R-HEAT-01이 부정확하게 설치된 베이스, 금속 부스러기 등, 충격에 의하여 우연히 전원공급(bistable)여부 확인<br/>7) 압력 스위치 PS-HEAT-01을 확인한다.</p>
+<p>1.11.8. 고장수리 및 시험<br/>1) 수리<br/>가) 릴산 튜브<br/>나) 전기 장치<br/>다) 손상된 부품<br/>라) 동력차 배전반에 푸쉬버튼 PB-RSMCB-01을 취급하여R-ISMCB-01, R-ISHV-01/02를 재 활성화 한다.<br/>1) 화재감지시험 K14-1-U2400-T-450<br/>2) 단독제동시험 K14-1-U2400-T-450<br/>3) 견인 시험 K14-1-U2400-T-450<br/>1) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+</body></html>

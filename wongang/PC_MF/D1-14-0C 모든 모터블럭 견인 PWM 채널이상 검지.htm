@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="1.0_5"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>D1-14-0C : 모든 모터블럭 견인 PWM 채널이상 검지</title>
+<meta name="rh-index-keywords" content="D1-14-0C"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+<p>1.5. D1-14-0C : 모든 모터블럭 견인 PWM 채널이상 검지 <br/>1.5.1. 참고 문서<br/>1) K14-1-U2200-T-011 동력차<br/>2) K14-1-U2200-T-012 동력차 저전압 전기회로 [EC17, EC23, EC25]<br/>3) K14-1-U2200-T-025 열차 무선통신<br/>4) K14-1-U2200-T-041 견인 및 전기제동<br/>5) K14-1-U2200-T-081 데이터 관리 및 전송<br/>6) K14-1-U2400-T-410 전기장치 전반검수<br/>7) K14-1-U2400-T-450 전반검수 시험<br/>8) K14-1-U2500-T-402 열차진단제어장치<br/>9) K14-1-U2600-T-107 주 전력변환장치<br/>1.5.2. 회로도 <br/> <br/> </p>
+<p><br/>1.5.3. 회로도 <br/> <br/> </p>
+<p><br/>1.5.4. 블록 다이어그램 <br/> <br/> </p>
+<p><br/>그림 6. MCCU_PWM 고장 블록 다이어그램(산천Ⅰ, Ⅱ)<br/>1.5.5. 블록 다이어그램 <br/> <br/> <br/> <br/> <br/>그림 7. MCCU_PWM 고장 블록 다이어그램( )</p>
+<p>그림 1. 정보 인터페이스<br/>1.5.6. 고장코드 출력 논리식<br/>D1-14-0C = 1, if SB_KEY_ON * /( (/IC_CBPS01 + (IC_MCCUMFA01 * M_PWM_ERR1)) <br/>* (/IC_CBPS02 + (IC_MCCUMFA02 * M_PWM_ERR2)) ) * ALL_MB_PWM_ERR * T10<br/>1) IC_CBPS01(1) : MCCU1 전원공급 CB &quot;ON&quot; <br/>2) IC_MCCUMFA01(1) : MCCU1 고장<br/>3) M_PWM_ERR1(1) : MCCU1으로부터 입력되는 PWM 값 이상<br/>4) IC_CBPS02(1) : MCCU2 전원공급 CB &quot;ON&quot; <br/>5) IC_MCCUMFA02(1) : MCCU2 고장<br/>6) M_PWM_ERR2(1) : MCCU2로부터 입력되는 PWM 값 이상<br/>7) SB_KEY_ON(1) : SB 투입 동력차<br/>8) ALL_MB_PWM_ERR(1) : 모든 모터블럭이 MVB로 PWM 채널이상 전송<br/>9) T10 : 10초 지연</p>
+<p>MB_PWM_ERR = 1, if MVB (MCCU_PWM_FT = 1), WHEN MCCU_PWM_FT = 4% &gt; ∆Duty &gt; 96%<br/>1) MCCU_PWM_FT : MCCU_PWM 고장에 대한 내부 변수<br/>2) ∆Duty : 제어기로 입력된 MCCU_PWM 신호의 Duty 비<br/>1.5.7. 검지 원칙<br/>SB가 투입된 동력차에서 PWM 발생기인 MCCU1 및 MCCU2 중 1개 이상이 정상 동작하는 상태에서 모든 모터블럭이 PWM 채널 이상 고장을 MVB를 통해 TDCS CCU로 전송하면 약 10초 지속된 경우 TDCS는 고장을 검지한다. 모터블럭은 입력되는 PWM의 값(MCCU_PWM)이 정상범위를 벗어난 경우(4% &lt; Duty or Duty &gt; 96%) 해당 채널 이상으로 검지하여 모터블럭과 CCU 랙 간의 MVB 통신을 통하여 CCU로 전송되고, CCU는 해당 고장코드를 저장한다.<br/>개별 모터블럭은 견인 PWM 고장 신호를 별도로 구분하지 않고 기동중 MCCU PWM 고장이 발생할 경우 아래와 같이 고장 신호를 전송하며, 이를 취합하여 TDCS에서 &quot;모든 모터블럭 견인 PWM 채널 이상을 검지&quot;를 하게 된다.</p>
+<p>1.5.8. 고장의 결과 <br/> <br/> </p>
+<p>1) 동력차에 해당 고장이 발생 시 D1-14-0C 코드가 저장된다.<br/>2) &quot;모든 모터블럭 견인 PWM 채널 이상 검지&quot; 메시지 현시 - DU2<br/>가) PWM 채널 신호 이상시 견인이 불가능하다.<br/>3) 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)<br/>가) MB에서는 중 고장으로 처리하여 격리신호를 차량으로 전송<br/>4) 고장 발생 시점에 대한 FAULT EVENT 및 FAULT TRACE DATA 기록<br/>5) 컨버터 및 인버터 Gate 차단하고, 주 메인 컨텍터 OPEN(K-MK-01, K-MK-02) 시킨다.<br/>6) 모터블럭 격리신호를 차량으로 전송한다.<br/>7) 모터블럭 제어기 하단 IFU(Interface Unit)상 FAULT LED(RED) 및 ISO LED(Yellow)가 점등된다.<br/>8) 모터블럭 제어기 하단 IFU(Interface Unit)상 RUN LED(Green)가 소등된다.<br/>1.5.9. 고장의 결과 <br/> <br/> </p>
+<p>1) 동력차에 해당 고장이 발생 시 D1-14-0C 코드가 저장된다.<br/>2) &quot;모든 모터블럭 견인 PWM 채널 이상 검지&quot; 메시지 현시 – DU2<br/>가) PWM 채널 신호 이상시 견인이 불가능하다.<br/>3) 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)<br/>나) MB에서는 중 고장으로 처리하여 격리신호를 차량으로 전송<br/>4) 고장 발생 시점에 대한 FAULT EVENT 및 FAULT TRACE DATA 기록<br/>5) 컨버터 및 인버터 Gate 차단하고, 주 접촉기(MK)를 OPEN한다.<br/>6) 모터블럭 제어기 하단 IFU(Interface Unit)상 FAULT LED(RED)가 점등되고 RUN LED(Green)가 소등된다.<br/>1.5.10. 진단<br/>1) MCCU 에서의 점검 사항<br/>가) 동력차 배전반의 CB-PS-01, CB-PS-02 상태를 확인한다. <br/>가) SR 보드 전면 판넬에 현시된 고장코드를 확인한다. K14-1-U2600-T-409<br/>나) 트립 시 재 투입하여 PWM 값을 확인한다.<br/>나) KTX-산천Ⅰ, 산천Ⅱ EMCO의 유지보수 소프트웨어인Winmonext를 이용하여 MC 보드 입/출력 PWM 값을 점검한다.NM5584 유지보수 설명서(KTX-산천 EMCO) KII-1-U3100-T-006<br/>다) 1242번 라인 및 1244 라인에서 전압을 점검하고 검지되면 주간제어기 모듈 장치 또는 MC 보드를 교체한다.<br/>1) 모터블럭에서의 점검 사항(산천Ⅰ, Ⅱ)<br/>가) FAULT TRACE DATA를 검토하여 관련 신호등의 외부 요인이 없는지 파악한다.주전력변환장치 고장분석용 프로그램 KII-1-U3100-T-025<br/>가) MB의 CN2 커넥터의 점검(핀 No. E1, E2, E3, F1, F2, F3) <br/>나) DIO1 BOARD의 P3 커넥터 점검(핀 No. 25, 26, 50, 51)<br/>다) DIO1 BOARD의 점검<br/>라) ACON BOARD의 점검<br/>마) MASTER BOARD 점검<br/>2) 모터블럭에서의 점검 사항( )<br/>가) FAULT TRACE DATA를 검토하여 관련 신호등의 외부 요인이 없는지 파악한다.<br/>나) MB의 CN2 커넥터의 점검(핀 No. E1, E2, E3, F1, F2, F3)<br/>다) PGI BOARD의 커넥터 점검(핀 No. Z10, Z8, B10, B8)<br/>라) PGI BOARD의 점검<br/>마) IDSP BOARD의 점검</p>
+<p>1.5.11. 고장수리 및 시험<br/>진단 결과에 따라 필요시 해당 부분을 수정 보완 작업을 실시한 후 아래 순서에 의하여 확인 시험을 실시한다.<br/>1) 모터블럭 제어 전원 인가 후 MCCU_PWM 고장 해제 확인(운전석 모니터)<br/>2) 모터블럭 제어기 하단 IFU(Interface Unit)상 FAULT LED(RED) 및 ISO LED (Yellow)가 소등되는지 확인한다.<br/>3) 모터블럭 제어기 하단 IFU(Interface Unit)상 RUN LED(Green)가 점등되는지 확인한다.<br/>1) 차량 유지보수 매뉴얼에 따른 1인 제동 및 견인 확인 시험 전반검수 시험 K14-1-U2400-T-450<br/>4) 수리 후 동일고장 발생여부를 확인한다.<br/>
+
+
+
+</p><p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

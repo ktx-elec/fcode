@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="2.0_1"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>91-12-04 : PSTK MMI 전원고장</title>
+<meta name="rh-index-keywords" content="91-12-04"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+<p>1.1. 91-12-04 : PSTK MMI 전원고장<br/>1.1.1. 참고 문서<br/>1) K14-1-U2200-T-011 동력차<br/>2) K14-1-U2200-T-012 동력차 저전압 전기회로 [EC57]<br/>3) K14-1-U2200-T-025 열차 무선통신<br/>4) K14-1-U2200-T-041 견인 및 전기제동<br/>5) K14-1-U2200-T-081 데이터 관리 및 전송<br/>6) K14-1-U2400-T-410 전기장치 전반검수<br/>7) K14-1-U2400-T-450 전반검수 시험<br/>8) K14-1-U2500-T-402 열차진단제어장치<br/>9) K14-1-U2600-T-408 속도연산장치<br/>10) K14-1-U2600-T-409 속도 지령장치<br/>11) K14-1-U2600-T-406 속도계<br/>12) K14-1-U2600-T-403 신호장치 및 센서<br/>1.1.2. 회로도</p>
+<p>1.1.3. 블록 다이어그램</p>
+<p> </p>
+<p><br/>그림 1. 정보 인터페이스<br/>1.1.4. 고장코드 출력 논리식<br/>91-12-04 = 1, if ( (IC_CBMMI01 * /IC_CBMMI02) + (/IC_CBMMI01 * IC_CBMMI02) ) * SB_KEY_ON * T3 = 1<br/>1) IC_CBMMI01(1) : MMI 1 전원공급 CB &quot;ON&quot;<br/>2) IC_CBMMI02(1) : MMI 2 전원공급 CB &quot;ON&quot;<br/>3) SB_KEY_ON(1) : SB 투입된 동력차<br/>4) T3 : 3초 지연</p>
+<p>1.1.5. 검지 원칙<br/>SB가 투입된 동력차에서, TDCS는 차상 신호장치(PSTK)의 두 대의 MMI1, MMI2의 전원공급 회로차단기(CB-MMI-01, CB-MMI-02)의 상태를 지속적으로 감시하며, 두 대의 MMI 전원공급 회로차단기 중 1개가 트립된 경우 &quot;PSTK MMI 전원고장&quot;을 검지하여, 화면현시 및 저장한다.</p>
+<p>1.1.6. 고장의 결과<br/>1) 동력차에 해당 고장이 발생 시 91-12-04 코드가 저장된다.<br/>2) &quot;PSTK MMI 전원고장&quot; 메시지 현시 - DU2<br/>3) 해당 PSTK MMI가 동작 정지한다.<br/>4) 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)<br/>1.1.7. 진단 <br/>1) 신호장치 구성품간 연결 상태 점검 K14-1-U2500-T-403<br/>1) MMI 전원공급 선인 1107선에 DC72V가 공급되고 있는가 확인<br/>2) CB-MMI-01, CB-MMI-02 이 트립되어 있는가 확인<br/>3) 트립된 차단기를 원위치 하여 시스템을 Reset 하여 복귀가 안 되면 고장부품을 교체하여야 한다. <br/>가) 신호장치 구성품 관련 문제일 경우 K14-1-U2600-T-403</p>
+<p>1.1.8. 고장수리 및 시험<br/>1) 고장부품을 교체한다. K14-1-U2600-T-403<br/>1) 수리 후 MMI 전원인가 상태 확인<br/>2) ATS/ATC/ATP 시험 K14-1-U2400-T-450<br/>2) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../../gate-check.js" data-root="../../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content="../.."/>
+	<meta name="gCommonRootRelPath" content="../.."/>
+  <meta name="gTopicId" content="1.2.0_14"/>
+  <script type="text/javascript" src="../../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../../template/single_page/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>91-17-07: 제어명령회로 03 전원공급 CB 트립</title>
+<meta name="rh-index-keywords" content="91-17-07"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX - 770 TS">
+        <span>KTX - 770 TS</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+<p>1.14. 91-17-07: 제어명령회로 03 전원공급 CB 트립<br/>1.14.1. 회로도</p>
+<p><br/>1.14.2. 블록 다이아그램<br/>고장현시 à CB-CO-03 트립여부 확인 à 트립되었다면 재투입 à 지속 트립되었다면 à 주간제어기 전후진 레버 동작 여부 확인 à 동작된다면 지속 운행 동작되지 않는다면 à CB-SRCO-01 트립여부 확인 à CB 투입 à 고장조치 완료</p>
+<p>1.14.3. 고장검지 로직<br/>91-17-07 = 1 if /IC_CBCO03 * /CCU_COM_FLT * T1 = 1<br/>1) IC_CBCO03(1) : 운전실주제어 전원공급 CB 정상<br/>2) CCU_COM_FLT(1) : CCU 통신 고장<br/>3) T1 : 1초 지연</p>
+<p>1.14.4. 검지원칙<br/>SB가 투입된 제어차의 SB 제어, MCB 제어기능의 일부 라인에 접지사고 등 이상이 발생하거나, 차량 축전지 전원을 공급하는 CB-CO-03이 정상 작동을 하지 않고 트립 되면, /IC-CBCO03 신호가 HIGH가 되며, 고장코드 91-17-07이 저장된다.</p>
+<p>1.14.5. 고장의 결과<br/>1) 제어차에 해당 고장이 발생 시 91-17-07 코드가 저장된다.<br/>2) &quot;제어명령회로 03 전원공급 CB 트립&quot; 메시지 현시 - DU2<br/>가) 제어명령회로 03 전원공급 CB 트립<br/>나) 스위치 박스를 제어 할 수 없다.<br/>다) 구원을 요청해야 한다.SB 제어, MCB 제어기능의 일부 라인으로 CB-CO-03를 통하여 전원이 공급되지 않는다.<br/>3) 발생 위치 : TC1, TC2 (중련 편성 시 TC1, TC2, TC3, TC4)</p>
+<p>1.14.6. 진단<br/>1) 배전반의 CB-CO-03 트립 여부를 확인한다.<br/>2) K-BA-01, K-BA-02의 작동 상태 및 접점의 동작 상태 및 배선을 점검한다.<br/>3) D-BA-12, D-BA-22의 소손 여부를 점검한다.<br/>4) CB-CO-03의 연속 트립 시 뒷단의 관련회로 접지 및 부품 이상을 점검한다. <br/>1.14.7. 고장수리 및 시험<br/>1) 고장부품을 교체하거나 접지된 것을 수리한다.<br/>2) 견인 시험 <br/>3) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

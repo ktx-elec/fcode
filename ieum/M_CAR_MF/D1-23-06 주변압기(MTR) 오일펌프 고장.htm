@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="7.0_8"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/emu260/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>D1-23-06: 주변압기(MTR) 오일펌프 고장</title>
+<meta name="rh-index-keywords" content="D1-23-06"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-이음 고장코드">
+        <span>KTX-이음 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+<p>1.7. D1-23-06: 주변압기(MTR) 오일펌프 고장<br/>1.7.1. 회로도</p>
+<p><br/>1.7.2. 블록 다이아그램</p>
+<p><br/>1.7.3. 고장검지 로직<br/>D1-23-06 = 1 if ((/IV_TOI01 * IV_440VAC) + CI_OilPump_FT) * /CAR_COM_FLT * T10 = 1<br/>1) IV_TOI01(1) : 오일 FLOW 정상상태<br/>2) CAR_COM_FLT(1) : 해당 차량 통신 고장<br/>3) CI_OilPump_FT(1) : 변압기 오일펌프 고장<br/>4) IV_440VAC(1) : 자차 440VAC 정상공급<br/>5) T1 : 10초 지연</p>
+<p>1.7.4. 검지원칙<br/>상태 및 차단(IC-AUXOK01 = 0) 상태가 검지된 경우 CCU는 해당 구동차의 주변압기 오일펌프 2대 고장을 검지한다.</p>
+<p>1.7.5. 고장의 결과<br/>1) 구동차에 해당 고장이 발생 시 D1-23-06 코드가 저장된다.<br/>2) &quot;주변압기 OIL펌프 2대 고장&quot; 메시지 현시 - DU2<br/>3) 견인력차단 램프점등 - DU1<br/>4) 발생 위치 : 객차2, 객차5 (중련 편성 시 객차2, 객차5, 객차8, 객차11) MB에서는 오일펌프 1, 2 모두 고장일 경우 중고장 으로 처리하여 격리신호를 차량으로 전송<br/>5) 고장 발생 시점에 대한 FAULT EVENT 및 FAULT TRACE DATA 기록<br/>6) 컨버터 및 인버터 Gate 차단하고 주 메인 컨텍터 OPEN 시킨다.</p>
+<p>1.7.6. 진단<br/>1) 전기회로에서 점검 사항<br/>가) RT-OI-01, RT-OI-02 접점의 동작 및 배선 상태를 점검한다.<br/>나) TT-MT-01, TT-MT-02 접점의 동작 및 배선 상태를 점검한다.<br/>다) R-OI-01, R-0I-02 접점의 동작 및 배선 상태를 점검한다.<br/>라) RR-OI-01, RR-OI-02의 동작 상태를 점검한다.<br/>마) K-OI-12 및 K-OI-22 접촉기 투입여부를 확인한다.<br/>바) 오일펌프 작동음 청취해 본다.<br/>1.7.7. 고장수리 및 시험<br/>진단 결과에 따라 필요 시 해당 부분을 수정 보완 작업을 실시한 후 아래 순서에 의하여 확인 시험을 실시한다.<br/>1) 아래 항목의 시험을 실시한다. <br/>가) 주 변압기 냉각송품 및 오일펌프 모터<br/>나) 주 변압기 송풍기<br/>다) 견인 시험<br/>2) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+</body></html>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../../gate-check.js" data-root="../../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content="../.."/>
+	<meta name="gCommonRootRelPath" content="../.."/>
+  <meta name="gTopicId" content="1.2.0_26"/>
+  <script type="text/javascript" src="../../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../../template/single_page/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>91-19-1B: 축전지 충전기 열검지</title>
+<meta name="rh-index-keywords" content="91-19-1B"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX - 770 TS">
+        <span>KTX - 770 TS</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+<p>1.25. 91-19-1B: 축전지 충전기 열검지<br/>1.25.1. 회로도</p>
+<p><br/>1.25.2. 블록 다이아그램</p>
+<p><br/>1.25.3. 고장검지 로직<br/>91-19-1B = 1 if IC_RMRPS01 * /IC_PSIF02 * T2 = 1<br/>1) IC_RMRPS01(1) : 주공기압력 7.2바 이상<br/>2) IC_PSFI02(1) : 축전지 충전기 열검지 아님<br/>3) T2 : 2초 지연</p>
+<p>1.25.4. 검지 원칙<br/>각 모듈 제어보드는 축전지 충전기의 이상 열검지가 발생하면 CAN 통신을 이용하여 통신보드에 전달한다. 통신보드는 고장정보를 TCMS에 전송한다.</p>
+<p>1.25.5. 고장의 결과<br/>고장이 발생한 축전지 충전기는 정지하며, 재기동 하지 않고, 정상인 축전지 충전기에서 차량 부하를 담당한다.<br/>축전지 충전기의 모듈제어보드는 축전지 충전기 고장신호를 ‘H‘로 출력하여 TCMS로 고장상태를 전달한다.</p>
+<p>1.25.6. 진단<br/>1) 모듈 고장 없이 제어차 충전기 고장 발생 시<br/>가) 축전지 입출력 스위치 ON 확인<br/>나) Relay Board 확인<br/>다) 커넥터 확인<br/>라) 입력 전원 정상 여부 확인<br/>마) 제어 전원 정상 여부 확인</p>
+<p>1.25.7. 고장수리 및 시험<br/>1) 차량 운행 종료 후 저장된 고장 데이터를 확인한 후 고장 원인을 분석한 후 조치한다.<br/>가) 축전지 충전기 모듈 2개와 모듈 내부 부품 및 커넥터와 케이블 이상여부를 점검한다.<br/>나) 모듈 외 공통으로 사용되는 부품 및 커넥터와 케이블의 이상여부를 점검한다.<br/>다) 이상이 발견되면 해당 부품 등을 교체하고, 테스트모드에서 동작을 확인한 후 노말 모드로 기동하여 정상 동작하는지 시험한다.</p>
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

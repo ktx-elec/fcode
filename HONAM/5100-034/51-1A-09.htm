@@ -1,0 +1,112 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>51-1A-09 : 일반 화장실 고장</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "10.0_8";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-034 기타 고장(OF) - 2/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+<h1>51-1A-09 : 일반 화장실 고장</h1>
+<p>7.8 51-1A-09 : 일반 화장실 고장</p>
+<p>7.8.1 참고 문서</p>
+<p>● K3-1-U2200-T-023 &#160;&#160;열차 편의설비</p>
+<p>● K3-1-U2200-T-027 &#160;&#160;객차 전기회로 [EC22]</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-140 &#160;&#160;화장실 장치</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2600-T-170 &#160;&#160;오물처리장치</p>
+<p>● KII-1-U3100-T-027 &#160;화장실 제어장치 시험기</p>
+<p>7.8.2 회로도</p>
+<p>7.8.3 블록 다이어그램</p>
+<p>오물탱크 만수위</p>
+<p>급수 부족</p>
+<p>변기 고수위</p>
+<p>실내누수검지</p>
+<p>관배수 / 전배수</p>
+<p>공압 부족</p>
+<p>오물탱크 만수위</p>
+<p>급수 부족</p>
+<p>7.8.4 고장코드 출력 논리식</p>
+<p>51-1A-09 = 1, if IV_WCFA01 * T3 = 1</p>
+<p>● IC_WCFA01(1) : 일반화장실 고장 (사용 중지)</p>
+<p>● T3 : 3초 지연</p>
+<p>7.8.5 검지 원칙</p>
+<p>열차 편성 내 화장실은 T1에 장애인 화장실, T3, T5, T6, T8에 일반화장실이 설치되어 있다. 관련 전기장치로는 
+ 오물탱크, 급수탱크가 설치되어 있다.</p>
+<p>DC 72V 전원이 화장실 제어 판넬(TVCU)에 공급되면 72VDC/24VDC 컨버터를 통하여 DC 24V의 전원이 화장실 
+ 제어 전원으로 공급된다.</p>
+<p>일반 화장실의 고장이 발생하면 TVCU 내부의 WCFA 접점을 &quot;ON&quot; 시켜서 IV-WCFA01에 HIGH 
+ 신호를 입력한다. 이때 일반 화장실이 있는 T3, T5, T6, T8의 VCU가 이 신호를 검지하면, TDCS는 해당 고장코드를 
+ 저장한다.</p>
+<p>7.8.6 고장의 결과</p>
+<p>● 객차에 해당 고장이 발생 시 51-1A-09 코드가 저장된다.</p>
+<p>● &quot;일반화장실 고장&quot; 메시지 현시 - DU2</p>
+<p>● 승무원 정보현시 장치로 해당 정보를 전송한다.</p>
+<p>● 발생 위치 : T1, T3, T5, T6, T8 (중련 편성시 T11, T13, T15, T16, T18)</p>
+<p>7.8.7 진단</p>
+<p>● DU2 화면 고장현시 확인</p>
+<p>● TVCU 내부 WCFA 접점 구동 여부 점검</p>
+<p>해당 객차 화장실 제어 판넬(TVCU) 상태 표시등 &quot;사용중지&quot; LED 점등 여부 확인</p>
+<p>☞ K3-1-U2500-T-140</p>
+<p>● 제어반의 고장 표시등 및 수리절차의거 점검</p>
+<p>☞ K3-1-U2500-T-140</p>
+<p>☞ K3-1-U2600-T-170</p>
+<p>● 진공 배출관련 고장 시, 화장실 제어장치 시험기를 이용하여 점검</p>
+<p>☞ KII-1-U3100-T-027</p>
+<p>7.8.8 고장수리 및 시험</p>
+<p>● 고장부품 교체 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2600-T-170</p>
+<p>● 오물처리 장치 시험 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2600-T-170</p>
+<p>● 수리 후 동일 고장 발생여부를 확인한다.</p>
+</body>
+</html>

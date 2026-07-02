@@ -1,0 +1,338 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>D1-21-15 : 팬터그래프 중요 고장</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "1.0_13";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-011 동력차 주요 고장(MF)" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>D1-21-15 : 팬터그래프 중요 고장</h1>
+<p>7.13 D1-21-15 : 팬터그래프 중요 고장</p>
+<p>7.13.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC06]</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-071 &#160;&#160;공압 설비</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2500-T-600 &#160;&#160;팬터그래프</p>
+<p>● K3-1-U2600-T-600 &#160;&#160;팬터그래프</p>
+<p>● KII-1-U3100-T-034 &#160;팬터그래프 유지보수 소프트웨어</p>
+<p>7.13.2 회로도</p>
+<p>7.13.3 블록 다이어그램</p>
+<p>그림 19. 정보 인터페이스</p>
+<p>7.13.4 고장코드 출력 논리식</p>
+<p>D1-21-15 = 1, if <a href="javascript:TextPopup(this)" id="HotSpot23031" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot23031', 'POPUP23031');
+//]]></script><span class="glosstext" id="POPUP23031" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span>(MJRFAIL=1) * (Select_PT)*T2 = 1</p>
+<p>● MJRFAIL : 팬터그래프 중요고장</p>
+<p>● Select_PT : 팬터그래프 선택위치의 팬터</p>
+<p>● T2 : 2초 지연</p>
+<p>7.13.5 검지 원칙</p>
+<p>팬터그래프 제어기에서 중요고장이 발생하는 경우, 차량 제어 회로 및 TDCS로는 중고장 신호가 전송된다. 특히, 팬터 정상상승 
+ 상태에서 주습판 마모에 의한 ADD 공압 파이프의 압력이 2.4Bar 미만으로 떨어질 때, 또는 R-PTFA-0의 ISO 계전기 
+ 부분이 여자(ON)되면서 MCB를 개방하며, 팬터그래프를 하강시킨다. 이때, 발생 고장의 상세정보는 <a href="javascript:TextPopup(this)" id="HotSpot20869" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot20869', 'POPUP20869');
+//]]></script><span class="glosstext" id="POPUP20869" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> 통신을 통해 차량 
+ TDCS로 전송된다.</p>
+<table dir="ltr" style="table-layout: fixed; font-size: 13px; font-family: Arial, sans, sans-serif; 
+		 border-collapse: collapse; border: 1px solid #ccc;" cellspacing="0">
+	<colgroup>	<col width="100" />
+		<col width="100" />
+		<col width="100" />
+		<col width="100" />
+		<col width="100" />
+	</colgroup>
+	<tr style="height: 21px;">
+		<td rowspan="2" style="padding: 2px 3px 2px 3px; vertical-align: bottom; 
+			 border-top: 1px solid #353535; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;" 
+			 bgcolor="#D6D6D6"><div style="max-height: 41px;">
+			<span>No.</span>
+		</div></td>
+		<td rowspan="2" style="padding: 2px 3px 2px 3px; vertical-align: bottom; 
+			 border-top: 1px solid #353535; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;" 
+			 bgcolor="#D6D6D6"><div style="max-height: 41px;">
+			<span><a href="javascript:TextPopup(this)" id="HotSpot17247" class="glossterm">TDCS</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot17247', 'POPUP17247');
+//]]></script><span class="glosstext" id="POPUP17247" style="display: none;"> [장치 용어]열차 진단 및 제어장치(Train Diagnostic and Contorl System)</span><br />
+			고장코드</span>
+		</div></td>
+		<td colspan="2" style="padding: 2px 3px 2px 3px; vertical-align: bottom; 
+			 border-top: 1px solid #353535; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;" 
+			 bgcolor="#D6D6D6">팬터그래프 제어기</td>
+		<td rowspan="2" style="padding: 2px 3px 2px 3px; vertical-align: bottom; 
+			 border-top: 1px solid #353535; border-bottom: 1px solid #353535; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;" bgcolor="#D6D6D6"><div style="max-height: 41px;">
+			<span>설명</span>
+		</div></td>
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;" 
+			 bgcolor="#D6D6D6">중고장 정보</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;" 
+			 bgcolor="#D6D6D6">고장코드</td>
+		
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">1</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">51-21-09</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">l_d_act_int_adm</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">5</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-bottom: 1px solid #353535; 
+			 text-align: left; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">팬터 부적절한 팽창제어밸브의 상태</td>
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">2</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">91-21-23</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">l_d_com_tcms</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">20</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-bottom: 1px solid #353535; 
+			 text-align: left; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">팬터그래프 제어기 통신 고장</td>
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">3</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">51-21-10</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">I_d_pres</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">27</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-bottom: 1px solid #353535; 
+			 text-align: left; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">팬터 2개의 압력센서 차이로 발생한 압력 에러</td>
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">4</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">51-21-24</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">l_d_secu</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">23</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-bottom: 1px solid #353535; 
+			 text-align: left; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">CRC 에러 또는 안전순서 에러</td>
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">5</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">51-21-25</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">l_d_crc_user_e2p</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">24</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-bottom: 1px solid #353535; 
+			 text-align: left; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">사용자 위치의 CRC 에러</td>
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">6</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">51-21-26</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">l_d_crc_comp_e2p</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">25</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-bottom: 1px solid #353535; 
+			 text-align: left; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">팬터그래프 파라미터 CRC 에러</td>
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">7</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">51-21-11</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">l_d_tarage</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">26</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-bottom: 1px solid #353535; 
+			 text-align: left; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">전기적 변환장치 고장</td>
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">8</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">51-21-13</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">l_d_reg</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">28</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-bottom: 1px solid #353535; 
+			 text-align: left; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">레귤레이션 에러</td>
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">9</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">51-21-12</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">l_d_add_tripped</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">6</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-bottom: 1px solid #353535; 
+			 text-align: left; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">자동 드롭장치 트립</td>
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">10</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">51-21-14</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">l_d_p_surv</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">31</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-bottom: 1px solid #353535; 
+			 text-align: left; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">잘못된 계산식레귤레이션 체크 에러</td>
+	</tr>
+</table>
+<p>7.13.6 고장의 결과</p>
+<p>● &quot;팬터그래프 중요고장&quot; 메시지 현시 - DU2</p>
+<p>● 가선전압 0KV 현시 - DU1</p>
+<p>● 팬터그래프 하강 현시 - DU2</p>
+<p>● &quot;주회로 차단기 차단&quot; 램프점등 - DU1</p>
+<p>● R-PTFA-01이 여자되며, 팬터그래프는 하강하고 MCB는 차단된다.</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.13.7 진단 </p>
+<p>● 팬터그래프 (보우의 마모, 혼의 파손, 공압 감시 회로) 점검 </p>
+<p>☞ K3-1-U2500-T-600</p>
+<p>● 사고 검지 장치 연결부의 공기 누설여부 점검</p>
+<p>● 충격, 잘못된 안전 베이스, 금속 부스러기 등에 의하여 우연히 R-PTFA-01에 전원공급이 이루어지지 않았는지 점검</p>
+<p>● 팬터그래프 제어기 공압 판넬에 설치 된 압력스위치 <a href="javascript:TextPopup(this)" id="HotSpot29282" class="glossterm">PS-CGCE-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot29282', 'POPUP29282');
+//]]></script><span class="glosstext" id="POPUP29282" style="display: none;"> [팬터그래프 PANEL]Pressure Switch For Panto. Pressure Monitoring</span>(PS1) 점검</p>
+<p>7.13.8 고장수리 및 시험</p>
+<p>● 팬터그래프 수리 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2600-T-600</p>
+<p>보우 교체</p>
+<p>손상된 부품들 교체</p>
+<p>공압 공급 후 상태를 확인(KM13 특수공구를 사용하여 정적압상력 측정필요)</p>
+<p>푸쉬버튼 PB-RSMCB-01을 취급하여 R-PTFA-01과 R-ISMCB-01을 재 활성화 한다.</p>
+<p>● 팬터그래프 집전판 마모검지시험 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>● 팬터그래프 동작관련시험 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2500-T-600 
+ </p>
+<p>(압상력, 동작, 상승/하강시간, 공기누설, 유지력 측정, 상승높이제한)</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

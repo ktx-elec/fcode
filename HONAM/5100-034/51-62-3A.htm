@@ -1,0 +1,108 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>51-62-3A : 방송장치 비디오 서버2 고장</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "10.0_26";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-034 기타 고장(OF) - 2/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+<h1>51-62-3A : 방송장치 비디오 서버2 고장</h1>
+<p>7.26 51-62-3A : 방송장치 비디오 서버2 고장</p>
+<p>7.26.1 참고 문서</p>
+<p>● K3-1-U2200-T-024 &#160;&#160;열차 방송장치</p>
+<p>● K3-1-U2200-T-027 &#160;&#160;객차 전기회로 [EC45]</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-406 &#160;&#160;방송/비디오, 인터콤, 알람장치</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>7.26.2 회로도</p>
+<p>7.26.3 블록 다이어그램</p>
+<p>그림 23. 방송장치 SysLink 개략도</p>
+<p>그림 24. 고장보고 절차</p>
+<p>7.26.4 고장코드 출력 논리식</p>
+<p>51-62-3A = 1, if PA_VIDEOS1-V1-2_FT * T1 = 1</p>
+<p>● PA_VIDEOSERVER2_FT(1) : 비디오 서버2 고장</p>
+<p>● T1 : 1초 지연</p>
+<p>7.26.5 검지 원칙</p>
+<p>● 부팅을 시도하고 3분 경과 후 A/V제어기의 응답요구에 연속 5회 이상 응답이 없을 때</p>
+<p>7.26.6 고장의 결과</p>
+<p>● 해당 장치를 통한 영상표출 불가</p>
+<p>● 해당 장치를 통한 자막 뉴스 표출 불가</p>
+<p>● 해당 장치를 통한 자동 안내 표시기능 불가</p>
+<p>● 해당 장치를 통한 차량속도 표출 불가</p>
+<p>● 해당 장치를 통한 날짜 및 시간 표출 불가</p>
+<p>● 해당 장치를 통한 차량 위치 및 운행경로 표출 불가</p>
+<p>● 해당 장치를 통한 비상 안내방송 표출 불가</p>
+<p>● 발생 위치 : T1 ~ T8 (중련 편성시 T1 ~ T16)</p>
+<p>7.26.7 진단 </p>
+<p>● 비디오 서버1 내의 ATX-POWER 카드의 전면 &quot;ON/OFF&quot; 스위치 점검</p>
+<p>● 비디오 서버1 내의 서버와 HDD에 전원이 공급되는지 점검</p>
+<p>● 비디오 서버1 내의 COMM 카드가 정상 동작하는지 점검</p>
+<p>☞ K3-1-U2500-T-406 (필요시)</p>
+<p>7.26.8 고장수리 및 시험</p>
+<p>● 수리</p>
+<p>비디오 서버1 내의 ATX-POWER 카드 교체</p>
+<p>비디오 서버1 내의 서버 교체</p>
+<p>비디오 서버1 내의 HDD 교체</p>
+<p>비디오 서버1 내의 COMM 카드 교체</p>
+<p>● 해당 장치를 통한 영상 표출 확인</p>
+<p>● 해당 장치를 통한 자막 뉴스 표출 확인</p>
+<p>● 해당 장치를 통한 자동 안내 표시기능 확인</p>
+<p>● 해당 장치를 통한 차량속도 표출 확인</p>
+<p>● 해당 장치를 통한 날짜 및 시간 표출 확인</p>
+<p>● 해당 장치를 통한 차량 위치 및 운행경로 표출 확인</p>
+<p>● 해당 장치를 통한 비상 안내방송 표출 확인</p>
+<p>☞ K3-1-U2500-T-406 (필요시)</p>
+<p>● 수리 후 TDCS에 동일 고장기록 발생유무 확인</p>
+</body>
+</html>

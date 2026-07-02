@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../../gate-check.js" data-root="../../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content="../.."/>
+	<meta name="gCommonRootRelPath" content="../.."/>
+  <meta name="gTopicId" content="1.2.0_19"/>
+  <script type="text/javascript" src="../../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../../template/single_page/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>91-17-0C : 가선전압 검지 계통이상</title>
+<meta name="rh-index-keywords" content="91-17-0C"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX - 770 TS">
+        <span>KTX - 770 TS</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+<p>1.49. 91-17-0C : 가선전압 검지 계통이상<br/>1.49.1. 회로도</p>
+<p><br/>1.49.2. 블록 다이아그램</p>
+<p><br/>1.49.3. 고장검지 로직<br/>91-17-0C = 1 if IV_RRSE01 * IV_RMCBCS01 * ((/SIV_COM_FLT = /SIV_MAJ_FLT) * IC_440VACOK * SIV_LINEVOLT) + ((CI_COM_FLT + /CI_MAJ_FLT)* CI_LINEVOLT) *T10 = 1<br/>1) IV_RRSE01(1) : 가선전압 정상검지 상태<br/>2) IV_RMCBCS01(1) : 주회로차단기(MCB) 투입상태<br/>3) SIV_COM_FLT(0) : SIV 통신 고장 아님<br/>4) SIV_MAJ_FLT(0) : SIV 중고장 아님<br/>5) IC_440VACOK(1) : SIV 정상<br/>6) SIV_LINEVOLT(1) : SIV 검지 가선전압 0.2kV 미만<br/>7) CI_COM_FLT(0) :C/I 통신고장 아님<br/>8) CI_MAJ_FT(0) : C/I 중고장 아님<br/>9) CI_LINEVOLT(1) : CI 검지 가선전압 0.1kV 미만<br/>10) T10 : 10초 지연</p>
+<p>1.49.4. 검지원칙<br/>1) 고장 내용<br/>가) 검지장치 : SIV의 LVPT1, CON의 LVPT2<br/>나) LED 현시 : SEN1, SEN2 보드의 우측하단 SPEAR LED off (정상시 점등)<br/>가) 가선전압이 0.2kV 미만시 기동정지 <br/>※ 가선전압 검지 계통이상(91-17-0C)으로 고장 발생 시 <br/>2) 이상 검지 시 제어 시퀀스 전송 경로<br/>제어기 MON 보드를 통해 TCN NETWORK 차량 CCU, DU 에 가선전압 아날로그 신호를 네트워크 전송한다.</p>
+<p>1.49.5. 고장의 결과<br/>1) 해당 고장이 발생 시 91-17-OC 코드가 저장된다.<br/>2) MON TCN 네트워크 TCN NETWORK로 1회 중고장 전송<br/>3) 연장급전 접촉기(ESK) 동작<br/>4) 발생 위치 : TC1, TC2 (중련 편성 시 TC1, TC2, TC3, TC4)</p>
+<p>1.49.6. 진단<br/>1) Test Monitoring Program으로 경고장, 중고장 처리 격리고장 기록을 조사한다.<br/>2) 보조전원장치의 가선전압센서(LVPT1, LVPT2) 상태를 점검한다.<br/>3) 제어기의 보드 상태를 점검한다.<br/>4) 계기용 변압기 상태를 점검한다.<br/>5) 25kV sensing라인의 차량 배선상태를 점검한다.<br/>6) 커넥터 접촉불량 상태를 확인한다.<br/>7) 센서 및 제어기<br/>가) LVPT1 및 LVPT2 상태를 점검한다.<br/>나) DSP1,2 보드 및 SEN1,2 보드상태를 점검한다.<br/>1) 중고장 시 CB-APS-01, CB-APS-02를 동시에 OFF 후 ON하여 제어전원 RESET한 후에 운전대의 RESET 스위치를 취급하여 중고장을 해제한다.</p>
+<p>1.49.7. 고장수리 및 시험<br/>1) 하드웨어, 또는 제어기 문제 시 고장수리 교체 후 제어전원 시험을 한다.<br/>2) 제어전원 시험 시에는 Test Mode로 시험을 진행한다.※ 고압 미 투입 여부 절대 확인<br/>3) Test Mode 시 정상적인 시퀀스 여부를 확인한다.<br/>4) Test Mode 시퀀스 시험 완료 후 고압투입 후 Normal Mode로 시험을 추진한다.<br/>5) 장치 내 정상상태 여부 확인 후 차량 정적 및 동적 시험을 수행한다.<br/>6) 수리 후 동일고장 발생여부를 확인한다.<br/>
+
+</p><p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

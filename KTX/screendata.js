@@ -1,0 +1,1 @@
+gXMLBuffer="<?xml version=\"1.0\" encoding=\"utf-8\" ?><screens defaulturl=\"android_phone/index.htm\" ><screen minwidth=\"300\" maxwidth=\"900\"  minheight=\"300\" maxheight=\"1200\" browseragent=\"Android\" folder=\"android_phone\" defaulturl=\"android_phone/index.htm\" default=\"1\" /></screens>";

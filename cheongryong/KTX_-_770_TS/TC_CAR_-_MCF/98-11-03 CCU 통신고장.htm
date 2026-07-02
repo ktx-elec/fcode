@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../../gate-check.js" data-root="../../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content="../.."/>
+	<meta name="gCommonRootRelPath" content="../.."/>
+  <meta name="gTopicId" content="1.2.0_51"/>
+  <script type="text/javascript" src="../../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../../template/single_page/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>98-11-03: CCU 통신고장</title>
+<meta name="rh-index-keywords" content="98-11-03"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX - 770 TS">
+        <span>KTX - 770 TS</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+<p>1.47. 98-11-03: CCU 통신고장<br/>1.47.1. 회로도</p>
+<p>1.47.2. 블록 다이아그램</p>
+<p><br/>1.47.3. 고장검지 로직<br/>98-11-03 = 1 if CCU_COM_FLT * T2 = 1<br/>1) CCU_COM_FLT(1) : CCU 통신 고장<br/>2) T2 : 2초 지연</p>
+<p>1.47.4. 검지원칙<br/>주제어 운전실 반대쪽 운전실의 마스터/슬레이브 CCU 모두 통신 고장 발생 시 해당 고장을 검지한다.</p>
+<p>1.47.5. 고장의 결과<br/>1) 해당 고장이 발생 시 98-11-03 코드가 저장된다.<br/>2) &quot;CCU 통신고장&quot; 현시 - DU2<br/>3) 발생 위치 : TC1, TC2 (중련 편성 시 TC1, TC2, TC3, TC4)</p>
+<p>1.47.6. 진단<br/>1) 해당 차량의 CCU 장치의 이상 유무를 점검한다. <br/>2) 해당 차량의 CCU 장치의 입력 전압을 점검한다.<br/>3) 해당 차량의 CCU 장치 PS72V 카드의 LED &quot;ON&quot; 상태를 점검한다.<br/>4) 해당 차량의 CCU 장치 VCPU2 카드의 RUN LED &quot;ON&quot; 상태를 점검한다.<br/>5) 해당 차량의 CCU 장치의 WTB 통신 연결 부위의 결합 상태를 점검한다.<br/>6) 해당 차량 CCU 장치의 VGW 카드 전면에 있는 WTB 관련 LED &quot;ON&quot; 상태를 점검한다. <br/>7) 해당 차량 CCU 장치 인접 장치와의 WTB 통신 케이블 배선 상태를 점검한다. <br/>8) 필요 시, MVB Tester를 이용하여 하부장치와 MVB 통신의 상태를 점검한다. <br/>WTB 통신점검 방법TCMS의 차량과 차량간 WTB 통신에 이상이 발생했을 경우 아래 그림과 같이 TC1의 CCU1을 기준으로 순차적으로 호차변경 및 WTB 종단처리를 해가면서 통신파형을 오실로스코프로 확인하여 통신케이블 커넥터 작업상태, 케이블 접지상태, 케이블 뒤바뀜 등을 확인한다. 작업 순서는 아래와 같다.<br/>1) CCU/VCU 전원을 OFF한다.<br/>2) VCPU2 전면 로터리를 TC2 차량으로 설정하고, VCU의 전원을 리셋한 후 VCU가 재기동 할 때 까지 대기한다.<br/>3) 노트북을 VGW에 연결하고 프로그램 다운로드 시와 같은 환경을 구성한다.<br/>4) 노트북에서 WTBHalSetEnd&lt;엔터&gt;를 수행하여 VGW카드 내에 설치되어 있는 WTB 종단 저항을 Close 한다.<br/>5) DU2 차량상태화면에서 TC1과 TC2간 통신이 상태를 확인하고, 필요 시 오실로 스코프로 통신파형을 확인한다. 아래 그림과 같은 유형으로 파형이 나오면 정상으로 판단한다.<br/>6) VGW에서 WTBHalSetInt&lt;엔터&gt;를 수행하여 WTB 종단을 Open 하고, 상기 1)부터 6)까지를 반복한다.</p>
+<p><br/>1.47.7. 고장수리 및 시험<br/>1) 고장부품을 교체한다. K22-2-U2500-HQ-T-301<br/>2) TCMS 장치 시험 K22-5-U2400-HQ-T-302<br/>3) 제동장치 시험 <br/>4) 견인 시험 <br/>5) 수리 후 동일 고장 발생여부를 확인한다.</p>
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

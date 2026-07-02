@@ -1,0 +1,224 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>51-14-06 : 설정속도 로직고장</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "3.0_58";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-013 동력차 기타 고장(OF) - 1/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>51-14-06 : 설정속도 로직고장</h1>
+<p>7.58 51-14-06 : 설정속도 로직고장</p>
+<p>7.58.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC20]</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2600-T-407 &#160;&#160;속도연산장치</p>
+<p>● K3-1-U2600-T-365 &#160;&#160;주간제어기</p>
+<p>● K3-1-U2600-T-408 &#160;&#160;속도지령장치</p>
+<p>7.58.2 회로도</p>
+<p>7.58.3 블록 다이어그램</p>
+<p>● 속도지령장치(EMCO/VI) 랙은 다음과 같이 구성된다.</p>
+<p>MC 보드(Master Controller Board): </p>
+<p>주간제어기에 의한 견인 및 제동 <a href="javascript:TextPopup(this)" id="HotSpot20574" class="glossterm">PWM</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot20574', 'POPUP20574');
+//]]></script><span class="glosstext" id="POPUP20574" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> 출력(2채널)</p>
+<p>BL 보드(Break Lever Board): 주 제동레버에 의한 제동 <a href="javascript:TextPopup(this)" id="HotSpot36414" class="glossterm">PWM</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot36414', 'POPUP36414');
+//]]></script><span class="glosstext" id="POPUP36414" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> 출력(2채널)</p>
+<p>ABL 보드(Auxiliary Break Lever Board): </p>
+<p>보조 제동레버에 의한 보조 제동 <a href="javascript:TextPopup(this)" id="HotSpot38355" class="glossterm">PWM</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot38355', 'POPUP38355');
+//]]></script><span class="glosstext" id="POPUP38355" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> 출력(1채널, 1채널 예비)</p>
+<p>SR 보드(Speed Regulation Board): </p>
+<p>아날로그 속도입력과 속도 조정기(speed regulator), 견인 및 제동 지령</p>
+<p><a href="javascript:TextPopup(this)" id="HotSpot39644" class="glossterm">MB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot39644', 'POPUP39644');
+//]]></script><span class="glosstext" id="POPUP39644" style="display: none;"> [장치 용어]주전력변환장치(Motor Block)</span> 보드(Mother Board): FRB 커넥터와 4개의 다른 보드를 연결하는데 사용</p>
+<p>● 속도지령장치(EMCO/VI)는 각 동력차에 1set로 편성(10량/1편성)당 총 2set가 PC1, PC2의 동력차 배전반(Cab 
+ Cubicle)에 각각 설치된다.</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot48788" class="glossterm">PWM</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot48788', 'POPUP48788');
+//]]></script><span class="glosstext" id="POPUP48788" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> 출력 신호는 다음과 같이 견인 및 제동 명령을 출력한다.</p>
+<p>주제어기(2채널), 제동레버(2채널), 보조 제동레버(1채널)</p>
+<p>EMCO/VI는 설정속도에 맞도록 차량의 속도를 제어하고, 설정속도계에 설정값을 현시한다.</p>
+<p>● PSP = 설정속도 = <a href="javascript:TextPopup(this)" id="HotSpot33742" class="glossterm">MC-TT-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot33742', 'POPUP33742');
+//]]></script><span class="glosstext" id="POPUP33742" style="display: none;"> [운전실 DESK]Driving Mode Select Lever</span>(PS) and <a href="javascript:TextPopup(this)" id="HotSpot36271" class="glossterm">MC-IC-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot36271', 'POPUP36271');
+//]]></script><span class="glosstext" id="POPUP36271" style="display: none;"> [운전실 DESK]Powering Braking Control Lever</span>(P) and </p>
+<p>      [BL-01(0) or BL-<a href="javascript:TextPopup(this)" id="HotSpot27279" class="glossterm">AUX</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot27279', 'POPUP27279');
+//]]></script><span class="glosstext" id="POPUP27279" style="display: none;"> [장치 용어]보조블럭(Auxiliary Block)</span>-01(0)]</p>
+<p>MM : 수동 모드 = <a href="javascript:TextPopup(this)" id="HotSpot42041" class="glossterm">MC-TT-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot42041', 'POPUP42041');
+//]]></script><span class="glosstext" id="POPUP42041" style="display: none;"> [운전실 DESK]Driving Mode Select Lever</span>(T) or <a href="javascript:TextPopup(this)" id="HotSpot29276" class="glossterm">MC-IC-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot29276', 'POPUP29276');
+//]]></script><span class="glosstext" id="POPUP29276" style="display: none;"> [운전실 DESK]Powering Braking Control Lever</span>(B)</p>
+<p>TC : 견인 취소(Traction cancel)</p>
+<p>PS : 설정속도(Preset speed)</p>
+<p>B : 제동(Braking)</p>
+<p>T : 수동 운전 모드(Manual driving mode)</p>
+<p>P : 역행(powering)</p>
+<p>0 : 중립</p>
+<p>1) SR 보드 기능</p>
+<p>● 디지털 로직 입력(R-PSP, R-WM)</p>
+<p>● 설정속도(set speed) 아날로그 입력(주제어기 센서4-20mA)</p>
+<p>● 속도 주파수(Speed Frequency) 신호 입력(VIT1, VIT2)</p>
+<p>● 설정속도(Imposed Speed) 또는 세척모드(Washing Mode) 관리</p>
+<p>● MC 보드에 ICVI 신호 제공</p>
+<p>● 설정속도 현시기(IPVI)에 설정속도 현시 및 조정</p>
+<p>● 추진/제동(TR/FR) 계전기 신호 출력</p>
+<p>● 자기진단 기능, 고장신호 출력, 감소 모드(Degraded Mode)</p>
+<p>● 고장 이력관리</p>
+<p>● 유지보수 터미널 인터페이스(RS 232)</p>
+<p>2) EMCO 동작 기술사항</p>
+<p>가. 센서 사양</p>
+<p>MC 보드, BL 보드 및 ABL 보드의 각 채널은 주간제어기, 제동레버, 보조 제동레버의 각도에 따라 전류 신호를 수신한다.</p>
+<p>나. 속도 설정</p>
+<p>SR 보드는 속도 설정을 위해 운전모드선택기(<a href="javascript:TextPopup(this)" id="HotSpot29009" class="glossterm">MC-TT-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot29009', 'POPUP29009');
+//]]></script><span class="glosstext" id="POPUP29009" style="display: none;"> [운전실 DESK]Driving Mode Select Lever</span>)로부터 해당 전류 신호를 수신한다.</p>
+<p>다. 속도 신호</p>
+<p>SR 보드는 차량의 실제 속도를 항상 인지해야 한다. 이러한 목적으로, EMCO/VI 랙은 ATESS 장치로부터 2개의 속도 
+ 신호(VIT1, VIT2)를 수신한다.</p>
+<p>라. 수동 운전모드</p>
+<p>MC 보드의 기능</p>
+<p>수동운전 모드는 &quot;수동 모드(Manual Mode)&quot; 선택에 의해 동작된다.</p>
+<p>BL 보드의 기능</p>
+<p>보드에 전원이 인가되어 있으면, &quot;수동 모드&quot; 입력신호에 의해 실행된다.</p>
+<p>ABL 보드의 기능 </p>
+<p>보드에 전원이 인가되어 있으면, &quot;수동 모드&quot; 입력신호에 의해 실행된다.</p>
+<p>마. 속도조정 모드</p>
+<p>SR 속도조정 모드(speed regulation mode)는 디지털 PID(Proportional Integral Derivative) 
+ 제어를 사용하여 견인 및 제동력을 자동으로 조절할 수 있도록 허용한다. 이 모드에서, ATESS 장치에 의해 제공되는 두 개의 
+ 속도신호(VIT1, VIT2)는 PID 제어의 궤환신호(Feedback Signal)로 사용된다.</p>
+<p>속도 조정기 성능</p>
+<p>안정된 SR 모드에서 설정속도(imposed speed)와 차량속도 사이의 차이는 3.5km/h 이하여야 한다(하구배 제외). 
+ 그리고 세척모드(WM)와 동력차단독운전모드(UD)에서는 +0/-0.5km/h 한계 이내여야 한다.</p>
+<p>바. <a href="javascript:TextPopup(this)" id="HotSpot6946" class="glossterm">PWM</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot6946', 'POPUP6946');
+//]]></script><span class="glosstext" id="POPUP6946" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> 출력 </p>
+<p>MD 및 SR 모드에서 견인/제동 <a href="javascript:TextPopup(this)" id="HotSpot48993" class="glossterm">PWM</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot48993', 'POPUP48993');
+//]]></script><span class="glosstext" id="POPUP48993" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> 출력은 MC 보드의 채널1과 채널2에 의해 실행된다.</p>
+<p>사. 속도 설정치 현시</p>
+<p>SR 모드에서 SR 보드는 설정속도현시계(ID-PSP-01)에 인가되는 IPVI 속도 현시의 전압을 제어한다.</p>
+<p>아. 견인/제동 출력</p>
+<p>MC 보드의 채널1과 채널2 <a href="javascript:TextPopup(this)" id="HotSpot36052" class="glossterm">PWM</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot36052', 'POPUP36052');
+//]]></script><span class="glosstext" id="POPUP36052" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> 출력은 두 개의 로직신호에 따라 견인력(Traction Effort) 또는 제동력(Braking 
+ Effort)을 수행한다.</p>
+<p>7.58.4 고장코드 출력 논리식</p>
+<p>51-14-06 = 1, if SB_KEY_ON * (/<a href="javascript:TextPopup(this)" id="HotSpot14977" class="glossterm">IC-CBPS03</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot14977', 'POPUP14977');
+//]]></script><span class="glosstext" id="POPUP14977" style="display: none;"> [CCU 입출력 신호]설정속도(PRESET) 제어전원 정상</span> + <a href="javascript:TextPopup(this)" id="HotSpot20925" class="glossterm">IC-PSFA01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot20925', 'POPUP20925');
+//]]></script><span class="glosstext" id="POPUP20925" style="display: none;"> [CCU 입출력 신호]설정속도(PRESET) 제어장치 고장</span>) * T3 = 1</p>
+<p>● SB_KEY_ON(1) : SB 투입 동력차</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot28767" class="glossterm">IC-CBPS03</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot28767', 'POPUP28767');
+//]]></script><span class="glosstext" id="POPUP28767" style="display: none;"> [CCU 입출력 신호]설정속도(PRESET) 제어전원 정상</span>(0) : 설정속도제어장치 CB 트립</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot42574" class="glossterm">IC-PSFA01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot42574', 'POPUP42574');
+//]]></script><span class="glosstext" id="POPUP42574" style="display: none;"> [CCU 입출력 신호]설정속도(PRESET) 제어장치 고장</span>(1) : 설정속도제어장치 고장</p>
+<p>● T3 : 3초 지연</p>
+<p>7.58.5 검지 원칙</p>
+<p>PRESET SPEED 제어는 열차를 지정 속도로 주행할 수 있도록 제어하는 것으로, 주간제어기의 운전 모드 레버(<a href="javascript:TextPopup(this)" id="HotSpot19343" class="glossterm">MC-TT-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot19343', 'POPUP19343');
+//]]></script><span class="glosstext" id="POPUP19343" style="display: none;"> [운전실 DESK]Driving Mode Select Lever</span>)를 
+ 원하는 지정속도(SL(저속) 또는 PS) 설정 후 견인/제동레버(<a href="javascript:TextPopup(this)" id="HotSpot43191" class="glossterm">MC-IC-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot43191', 'POPUP43191');
+//]]></script><span class="glosstext" id="POPUP43191" style="display: none;"> [운전실 DESK]Powering Braking Control Lever</span>)를 견인 위치로 하면 PS 설정 신호와 열차속도 
+ 신호를 비교하여 설정된 속도로 열차가 지정 속도 주행 할 수 있도록 견인력/제동력 명령치 제어 신호를 출력한다.</p>
+<p>SB키 투입된 운전실의 PRESET SPEED 제어기용 전원공급 정상입력신호(<a href="javascript:TextPopup(this)" id="HotSpot33473" class="glossterm">IC-CBPS03</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot33473', 'POPUP33473');
+//]]></script><span class="glosstext" id="POPUP33473" style="display: none;"> [CCU 입출력 신호]설정속도(PRESET) 제어전원 정상</span>)가 LOW 상태이거나, 해당 
+ 제어 전원정상(<a href="javascript:TextPopup(this)" id="HotSpot44677" class="glossterm">IC-CBPS03</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot44677', 'POPUP44677');
+//]]></script><span class="glosstext" id="POPUP44677" style="display: none;"> [CCU 입출력 신호]설정속도(PRESET) 제어전원 정상</span> = 1)인 조건에서 PRESET SPEED 제어기 고장신호(<a href="javascript:TextPopup(this)" id="HotSpot44433" class="glossterm">IC-PSFA01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot44433', 'POPUP44433');
+//]]></script><span class="glosstext" id="POPUP44433" style="display: none;"> [CCU 입출력 신호]설정속도(PRESET) 제어장치 고장</span>)가 HIGH 상태로 
+ 인가된 경우, TDCS는 이를 인지하고 해당 고장코드를 저장한다.</p>
+<p>7.58.6 고장의 결과</p>
+<p>● 동력차에 해당 고장이 발생 시 51-14-06 코드가 저장된다.</p>
+<p>● &quot;설정속도 로직 고장&quot; 메시지 현시 - DU2</p>
+<p>● PS Mode를 사용할 수 없다.</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.58.7 진단 </p>
+<p>● CB-PS-03의 투입 상태 및 입력 전압 상태를 점검한다.</p>
+<p>● SR 보드 전면 판넬에 현시된 고장코드를 확인한다. </p>
+<p>☞ K3-1-U2600-T-408</p>
+<p>● KTX-호남 EMCO의 유지보수 소프트웨어인 Winmonext를 이용하여 BL 보드 입/출력 <a href="javascript:TextPopup(this)" id="HotSpot37678" class="glossterm">PWM</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot37678', 'POPUP37678');
+//]]></script><span class="glosstext" id="POPUP37678" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> 값을 점검한다.</p>
+<p>☞ NM5584 유지보수 설명서(KTX-산천 EMCO) &#160;&#160;&#160;&#160;&#160;KII-1-U3100-T-006</p>
+<p>● 고장신호 <a href="javascript:TextPopup(this)" id="HotSpot38786" class="glossterm">IC-PSFA01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot38786', 'POPUP38786');
+//]]></script><span class="glosstext" id="POPUP38786" style="display: none;"> [CCU 입출력 신호]설정속도(PRESET) 제어장치 고장</span> 검출여부 확인</p>
+<p>● 1274F번 라인에서 전압을 점검하고 검지되면 주간제어기 모듈 장치 또는 SR 보드를 교체한다.</p>
+<p>● 필요시, 주간제어기 분해 점검 </p>
+<p>☞ K3-1-U2600-T-365</p>
+<p>● 필요시, KTX-호남 EMCO의 유지보수 소프트웨어인 Winmonext를 이용하여 ID-PSP-01을 교정한다. </p>
+<p>☞ NM5584 유지보수 설명서(KTX-산천 EMCO) &#160;&#160;&#160;&#160;&#160;KII-1-U3100-T-006</p>
+<p>7.58.8 고장수리 및 시험</p>
+<p>● 진단시 발견된 고장부품을 교체한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2600-T-365</p>
+<p>● 필요시, 단독제동 시험을 추가한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450 
+ </p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

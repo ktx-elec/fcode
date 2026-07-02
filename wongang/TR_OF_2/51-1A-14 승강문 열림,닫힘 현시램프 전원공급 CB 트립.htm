@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="10.0_21"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>51-1A-14 : 승강문 열림 / 닫힘 현시램프 전원공급 CB 트립</title>
+<meta name="rh-index-keywords" content="51-1A-14"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+<p>1.14. 51-1A-14 : 승강문 열림 / 닫힘 현시램프 전원공급 CB 트립<br/>1.14.1. 참고 문서<br/>1) K14-1-U2200-T-021 열차 승강문<br/>2) K14-1-U2200-T-027 객차 전기회로 [EC26, EC27, EC28]<br/>3) K14-1-U2400-T-410 전기장치 전반검수<br/>4) K14-1-U2400-T-450 전반검수 시험<br/>5) K14-1-U2500-T-402 열차진단제어장치<br/>6) K14-1-U2600-T-806 승강문<br/>1.14.2. 회로도 <br/> <br/> </p>
+<p><br/>1.14.3. 회로도 <br/> <br/> </p>
+<p><br/>1.14.4. 블록 다이어그램</p>
+<p><br/>1.14.5. 고장코드 출력 논리식<br/>51-1A-14 = 1, if (/IV_CBLAST01) * T3 = 1<br/>1) IV_CBLAST01(1) : 승강문 열림/닫힘 현시램프 전원공급 CB &quot;ON&quot;<br/>2) T3 : 3초 지연</p>
+<p>1.14.6. 검지 원칙<br/>SB-KEY가 투입된 운전실로부터 승강문 릴리즈 및 승강문 열림 명령을 인가 받으면, 승강문 제어기(DCU)는 차량의 속도가 5km/h 이하를 확인하고, 승강문 열림 경고 부저소리와 발판 제어 및 해당 승강문 잠금을 해제한다. 승강문 잠금 해제 신호(IV-LDLK01=0 또는 IV-RDLK01=0)을 입력 받은 객차 VCU는 해당 승강문의 열림 램프 신호(OV-RDST01 또는 OV-LDST01)를 HIGH 상태로 출력하여 승강문 발판열림 램프(LA-RDST-01,02 또는 LA-LDST-01,02)를 &quot;ON&quot;시킨다. 이때, 승강문 발판열림 전원용 CB-LAST-01이 트립되면, IV-CBLAST01이 LOW 로 VCU에 인가되어 TDCS는 해당 고장코드를 저장한다.<br/>1.14.7. 고장의 결과<br/>1) 객차에 해당 고장이 발생 시 51-1A-14 코드가 저장된다.<br/>2) &quot;승강문 발판 열림/닫힘 현시램프 CB 트립&quot; 메시지 현시 - DU2<br/>3) 승강문 발판 열림 표시등 점등 안됨<br/>4) 발생 위치 : T1 ~ T8 (중련 편성시 T1 ~ T16)</p>
+<p>1.14.8. 진단<br/>1) CB-LAST-01의 투입 상태 및 입력 전압 상태를 점검한다.<br/>2) 승강문 발판 개폐가 가능한지 점검한다.<br/>3) 해당 라인의 단락 상태를 점검한다.<br/>4) 해당 승강문의 열림 램프 신호(OV-RDST01 또는 OV-LDST01)를 HIGH 상태로 출력하여 승강문 발판열림용 릴레이 R-RDST-01 또는 R-LDST-01을 &quot;ON&quot; 시켜 해당 라인의 단락 상태를 점검한다.</p>
+<p>1.14.9. 고장수리 및 시험<br/>1) 고장부품 교체 K14-1-U2600-T-806<br/>2) 해당 객차에서 도어의 개별 작동 버튼으로 열림/닫힘 행정을 반복하여 시험한다.<br/>3) 운전실에서 일괄 제어하여 작동에 정상적으로 차량에 현시되는지 확인한다.<br/>4) 승강문 기능시험 K14-1-U2600-T-806<br/>1) 수리 후 동일 고장 발생여부를 확인한다.</p>
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

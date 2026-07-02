@@ -1,0 +1,155 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>55-53-01 : 52KVA 인버터 1 고장(주공기 압축기 제어용)</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "4.0_70";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-014 동력차 기타 고장(OF) - 2/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>55-53-01 : 52KVA 인버터 1 고장(주공기 압축기 제어용)</h1>
+<p>7.70 55-53-01 : 52KVA 인버터 1 고장(주공기 압축기 제어용)</p>
+<p>7.70.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;&#160;동력차 저전압 전기회로 [EC34]</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-042 &#160;&#160;&#160;동력차 동력 및 보조회로 [EC85, EC86]</p>
+<p>● K3-1-U2200-T-061 &#160;&#160;보조 전력</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-304 &#160;&#160;&#160;저항기</p>
+<p>● K3-1-U2500-T-360 &#160;&#160;&#160;고압 접촉기</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2600-T-383 &#160;&#160;&#160;보조 전력변환장치</p>
+<p>7.70.2 회로도</p>
+<p>7.70.3 블록 다이어그램</p>
+<p>7.70.4 고장코드 출력 논리식</p>
+<p>55-53-01 = 1, if <a href="javascript:TextPopup(this)" id="HotSpot57666" class="glossterm">IC-RMJF01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot57666', 'POPUP57666');
+//]]></script><span class="glosstext" id="POPUP57666" style="display: none;"> [CCU 입출력 신호]주 공기압축기 제어인버터 1 중고장(52kV Inverter 1)</span> * T3 = 1</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot29502" class="glossterm">IC-RMJF01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot29502', 'POPUP29502');
+//]]></script><span class="glosstext" id="POPUP29502" style="display: none;"> [CCU 입출력 신호]주 공기압축기 제어인버터 1 중고장(52kV Inverter 1)</span>(1) : 52kV 인버터 1 고장</p>
+<p>● T3 : 3초 지연</p>
+<p>7.70.5 검지 원칙</p>
+<p>KTX-호남에는 각 동력차량 당 2대의 주공기압축기가 설치되며, 각 주공기압축기의 기동 제어는 2대의 52KVA 인버터가 
+ 각각 수행한다. 각각의 52KVA 인버터는 동력차에 설치된 보조블럭 1군 및 2군 중 어느 한곳이 정상인 경우, 정상적으로 동작한다. 
+ 52KVA 인버터로 주공기압축기 FULL SPEED 기동제어 명령과 HALF SPEED 제어명령이 인가되어 FULL 또는 HALF로 
+ 주공기압축기가 제어된다.</p>
+<p>52KVA 인버터 정상조건에서 670V 정상신호가 인가되면 기동 CONTACTOR ACHK 제어용 신호를 출력하고 이후, 
+ 초기 충전전압 정상이 검지되면, LINE CONTACTOR ALK 제어용 신호를 출력하고, 기동 CONTACTOR 제어용 신호를 
+ &quot;OFF&quot; 시킨다. 단 기동 CONTACTOR 제어용 신호 출력 1초 후, 초기 충전 전압이 620V 이상 
+ 검지되지 않으면, 기동회로 이상으로 검지하여 인버터 제어를 중지하고 기동 CONTACTOR 제어용 신호를 &quot;OFF&quot; 
+ 시킨다.</p>
+<p>52KVA 인버터 1에 고장이 발생하면 52KVA 인버터의 OUTPUT SIGNAL 모듈에서 고장 신호가 출력되어 <a href="javascript:TextPopup(this)" id="HotSpot30593" class="glossterm">R-MJF-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot30593', 'POPUP30593');
+//]]></script><span class="glosstext" id="POPUP30593" style="display: none;"> [보조블럭]Relay For 52kVA Inverter 1 Major Fault</span> 
+ 릴레이를 여자 시키고, CCU는 3초 동안 이 고장신호(<a href="javascript:TextPopup(this)" id="HotSpot50087" class="glossterm">IC-RMJF01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot50087', 'POPUP50087');
+//]]></script><span class="glosstext" id="POPUP50087" style="display: none;"> [CCU 입출력 신호]주 공기압축기 제어인버터 1 중고장(52kV Inverter 1)</span>)를 인지하면, 해당 고장코드를 저장한다.</p>
+<p>참고로, TDCS에 의해 주공기압축기를 제어할 경우 아래와 같이 고장에 대한 처리를 한다.</p>
+<p>● 1대 이상의 주공기압축기 비정상(<a href="javascript:TextPopup(this)" id="HotSpot24119" class="glossterm">IC-INVOK01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot24119', 'POPUP24119');
+//]]></script><span class="glosstext" id="POPUP24119" style="display: none;"> [CCU 입출력 신호]주 공기압축기 제어 인버터 1 정상(52kV Inverter 1)</span> = 0 또는 <a href="javascript:TextPopup(this)" id="HotSpot23441" class="glossterm">IC-INVOK02</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot23441', 'POPUP23441');
+//]]></script><span class="glosstext" id="POPUP23441" style="display: none;"> [CCU 입출력 신호]주 공기압축기 제어인버터 2 정상(52kV Inverter 2)</span> = 0)의 경우에는 정상인 주공기압축기 
+ 전체를 기동제어 한다.</p>
+<p>● 1대 이상의 주공기압축기 과온(<a href="javascript:TextPopup(this)" id="HotSpot36347" class="glossterm">IC-RTHCP01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot36347', 'POPUP36347');
+//]]></script><span class="glosstext" id="POPUP36347" style="display: none;"> [CCU 입출력 신호]No.1 주 공기압축기 과온으로 인한 차단</span> = 1 또는 <a href="javascript:TextPopup(this)" id="HotSpot33311" class="glossterm">IC-RTHCP02</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot33311', 'POPUP33311');
+//]]></script><span class="glosstext" id="POPUP33311" style="display: none;"> [CCU 입출력 신호]No.2 주 공기압축기 과온으로 인한 차단</span> = 1)의 경우에는 정상인 주공기압축기 
+ 전체를 기동제어 한다.</p>
+<p>● 한쪽 동력차의 보조블럭 1군(GROUP1) 및 2군(GROUP2)가 동시에 차단(IC-AUX01 = 0 그리고 IC-AUX02 
+ = 0)인 상태에는 해당 동력차의 주공기압축기 제어는 하지 않는다.</p>
+<p>7.70.6 고장의 결과</p>
+<p>● 다음 항목의 고장 검지 시 Gating 제어를 중지하고 5초 후, Gating 제어를 재기며, 30초 이내에 고장이 재 
+ 발생하면 인버터 고장으로 검지하여 인버터를 차단시킨다.</p>
+<p>입력 과전류 (140A ± 5% 이상시 검지)</p>
+<p>출력 과전류 (111A ± 5% 이상시 검지)</p>
+<p>STACK 과열 (110℃ ± 10% 이상시 검지, 검지 시 20초 이상 경과시 시스템 정지)</p>
+<p>제어기 고장 검지 시</p>
+<p>기동회로 이상 검지 시</p>
+<p>● 동력차에 해당 고장이 발생 시 55-53-01 코드가 저장된다.</p>
+<p>● &quot;52 KVA 인버터 1 고장&quot; 메시지 현시 - DU2</p>
+<p>● 52KV 인버터 1번 고장으로 주공기압축기 1번에 전원이 공급되지 않는다.</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.70.7 진단</p>
+<p>● 주공기압축기 1번이 정지되었는지 점검한다.</p>
+<p>● 52KVA 인버터 제어 전압 CB-COINV-01의 투입 상태 및 공급 전압을 점검한다.</p>
+<p>● 보조블럭 내부의 제어 전압 CB-AINV-01의 투입 상태 및 공급 전압을 점검한다.</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot28677" class="glossterm">R-MV-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot28677', 'POPUP28677');
+//]]></script><span class="glosstext" id="POPUP28677" style="display: none;"> [보조블럭]Relay 01 For 670Vdc Normal / [객차 배전반]670V Presence Relay 01</span> 또는 <a href="javascript:TextPopup(this)" id="HotSpot44043" class="glossterm">R-MV-02</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot44043', 'POPUP44043');
+//]]></script><span class="glosstext" id="POPUP44043" style="display: none;"> [보조블럭]Relay 01 For 671Vdc Normal</span> 릴레이의 여자 상태 및 관련 보조접점의 "ON" 여부를 점검한다.</p>
+<p>● 인버터 입력 고전압 퓨즈 FU-AFU-01의 융단 여부를 점검한다.</p>
+<p>☞ K3-1-U2400-T-410</p>
+<p>● R-CP-03 릴레이의 여자 상태 및 52KVA인버터 관련 접점 상태와 배선 상태를 점검한다.</p>
+<p>● K-ACHK-01, 및 <a href="javascript:TextPopup(this)" id="HotSpot30001" class="glossterm">K-ALK-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot30001', 'POPUP30001');
+//]]></script><span class="glosstext" id="POPUP30001" style="display: none;"> [보조블럭]Contactor 1 For AUX 52kVA Inverter</span> 컨텍터의 작동 상태 및 소손 상태를 점검한다.</p>
+<p>☞ K3-1-U2500-T-360</p>
+<p>● Z-ACHR-01 저항의 소손 상태 및 저항 값을 Z-ACHR-02와 비교한다.</p>
+<p>☞ K3-1-U2500-T-304</p>
+<p>● 주공기압축기 1번 모터 M-CP-01의 권선의 절연 상태를 점검한다.</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot27299" class="glossterm">R-MJF-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot27299', 'POPUP27299');
+//]]></script><span class="glosstext" id="POPUP27299" style="display: none;"> [보조블럭]Relay For 52kVA Inverter 1 Major Fault</span> 계전기 여자 되었는지 점검한다.</p>
+<p>7.70.8 고장수리 및 시험</p>
+<p>● 고장부품을 교체한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2600-T-383</p>
+<p>● 견인 시험 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

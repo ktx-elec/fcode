@@ -1,0 +1,112 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>54-31-3B : (MB1-MB8) Long Slip 고장</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "4.0_24";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-014 동력차 기타 고장(OF) - 2/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+<h1>54-31-3B : (MB1-MB8) Long Slip 고장</h1>
+<p>7.24 54-31-3B : (MB1-MB8) Long Slip 고장</p>
+<p>7.24.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;&#160;동력차 저전압 전기회로 [EC23 ~ EC26]</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-042 &#160;&#160;&#160;동력차 동력 및 보조회로 [EC85]</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2600-T-300 &#160;&#160;&#160;주전력변환장치</p>
+<p>● 161511M01-11412000-E1350T001 &#160;&#160;&#160;&#160;부품설명서 - 주전력변환장치 
+ 제어기</p>
+<p>● 161511M01-11412300-E5330X001 &#160;&#160;&#160;&#160;검사 및 시험기준서 - 
+ 주전력변환장치</p>
+<p>7.24.2 회로도</p>
+<p>7.24.3 블록 다이어그램</p>
+<p>7.24.4 고장코드 출력 논리식</p>
+<p>54-31-3B = 1, if Long_Slip_FT * T1 = 1</p>
+<p>● Long_Slip_FT(1) : Long Slip 고장</p>
+<p>● T1 : 1초 지연</p>
+<p>Long_Slip_FT = 1, when LSLIP_FT = ∆V &gt; 10km/h * t&gt;10s</p>
+<p>● LSLIP_FT : Long Slip 고장에 대한 내부 변수</p>
+<p>● ∆V : 차량 기준 속도와 로컬 동력대차의 차축 속도 차이</p>
+<p>● t&gt;10s : 고장 검지를 위한 고장 존재 시간</p>
+<p>7.24.5 검지 원칙</p>
+<p>TDCS로부터 전송받은 기준속도와 해당 모터블럭 1, 2 축의 속도차이가 10km/h 이상으로 10초 이상 유지되는 경우에 
+ Long Slip 고장을 검지한다.</p>
+<p>이 고장신호는 3분 2회 발생시 통신을 통하여 TDCS로 전송되고, TDCS는 고장코드 54-31-3B를 저장한다.</p>
+<p>7.24.6 고장의 결과</p>
+<p>MB에서는 중고장으로 처리하여 격리신호를 차량으로 전송</p>
+<p>● 고장 발생 시점에 대한 FAULT EVENT 및 FAULT TRACE DATA 기록</p>
+<p>● 견인력 차단</p>
+<p>● 모터블럭 제어기 하단 IFU(Interface Unit)상 FAULT LED(RED)가 점등된다.</p>
+<p>● 모터블럭 제어기 하단 IFU(Interface Unit)상 RUN LED(Green)가 소등된다.</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.24.7 진단</p>
+<p>● FAULT TRACE DATA를 검토하여 관련 신호등의 외부 요인이 없는지 파악한다.</p>
+<p>☞ 주전력변환장치 고장분석용 프로그램 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;KII-1-U3100-T-025</p>
+<p>● MB의 CN3 커넥터 점검(핀 No. : A1 ~ H4)</p>
+<p>● DIO2 BOARD의 P4 커넥터 점검(핀 No. : 27 ~ 50)</p>
+<p>● DIO2 BOARD 점검</p>
+<p>● INVERTER BOARD 점검</p>
+<p>● MASTER BOARD 점검</p>
+<p>7.24.8 고장수리 및 시험</p>
+<p>진단 결과에 따라 필요시 해당 부분을 수정 보완 작업을 실시한 후 아래 순서에 의하여 확인 시험을 실시한다.</p>
+<p>● 모터블럭 제어 전원 인가 후 Long Slip 고장 해제 확인(운전석 모니터)</p>
+<p>● 모터블럭 제어기 하단 IFU(Interface Unit)상 FAULT LED(RED)가 소등되는지 확인한다.</p>
+<p>● 모터블럭 제어기 하단 IFU(Interface Unit)상 RUN LED(Green)가 점등되는지 확인한다.</p>
+<p>● 단독 제동시험 및 견인 시험 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

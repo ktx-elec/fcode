@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../../gate-check.js" data-root="../../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content="../.."/>
+	<meta name="gCommonRootRelPath" content="../.."/>
+  <meta name="gTopicId" content="1.2.0_38"/>
+  <script type="text/javascript" src="../../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../../template/single_page/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>91-22-05 Mm2 MCB 고장</title>
+<meta name="rh-index-keywords" content="91-22-05"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX - 770 TS">
+        <span>KTX - 770 TS</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+<p>1.52. 91-22-05: Mm2 MCB 고장<br/>1.52.1. 회로도</p>
+<p>1.52.2. 고장검지 로직<br/>91-22-05 = 1 if IV_RMCBCS01 * /IV_MCBCLOSE * /IV_MCBREADY * /IV_ISMCB01 * IV_CBMCBCO01 * IV_CBMCB01 * T10<br/>1) IV_RMCBCS01(1) : 주회로차단기(MCB) 투입상태<br/>2) IV_MCBCLOSE(0) : Mm2 MCB 투입상태 아님<br/>3) IV_MCBREADY(0) : Mm2 MCB 준비상태 아님<br/>4) IV_ISMCB01(0) : Mm2 MCB 주요고장 아님<br/>5) IV_CBMCBCO01(1) : Mm2 25kV MODBOX 전원공급 CB 정상<br/>6) IV_CBMCB01(1) : Mm2 고전압과전류검지회로 전원공급 CB 정상<br/>7) T10 : 10초 지연</p>
+<p>1.52.3. 검지원칙<br/>고장차 팬터 상승이후 MCB 투입 명령을 인가하였으나 IV-MCBREADY 신호가 ‘0’으로 인하여 MCB 투입 불가</p>
+<p>1.52.4. 고장의 결과<br/>고장차 MCB 투입 불가</p>
+<p>1.52.5. 고장수리 및 시험<br/>MCB 제어 전원 리셋 : CB-MCBCO-01 트립후 재투입<br/>MCB 자체 고장 상태 확인</p>
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

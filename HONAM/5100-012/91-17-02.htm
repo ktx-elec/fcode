@@ -1,0 +1,109 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>91-17-02 : 고전압 회로 전원공급 CB 차단</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "2.0_13";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-012 동력차 주요 보완 고장(MCF)" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>91-17-02 : 고전압 회로 전원공급 CB 차단</h1>
+<p>7.13 91-17-02 : 고전압 회로 전원공급 CB 차단</p>
+<p>7.13.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC07]</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2600-T-600 &#160;&#160;팬터그래프</p>
+<p>● K3-1-U2600-T-363 &#160;&#160;주회로 차단기</p>
+<p>7.13.2 회로도</p>
+<p>7.13.3 블록 다이어그램</p>
+<p>그림 18. 정보 인터페이스</p>
+<p>7.13.4 고장코드 출력 논리식</p>
+<p>91-17-02 = 1, if SB_KEY_ON * /IC_CBHV01 * T2 = 1</p>
+<p>● SB_KEY_ON(1) : SB 투입 동력차</p>
+<p>● IC_CBHV01(1) : 고전압회로 전원공급 CB &quot;ON&quot;</p>
+<p>● T2 : 2초 지연</p>
+<p>7.13.5 검지 원칙</p>
+<p>후부 동력차 팬터제어 회로, 25KV SENSING, <a href="javascript:TextPopup(this)" id="HotSpot46670" class="glossterm">MCB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot46670', 'POPUP46670');
+//]]></script><span class="glosstext" id="POPUP46670" style="display: none;"> [동력차 옥상]Main Circuit Breaker</span> CONTROL, 25KV ISOLATION SW, S/R CONTROL에 
+ 전원을 공급하는 CB-HV-01이 트립 상태이면 해당 입력 신호 IC-CBHV01의 상태가 LOW가 되며, CCU는 이를 인지하고 
+ 해당 고장코드를 저장한다.</p>
+<p>7.13.6 고장의 결과</p>
+<p>● 동력차에 해당 고장이 발생 시 91-17-02 코드가 저장된다.</p>
+<p>● &quot;고전압 회로 전원공급 CB 차단&quot; 메시지 현시 - DU2</p>
+<p>● 주회로 차단기 개방 램프 점등 - DU1</p>
+<p>● 팬터그래프의 상승 및 25KV의 투입 불가능</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.13.7 진단 </p>
+<p>● 후부 동력차 팬터제어 가능여부 확인</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot36520" class="glossterm">MCB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot36520', 'POPUP36520');
+//]]></script><span class="glosstext" id="POPUP36520" style="display: none;"> [동력차 옥상]Main Circuit Breaker</span> 제어가능여부 확인</p>
+<p>● ISW-HV-01 Isolation 가능여부 확인</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot44611" class="glossterm">CB-HV-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot44611', 'POPUP44611');
+//]]></script><span class="glosstext" id="POPUP44611" style="display: none;"> [운전실 배전반]Circuit Breaker For High Voltage Control</span> 트립 여부 확인</p>
+<p>☞ K3-1-U2400-T-410</p>
+<p>7.13.8 고장수리 및 시험</p>
+<p>● 고장부품을 교체한다.</p>
+<p>● 필요시, 다음 항목의 시험을 추가한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>단독 제동 시험</p>
+<p>견인 시험</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

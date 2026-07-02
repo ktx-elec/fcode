@@ -1,0 +1,109 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>54-31-3C : (MB1-MB8) MB DC접지 고장</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "4.0_25";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-014 동력차 기타 고장(OF) - 2/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>54-31-3C : (MB1-MB8) MB DC접지 고장</h1>
+<p>7.25 54-31-3C : (MB1-MB8) <a href="javascript:TextPopup(this)" id="HotSpot26246" class="glossterm">MB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot26246', 'POPUP26246');
+//]]></script><span class="glosstext" id="POPUP26246" style="display: none;"> [장치 용어]주전력변환장치(Motor Block)</span> DC접지 고장</p>
+<p>7.25.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;&#160;동력차 저전압 전기회로 [EC23 ~ EC26]</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-042 &#160;&#160;&#160;동력차 동력 및 보조회로 [EC85]</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2600-T-300 &#160;&#160;&#160;주전력변환장치</p>
+<p>● 161511M01-11412000-E1350T001 &#160;&#160;&#160;&#160;부품설명서 - 주전력변환장치 
+ 제어기</p>
+<p>● 161511M01-11412300-E5330X001 &#160;&#160;&#160;&#160;검사 및 시험기준서 - 
+ 주전력변환장치</p>
+<p>7.25.2 회로도</p>
+<p>7.25.3 블록 다이어그램</p>
+<p>7.25.4 고장코드 출력 논리식</p>
+<p>54-31-3C = 1, if IC_RMBIS01 * LGD_FT * /IV_ISWHV01 * T1 = 1</p>
+<p>● IC_RMBIS01(1) : 모터블럭1 차단, 만약 동일 동력차 모터블럭2인 경우</p>
+<p>IC_RMBIS02임</p>
+<p>● LGD_FT(1) : 모터블럭으로부터 전송되는 접지고장 상태</p>
+<p>● IV_ISWHV01(1) : T8호차 25KV 차단스위치 차단상태</p>
+<p>● T1 : 1초 지연</p>
+<p>7.25.5 검지 원칙</p>
+<p>모터블럭이 내부 접지고장 정보를 전송하고, 자동 차단된 상태에서 T8호차의 25KV 고압차단 스위치가 자동차단된 상태로 1초 
+ 이상 지속되면 54-31-3C 고장이 검지되고 내부 메모리에 저장된다.</p>
+<p>7.25.6 고장의 결과</p>
+<p>● 모터블럭 자동차단</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot43873" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot43873', 'POPUP43873');
+//]]></script><span class="glosstext" id="POPUP43873" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> 통신을 통하여 TDCS에 고장기록을 전송</p>
+<p>● 운전실 고장기록 화면에 &quot;모터블럭 DC 접지고장&quot; 현시</p>
+<p>● 운전실 RESET에 의해 재기동 되지 않음</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.25.7 진단</p>
+<p>● FAULT TRACE DATA를 검토하여 관련 전압변동 등의 외부 요인이 없는지 파악한다. ☞ 주전력변환장치 고장분석용 
+ 프로그램 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;KII-1-U3100-T-025</p>
+<p>● 접지계전기 RMBEA-02 점검</p>
+<p>● DC 고압단 부품 및 배선의 접지여부 점검</p>
+<p>7.25.8 고장수리 및 시험</p>
+<p>● 고장부품을 교체 도는 접지부위를 수리한다. &#160;&#160;&#160;&#160;&#160;K3-1-U2600-T-300</p>
+<p>● 모터블럭 제어전원 인가 후 모터블럭 DC 접지고장 해제확인 (운전실 모니터)</p>
+<p>● 견인 시험 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

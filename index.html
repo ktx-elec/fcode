@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>KTX 고장코드 통합</title>
+<style>
+  :root{
+    --bg:#0b1220; --card:#141d2e; --card-hover:#1b2740; --accent:#38bdf8;
+    --text:#e5edf7; --muted:#8fa2bd; --border:#243349; --gold:#f2c14e;
+  }
+  *{box-sizing:border-box; -webkit-tap-highlight-color:transparent;}
+  html{ -webkit-text-size-adjust:100%; }
+  body{
+    margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Malgun Gothic",sans-serif;
+    background:var(--bg); color:var(--text); min-height:100vh; line-height:1.5;
+    padding-bottom:env(safe-area-inset-bottom);
+  }
+  header{padding:32px 20px 8px; text-align:center;}
+  header h1{margin:0 0 8px; font-size:1.6rem; letter-spacing:-0.5px;}
+
+  section{max-width:960px; margin:0 auto; padding:20px 18px;}
+
+  .grid{
+    display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px;
+  }
+  a.card{
+    display:flex; align-items:center; gap:14px;
+    background:var(--card); border:1px solid var(--border); border-radius:14px;
+    padding:14px 18px; text-decoration:none; color:var(--text);
+    transition:transform .15s ease, border-color .15s ease, background .15s ease;
+  }
+  a.card:active{ border-color:var(--accent); background:var(--card-hover); transform:scale(0.98); }
+  a.card .icon{
+    flex:none; width:52px; height:52px;
+    display:flex; align-items:center; justify-content:center;
+  }
+  a.card .icon img{ width:100%; height:100%; object-fit:contain; }
+  a.card h3{ margin:0; font-size:1rem; font-weight:700; flex:1; }
+  a.card .arrow{ color:var(--muted); }
+
+  footer{
+    text-align:center; color:var(--muted); font-size:0.78rem;
+    padding:30px 18px 46px; border-top:1px solid var(--border); margin-top:20px;
+  }
+  footer p{ margin:6px 0; }
+  footer strong{ color:var(--text); font-weight:700; }
+  footer .dept-gold{ color:var(--gold); font-weight:700; font-size:0.85rem; margin-top:14px; }
+
+  /* 비밀번호 게이트 */
+  #gate{
+    position:fixed; inset:0; background:var(--bg); z-index:999;
+    display:flex; align-items:center; justify-content:center; padding:20px;
+    padding-top:calc(20px + env(safe-area-inset-top));
+    padding-bottom:calc(20px + env(safe-area-inset-bottom));
+  }
+  #gate-box{ width:100%; max-width:320px; text-align:center; }
+  #gate-box .dept{ color:var(--text); font-size:1.1rem; font-weight:700; margin:0 0 4px; }
+  #gate-box .dept-sub{ color:var(--muted); font-size:0.85rem; margin:0 0 24px; }
+  #gate-box .logo{ width:160px; max-width:60%; height:auto; margin:0 auto 28px; display:block; }
+  #gate-pw{
+    width:100%; padding:12px 14px; border-radius:10px; border:1px solid var(--border);
+    background:var(--card); color:var(--text); font-size:16px; box-sizing:border-box;
+  }
+  #gate-submit{
+    width:100%; margin-top:10px; padding:12px 14px; border-radius:10px; border:none;
+    background:var(--accent); color:var(--bg); font-weight:700; font-size:1rem; cursor:pointer;
+  }
+  #gate-err{ color:#f87171; font-size:0.82rem; margin-top:10px; display:none; }
+</style>
+</head>
+<body>
+
+<div id="gate">
+  <form id="gate-box">
+    <img class="logo" src="_icons/korail_logo.png" alt="KORAIL"/>
+    <p class="dept">부산철도차량정비단</p>
+    <p class="dept-sub">경정비전기부</p>
+    <input id="gate-pw" type="password" autocomplete="off" placeholder="비밀번호"/>
+    <button id="gate-submit" type="submit">확인</button>
+    <p id="gate-err">비밀번호가 틀렸습니다</p>
+  </form>
+</div>
+
+<div id="site-content" style="display:none;">
+
+<header>
+  <h1>KTX 고장코드 통합</h1>
+</header>
+
+<section>
+  <div class="grid">
+
+    <a class="card" href="KTX/android_phone/index.htm">
+      <span class="icon"><img src="_icons/01_ktx.png" alt="KTX"/></span>
+      <h3>KTX 고장코드</h3>
+      <span class="arrow">→</span>
+    </a>
+
+    <a class="card" href="SANCHEON/index.html">
+      <span class="icon"><img src="_icons/02_sancheon.png" alt="산천"/></span>
+      <h3>산천 고장코드</h3>
+      <span class="arrow">→</span>
+    </a>
+
+    <a class="card" href="HONAM/index.htm">
+      <span class="icon"><img src="_icons/03_honam.png" alt="호남"/></span>
+      <h3>호남 고장코드</h3>
+      <span class="arrow">→</span>
+    </a>
+
+    <a class="card" href="wongang/index.htm">
+      <span class="icon"><img src="_icons/04_wongang.png" alt="원강"/></span>
+      <h3>원강 고장코드</h3>
+      <span class="arrow">→</span>
+    </a>
+
+    <a class="card" href="ieum/index.htm">
+      <span class="icon"><img src="_icons/05_ieum.png" alt="이음"/></span>
+      <h3>이음 고장코드</h3>
+      <span class="arrow">→</span>
+    </a>
+
+    <a class="card" href="cheongryong/index.html">
+      <span class="icon"><img src="_icons/06_cheongryong.png" alt="청룡"/></span>
+      <h3>청룡 고장코드</h3>
+      <span class="arrow">→</span>
+    </a>
+
+  </div>
+</section>
+
+<footer>
+  <p>본 페이지는 <strong>수도권철도차량정비단 신뢰성관리부</strong>에서 제작한<br/>ALLKTX.apk 파일을 변환하여 웹으로 구현하였습니다.</p>
+  <p>원본 매뉴얼 내용은 변경 없이 그대로 포함되어 있습니다.</p>
+  <p class="dept-gold">부산철도차량정비단 경정비전기부</p>
+</footer>
+
+</div>
+
+<script>
+(function(){
+  var HASH = "e4ad6d75624c062a46a6fb13e426f549a6666125f7225fe486bfc3a43e42f956";
+
+  async function sha256(text){
+    var buf = new TextEncoder().encode(text);
+    var digest = await crypto.subtle.digest("SHA-256", buf);
+    return Array.from(new Uint8Array(digest)).map(function(b){ return b.toString(16).padStart(2,"0"); }).join("");
+  }
+
+  function unlock(){
+    document.getElementById("gate").style.display = "none";
+    document.getElementById("site-content").style.display = "";
+  }
+
+  if (sessionStorage.getItem("ktx_ok") === "1") {
+    unlock();
+  }
+
+  document.getElementById("gate-box").addEventListener("submit", async function(e){
+    e.preventDefault();
+    var pw = document.getElementById("gate-pw").value;
+    var h = await sha256(pw);
+    if (h === HASH) {
+      sessionStorage.setItem("ktx_ok", "1");
+      unlock();
+    } else {
+      document.getElementById("gate-err").style.display = "block";
+      document.getElementById("gate-pw").value = "";
+    }
+  });
+})();
+</script>
+
+</body>
+</html>

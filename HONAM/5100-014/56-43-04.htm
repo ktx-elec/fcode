@@ -1,0 +1,142 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>56-43-04 : 주공기 압축기 2 과온검지</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "4.0_75";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-014 동력차 기타 고장(OF) - 2/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>56-43-04 : 주공기 압축기 2 과온검지</h1>
+<p>7.75 56-43-04 : 주공기 압축기 2 과온검지</p>
+<p>7.75.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC33]</p>
+<p>● K3-1-U2200-T-026 &#160;&#160;열차 화재감지</p>
+<p>● K3-1-U2200-T-072 &#160;&#160;편성 공압회로</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2500-T-520 &#160;&#160;제동장치 및 공압계통</p>
+<p>● K3-1-U2500-T-540 &#160;&#160;주공기압축기</p>
+<p>● K3-1-U2600-T-540 &#160;&#160;주공기압축기</p>
+<p>7.75.2 회로도</p>
+<p>7.75.3 블록 다이어그램</p>
+<p>7.75.4 고장코드 출력 논리식</p>
+<p>56-43-04 = 1, if <a href="javascript:TextPopup(this)" id="HotSpot26570" class="glossterm">IC-RTHCP02</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot26570', 'POPUP26570');
+//]]></script><span class="glosstext" id="POPUP26570" style="display: none;"> [CCU 입출력 신호]No.2 주 공기압축기 과온으로 인한 차단</span> * T3 = 1</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot31087" class="glossterm">IC-RTHCP02</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot31087', 'POPUP31087');
+//]]></script><span class="glosstext" id="POPUP31087" style="display: none;"> [CCU 입출력 신호]No.2 주 공기압축기 과온으로 인한 차단</span>(1) : 주공기압축기 2 과온검지</p>
+<p>● T3 : 3초 지연</p>
+<p>7.75.5 검지 원칙</p>
+<p>주공기압축기 압력 스위치(<a href="javascript:TextPopup(this)" id="HotSpot53970" class="glossterm">PS-RGCP-03</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot53970', 'POPUP53970');
+//]]></script><span class="glosstext" id="POPUP53970" style="display: none;"> [공압장치 BLOCK]Pressure Switch 3 For Main Compressor Control</span>)이 "ON" 상태에서 DRYER 제어 장치가 115℃ 이상 
+ 되면 온도센서 <a href="javascript:TextPopup(this)" id="HotSpot41086" class="glossterm">TT-CP-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot41086', 'POPUP41086');
+//]]></script><span class="glosstext" id="POPUP41086" style="display: none;"> [주공기압축기]Main Compressor Thermostat 01</span>, TT-CP-02의 접점이 "ON"이 되어 주공기압축기 온도 릴레이 <a href="javascript:TextPopup(this)" id="HotSpot41294" class="glossterm">R-THCP-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot41294', 'POPUP41294');
+//]]></script><span class="glosstext" id="POPUP41294" style="display: none;"> [보조블럭]Relay 1 For Compressor Thermal Protection</span>, 
+ R-THCP-02의 차단 상태 코일이 여자 되어 이 릴레이를 차단상태(IS)로 작동하게 만든다. 일단 <a href="javascript:TextPopup(this)" id="HotSpot51897" class="glossterm">R-THCP-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot51897', 'POPUP51897');
+//]]></script><span class="glosstext" id="POPUP51897" style="display: none;"> [보조블럭]Relay 1 For Compressor Thermal Protection</span>, R-THCP-02가 
+ 차단상태(IS)가 되면 운전실에 있는 PB-RSMCB-01이나 보조블럭에 있는 <a href="javascript:TextPopup(this)" id="HotSpot28756" class="glossterm">PB-RSMCB-02</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot28756', 'POPUP28756');
+//]]></script><span class="glosstext" id="POPUP28756" style="display: none;"> [보조블럭]PB Switch 2 For MCB Reset</span> 누름 스위치를 눌러 <a href="javascript:TextPopup(this)" id="HotSpot16760" class="glossterm">R-THCP-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot16760', 'POPUP16760');
+//]]></script><span class="glosstext" id="POPUP16760" style="display: none;"> [보조블럭]Relay 1 For Compressor Thermal Protection</span>, 
+ R-THCP-02의 정상 상태 코일이 여자 되어야 정상 상태로 복귀한다.</p>
+<p>주공기압축기 2의 과온(115℃)이 검지되면, R-THCP-02의 차단 상태 코일이 여자 되어, 이 릴레이의 보조접점이 "ON"이 
+ 되면서 주공기압축기 2 과온 차단 입력신호(<a href="javascript:TextPopup(this)" id="HotSpot59677" class="glossterm">IC-RTHCP02</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot59677', 'POPUP59677');
+//]]></script><span class="glosstext" id="POPUP59677" style="display: none;"> [CCU 입출력 신호]No.2 주 공기압축기 과온으로 인한 차단</span>)를 HIGH 상태로 만든다. 이 입력신호를 3초 동안 CCU가 
+ 인지하면, 해당 고장코드가 저장된다.</p>
+<p>7.75.6 고장의 결과</p>
+<p>● 동력차에 해당 고장이 발생 시 56-43-04 코드가 저장된다.</p>
+<p>● &quot;주공기압축기 2 과온검지&quot; 메시지 현시 - DU2</p>
+<p>● PS-RGCP-03이 &quot;ON&quot;인 상태에서 온도가 115℃ 이상이 되면 TT-CP-02가 &quot;ON&quot; 
+ 되어 R-THCP -02을 여자시킨다. 이때 R-THCP-02의 접점의 &quot;OFF&quot; 상태가 52KVA 인버터 
+ 2 제어기에 입력되어 주공기압축기를 정지 시킨다.</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.75.7 진단 </p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot42491" class="glossterm">TT-CP-02</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot42491', 'POPUP42491');
+//]]></script><span class="glosstext" id="POPUP42491" style="display: none;"> [주공기압축기]Main Compressor Thermostat 02</span> 온도스위치 정상작동 여부 점검 (115℃)</p>
+<p>과온 센서 TT-CP-02의 접점의 동작 및 배선 상태를 점검</p>
+<p>☞ K3-1-U2500-T-540</p>
+<p>● 주공기압축기 과온 원인을 점검한다.</p>
+<p>오일량 및 색깔</p>
+<p>필요시, 공기/기름 냉각기 점검과 병행 실시한다.</p>
+<p>☞ K3-1-U2500-T-540</p>
+<p>● 주공기압축기 압력 스위치(<a href="javascript:TextPopup(this)" id="HotSpot24777" class="glossterm">PS-RGCP-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot24777', 'POPUP24777');
+//]]></script><span class="glosstext" id="POPUP24777" style="display: none;"> [공압장치 BLOCK]Pressure Switch 1 For Main Compressor Control</span>) 점검 및 조정</p>
+<p>● 주공기압축기 조절모드 압력 스위치(<a href="javascript:TextPopup(this)" id="HotSpot34937" class="glossterm">PS-RGCP-03</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot34937', 'POPUP34937');
+//]]></script><span class="glosstext" id="POPUP34937" style="display: none;"> [공압장치 BLOCK]Pressure Switch 3 For Main Compressor Control</span>) 점검 및 조정</p>
+<p>● 주공기압축기 안전밸브(VA-SY-CP-02) 점검 및 교체</p>
+<p>☞ K3-1-U2500-T-520</p>
+<p>● 주공기압축기 점검 필요시, </p>
+<p>☞ K3-1-U2500-T-540</p>
+<p>7.75.8 고장수리 및 시험</p>
+<p>● 고장부품을 교체한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2600-T-540</p>
+<p>● 아래 항목의 시험을 실시한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>공기압축기 제어</p>
+<p>주공기압축기</p>
+<p>제동장치시험</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

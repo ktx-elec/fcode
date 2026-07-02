@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../../gate-check.js" data-root="../../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content="../.."/>
+	<meta name="gCommonRootRelPath" content="../.."/>
+  <meta name="gTopicId" content="1.5.0_7"/>
+  <script type="text/javascript" src="../../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../../template/single_page/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>51-19-06: 축전지충전기장치(BCH) 통신고장</title>
+<meta name="rh-index-keywords" content="51-19-06"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX - 770 TS">
+        <span>KTX - 770 TS</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+<p>1.2. 51-19-06: 축전지충전기장치(BCH) 통신고장<br/>1.2.1. 회로도</p>
+<p><br/>1.2.2. 블록 다이아그램</p>
+<p><br/>1.2.3. 고장검지 로직<br/>51-19-06 = 1 if BCH_COM_FLT * /CAR_COM_FLT * T10 = 1<br/>1) BCH_COM_FLT(1) : BCH 통신 고장<br/>2) CAR_COM_FLT(1) : 해당 차량 통신 고장<br/>3) T10 : 10초 지연</p>
+<p>1.2.4. 검지원칙<br/>제어차의 축전지 충전기의 고장처리는 정상출력(R-MV-01, R-MV-02) 상태에서 CCU가 충전기 기동(OC1_PCHST01, OC2-PCHST01)을 출력한 후 20초 이상 충전기 정상출력(IC-BACOK01)신호가 HIGH로 출력되지 않으면 고장으로 검지하고 기록한다. 충전기 정상출력 신호(IC-BACOK01)는 충전기 내부 개별 모듈 2개 이상 고장(IC-BACFA01∼03)이면 발생한다.<br/>따라서 제어차 충전기의 고장 전 모듈 1, 2, 3의 고장이 먼저 발생되는 것이 정상이다.</p>
+<p>1.2.5. 고장의 결과<br/>1) 제어차에 해당 고장이 발생 시 91-19-04 코드가 저장된다.<br/>2) &quot;제어차 축전지 충전기 고장&quot; 메시지 현시 – DU2<br/>3) 충전기 내부 소자에 이상이 없다면 입력전원 또는 제어 전압이 정상 조건에 들어오면 재기동 한다.<br/>4) 충전기 내부 과열 스택온도가 85℃ 이하가 되면 재기동 한다.<br/>5) 발생 위치 : TC1, TC2 (중련 편성 시 TC1, TC2, TC3, TC4)</p>
+<p>1.2.6. 고장수리 및 시험<br/>1) 고장부품 교체 K22-2-U2600-HQ-T-202<br/>2) 충전기 기동 후 모듈의 정상 동작을 확인한다.<br/>3) 제어차 축전지 충전기 및 모듈 교체 후 시험 <br/>4) 제어차 축전지 충전기 시험 <br/>5) 수리 후 동일고장 발생 여부를 확인한다.</p>
+
+
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

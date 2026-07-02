@@ -1,0 +1,107 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>91-17-0A : 안전계전기 계통2에 의한 비상제동 체결</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "2.0_18";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-012 동력차 주요 보완 고장(MCF)" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>91-17-0A : 안전계전기 계통2에 의한 비상제동 체결</h1>
+<p>7.18 91-17-0A : 안전계전기 계통2에 의한 비상제동 체결</p>
+<p>7.18.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC43]</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>7.18.2 회로도</p>
+<p>7.18.3 블록 다이어그램</p>
+<p>그림 25. 안전계전기 계통2에 의한 비상제동 체결 블록 다이어그램</p>
+<p>그림 26. 정보 인터페이스</p>
+<p>7.18.4 고장코드 출력 논리식</p>
+<p>91-17-0A = 1, if /IC_CBEBC02 + (IC_CBEBC02 * /IC_REM02 * IC_RVA01 * 
+ IC_RPSTK01 * IC_RPSTK02 * IC_RTSL01 * IC_RTRPEB01) * T4 = 1</p>
+<p>● IC_CBEBC02(1) : 안전장치 비상회로2 전원 CB 정상</p>
+<p>● IC_REM02(1) : 안전장치 비상회로2 정상</p>
+<p>● IC_RVA01(1) : 운전자경계장치 정상작동</p>
+<p>● IC_RPSTK01(1) : PSTK1 비상제동 아님</p>
+<p>● IC_RPSTK02(1) : PSTK2 비상제동 아님</p>
+<p>● IC_RTSL01(1) : 속도제한장치 비상제동 아님</p>
+<p>● IC_RTRPEB01(1) : 열차방호장치 비상제동 아님</p>
+<p>● T4 : 4초 지연</p>
+<p>7.18.5 검지 원칙</p>
+<p>운전실 점유상태로 운행 중 안전장치 비상회로2의 전원공급 CB가 트립되거나, 안전장치 비상회로2의 전원공급 CB는 정상투입 
+ 상태이고 운전자경계장치, 차상신호장치, 속도제한장치 및 열차방호장치에 의한 차량의 비상제동이 체결되지 않은 상태에서 안전장치 
+ 비상회로2의 상태릴레이가 OPEN 상태이면 4초 후 고장이 검지된다.</p>
+<p>7.18.6 고장의 결과</p>
+<p>● 동력차에 해당 고장이 발생 시 91-17-0A 코드가 저장된다.</p>
+<p>● 비상제동 체결</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC4)</p>
+<p>7.18.7 진단 </p>
+<p>● CB-EBC-02 상태 점검</p>
+<p>● 안전장치 비상회로2 배선상태 점검 : REC50005HS0 참조</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot26714" class="glossterm">R-EM-02</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot26714', 'POPUP26714');
+//]]></script><span class="glosstext" id="POPUP26714" style="display: none;"> [운전실 배전반]Relay 2 For Emergency Condition</span> 릴레이 상태 점검</p>
+<p>7.18.8 고장수리 및 시험</p>
+<p>● CB-EBC-02 고장인 경우 부품 교체한다.</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot32633" class="glossterm">R-EM-02</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot32633', 'POPUP32633');
+//]]></script><span class="glosstext" id="POPUP32633" style="display: none;"> [운전실 배전반]Relay 2 For Emergency Condition</span> 릴레이 고장인 경우 부품 교체한다.</p>
+<p>● 배선 불량인 경우 배선작업 수행한다.</p>
+<p>● 수리 후 운전실 점유 상태에서 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

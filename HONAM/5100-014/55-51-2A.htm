@@ -1,0 +1,140 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>55-51-2A : (AUX1 Group1-AUX4 Group2) CONVERTER2 입력 과전류</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "4.0_57";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-014 동력차 기타 고장(OF) - 2/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>55-51-2A : (AUX1 Group1-AUX4 Group2) CONVERTER2 입력 과전류</h1>
+<p>7.57 55-51-2A : (AUX1 Group1-AUX4 Group2) CONVERTER2 입력 과전류</p>
+<p>7.57.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;&#160;동력차 저전압 전기회로 [EC28, EC29]</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-042 &#160;&#160;&#160;동력차 동력 및 보조회로 [EC85, EC86]</p>
+<p>● K3-1-U2200-T-061 &#160;&#160;보조 전력</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-302 &#160;&#160;&#160;전력반도체소자</p>
+<p>● K3-1-U2500-T-304 &#160;&#160;&#160;저항기</p>
+<p>● K3-1-U2500-T-360 &#160;&#160;&#160;고압 접촉기</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2600-T-383 &#160;&#160;&#160;보조 전력변환장치</p>
+<p>7.57.2 회로도</p>
+<p>그림 9. 보조블럭 1군 제어기</p>
+<p>그림 10. 보조블럭 2군 제어기</p>
+<p>7.57.3 블록 다이어그램</p>
+<p>그림 11. SENSOR Board Block Diagram</p>
+<p>7.57.4 고장코드 출력 논리식</p>
+<p>55-51-2A = 1, if ISOC2 * T1 = 1</p>
+<p>● ISOC2(1) : <a href="javascript:TextPopup(this)" id="HotSpot41787" class="glossterm">AUX</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot41787', 'POPUP41787');
+//]]></script><span class="glosstext" id="POPUP41787" style="display: none;"> [장치 용어]보조블럭(Auxiliary Block)</span> Converter 2 입력 과전류</p>
+<p>● T1 : 1초 지연</p>
+<p>SOC2 = 1, if INPUT CURRENT OF AUX1 Group 1 Converter 2 &gt; 1848[A]</p>
+<p>● INPUT CURRENT OF AUX1 Group 1 Converter 2: AUX1 Group 1 Converter 
+ 2의 입력 전류</p>
+<p>● AUX1 Group 1 Converter 2 입력전류 : ACT2의 전류센서에서 SEN 보드로 검지</p>
+<p>7.57.5 검지 원칙</p>
+<p>1) 고장 내용</p>
+<p>센서명 : 컨버터 STACK 1의 ACT2검지 센서</p>
+<p>LED 현시 : SENSOR 보드 ACOC2 LED 현시</p>
+<p>보조전력변환장치의 컨버터 2의 입력부에 입력되는 전류를 ACT Sensor에 의해 검지하고, 검지된 전류는 Sensor Board로 
+ 보내져 설정된 전류 값과 비교하여 설정된 값보다 높은 전류이면 주회로 컨텍터 및 Gate Enable 신호를 &quot;OFF&quot; 
+ 시켜 보조전력변환장치를 기동정지 시킨다.</p>
+<p>* 입력 과전류 Set값 : 1848[A]± 5% (검지전압 : 6.1[V]± 5%)</p>
+<p>2) 고장 검지 시 제어 시퀀스 전송 경로</p>
+<p>상기 조건으로 1군 중고장시 제어기를 통해 <a href="javascript:TextPopup(this)" id="HotSpot27768" class="glossterm">TCN</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot27768', 'POPUP27768');
+//]]></script><span class="glosstext" id="POPUP27768" style="display: none;"> [장치 용어]Train Communication Network의 약어로 차량네트워크의 국제 표준으로 최근 많이 사용하는 차량 네트워크이다. TCN은 차량 내에 인터페이스 되는 제어기기 사이에 연결되는 MVB와 차량과 차량사이에 연결되는 WTB의 구성을 TCN라 정의한다.</span> NETWORK 차량 <a href="javascript:TextPopup(this)" id="HotSpot37522" class="glossterm">CCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot37522', 'POPUP37522');
+//]]></script><span class="glosstext" id="POPUP37522" style="display: none;"> [장치 용어]TDCS 중앙장치(Central Control Unit)</span>, <a href="javascript:TextPopup(this)" id="HotSpot41403" class="glossterm">DU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot41403', 'POPUP41403');
+//]]></script><span class="glosstext" id="POPUP41403" style="display: none;"> [장치 용어]TDCS 화면장치(Display Unit)</span> 고장 상태 네트워크 전송</p>
+<p>7.57.6 고장의 결과</p>
+<p>● 1회 경고장 자동 재기동, 3분 3회 차단 격리</p>
+<p>● MON <a href="javascript:TextPopup(this)" id="HotSpot23356" class="glossterm">TCN</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot23356', 'POPUP23356');
+//]]></script><span class="glosstext" id="POPUP23356" style="display: none;"> [장치 용어]Train Communication Network의 약어로 차량네트워크의 국제 표준으로 최근 많이 사용하는 차량 네트워크이다. TCN은 차량 내에 인터페이스 되는 제어기기 사이에 연결되는 MVB와 차량과 차량사이에 연결되는 WTB의 구성을 TCN라 정의한다.</span> 네트워크 <a href="javascript:TextPopup(this)" id="HotSpot9516" class="glossterm">TCN</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot9516', 'POPUP9516');
+//]]></script><span class="glosstext" id="POPUP9516" style="display: none;"> [장치 용어]Train Communication Network의 약어로 차량네트워크의 국제 표준으로 최근 많이 사용하는 차량 네트워크이다. TCN은 차량 내에 인터페이스 되는 제어기기 사이에 연결되는 MVB와 차량과 차량사이에 연결되는 WTB의 구성을 TCN라 정의한다.</span> NETWORK로 1회 경고장 및 중고장 전송</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.57.7 진단 </p>
+<p>● Test Monitoring Program으로 중고장 처리 격리 고장 기록을 조사한다.</p>
+<p>☞ 보조블럭 진단 시험기 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;KII-1-U3100-T-020</p>
+<p>● 보조권선 입력단 상태를 점검한다.</p>
+<p>● 퓨즈 : FU-AF-02 ☞ K3-1-U2400-T-410</p>
+<p>● 충전 컨텍터 : K-CHK-01 ☞ K3-1-U2500-T-360</p>
+<p>● 충전 저항 : Z-CHRE-01 ☞ K3-1-U2500-T-304</p>
+<p>● 센서 ACT2</p>
+<p>입력부하단 문제가 없으면 장치내 입력센서 ACT1, ACT2 상태를 점검한다.</p>
+<p>DSP 보드 및 SENSOR 보드상태를 점검한다.</p>
+<p>● 중고장 처리 SW-<a href="javascript:TextPopup(this)" id="HotSpot8453" class="glossterm">AUX</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot8453', 'POPUP8453');
+//]]></script><span class="glosstext" id="POPUP8453" style="display: none;"> [장치 용어]보조블럭(Auxiliary Block)</span>-01을 통하여 제어전원 RESET 한다.</p>
+<p>7.57.8 고장수리 및 시험</p>
+<p>● 하드웨어, 또는 제어기 문제시 고장수리 교체 후 제어전원 시험을 한다.</p>
+<p>● 제어전원 시험시에는 Test Mode로 시험을 진행한다.</p>
+<p>※ 고압 미 투입 여부 절대 확인</p>
+<p>● Test Mode 시 정상적인 시퀀스 여부를 확인한다.</p>
+<p>● Test Mode 시퀀스시험 완료 후 고압투입 후 Normal Mode로 시험을 추진</p>
+<p>● 장치내 정상상태 여부 확인 후 차량 정적 및 동적 시험을 수행한다.</p>
+<p>● 적용 문서</p>
+<p>검사 및 시험기준서 - 보조전력변환장치 &#160;&#160;161511M01-11421000-P3100X001</p>
+<p>부품설명서 - 보조전력변환장치 제어기 &#160;&#160;161511M01-11421U00-E1350T008</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="4.0_4"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/emu260/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>94-31-05: 주변환장치(CI) 통신고장</title>
+<meta name="rh-index-keywords" content="94-31-05"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-이음 고장코드">
+        <span>KTX-이음 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+1.4. 94-31-05: 주변환장치(CI) 통신고장<br/>1.4.1. 회로도<p></p>
+<p>1.4.2. 블록 다이아그램</p>
+<p><br/>1.4.3. 고장검지 로직<br/>94-31-05 = 1 if CI_COM_FLT * /CAR_COM_FLT * /IV_CIISOLATION * IV_CIOK * T10 = 1<br/>1) CI_COM_FLT(1) : C/I 통신 고장<br/>2) CAR_COM_FLT(1) : 해당 차량 통신 고장<br/>3) IV_CIISOLATION(1) : 주변환장치(CI) 격리<br/>4) IV_CIOK(1) : 주변환장치(CI) 정상<br/>5) T10 : 10초 지연</p>
+<p>1.4.4. 검지원칙<br/>해당 주변환장치가 차단 상태가 아니고, 정상 상태일 때 검지를 시작한다. 통신 시 CIx장치로부터 통신 확인용 내부 신호가 일정시간(5초) 동안 변하지 않는 조건이 10초 동안 지속되면, 통신 이상으로 간주하여 해당 통신 고장 코드를 발생한다.</p>
+<p>1.4.5. 고장의 결과<br/>1) 해당 고장이 발생 시 94-31-05 코드가 저장된다.<br/>2) &quot;주변환장치(CI) 통신고장&quot; 현시 - DU2<br/>3) 발생 위치 : M’1, M1, M2, M’2</p>
+<p><br/>1.4.6. 진단<br/>1) 해당 차량의 주변환장치(CI)의 이상 유무를 점검한다. <br/>2) 해당 차량의 주변환장치(CI)의 입력 전압을 점검한다.<br/>3) 해당 차량의 주변환장치(CI)의 MVB 통신 연결 부위의 결합 상태를 점검한다.<br/>4) 차종별 다음의 통신 케이블 배선 상태를 점검한다. - M‘1 차량 : ECU3 과 CI1 사이, 그리고 CI1 과 CI2 사이, 또는 CI2 와 WSP4 사이의 통신 케이블 배선 상태를 점검한다.- M1 차량 : ECU6 과 CI3 사이, 그리고 CI3 과 CI4 사이, 또는 CI4 와 WSP5 사이의 통신 케이블 배선 상태를 점검한다.- M2 차량 : ECU7 과 CI5 사이, 그리고 CI5 과 CI6 사이, 또는 CI6 과 WSP8 사이의 통신 케이블 배선 상태를 점검한다.- M‘2 차량 : ECU10 과 CI7 사이, 그리고 CI7 과 CI8 사이, 또는 CI8 과 WSP9 사이의 통신 케이블 배선 상태를 점검한다.<br/>5) 해당 차량의 CIx 장치의 통신 보드에서 LA or LB LED가 점등되어있는지 육안 확인한다.<br/>6) 해당 차량의 VCU 장치 EVPS 카드의 LED &quot;ON&quot; 상태를 점검한다.<br/>7) 해당 차량의 VCU 장치 EVCPU 카드의 RUN LED &quot;ON&quot; 상태를 점검한다.<br/>8) 해당 차량 VCU 장치의 EVGW 카드 전면에 있는 MVB 관련 LED &quot;ON&quot; 상태를 점검한다.</p>
+<p>1.4.7. 고장수리 및 시험<br/>가) 고장부품을 교체한다. K20-2-U2600-HQ-T-104<br/>나) 제동장치 시험 <br/>다) 견인시험 <br/>라) 수리 후 동일 고장 발생여부를 확인한다.</p>
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+</body></html>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="8.0_178"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/emu260/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>51-62-37: (M)승무원현시모니터 고장</title>
+<meta name="rh-index-keywords" content="51-62-37"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-이음 고장코드">
+        <span>KTX-이음 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+1.51. 51-62-37: (M)승무원현시모니터 고장<br/>1.51.1. 회로도<p></p>
+<p>1.51.2. 블록 다이아그램</p>
+<p><br/>1.51.3. 고장검지 로직<br/>51-62-37 = 1 if /AVC_COM_FLT * SOM * T1 = 1<br/>1) AVC_COM_FLT(1) : AVC 통신 고장<br/>2) SOM(1) : (M)승무원현시모니터 고장<br/>3) T1 : 1초 지연</p>
+<p>1.51.4. 검지원칙<br/>1) PA AMP1에서 출력되는 전원상태 신호가 &quot;0&quot;이면 PA CPU1 카드가 PA AMP1이 불량인 것을 감지하고 해당 PA AMP1를 비활성화 한다.<br/>2) PA AMP1이 불량인 것을 감지한 PA CPU1 카드는 방송 제어랙 내의 PA CPU2 카드로 고장정보를 전달하고 TCMS로 고장보고를 한다.<br/>3) PA CPU1 카드의 고장을 감지한 PA CPU2는 자신에 속한 PA AMP2를 활성화 시킨다.</p>
+<p>1.51.5. 고장의 결과<br/>1) PA AMP1의 비활성화<br/>2) PA AMP2의 활성화<br/>3) TCMS로 고장보고<br/>4) PA AMP1의 동작 불가<br/>가) PA AMP1를 통한 화재나 비상시 경고음 표출 불가<br/>나) PA AMP1를 통한 기관사나 승무원의 대승객 방송 모니터링 표출 불가<br/>다) PA AMP1를 통한 절연구간 등 주의를 요하는 구간의 진입 전 경고음 표출 불가<br/>5) 발생 위치 : T1 ~ T8</p>
+<p>1.51.6. 진단<br/>1) PA AMP1에 전원이 공급되는지 점검<br/>2) PA AMP1 전원 스위치 &quot;ON/OFF&quot; 점검</p>
+<p>1.51.7. 고장수리 및 시험<br/>1) 수리<br/>가) PA AMP1 교체<br/>2) 수리 후 고장 기록 유무 확인<br/>3) 아래의 항목을 시험한다. <br/>가) 화재나 비상시 경고음 표출 확인<br/>4) 절연구간 등 주의를 요하는 구간의 진입 전 경고음 표출 확인<br/>5) 기관사나 승무원 대 승객 방송 모니터링 표출 확인<br/>6) 수리 후 TCMS에 동일 고장기록 발생유무 확인</p>
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+</body></html>

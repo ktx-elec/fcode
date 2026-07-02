@@ -1,0 +1,267 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>51-13-0D : 기록계 고장</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "3.0_39";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-013 동력차 기타 고장(OF) - 1/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>51-13-0D : 기록계 고장</h1>
+<p>7.39 51-13-0D : 기록계 고장</p>
+<p>7.39.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC53]</p>
+<p>● K3-1-U2200-T-025 &#160;&#160;열차 무선통신</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2600-T-407 &#160;&#160;속도연산장치</p>
+<p>7.39.2 회로도</p>
+<p>7.39.3 블록 다이어그램</p>
+<p>1) 입력 데이터</p>
+<p>가. 전원</p>
+<p>동력차 전원은 기록장치에 전원(BT.MES.ENR)을 공급한다. </p>
+<p>연속 전원(BT.PERM.ENR)은 카세트 변경 후 기록장치가 올바르게 작동하는지를 확인하고, 날짜/시간 기능을 저장하고, 
+ 50초 경과 후 시기적절하게 기록장치의 전원을 차단하는 데 이용된다.</p>
+<p>나. Desk</p>
+<p>기록장치 운영 모드는 두 개의 전원 신호(전원 투입: MES.ENR, 기록 LP : LP.ENR)에 의해 결정되며 다음 표와 
+ 같다.</p>
+<p>&#160;</p>
+<table dir="ltr" style="table-layout: fixed; font-size: 13px; font-family: Arial, sans, sans-serif; 
+		 border-collapse: collapse; border: 1px solid #ccc;" cellspacing="0">
+	<colgroup>	<col width="100" />
+		<col width="100" />
+		<col width="100" />
+		<col width="100" />
+		<col width="100" />
+	</colgroup>
+	<tr style="height: 21px;">
+		<td colspan="2" style="padding: 2px 3px 2px 3px; vertical-align: bottom; 
+			 border-top: 1px solid #353535; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #787878; border-left: 1px solid transparent; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;" bgcolor="#D6D6D6">운영 모드 입력</td>
+		<td colspan="3" style="padding: 2px 3px 2px 3px; vertical-align: bottom; 
+			 border-top: 1px solid #353535; border-right: 1px solid #000000; 
+			 border-bottom: 1px solid #787878; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;" 
+			 bgcolor="#D6D6D6">실행되는 파일</td>
+		
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; border-left: 1px solid transparent; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">MES.ENR</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">LP.ENR</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">카세트 
+		 장시간 운행</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">카세트 
+		 운행 종료</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid transparent; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">기록장치 
+		 운행 종료</td>
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; border-left: 1px solid transparent; 
+			 text-align: right; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">0</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">×</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">아니오</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">아니오</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid transparent; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">아니오</td>
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; border-left: 1px solid transparent; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">+BATT</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">0/NC</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">예</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">예</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid transparent; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">예</td>
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; border-left: 1px solid transparent; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">+BATT</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">+BATT</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">아니오</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">예</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid transparent; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">예</td>
+	</tr>
+</table>
+<p>&#160;</p>
+<p>다. 속도연산기 </p>
+<p>속도연산기는 기록장치에 두 개의 속도신호(V4.ENR, V5.ENR)를 공급한다. 이들 신호는 구형파 신호로 주파수(Hz)는 
+ 80+10× 속도(km/h)이다.</p>
+<p>라. LV 회로</p>
+<p>LV 회로는 32개(EL1-32.ENR)의 디지털 입력 신호를 저장한다.</p>
+<p>마. LV 회로(옵션)</p>
+<p>추가적인 32개(EL33-64.ENR)의 디지털 입력 신호를 저장할 수 있다. 옵션 기능을 사용하기 위해서는 별도의 소프트웨어 
+ 및 하드웨어가 추가되어야 한다.</p>
+<p>바. 식별 X.ENR (유형+ 번호)</p>
+<p>코딩 플러그를 명시한다. 동력차 유형과 시리얼 번호는 직접 기록장치 소프트웨어에서 코드화된다. 이 두 가지 파라미터의 구성은 
+ MVA를 통하여 수행되며, 코딩 플러그는 12비트로 디코딩된다.</p>
+<p>사. TDCS와의 통신</p>
+<p>TDCS는 MVB를 통하여 기록될 데이터를 기록 장치에 전송한다. <a href="javascript:TextPopup(this)" id="HotSpot19280" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot19280', 'POPUP19280');
+//]]></script><span class="glosstext" id="POPUP19280" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> 커넥터는 CJRU 보드의 정면 판넬에 위치한다.</p>
+<p>아. PSTK와의 통신</p>
+<p>PSTK는 TVM.ENR 시리얼 통신을 통해 기록 장치에 PSTK 신호 데이터를 전송한다.</p>
+<p>자. ATP(EVC)와의 통신</p>
+<p>ATP는 ATESS 메모리에 저장될 모든 법적 데이터(juridical data)를 &quot;Profibus&quot;을 
+ 통해 전송한다.</p>
+<p>2) 처리 기능</p>
+<p>● TDCS와 PSTK는 시리얼 접속에 따라 포맷된 정보가 기록된다.</p>
+<p>● ATP(EVC)는 시리얼 접속을 위해 SUBSET-027에 따라 포맷된 정보가 기록된다.</p>
+<p>● UCEN 보드의 정면에 있는 푸시 버튼으로 ATESS 운전을 설정한다.</p>
+<p>● TDCS와 접속하여 ATESS 운전을 설정한다.</p>
+<p>● 동력차 유형(PC1 or PC2)과 번호(편성번호)를 기록한다.</p>
+<p>3) 출력 데이터</p>
+<p>가. ATESS 상태</p>
+<p>기록장치 및 기록장치와 접속된 다른 장비의 상태를 TDCS에 보낸다.</p>
+<p>나. K7 상태</p>
+<p>기록장치는 전원을 켤 때와 K7이 상태를 변경할 때마다 K7 상태를 표시하는 메시지를 TDCS로 전송한다.</p>
+<p>다. K7에 기록된 고장 속도</p>
+<p>K7이 속도기록 시 문제가 발생하였을 때 작동되는 로직 출력 DEF.V.ENR을 제공하도록 요구된다. 기록장치의 작동 시, 
+ 고장 출력은 최대 2초 동안 작동한다.</p>
+<p>라. 기록장치 고장</p>
+<p>기록장치는 기록장치의 기능 이상(경고장 또는 중고장)을 표시하는 로직 출력 DEF. ENR을 제공한다.</p>
+<p>마. K7 확인</p>
+<p>로직 출력은 닫힐 때 80% 이하의 기록율(fill rate)을 가지고 K7이 존재할 때 작동한다.</p>
+<p>바. 기록장치 상태</p>
+<p>기록장치는 유지보수를 위해 정면에 표시기를 설치한다.</p>
+<p>사. 유지보수 인터페이스</p>
+<p>기록장치는 유지보수용 연결단자(MVA.ENR)를 가진다.</p>
+<p>7.39.4 고장코드 출력 논리식</p>
+<p>51-13-0D = 1, if ( /IC_CBREC01 + /IC_CBMMREC + /IC_SWREC01 + (IC_SWREC01 
+ * /IC_CBSIREC1) ) * T3 = 1</p>
+<p>● /IC_CBREC01(0) : Event 기록계 전원공급 CB 트립</p>
+<p>● /IC_CBMMREC(0) : Event기록계 CLOCK 전원공급 CB트립</p>
+<p>● /IC_SWREC01(0) : Event 기록계 스위치 &quot;ON&quot; 위치</p>
+<p>● /IC_CBSIREC1(0) : Event 기록계 고장</p>
+<p>● T3 : 3초 지연</p>
+<p>7.39.5 검지 원칙</p>
+<p>기록계(EVENT RECORDER)는 주행시간(ELAPSED TIME), 주행거리 그리고 운행안전에 대한 주요사건(신호정보, 
+ 기관사 행동, 동력차 배열)과 속도 연산기에 의해 계산된 속도를 기록하여 전원 투입 후 15초 안에 작동한다.</p>
+<p>전원공급 고장이거나, Permanent 전원공급 고장이거나, 기록장치 자체의 고장인 경우, CCU에 EVENT 기록계 전원공급용 
+ CB 정상상태 신호(<a href="javascript:TextPopup(this)" id="HotSpot21142" class="glossterm">IC-CBREC01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot21142', 'POPUP21142');
+//]]></script><span class="glosstext" id="POPUP21142" style="display: none;"> [CCU 입출력 신호]Event 기록계 전원공급 정상</span>)가 LOW로 입력되거나, Permanent 전원공급인 EVENT 기록계 CLOCK 전원 
+ 공급용 CB 정상상태 신호(<a href="javascript:TextPopup(this)" id="HotSpot29334" class="glossterm">IC-CBMMREC</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot29334', 'POPUP29334');
+//]]></script><span class="glosstext" id="POPUP29334" style="display: none;"> [CCU 입출력 신호]Event 기록계 CLOCK 전원공급 정상</span>)가 LOW로 입력되거나, EVENT 기록계 스위치 "ON" 위치 
+ 신호(<a href="javascript:TextPopup(this)" id="HotSpot48219" class="glossterm">IC-SWREC01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot48219', 'POPUP48219');
+//]]></script><span class="glosstext" id="POPUP48219" style="display: none;"> [CCU 입출력 신호]Event 기록계 스위치 ON 위치</span>) 신호가 HIGH 일 때, EVEN 기록계 시스템 고장검지 신호(<a href="javascript:TextPopup(this)" id="HotSpot24266" class="glossterm">IC-CBSIREC1</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot24266', 'POPUP24266');
+//]]></script><span class="glosstext" id="POPUP24266" style="display: none;"> [CCU 입출력 신호]Event 기록계 고장</span>)이 HIGH이면, 
+ TDCS는 해당 고장코드를 저장한다.</p>
+<p>7.39.6 고장의 결과</p>
+<p>● 동력차에 해당 고장이 발생 시 51-13-0D 코드가 저장된다.</p>
+<p>● &quot;속도기록계 고장&quot; 메시지 현시 - DU2</p>
+<p>● 기록계가 동작을 하지 않는다.</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.39.7 진단</p>
+<p>● CB-REC-01의 투입 상태 및 K-BA-01에서 전달되는 입력전원의 상태를 점검한다.</p>
+<p>● CB-MMREC-01의 투입 상태 및 축전지에서 전달되는 입력전원의 상태를 점검한다.</p>
+<p>● CJRU 보드 전면 디스플레이 창에 뜨는 메시지를 확인한다.</p>
+<p>● MVA 소프트웨어로 ATESS 내부 고장기록을 점검한다.</p>
+<p>● CJRU 보드 및 ELEN 보드의 LED &quot;ON&quot; 상태를 점검한다.</p>
+<p>● CJRU 보드 및 ELEN 보드의 점검 및 교환</p>
+<p>☞ K3-1-U2500-T-400, K3-1-U2600-T-407</p>
+<p>7.39.8 고장수리 및 시험</p>
+<p>● MVA 소프트웨어로 ATESS 내부 결함 기록을 삭제한다.</p>
+<p>● 아래 항목의 시험을 실시한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>- 속도계 및 속도연산장치</p>
+<p>- TSL</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>54-31-56 : (MB1-MB8) MB 제동모드 혼선고장</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "4.0_49";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-014 동력차 기타 고장(OF) - 2/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>54-31-56 : (MB1-MB8) MB 제동모드 혼선고장</h1>
+<p>7.49 54-31-56 : (MB1-MB8) <a href="javascript:TextPopup(this)" id="HotSpot40975" class="glossterm">MB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot40975', 'POPUP40975');
+//]]></script><span class="glosstext" id="POPUP40975" style="display: none;"> [장치 용어]주전력변환장치(Motor Block)</span> 제동모드 혼선고장</p>
+<p>7.49.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC37]</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-042 &#160;&#160;동력차 동력 및 보조회로 [EC85]</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2600-T-300 &#160;&#160;주전력변환장치</p>
+<p>● 161511M01-11412000-E1350T001 &#160;&#160;&#160;&#160;부품설명서 - 주전력변환장치 
+ 제어기</p>
+<p>● 161511M01-11412300-E5330X001 &#160;&#160;&#160;&#160;검사 및 시험기준서 - 
+ 주전력변환장치</p>
+<p>7.49.2 회로도</p>
+<p>7.49.3 고장코드 출력 논리식</p>
+<p>54-31-56 = 1, if MIX_BRAKING * T1 = 1</p>
+<p>● MIX_BRAKING(1) : 모터블럭이 MVB로 전송하는 제동모드 혼선 고장</p>
+<p>● T1 : 1초 지연</p>
+<p>7.49.4 검지 원칙</p>
+<p>● 운행 중에 견인/제동 모드가 동시에 입력되면 모드 불일치를 "OF 고장"으로 검지하여 네트워크로 <a href="javascript:TextPopup(this)" id="HotSpot16190" class="glossterm">TDCS</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot16190', 'POPUP16190');
+//]]></script><span class="glosstext" id="POPUP16190" style="display: none;"> [장치 용어]열차 진단 및 제어장치(Train Diagnostic and Contorl System)</span> 
+ 장치로 전송한다. 검지기준은 모드 불일치가 3초 이상 유지된 경우에 검지하여 전송한다.</p>
+<p>● 고장 기록은 &quot;OF 고장&quot;으로 처리하여 기록만 수행함.</p>
+<p>● 정지상태에서 차량기동 시 견인모드와 제동 모드가 동시에 검지되면 구배기동을 고려하여 10Km/h 이하에서는 견인 모드로 
+ 동작하고, 10km/h 이상에서 견인모드와 제동 모드가 동시에 검지되면 제동모드로 동작</p>
+<p>● 10km/h 이상에서 운행 중 견인/제동 모드가 동시에 입력되면 제동 우선에 의해 제동이 체결되어 차량 이동 불가</p>
+<p>● 견인/제동 모드 동시 입력되어 차량 운행 불가 경우 비상취급스위치 취급(SW-ECMB-01)</p>
+<p>● 이 스위치를 취급하면 제동 우선에서 견인 우선으로 명령 수행함.</p>
+<p>● 견인/제동 모드 동시 입력되어도 견인을 수행하여 정상 운행 가능</p>
+<p>※ 비상취급스위치(SW-ECMB-01) 취급 시</p>
+<p>① 제동 수행조건 변경</p>
+<p>P/B를 동시에 인식할 경우에 견인을 수행, 제동신호만이 인지되었을 경우에 제동지령과 제동 <a href="javascript:TextPopup(this)" id="HotSpot36003" class="glossterm">PWM</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot36003', 'POPUP36003');
+//]]></script><span class="glosstext" id="POPUP36003" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> (기본값 이상의 <a href="javascript:TextPopup(this)" id="HotSpot50316" class="glossterm">PWM</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot50316', 'POPUP50316');
+//]]></script><span class="glosstext" id="POPUP50316" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span>) 
+ 동시 입력 시에 제동을 수행</p>
+<p>② SW-ECMB-01 취급 시 <a href="javascript:TextPopup(this)" id="HotSpot38236" class="glossterm">BBCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot38236', 'POPUP38236');
+//]]></script><span class="glosstext" id="POPUP38236" style="display: none;"> [장치 용어]제동 블렌딩 제어장치(Brake Blending Control Unit)</span> PWM은 사용하지 않음.</p>
+<p>③ P/B 신호가 3초 이상 입력 시, &quot;OF 고장&quot;을 네트워크로 전송</p>
+<p>7.49.5 고장의 결과</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot51527" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot51527', 'POPUP51527');
+//]]></script><span class="glosstext" id="POPUP51527" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> 통신을 통하여 TDCS에 고장기록을 전송</p>
+<p>● 운전실 고장기록 화면에 "<a href="javascript:TextPopup(this)" id="HotSpot9310" class="glossterm">MB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot9310', 'POPUP9310');
+//]]></script><span class="glosstext" id="POPUP9310" style="display: none;"> [장치 용어]주전력변환장치(Motor Block)</span> 제동모드 혼선 고장" 현시</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.49.6 진단</p>
+<p>● 인접 동력대차 속도센서 (1번(13번) 대차에서 고장발생 시 SE-SP-01, 2번(12번) 대차에서 고장발생 시 SE-SP-03) 
+ 점검</p>
+<p>● 센서연결 커넥터의 핀 밀림 등 접합여부 점검</p>
+<p>● 센서의 저항치를 측정하여 단선(∞) 또는 단락(0) 여부 확인</p>
+<p>7.49.7 고장수리 및 시험</p>
+<p>● 고장부품을 교체한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2600-T-528</p>
+<p>● 10㎞/h 이상 속도로 10초간 주행시험 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

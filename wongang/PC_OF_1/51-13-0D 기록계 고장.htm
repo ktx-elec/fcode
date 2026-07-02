@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="3.0_39"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>51-13-0D : 기록계 고장</title>
+<meta name="rh-index-keywords" content="51-13-0D"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+
+<p>1.39. 51-13-0D : 기록계 고장<br/>1.39.1. 참고 문서<br/>1) K14-1-U2200-T-011 동력차<br/>2) K14-1-U2200-T-012 동력차 저전압 전기회로 [EC53]<br/>3) K14-1-U2200-T-025 열차 무선통신<br/>4) K14-1-U2200-T-041 견인 및 전기제동<br/>5) K14-1-U2200-T-081 데이터 관리 및 전송<br/>6) K14-1-U2400-T-410 전기장치 전반검수<br/>7) K14-1-U2400-T-450 전반검수 시험<br/>8) K14-1-U2500-T-402 열차진단제어장치<br/>9) K14-1-U2600-T-408 속도연산장치<br/>1.39.2. 회로도</p>
+<p>1.39.3. 블록 다이어그램</p>
+<p>1) 입력 데이터<br/>가) 전원동력차 전원은 기록장치에 전원(BT.MES.ENR)을 공급한다. 연속 전원(BT.PERM.ENR)은 카세트 변경 후 기록장치가 올바르게 작동하는지를 확인하고, 날짜/시간 기능을 저장하고, 50초 경과 후 시기적절하게 기록장치의 전원을 차단하는 데 이용된다.<br/>나) Desk기록장치 운영 모드는 두 개의 전원 신호(전원 투입: MES.ENR, 기록 LP : LP.ENR)에 의해 결정되며 다음 표와 같다.</p>
+<p>다) 속도연산기속도연산기는 기록장치에 두 개의 속도신호(V4.ENR, V5.ENR)를 공급한다. 이들 신호는 구형파 신호로 주파수(Hz)는 80+10× 속도(km/h)이다.<br/>라) LV 회로LV 회로는 32개(EL1-32.ENR)의 디지털 입력 신호를 저장한다. <br/>마) LV 회로(옵션)추가적인 32개(EL33-64.ENR)의 디지털 입력 신호를 저장할 수 있다. 옵션 기능을 사용하기 위해서는 별도의 소프트웨어 및 하드웨어가 추가되어야 한다. <br/>바) 식별 X.ENR (유형+ 번호)코딩 플러그를 명시한다. 동력차 유형과 시리얼 번호는 직접 기록장치 소프트웨어에서 코드화된다. 이 두 가지 파라미터의 구성은 MVA를 통하여 수행되며, 코딩 플러그는 12비트로 디코딩된다. <br/>사) TDCS와의 통신TDCS는 MVB를 통하여 기록될 데이터를 기록 장치에 전송한다. MVB 커넥터는 CJRU 보드의 정면 판넬에 위치한다.<br/>아) PSTK와의 통신PSTK는 TVM.ENR 시리얼 통신을 통해 기록 장치에 PSTK 신호 데이터를 전송한다.<br/>자) ATP(EVC)와의 통신ATP는 ATESS 메모리에 저장될 모든 법적 데이터(juridical data)를 &quot;Profibus&quot;을 통해 전송한다.<br/>2) 처리 기능<br/>가) TDCS와 PSTK는 시리얼 접속에 따라 포맷된 정보가 기록된다.<br/>나) ATP(EVC)는 시리얼 접속을 위해 SUBSET-027에 따라 포맷된 정보가 기록된다.<br/>다) UCEN 보드의 정면에 있는 푸시 버튼으로 ATESS 운전을 설정한다.<br/>라) TDCS와 접속하여 ATESS 운전을 설정한다.<br/>마) 동력차 유형(PC1 or PC2)과 번호(편성번호)를 기록한다.<br/>3) 출력 데이터<br/>가) ATESS 상태기록장치 및 기록장치와 접속된 다른 장비의 상태를 TDCS에 보낸다.<br/>나) K7 상태기록장치는 전원을 켤 때와 K7이 상태를 변경할 때마다 K7 상태를 표시하는 메시지를 TDCS로 전송한다. <br/>다) K7에 기록된 고장 속도K7이 속도기록 시 문제가 발생하였을 때 작동되는 로직 출력 DEF.V.ENR을 제공하도록 요구된다. 기록장치의 작동 시, 고장 출력은 최대 2초 동안 작동한다.<br/>라) 기록장치 고장기록장치는 기록장치의 기능 이상(경고장 또는 중고장)을 표시하는 로직 출력 DEF. ENR을 제공한다.<br/>마) K7 확인 로직 출력은 닫힐 때 80% 이하의 기록율(fill rate)을 가지고 K7이 존재할 때 작동한다.<br/>바) 기록장치 상태기록장치는 유지보수를 위해 정면에 표시기를 설치한다.<br/>사) 유지보수 인터페이스기록장치는 유지보수용 연결단자(MVA.ENR)를 가진다.</p>
+<p>1.39.4. 고장코드 출력 논리식<br/>51-13-0D = 1, if ( /IC_CBREC01 + /IC_CBMMREC + /IC_SWREC01 + (IC_SWREC01 * /IC_CBSIREC1) ) * T3 = 1<br/>1) /IC_CBREC01(0) : Event 기록계 전원공급 CB 트립<br/>2) /IC_CBMMREC(0) : Event기록계 CLOCK 전원공급 CB트립<br/>3) /IC_SWREC01(0) : Event 기록계 스위치 &quot;ON&quot; 위치<br/>4) /IC_CBSIREC1(0) : Event 기록계 고장<br/>5) T3 : 3초 지연<br/>1.39.5. 검지 원칙<br/>기록계(EVENT RECORDER)는 주행시간(ELAPSED TIME), 주행거리 그리고 운행안전에 대한 주요사건(신호정보, 기관사 행동, 동력차 배열)과 속도 연산기에 의해 계산된 속도를 기록하여 전원 투입 후 15초 안에 작동한다.<br/>전원공급 고장이거나, Permanent 전원공급 고장이거나, 기록장치 자체의 고장인 경우, CCU에 EVENT 기록계 전원공급용 CB 정상상태 신호(IC-CBREC01)가 LOW로 입력되거나, Permanent 전원공급인 EVENT 기록계 CLOCK 전원 공급용 CB 정상상태 신호(IC-CBMMREC)가 LOW로 입력되거나, EVENT 기록계 스위치 &quot;ON&quot; 위치 신호(IC-SWREC01) 신호가 HIGH 일 때, EVEN 기록계 시스템 고장검지 신호(IC-CBSIREC1)이 HIGH이면, TDCS는 해당 고장코드를 저장한다.</p>
+<p>1.39.6. 고장의 결과<br/>1) 동력차에 해당 고장이 발생 시 51-13-0D 코드가 저장된다.<br/>2) &quot;속도기록계 고장&quot; 메시지 현시 - DU2<br/>3) 기록계가 동작을 하지 않는다.<br/>4) 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>1.39.7. 진단<br/>1) CB-REC-01의 투입 상태 및 K-BA-01에서 전달되는 입력전원의 상태를 점검한다.<br/>2) CB-MMREC-01의 투입 상태 및 축전지에서 전달되는 입력전원의 상태를 점검한다.<br/>3) CJRU 보드 전면 디스플레이 창에 뜨는 메시지를 확인한다.<br/>4) MVA 소프트웨어로 ATESS 내부 고장기록을 점검한다.<br/>5) CJRU 보드 및 ELEN 보드의 LED &quot;ON&quot; 상태를 점검한다.<br/>1) CJRU 보드 및 ELEN 보드의 점검 및 교환 K14-1-U2500-T-400, K14-1-U2600-T-408<br/>1.39.8. 고장수리 및 시험<br/>1) MVA 소프트웨어로 ATESS 내부 결함 기록을 삭제한다.<br/>1) 아래 항목의 시험을 실시한다. K14-1-U2400-T-450<br/>가) 속도계 및 속도연산장치<br/>나) TSL<br/>2) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+
+</body></html>

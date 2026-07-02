@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="10.0_74"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>55-52-06 : 객차용 인버터(CVCF) 접지고장</title>
+<meta name="rh-index-keywords" content="55-52-06"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+1.66. 55-52-06 : 객차용 인버터(CVCF) 접지고장<br/>1.66.1. 참고 문서<br/>1) K14-1-U2200-T-027 객차 전기회로 [EC03]<br/>2) K14-1-U2200-T-061 보조 전력<br/>3) K14-1-U2400-T-420 공압장치 전반검수<br/>4) K14-1-U2400-T-450 전반검수 시험<br/>5) K14-1-U2500-T-402 열차진단제어장치<br/>6) K14-1-U2600-T-202 인버터<br/>1.66.2. 회로도 <br/> <br/> <p></p>
+<p><br/>1.66.3. 회로도 <br/> <br/> </p>
+<p><br/>1.66.4. 블록 다이어그램</p>
+<p>1.66.5. 고장코드 출력 논리식<br/>55-52-06 = 1, if IV_ER01 * T1 = 1<br/>1) IV_ER01(1) : CVCF 접지고장<br/>2) T1 : 1초 지연</p>
+<p>1.66.6. 검지 원칙<br/>객실 인버터(CVCF)에 접지고장이 생긴 경우 객실 인버터 CONTROL UNIT 내부 접점 SPR2R을 통하여 해당 객차의 VCU로 IV-ER01 신호가 HIGH로 인가되면, TDCS는 해당 고장코드를 저장한다.</p>
+<p>1.66.7. 고장의 결과<br/>1) 객차에 해당 고장이 발생 시 55-52-06 코드가 저장된다.<br/>2) &quot;객차용 인버터 접지고장&quot; 메시지 현시 - DU2<br/>3) 객차 CVCF가 동작이 정지된다.<br/>4) 발생 위치 : T3, T5 (중련 편성시 T13, T15)</p>
+<p>1.66.8. 진단<br/>1) 인버터 정지여부 확인<br/>2) 440U, 440V, 440W 선 접지여부 점검<br/>1.66.9. 고장수리 및 시험<br/>1) 접지를 수리하거나 고장부품을 교체한다. K14-1-U2600-T-202<br/>2) 아래의 항목에 대한 시험을 실시한다. K14-1-U2400-T-450<br/>가) 객차 인버터 연장급전 시험<br/>나) 주변압기 냉각송풍 및 오일펌프 작동 시험<br/>다) 견인 시험<br/>1) 수리 후 동일 고장 발생여부를 확인한다.</p>
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

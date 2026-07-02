@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="8.0_233"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/emu260/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>54-31-38: 제어전원 고장</title>
+<meta name="rh-index-keywords" content="54-31-38"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-이음 고장코드">
+        <span>KTX-이음 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+
+<p>1.26. 54-31-38: 제어전원 고장<br/>1.26.1. 회로도</p>
+<p>1.26.2. 블록 다이아그램</p>
+<p>1.26.3. 고장검지 로직<br/>54-31-38 = 1 if /CI_COM_FLT * CPS_FT * T1 = 1<br/>1) CI_COM_FLT(1) : C/I 통신 고장<br/>2) CPS_FT(1) : 제어전원 고장<br/>3) T1 : 1초 지연</p>
+<p>1.26.4. 검지원칙<br/>제어전원 저전압 고장은 제어기 유니트에서 사용되는 전자부품의 동작 전압이 보장되도록 설정한다.<br/>제어기에 장착된 SEN BOARD에서 P5(5V, 설정치 4.75V), P15(15V, 설정치 13.5V), N15(-15V, 설정치 -13.5V), P24(24V,설정치 22.8V), N24(-24V, 설정치 –22.8V), P100(100V, 설정치 66V)를 모니터링 하여 설정치 이하로 전압이 인가될 경우 저전압 고장을 검지한다.</p>
+<p>1.26.5. 고장의 결과<br/>주변환장치 에서는 경고장으로 처리하여 자동 재기동 실시<br/>1) 고장 발생 시점에 대한 FAULT EVENT 및 FAULT TRACE DATA 기록 후 3분 2회 고장 시 TCMS로 전송<br/>2) 컨버터 및 인버터 Gate 차단하고 주 접촉기(K-MK)를 개방(OPEN) 시킨다.<br/>3) 주변환장치 에서는 자동 재기동을 실시<br/>4) 자동 재기동을 실시 후 3분내 3회 이상 고장 발생 시 중고장으로 처리<br/>5) 중고장이 발생할 경우 주변환장치 제어기 상부 인터페이스 유니트(Interface Unit)상 FAULT LED (RED)가 점등된다.<br/>6) 주변환장치 제어기 상부 인터페이스 유니트(Interface Unit)상 RUN LED(Green)가 소등된다.</p>
+<p>1.26.6. 진단<br/>1) FAULT TRACE DATA를 검토하여 관련 전압 변동 등의 외부요인이 없는지 파악한다.<br/>2) PWR BOARD 점검<br/>3) SPW BOARD 점검<br/>4) SEM BOARD 점검<br/>5) IDSP 점검</p>
+<p>1.26.7. 고장수리 및 시험<br/>진단 결과에 따라 필요시 해당 부분을 수정 보완 작업을 실시한 후 아래 순서에 의하여 확인 시험을 실시한다.<br/>1) 주변환장치 제어 전원 인가 후 제어전원 고장 해제 확인(운전석 모니터)<br/>2) 주변환장치 제어기 상부 인터페이스 유니트(Interface Unit)상 FAULT LED(RED)가 소등되는지 확인한다.<br/>3) 주변환장치 제어기 상부 인터페이스 유니트(Interface Unit)상 RUN LED(Green)가 점등되는지 확인한다.<br/>4) 단독 제동시험 및 견인 시험 K20-5-U2400-HQ-T-301<br/>5) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+</body></html>

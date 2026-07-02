@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="1.0_1"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>D1-12-09 : 신호장치 고장에 의한 비상제동 체결</title>
+<meta name="rh-index-keywords" content="D1-12-09"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+<p>1.1. D1-12-09 : 신호장치 고장에 의한 비상제동 체결<br/>1.1.1. 참고 문서<br/>1) K14-1-U2200-T-011 동력차<br/>2) K14-1-U2200-T-012 동력차 저전압 전기회로 [EC58, EC59]<br/>3) K14-1-U2200-T-025 열차 무선통신<br/>4) K14-1-U2200-T-041 견인 및 전기제동<br/>5) K14-1-U2200-T-081 데이터 관리 및 전송<br/>6) K14-1-U2400-T-410 전기장치 전반검수<br/>7) K14-1-U2400-T-450 전반검수 시험<br/>8) K14-1-U2500-T-402 열차진단제어장치<br/>9) K14-1-U2600-T-403 신호장치 및 센서<br/>1.1.2. 회로도 <br/> <br/> </p>
+<p>1.1.3. 회로도 <br/> <br/> </p>
+<p>1.1.4. 블록 다이어그램</p>
+<p><br/>그림 1. 신호장치와 차량간의 인터페이스</p>
+<p>그림 2. 정보 인터페이스</p>
+<p><br/>1) 하기 고장코드 관련 블록 다이어그램 참조<br/>가) 휠 센서 및 레이더 관련 : 51-12-15<br/>나) BTM 및 BTM 안테나 관련 : 51-12-22<br/>다) DMI(MMI) 관련 : 51-12-2A<br/>라) PSTK(MTORE) 관련 : 51-12-2F<br/>마) EVC MVB BOX 관련 : 51-12-30<br/>바) TVM 2G/BSP 센서 관련 : 51-12-37</p>
+<p>1.1.5. 고장코드 출력 논리식<br/>D1-12-09 = 1, if<br/>((/IC_RPSTK01+/IC_RPSTK02)*/(IC_REB01+IC_REB11))*(IC_SWPSTKA01+IC_SWPSTKB01)*PSTK_INIT_OK*(PSTK_EVCMODE_F+PSTK_CSD_STATE_F)*SB_KEY_ON*/PSTK_EB_TEST*/((PSTK_BTM_A1_STATE_F*PSTK_BTM_B1_STATE_F)+(PSTK_EVC_ANTENA_1_STATE_F*PSTK_EVC_ANTENA_2_STATE_F))*T5 = 1<br/>1) IC_RPSTK01(0) : PSTK 비상제동1<br/>2) IC_RPSTK02(0) : PSTK 비상제동2<br/>3) IC_REB01(0) : 비상제동<br/>4) IC_REB11(0) : 비상제동<br/>5) IC_SWPSTKA01(1) : PSTK SW &quot;ON&quot; <br/>6) IC_SWPSTKB01(1) : PSTK SW &quot;ON&quot; <br/>7) PSTK_INIT_OK(1) : PSTK 초기화 완료상태<br/>8) PSTK_EVCMODE_F(1) : PSTK 시스템 고장1<br/>9) PSTK_CSD_STATE_F(1) : PSTK 시스템 고장2<br/>10) SB_KEY_ON(1) : SB 투입 동력차<br/>11) PSTK_EB_TEST(1) : PSTK EB 시험 진행 중<br/>12) PSTK_BTM_A1_STATE_F(1) : PSTK BTM A1 고장<br/>13) PSTK_BTM_B1_STATE_F(1) : PSTK BTM B1 고장<br/>14) PSTK_EVC_ANTENA_1_STATE_F(1) : PSTK Antenna1 고장<br/>15) PSTK_EVC_ANTENA_2_STATE_F(1) : PSTK Antenna2 고장<br/>16) T5 : 5초 지연<br/>1.1.6. 검지 원칙<br/>SB가 투입된 동력차의 차상 신호장치가 초기화 완료상태이고, 차상신호장치 차단 스위치가 1/2 &quot;OFF&quot; 위치에 있지 않으며, 신호장치에 의한 비상제동 시험이 아닌 상태에서 아래와 같은 조건에 의해 비상제동이 체결된 경우가 5초 이상 지속되면 고장으로 검지한다.<br/>1) 차상신호장치 시스템 고장1<br/>2) 차상신호장치 시스템 고장2<br/>3) 차상신호장치 BTM A/B 두 채널 모두 고장<br/>4) 차상신호장치 EVC 안테나 1/2 두 채널 모두 고장</p>
+<p>1.1.7. 고장의 결과<br/>1) 동력차에 해당 고장이 발생 시 D1-12-09 코드가 저장된다.<br/>2) &quot;차상신호장치 고장에 의한 비상제동 체결&quot; 메시지가 현시된다. - DU2<br/>3) EB 표시등 점등 - DU1<br/>4) PSTK 표시등 점등 - DU2<br/>5) 차량에 비상제동이 체결된다. <br/>6) PSTK-A 랙 및 B 랙에서 중고장이 발생한다.<br/>7) 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>1.1.8. 진단<br/>1) 신호장치 구성품간 연결 상태 점검 K14-1-U2500-T-407<br/>1) CB-PSTKC1-01, CB-PSTKC2-01의 트립 여부 점검<br/>2) 트립 된 차단기를 원위치 하여 시스템을 Reset 하여 복귀가 안 되면 고장부품을 교체하여야 한다. <br/>가) 신호장치 구성품 관련 문제일 경우 K14-1-U2600-T-403 문서 참조<br/>가) 고장코드 91-12-08, 51-12-05, 51-12-07, 51-12-13, 51-12-14, 51-12-22, 51-12-23, 51-12-26, 51-12-27이 존재할 가능성이 있으니 연계하여 점검한다.<br/>1.1.9. 고장수리 및 시험<br/>1) 고장부품을 교체한다. K14-1-U2600-T-403<br/>1) 필요시, 아래의 시험을 실시한다. <br/>2) ATS/ATC/ATP 시험 K14-1-U2400-T-450<br/>2) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

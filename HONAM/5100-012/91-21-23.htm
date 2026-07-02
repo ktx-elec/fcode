@@ -1,0 +1,100 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>91-21-23 : 팬터그래프 제어기 통신고장(팬터그래프 제어유니트(EPCU) MVB 통신고장)</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "2.0_27";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-012 동력차 주요 보완 고장(MCF)" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>91-21-23 : 팬터그래프 제어기 통신고장(팬터그래프 제어유니트(EPCU) MVB 통신고장)</h1>
+<p>7.27 91-21-23 : 팬터그래프 제어기 통신고장(팬터그래프 제어유니트(EPCU) <a href="javascript:TextPopup(this)" id="HotSpot23502" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot23502', 'POPUP23502');
+//]]></script><span class="glosstext" id="POPUP23502" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> 통신고장)</p>
+<p>7.27.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC07]</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-071 &#160;&#160;공압 설비</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2500-T-600 &#160;&#160;팬터그래프</p>
+<p>● K3-1-U2600-T-600 &#160;&#160;팬터그래프</p>
+<p>● KII-1-U3100-T-034 &#160;팬터그래프 유지보수 소프트웨어</p>
+<p>7.27.2 회로도</p>
+<p>7.27.3 블록 다이어그램</p>
+<p>7.27.4 고장코드 출력 논리식</p>
+<p>91-21-23 = 1, if &#160;I-d_com_tcms * T2 = 1</p>
+<p>● I-d_com_tcms : 팬터그래프 제어유니트(EPCU) <a href="javascript:TextPopup(this)" id="HotSpot33666" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot33666', 'POPUP33666');
+//]]></script><span class="glosstext" id="POPUP33666" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> 통신고장</p>
+<p>● act_detect_def_tcms : TDCS의 고장정보 수신</p>
+<p>● T2 : 2초 지연</p>
+<p>7.27.5 검지 원칙</p>
+<p>EPCU 3초 이상 TDCS로부터 watch dog 수신을 받지 못할 때 &quot;l_d_com_tcms&quot;가 1일 
+ 경우, EPCU는 기동 후 90초 후에 검사를 시작한다. </p>
+<p>시간경과를 마쳤을 때 &quot;act_detect_def_tcms&quot;의 기능이 1로 돌아 올 때</p>
+<p>7.27.6 고장의 결과</p>
+<p>● 팬터그래프의 압력은 백업압력에 의해 자동으로 하강하지 않는다.</p>
+<p>7.27.7 진단 </p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot51037" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot51037', 'POPUP51037');
+//]]></script><span class="glosstext" id="POPUP51037" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> 케이블 및 커넥터 정병류 확인</p>
+<p>● TDCS가 작동중인지 확인</p>
+<p>● NSDB의 버전이 올바른지 확인</p>
+<p>7.27.8 고장수리 및 시험</p>
+<p>● EPCU의 수리 후 재조립 시 팬터그래프와 캘리브레이션 진행</p>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="7.0_13"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/emu260/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>D4-31-39: 주변환장치(CI) 접지고장</title>
+<meta name="rh-index-keywords" content="D4-31-39"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-이음 고장코드">
+        <span>KTX-이음 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+1.12. D4-31-39: 주변환장치(CI) 접지고장<br/>1.12.1. 회로도<p></p>
+<p>1.12.2. 블록 다이아그램</p>
+<p>1.12.3. 고장검지 로직<br/>D1-23-07 = 1 if (IV_RERFA01 + CI_AC_LGD_FT) * /CAR_COM_FLT * T2 = 1<br/>1) IV_RERFA01(1) : 주변환장치(CI) 접지<br/>2) CAR_COM_FLT(1) : 해당 차량 통신 고장<br/>3) CI_AC_LGD_FT(1) : AC 라인 접지고장<br/>4) T2 : 2초 지연</p>
+<p>1.12.4. 검지원칙<br/>주변환장치가 동작 중에 고압부와 접지 사이에 누설이 발생하면 접지 계전기가 동작하여 LGD 고장이 검지된다. 접지고장이 DC 접지고장(LGDF_DC)인 경우, CB4 차단기만 동작시켜 고장 발생된 주변환장치는 격리된다. AC 접지고장(LGDF_AC)인 경우, CB4 차단 및 릴레이를 동작시켜 고장 발생된 주변환장치는 격리되고 릴레이 동작 접점신호는 차량으로 전송되어 주회로차단기(MCB) 및 25kV 차단스위치(ISW-HV-01)를 개방시킨다.</p>
+<p>1.12.5. 고장의 결과<br/>주변환장치(CI)에서는 중고장으로 처리하여 격리신호를 차량으로 전송<br/>1) 고장 발생 시점에 대한 FAULT EVENT 및 FAULT TRACE DATA 기록<br/>2) 컨버터 및 인버터 Gate 차단하고, 주 접촉기를 개방(OPEN)시킨다.<br/>3) 주변환장치 격리신호를 차량으로 전송<br/>4) 주변환장치 제어기 상부 인터페이스 유니트(Interface Unit)상 FAULT LED(RED) 및 ISO LED (Yellow)가 점등된다.<br/>5) 주변환장치 제어기 상부 인터페이스 유니트(Interface Unit)상 RUN LED(Green)가 소등된다.</p>
+<p>1.12.6. 진단<br/>1) FAULT TRACE DATA를 검토하여 관련 전압 변동 등의 외부요인이 없는지 파악한다.<br/>2) 접지 계전기인 R-CIEA-01 점검<br/>3) 접지 계전기인 R-CIEA-02 점검<br/>4) DIN2 BOARD의 커넥터 점검(핀 No. : D28, Z28)<br/>5) DIN2 BOARD 점검</p>
+<p>1.12.7. 고장수리 및 시험<br/>진단 결과에 따라 필요 시 해당 부분을 수정 보완 작업을 실시한 후 아래 순서에 의하여 확인 시험을 실시한다.<br/>1) 주변환장치 제어 전원 인가 후 CI 내부접지 고장 해제 확인(운전석 모니터)<br/>2) 주변환장치 제어기 상부 인터페이스 유니트상 FAULT LED(RED)가 소등되는지 확인한다.<br/>3) 주변환장치 제어기 상부 인터페이스 유니트상 RUN LED(Green)가 점등되는지 확인한다.<br/>4) 단독 제동시험 및 견인시험 K20-5-U2400-HQ-T-302<br/>5) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+</body></html>

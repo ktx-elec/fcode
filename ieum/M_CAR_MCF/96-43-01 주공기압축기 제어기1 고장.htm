@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="6.0_24"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/emu260/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>96-43-01: 주공기압축기 제어기1 고장</title>
+<meta name="rh-index-keywords" content="96-43-01"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-이음 고장코드">
+        <span>KTX-이음 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+<p>1.24. 96-43-01: 주공기압축기 제어기1 고장<br/>1.24.1. 회로도</p>
+<p><br/>1.24.2. 블록 다이아그램</p>
+<p>1.24.3. 고장검지 로직<br/>96-43-01 = 1 if IV_CMSB1FA * T2 = 1<br/>1) IV_CMSB1FA(1) : 주공기압축기 제어기1 고장<br/>2) T2 : 2초 지연</p>
+<p>1.24.4. 검지원칙<br/>주공기압축기 제어기1 정상조건에서 670V 정상신호가 인가되면 기동 CONTACTOR ACHK 제어용 신호를 출력하고 이후, 초기 충전전압 정상이 검지되면, LINE CONTACTOR ALK 제어용 신호를 출력하고, 기동 CONTACTOR 제어용 신호를 &quot;OFF&quot; 시킨다. 단 기동 CONTACTOR 제어용 신호 출력 1초 후, 초기 충전 전압이 620V 이상 검지되지 않으면, 기동회로 이상으로 검지하여 인버터 제어를 중지하고 기동 CONTACTOR 제어용 신호를 &quot;OFF&quot; 시킨다.<br/>주공기압축기 제어기1 1에 고장이 발생하면 주공기압축기 제어기1의 OUTPUT SIGNAL 모듈에서 고장 신호가 출력되어 R-MJF-01 릴레이를 여자 시키고, CCU는 3초 동안 이 고장신호(IC-RMJF01)를 인지하면, 해당 고장코드를 저장한다.<br/>참고로, TCMS에 의해 주공기압축기를 제어할 경우 아래와 같이 고장에 대한 처리를 한다. <br/>1) 1대 이상의 주공기압축기 비정상(IC-INVOK01 = 0 또는 IC-INVOK02 = 0)의 경우에는 정상인 주공기압축기 전체를 기동제어 한다. <br/>2) 1대 이상의 주공기압축기 과온(IC-RTHCP01 = 1 또는 IC-RTHCP02 = 1)의 경우에는 정상인 주공기압축기 전체를 기동제어 한다.</p>
+<p>1.24.5. 고장의 결과<br/>1) 해당 고장이 발생 시 96-43-01 코드가 저장된다.<br/>2) &quot;주 공기압축기 제어기1 고장&quot; 메시지 현시 - DU2<br/>3) 발생 위치 : 객차3, 객차4 (중련 편성 시 객차3, 객차4, 객차9, 객차10)</p>
+<p>1.24.6. 진단<br/>1) 주공기압축기 1번이 정지되었는지 점검한다.<br/>2) 제어기1 제어 전압 CB-COINV-01의 투입 상태 및 공급 전압을 점검한다.<br/>3) R-MV-01 또는 R-MV-02 릴레이의 여자 상태 및 관련 보조접점의 &quot;ON&quot; 여부를 점검한다.<br/>1) 제어기1 입력 고전압 퓨즈 FU-AFU-01의 융단 여부를 점검한다.R-CP-03 릴레이의 여자 상태 및 주공기압축기 제어기1 관련 접점 상태와 배선 상태를 점검한다.<br/>4) 주공기압축기 1번 모터 M-CP-01의 권선의 절연 상태를 점검한다.<br/>5) R-MJF-01 계전기 여자 되었는지 점검한다.</p>
+<p>1.24.7. 고장수리 및 시험<br/>1) 고장부품을 교체한다. <br/>2) 견인 시험 <br/>1) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+</body></html>

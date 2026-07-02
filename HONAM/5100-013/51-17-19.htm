@@ -1,0 +1,108 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>51-17-19 : 운전실 배전반 송풍기 고장 3</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "3.0_77";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-013 동력차 기타 고장(OF) - 1/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>51-17-19 : 운전실 배전반 송풍기 고장 3</h1>
+<p>7.77 51-17-19 : 운전실 배전반 송풍기 고장 3</p>
+<p>7.77.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC64]</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>7.77.2 회로도</p>
+<p>7.77.3 고장코드 출력 논리식</p>
+<p>51-17-19 = 1, if /<a href="javascript:TextPopup(this)" id="HotSpot13856" class="glossterm">IC-VTCC03</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot13856', 'POPUP13856');
+//]]></script><span class="glosstext" id="POPUP13856" style="display: none;"> [CCU 입출력 신호]CAB CUBICLE 냉각용 팬 3 동작 ON</span> * T3 = 1</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot36888" class="glossterm">IC-VTCC03</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot36888', 'POPUP36888');
+//]]></script><span class="glosstext" id="POPUP36888" style="display: none;"> [CCU 입출력 신호]CAB CUBICLE 냉각용 팬 3 동작 ON</span>(0) : 송풍기전원 차단</p>
+<p>● T3 : 3초 지연</p>
+<p>7.77.4 검지 원칙</p>
+<p>축전지의 전원이 K-BA-01을 통하여 동력차에 공급되는 즉시 CB-CCVT-03에 연결된 6개의 팬이 운전실 배전반을 환기 
+ 시킨다. 이때 환기용 팬 그룹3 작동 상태는 CCU에 IC-VTCC03의 신호가 HIGH로 입력되어, TDCS는 환기 장치가 
+ 적절하게 작동되는지 모니터링 한다.</p>
+<p>입력 신호 IC-VTCC03의 상태가 3초 이상 LOW로 바뀌면 (/<a href="javascript:TextPopup(this)" id="HotSpot41695" class="glossterm">IC-VTCC03</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot41695', 'POPUP41695');
+//]]></script><span class="glosstext" id="POPUP41695" style="display: none;"> [CCU 입출력 신호]CAB CUBICLE 냉각용 팬 3 동작 ON</span> = 1), 운전실 배전반 환기용 팬 
+ 그룹3의 고장정보가 TDCS로 전송되고 해당 고장코드가 저장된다.</p>
+<p>7.77.5 고장의 결과</p>
+<p>● 동력차에 해당 고장이 발생 시 51-17-19 코드가 저장된다.</p>
+<p>● &quot;운전실 배전반 송풍기 3 고장&quot; 메시지 현시 - DU2</p>
+<p>● 운전실 배전반 송풍기 3의 전원이 공급되지 않거나 송풍기가 고장이다.</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.77.6 진단 </p>
+<p>● CB-CCVT-03의 투입 상태 및 입력 전압을 점검한다.</p>
+<p>● R-CVT1-AC 저항의 소손 및 저항값을 점검한다.</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot10284" class="glossterm">FN-CVT-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot10284', 'POPUP10284');
+//]]></script><span class="glosstext" id="POPUP10284" style="display: none;"> [운전실 배전반]Cab Cubicle Vent Fan 01</span> ~ 06 회전불량 송풍기 점검하고 한 개의 불량품 발견 시, 6개 모두 송풍랙 단위로 교환한다.</p>
+<p>● 송풍기 회전에 간섭을 주는 장애물이 있는지 점검한다.</p>
+<p>● 송풍기 전원 공급 회로의 접지 상태를 점검한다.</p>
+<p>● ZD-MVT-AC 단락여부를 점검한다.</p>
+<p>● C-CVT-01 ~ C-CVT-06의 소손 여부를 점검하고, 한 개의 불량품 발견 시, 6개 모두 송풍랙 단위로 교환한다.</p>
+<p>● R-CVT-01 ~ R-CVT-06 저항의 소손 및 저항값을 점검하고, 한 개의 불량품 발견 시, 6개 모두 송풍랙 단위로 
+ 교환한다.</p>
+<p>7.77.7 고장수리 및 시험</p>
+<p>● 고장부품을 교체한다.</p>
+<p>● 정상적인 환기 동작을 점검한다.</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

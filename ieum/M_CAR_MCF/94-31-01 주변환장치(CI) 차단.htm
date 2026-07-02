@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="6.0_19"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/emu260/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>94-31-01: 주변환장치(CI) 차단</title>
+<meta name="rh-index-keywords" content="94-31-01"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-이음 고장코드">
+        <span>KTX-이음 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+<p>1.19. 94-31-01: 주변환장치(CI) 차단<br/>1.19.1. 회로도</p>
+<p>1.19.2. 블록 다이아그램</p>
+<p><br/>1.19.3. 고장검지 로직<br/>94-31-01 = 1 if (IV_CIISOLATION + MAJOR_FT + /IV_CIOK) * /MB_FIR * /VTI_FT * /OilPump_FT * /TR_OT_FT * /CS_Fan_FT * /AC_LGD_FT * T5 = 1<br/>1) IV_CIISOLATION(1) : 주변환장치(CI) 격리<br/>2) MB_FIR(1) : 화재발생 고장<br/>3) VTI_FT(1) : 냉각팬구동 인버터고장<br/>4) OilPump_FT(1) : 변압기 오일펌프 고장<br/>5) TR_OT_FT(1) : 변압기 과온 고장<br/>6) CS_Fan_FT(1) ; 수냉각장치 냉각팬 2개 고장<br/>7) MAJOR_FT(1) : CI 중고장 상태<br/>8) AC_LGD_FT(1) : AC 라인 접지고장<br/>9) IV_CIOK(1) : 주변환장치(CI) 정상<br/>10) T3 : 5초 지연</p>
+<p>1.19.4. 검지원칙<br/>주변환장치가 차단된 경우 주변환장치는 차단정보(IV_CIISOLATION)를 출력하고, TCMS는 이를 읽어 주변환장치의 차단고장을 검지한다. <br/>1) 주변환장치 열검지 고장<br/>2) 냉각팬용 인버터 고장<br/>3) 주변압기 오일펌프 고장<br/>4) 주변압기 150도 과온 고장<br/>5) 수냉각장치 냉각팬 2개 고장<br/>6) 주변환장치 AC 접지고장</p>
+<p>주변환장치 에서 IV_CIISOLATIO 주변환장치 차단신호가 CCU로 인가 시, TCMS는 해당 고장코드를 저장한다.<br/>아래와 같은 조건에서 주변환장치는 차단된다.<br/>1) CONVERTER/INVERTER 중고장 발생 시<br/>2) VENTILATION INVERTER 고장 검지 시<br/>3) 주변환장치 강제차단 스위치 취급신호 인가 시<br/>4) 주변압기 과온 150℃ 신호 인가 시<br/>5) 주변압기 오일펌프 고장 시<br/>6) 운행 방향(전/후진 신호) 제어 신호 오류로 차단 시<br/>7) 운전 모드(견인/제동 신호) 제어 신호 오류로 차단 시<br/>8) 접지사고 검지 시<br/>9) 주변환장치 내부 화재검지장치에 의한 열감지 시</p>
+<p>1.19.5. 고장의 결과<br/>1) 동력차에 해당 고장이 발생 시 94-31-01 코드가 저장된다.<br/>2) &quot;주변환장치 차단&quot; 메시지 현시 - DU2<br/>3) 주변환장치 상태 적색 현시 - DU1<br/>4) 견인력차단 램프 점등 - DU1<br/>5) 발생 위치 : M’1, M1, M2, M’2 <br/>1.19.6. 진단<br/>1) 주변환장치 정지 - DU1에 적색으로 상태표시<br/>2) DU2 화면에 고장 메시지 확인 후 TCMS 운행기록 분석<br/>3) 주변환장치 IV_CIISOLATION 신호추적<br/>4) 모니터링 프로그램 TD Viewer를 이용하여 Trace Data 점검</p>
+<p>1.19.7. 고장수리 및 시험<br/>1) 필요시, 고장부품을 교체한다. K20-2-U2600-HQ-T-104<br/>2) 필요시, 다음 항목의 시험을 추가한다. K20-5-U2400-HQ-T-301<br/>가) 단독 제동 시험<br/>나) 견인 시험<br/>3) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+</body></html>

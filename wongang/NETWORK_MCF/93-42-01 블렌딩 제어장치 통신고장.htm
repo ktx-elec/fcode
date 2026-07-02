@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="5.0_7"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>93-42-01 : 블렌딩 제어장치 통신고장</title>
+<meta name="rh-index-keywords" content="93-42-01"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+<p>1.7. 93-42-01 : 블렌딩 제어장치 통신고장<br/>1.7.1. 참고 문서<br/>1) K14-1-U2200-T-012 동력차 저전압 전기회로 [EC40, EC41, EC70]<br/>2) K14-1-U2200-T-025 열차 무선통신<br/>3) K14-1-U2400-T-410 전기장치 전반검수<br/>4) K14-1-U2400-T-450 전반검수 시험<br/>5) K14-1-U2500-T-402 열차진단제어장치<br/>6) K14-1-U2600-T-524 제동블렌딩 장치 <br/>7) K14-1-U2600-T-631 제동제어 작동장치<br/>1.7.2. 회로도 <br/> <br/> </p>
+<p><br/>1.7.3. 회로도 <br/> <br/> </p>
+<p><br/>1.7.4. 블록 다이어그램</p>
+<p><br/>1.7.5. 고장코드 출력 논리식<br/>93-42-01 = 1, if (SB_KEY_ON * T90) * IC_BBCUOKx * BBCUx_COMFLT * T5 = 1<br/>1) SB_KEY_ON(1) : SB투입 동력차<br/>2) IC_BBCUOKx(1) : BBCUx 정상상태, IC_BBCUOK01, IC_BBCUOK02<br/>3) BBCUx_COMFLT(1) : BBCUx와 5초 이상 통신 비정상인 상태<br/>4) Tx : x초 지연<br/>1.7.6. 검지 원칙<br/>SB가 투입된 동력차에서 전원 투입 직후 90초 이후부터 검지를 시작한다. 통신 시 BBCUx 장치로부터 통신 확인용 내부 신호가 일정시간(5초) 동안 변하지 않는 조건이 5초 동안 지속되면, 통신 이상으로 간주하여 해당 통신 고장 코드를 발생한다.</p>
+<p>1.7.7. 고장의 결과<br/>1) 해당 고장이 발생 시 93-41-01 코드가 저장된다.<br/>2) &quot;블렌딩 제어장치 통신고장&quot; 현시 - DU2<br/>3) 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>1.7.8. 진단 <br/>1) 해당 차량의 BBCU 장치의 이상 유무를 점검한다. <br/>2) 해당 차량의 BBCU 장치의 입력 전압을 점검한다.<br/>3) 해당 차량의 BBCU MVB NETWORK MODULE을 점검한다.<br/>4) 해당 차량의 BBCU 장치의 MVB 통신 연결 부위의 결합 상태를 점검한다.<br/>5) ATESS 와 BBCU1 사이, 그리고 BBCU1 과 BBCU2, 또는 BBCU2 와 MB1 사이의 통신 케이블 배선 상태를 점검한다. <br/>6) 해당 차량의 BBCU 장치의 통신보드에서 ST, LA or LB LED가 점등되어있는지 육안 확인한다.<br/>7) 해당 차량의 CCU 장치 PS72V 카드의 LED &quot;ON&quot; 상태를 점검한다.<br/>8) 해당 차량의 CCU 장치 VCPU2 카드의 RUN LED &quot;ON&quot; 상태를 점검한다.<br/>9) 해당 차량 CCU 장치의 VGW 카드 전면에 있는 MVB 관련 LED &quot;ON&quot; 상태를 점검한다. <br/>가) PWR(점등), VME(고속 깜빡임), RUN(점등)<br/>나) WTB : LA 와 LB(고속 깜빡임), ST(점등), MF(SB 투입 동력차_고속 깜빡임, 기타 동력차_소등)<br/>가) MVB : LA 와 LB(고속 깜빡임), ST(점등), MF(고속 깜빡임) K14-1-U2500-T-402</p>
+<p><br/>① ST - WTB or MVB의 상태를 의미하며 정상적일 경우 점등되어 있다.<br/>② MF - WTB or MVB의 Master 상태를 의미하며 Master Mode로 세팅되었을 경우에만 고속으로 깜빡인다.<br/>③ LA, LB - WTB 또는 MVB의 상태를 나타내며 항상 혹은 번갈아 깜빡일 수 있다.</p>
+<p>10) MVB Tester를 이용하여 통신의 상태를 점검한다. KII-1-U3100-T-208</p>
+<p>MVB 통신점검 방법TDCS의 차량내 주요장치의 MVB 통신 이상이 발생했을 경우 아래 [그림 13]와 같이 CCU/VCU를 기준으로 MVB 통신장치 순서에 따라 하나하나 종단처리를 해가면서 통신파형을 오실로스코프로 확인하여 통신케이블 커넥터 작업상태, 케이블 접지상태, 케이블 뒤바뀜 등을 확인한다.[그림 14]과 같은 구형파가 나오면 정상적인 파형으로 판단한다. 케이블의 접촉이 불량하여 통신이 불안정할 때는 노이즈 파형이 발생하게 된다.</p>
+<p>그림 3. MVB 통신 점검순서</p>
+<p>그림 11. 정상적인 MVB 통신 구형파형<br/>1.7.9. 고장수리 및 시험<br/>1) 고장부품을 교체한다. K14-1-U2600-T-524<br/>2) 제동장치 시험 K14-1-U2400-T-450<br/>3) 견인시험 K14-1-U2400-T-450<br/>1) 수리 후 동일 고장 발생여부를 확인한다.</p>
+
+
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+
+</body></html>

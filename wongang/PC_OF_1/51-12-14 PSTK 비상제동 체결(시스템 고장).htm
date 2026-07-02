@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="3.0_6"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>51-12-14 : PSTK 비상제동 체결(시스템 고장)</title>
+<meta name="rh-index-keywords" content="51-12-14"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+<p>1.6. 51-12-14 : PSTK 비상제동 체결(시스템 고장)<br/>1.6.1. 참고 문서<br/>1) K14-1-U2200-T-011 동력차<br/>2) K14-1-U2200-T-012 동력차 저전압 전기회로 [EC36]<br/>3) K14-1-U2200-T-025 열차 무선통신<br/>4) K14-1-U2200-T-081 데이터 관리 및 전송<br/>5) K14-1-U2400-T-410 전기장치 전반검수<br/>6) K14-1-U2400-T-450 전반검수 시험<br/>7) K14-1-U2500-T-402 열차진단제어장치<br/>8) K14-1-U2500-T-403 신호장치 및 신호현시장치<br/>9) K14-1-U2600-T-403 신호장치 및 센서<br/>1.6.2. 회로도</p>
+<p>1.6.3. 블록 다이어그램</p>
+<p><br/>1) 하기 고장코드 관련 블록 다이어그램 참조<br/>가) 휠 센서 및 레이더 관련 : 51-12-15<br/>나) BTM 및 BTM 안테나 관련 : 51-12-22<br/>다) DMI(MMI) 관련 : 51-12-2A<br/>라) PSTK(MTORE) 관련 : 51-12-2F<br/>마) EVC MVB BOX 관련 : 51-12-30<br/>바) TVM 2G/BSP 센서 관련 : 51-12-37<br/>1.6.4. 고장코드 출력 논리식<br/>51-12-14 = 1, if PSTK_RELCV_MAJOR_F * T2<br/>1) PSTK_RELCV_MAJOR_F(1) : PSTK가 시스템 중고장 상태를 MVB로 전송한 정보<br/>2) T2 : 2초 지연</p>
+<p>IF MVB(RELCV = 3), THEN PSTK_RELCV_MAJOR_F = 1<br/>1) RELCV : 비상제동 차량 릴레이 재확인 내부 변수<br/>0 : 비상 제동 OK<br/>1 : 비상 제동 경고장<br/>2 : 비상 제동 중고장<br/>3 : 비상 제동 시스템 고장</p>
+<p>1.6.5. 검지 원칙 <br/>ATS, ATC, ATP 장치에서 비상 제동 신호(RFU)를 주고 열차의 실제 비상제동 라인을 구동하는 비상 제동 릴레이(R-EB-01) 및 (R-EB-02)의 상태 정보(RELCV1), (RELCV2)를 차량으로부터 재차 확인 받는다. <br/>신호장치에 의한 비상제동 인가가 출력되는 상황에서 (RELCV1), (RELCV2)의 두신호가 모두 비상제동 인가됨을 인지하지 않을 때 비상제동 체결 시스템의 고장을 검지하고, RELCV 변수가 3이 되어 통신으로 TDCS로 전송되고, TDCS는 고장코드 51-12-14를 기록한다.</p>
+<p>1.6.6. 고장의 결과<br/>1) 차량 비상 제동 릴레이(R-EB-01) 및 (R-EB-02)의 작동상태의 재확인 시 시스템고장이 검지<br/>2) 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>1.6.7. 진단 <br/>1) PSTK와 차량 장치와의 배선 상태를 점검한다.<br/>2) 관련 신호장치 구성품간 연결 상태 점검<br/>3) 신호장치에 의한 비상제동 체결여부 확인<br/>1) PSTK-A, PSTK-B 모듈 상태를 점검 K14-1-U2500-T-403<br/>4) PC-SAM S/W를 이용하여 Mid file을 다운 받아 고장원인을 분석한다.<br/>2) 신호장치 구성품 관련 문제일 경우 K14-1-U2600-T-403</p>
+<p>1.6.8. 고장수리 및 시험<br/>1) 고장부품을 교체한다. K14-1-U2600-T-403<br/>2) ATS/ATC/ATP 시험 K14-1-U2400-T-450<br/>1) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+
+</body></html>

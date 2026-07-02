@@ -1,0 +1,97 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>91-62-04 : 객차 승객비상 경보</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "8.0_17";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-032 주요 보완 고장(MCF)" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>91-62-04 : 객차 승객비상 경보</h1>
+<p>7.17 91-62-04 : 객차 승객비상 경보</p>
+<p>7.17.1 참고 문서</p>
+<p>● K3-1-U2200-T-024 &#160;&#160;열차 방송장치</p>
+<p>● K3-1-U2200-T-027 &#160;&#160;객차 전기회로 [EC40, EC41]</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-406 &#160;&#160;방송/비디오, 인터콤, 알람장치</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>7.17.2 회로도</p>
+<p>7.17.3 블록 다이어그램</p>
+<p>그림 30. 정보 인터페이스</p>
+<p>7.17.4 고장코드 출력조건</p>
+<p>91-62-04 = 1, if IV_CBSIAL01 * /IV_ASTR01 * T1 = 1</p>
+<p>● IV_CBSIAL01(1) : 객차 승객비상 알람 전원공급 회로차단기 CB ON</p>
+<p>● IV_ASTR01(0) : 객차 승객비상 알람 스위치를 동작</p>
+<p>● T1 : 1초 지연</p>
+<p>7.17.5 검지 원칙</p>
+<p>승객비상 레버(<a href="javascript:TextPopup(this)" id="HotSpot11496" class="glossterm">IV-ASTR01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot11496', 'POPUP11496');
+//]]></script><span class="glosstext" id="POPUP11496" style="display: none;"> [VCU 입출력 신호]객실 승객비상 레버스위치 미취급</span>)는 정상상태일 때 HIGH로 VCU에 인가되고, 레버를 당기면 LOW로 VCU에 인가된다. 
+ VCU는 해당 정보가 LOW로 인가되면 고장을 검지한다. </p>
+<p>7.17.6 고장의 결과</p>
+<p>● 객차에 해당 고장이 발생 시 91-62-04 코드가 저장된다.</p>
+<p>● &quot;승객비상 경보&quot; 검지 메시지 현시 - DU2</p>
+<p>● 경보음 출력</p>
+<p>● 발생 위치 : T1 ~ T8 (중련 편성시 T1 ~ T16)</p>
+<p>7.17.7 진단 </p>
+<p>● 각 객차의 AS-TR-01/02 점검 및 인통선 점검</p>
+<p>● 각 객차의 AS-TR-01/02 취급 시 VCU의 입력신호(IV_ASTR01) 점검</p>
+<p>● 승객 비상레버 조작시 경고음 표출 기능 점검</p>
+<p>☞ K3-1-U2500-T-406</p>
+<p>7.17.8 고장수리 및 시험</p>
+<p>● 고장부품을 교체한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2500-T-406</p>
+<p>● 알람장치 시험 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-410</p>
+<p>● 수리 후 동일 고장 발생여부를 확인한다.</p>
+</body>
+</html>

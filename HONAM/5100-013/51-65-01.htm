@@ -1,0 +1,119 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>51-65-01 : 해치(Hatch) 제어기 고장</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "3.0_120";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-013 동력차 기타 고장(OF) - 1/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>51-65-01 : 해치(Hatch) 제어기 고장</h1>
+<p>7.120 51-65-01 : 해치(Hatch) 제어기 고장</p>
+<p>7.120.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC62]</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2200-T-071 &#160;&#160;공압 설비</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2500-T-183 &#160;&#160;전두부 해치커버</p>
+<p>● K3-1-U2600-T-190 &#160;&#160;자동연결기 및 해치</p>
+<p>7.120.2 회로도</p>
+<p>7.120.3 블록 다이어그램</p>
+<p>7.120.4 고장코드 출력 논리식</p>
+<p>51-65-01 = 1, if <a href="javascript:TextPopup(this)" id="HotSpot57701" class="glossterm">IC-LAFCOFA01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot57701', 'POPUP57701');
+//]]></script><span class="glosstext" id="POPUP57701" style="display: none;"> [CCU 입출력 신호]FRONT HATCH 제어 고장(자차)</span> * T3 = 1</p>
+<p>● IC-LCFACOFA01(1) : 해치제어기 고장</p>
+<p>● T3 : 3초 지연</p>
+<p>7.120.5 검지 원칙</p>
+<p>MASTER TRAINSET의 선두 동력차는 정지 상태에서 HOLING BRAKE 스위치(<a href="javascript:TextPopup(this)" id="HotSpot19526" class="glossterm">PB-HDBK-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot19526', 'POPUP19526');
+//]]></script><span class="glosstext" id="POPUP19526" style="display: none;"> [운전실 DESK]PB Switch For Holding Brake</span>)을 "ON" 
+ 하고 후부 HATCH를 개방한다. SLAVE TRAINSET은 정지 상태에서 HOLING BRAKE 스위치(<a href="javascript:TextPopup(this)" id="HotSpot11684" class="glossterm">PB-HDBK-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot11684', 'POPUP11684');
+//]]></script><span class="glosstext" id="POPUP11684" style="display: none;"> [운전실 DESK]PB Switch For Holding Brake</span>)을 
+ "ON" 하고 선두 동력차 HATCH를 개방한다. HATCH가 완전히 개방된 후 HOLING BRAKE 스위치(<a href="javascript:TextPopup(this)" id="HotSpot16387" class="glossterm">PB-HDBK-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot16387', 'POPUP16387');
+//]]></script><span class="glosstext" id="POPUP16387" style="display: none;"> [운전실 DESK]PB Switch For Holding Brake</span>)를 
+ "OFF" 하고, SLAVE TRAINSET을 이동하여 COUPLING한다. 이때 COUPLING은 기계적 
+ 및 전기적 연결을 의미한다. CCU는 차량 제어로부터 기계적 LOCKING 신호(<a href="javascript:TextPopup(this)" id="HotSpot31442" class="glossterm">IC-RHLOK01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot31442', 'POPUP31442');
+//]]></script><span class="glosstext" id="POPUP31442" style="display: none;"> [CCU 입출력 신호]자동연결기 Locking 상태</span>) 신호가 인가되면 운전실 
+ 모니터에 중련상태를 MASTER TRAINSET 및 SLAVE TRAINSET 운전실 모니터에 각 각 현시한다.</p>
+<p>해치 제어기의 전방 고장신호(<a href="javascript:TextPopup(this)" id="HotSpot62177" class="glossterm">IC-LAFCOFA01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot62177', 'POPUP62177');
+//]]></script><span class="glosstext" id="POPUP62177" style="display: none;"> [CCU 입출력 신호]FRONT HATCH 제어 고장(자차)</span>) 가 HIGH로 3초 이상 CCU에 인가 시, 해당 고장코드가 저장된다.</p>
+<p>7.120.6 고장의 결과</p>
+<p>● 동력차에 해당 고장이 발생 시 51-65-01 코드가 저장된다.</p>
+<p>● &quot;해치 제어기 고장&quot; 메시지 현시 - DU2</p>
+<p>● 해치의 OPEN 과 CLOSE 기능이 동작 하지 않는다.</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.120.7 진단</p>
+<p>● 해치 제어기에 <a href="javascript:TextPopup(this)" id="HotSpot27569" class="glossterm">LS-FCOFA-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot27569', 'POPUP27569');
+//]]></script><span class="glosstext" id="POPUP27569" style="display: none;"> [운전실 DESK]Lamp For Front Nose Operation Failure</span> 램프 점등여부 점검</p>
+<p>● CB-MUCO-01 을 차단 후 재 투입하여 램프 소등(복귀)상태 점검</p>
+<p>● 해치 커버 진단 프로그램 SCH SDT를 이용하여 과거 정보를 점검</p>
+<p>☞ 해치커버 진단 프로그램(SCHAKU SDT) &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;KII-1-U3100-T-031</p>
+<p>● 필요시, 해치커버 진단 프로그램 SCH SDT를 이용하여 장치의 실제 상태와 정보를 이용하여 해치 기능 점검</p>
+<p>● 필요시, 전두부 해치커버 고장수리 절차에 의해 점검</p>
+<p>☞ K3-1-U2600-T-190</p>
+<p>7.120.8 고장수리 및 시험</p>
+<p>● 고장부품을 교체한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2600-T-190</p>
+<p>● 해치제어 시험 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

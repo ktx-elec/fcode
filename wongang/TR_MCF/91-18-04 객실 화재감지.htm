@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="8.0_2"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>91-18-04 : 객실 화재감지</title>
+<meta name="rh-index-keywords" content="91-18-04"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+1.2. 91-18-04 : 객실 화재감지<br/>1.2.1. 참고 문서<br/>1) K14-1-U2200-T-026 열차 화재감지<br/>2) K14-1-U2200-T-027 객차 전기회로 [EC47, EC48]<br/>3) K14-1-U2400-T-410 전기장치 전반검수<br/>4) K14-1-U2400-T-450 전반검수 시험<br/>5) K14-1-U2500-T-808 방송/비디오, 인터콤, 알람장치<br/>6) K14-1-U2500-T-402 열차진단제어장치<br/>7) KII-1-U3100-T-033 화재감지기 진단 소프트웨어<br/>1.2.2. 회로도 <br/> <br/> <p></p>
+<p><br/>1.2.3. 회로도 <br/> <br/> </p>
+<p><br/>1.2.4. 블록 다이어그램</p>
+<p><br/>그림 4. 정보 인터페이스<br/>1.2.5. 고장코드 출력 논리식<br/>91-18-04 = 1, if TCAR_FDUx_FIRE_PROOM * T1 = 1<br/>1) TCAR_FDUx_FIRE_PROOM(1) : 객실 화재감지기(FDU)가 RS-485 통신으로 객실 화재감지 상태를 전송한 상태<br/>2) T1 : 1초 지연</p>
+<p>1.2.6. 검지 원칙<br/>1) 화재감지 장치(FDU)로부터 객실 화재감지 정보가 RS-485 통신으로 TDCS에 전송되고, TDCS는 고장코드 91-18-04를 저장한다.</p>
+<p>1.2.7. 고장의 결과<br/>1) 객차에 해당 고장이 발생 시 91-18-04 코드가 저장된다.<br/>2) &quot;객실 화재감지&quot; 메시지 현시 - DU2<br/>3) VCU로 화재발생 신호가 입력되고, 화재감지 표시등이 점등되며, 운전실에 Alarm 신호가 발생한다.<br/>4) 발생 위치 : T1 ~ T8 (중련 편성시 T1 ~ T16)<br/>1.2.8. 진단<br/>1) CB-RCFI-01 이 트립 되었는지 확인한다.<br/>2) 화재감지기(S1, S2, S3, S4)의 상태가 양호한지 점검한다.<br/>가) 정상표시 : 약 9초 마다 점멸<br/>나) 화재감지 표시 : 점등, 축적모드에서 &quot;ON/OFF&quot;<br/>1) 필요시, 화재감지기 진단 소프트웨어를 이용하여 기록 정보를 점검한다. KII-1-U3100-T-033<br/>2) 객차 화재감지 시, 방송장치 기능 점검 K14-1-U2500-T-808</p>
+<p>1.2.9. 고장수리 및 시험<br/>1) 고장부품을 교체한다.<br/>2) 시험<br/>3) 수리 후 동일 고장기록 발생여부를 확인한다.</p>
+
+
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

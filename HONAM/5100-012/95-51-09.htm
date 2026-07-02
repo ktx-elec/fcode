@@ -1,0 +1,140 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>95-51-09 : 보조블럭 차단</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "2.0_37";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-012 동력차 주요 보완 고장(MCF)" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>95-51-09 : 보조블럭 차단</h1>
+<p>7.37 95-51-09 : 보조블럭 차단</p>
+<p>7.37.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC28]</p>
+<p>● K3-1-U2200-T-025 &#160;&#160;열차 무선통신</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-061 &#160;&#160;보조 전력</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2600-T-383 &#160;&#160;보조 전력변환장치</p>
+<p>7.37.2 회로도</p>
+<p>7.37.3 블록 다이어그램</p>
+<p>그림 54. 정보 인터페이스</p>
+<p>7.37.4 고장코드 출력 논리식</p>
+<p>95-51-09 = 1, if (/IC_AUXOK01 + (/IC_CBAUX01 * /IC_CBAUX02) ) * IC_RAUXHEAT01 
+ + (/IC_AUXOK01 * (AUXxG1_GND + AUXxG2_GND + AUXxG1_MTF1_OILOVH + </p>
+<p>AUXxG1_MTF2_OILOVH + AUXxG2_MTF1_OILOVH + AUXxG2_MTF2_OILOVH + </p>
+<p>AUXxG1_MTF1_OVH130 + AUXxG1_MTF2_OVH130 + AUXxG2_MTF1_OVH130 + </p>
+<p>AUXxG2_MTF2_OVH130))) * T5 = 1</p>
+<p>● IC_AUXOK01_1(1) : 보조블럭 정상</p>
+<p>● IC_CBAUX01, IC_CBAUX02(1) : 보조블럭 그룹1, 2 전원공급 CB &quot;ON&quot;</p>
+<p>● IC_RAUXHEAT01(1) : 보조블럭 열감지</p>
+<p>● AUXxG1_GND, AUXxG2_GND(1) : 보조블럭x 그룹1, 2가 접지고장 MVB로 전송 정보</p>
+<p>● AUXxG1_MTF1_OILOVH, AUXxG1_MTF2_OILOVH(1) : </p>
+<p>보조블럭x 그룹1이 주변압기1, 2 오일펌프 과온 MVB로 전송</p>
+<p>● AUXxG2_MTF1_OILOVH, AUXxG2_MTF2_OILOVH(1) : </p>
+<p>보조블럭x 그룹2가 주변압기1, 2 오일펌프 과온 MVB로 전송</p>
+<p>● AUXxG1_MTF1_OVH130, AUXxG1_MTF2_OVH130(1) : </p>
+<p>보조블럭x 그룹1이 주변압기1, 2 130도 과온 MVB로 전송</p>
+<p>● AUXxG2_MTF1_OVH130, AUXxG2_MTF2_OVH130(1) : </p>
+<p>보조블럭x 그룹2가 주변압기1, 2 130도 과온 MVB로 전송</p>
+<p>● T5 : 5초 지연</p>
+<p>7.37.5 검지 원칙</p>
+<p>보조블럭 OK신호(IC-AUX01) 혹은 보조블럭 그룹1 및 그룹2 전원투입 정상신호(<a href="javascript:TextPopup(this)" id="HotSpot38481" class="glossterm">IC-CBAUX01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot38481', 'POPUP38481');
+//]]></script><span class="glosstext" id="POPUP38481" style="display: none;"> [CCU 입출력 신호]670VDC 컨버터 1 전원공급 정상</span>, <a href="javascript:TextPopup(this)" id="HotSpot42805" class="glossterm">IC-CBAUX02</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot42805', 'POPUP42805');
+//]]></script><span class="glosstext" id="POPUP42805" style="display: none;"> [CCU 입출력 신호]670VDC 컨버터 2 전원공급 정상</span>)가 
+ LOW 상태로 CCU로 인가시, TDCS는 해당 고장코드를 저장한다.</p>
+<p>참고로, 아래와 같은 조건에서 3분 이내 동일 고장이 3회 발생시 CONVERTER GROUP은 차단된다.</p>
+<p>● CONVERTER 초기 충전전압이 설정전압 이하 검지시</p>
+<p>● CONVERTER 동작 중 제어 전원이 DC 50V 미만시</p>
+<p>● CONVERTER 동작 중 입력 과전압(AC 29KV 이상) 검지시</p>
+<p>● CONVERTER 동작 중 입력 과전류(1824A± 5% 이상) 검지시</p>
+<p>● CONVERTER 동작 중 출력 과전압(900V± 5% 이상) 검지시</p>
+<p>● CONVERTER 동작 중 출력 과전류(2000A± 5% 이상) 검지시</p>
+<p>● CONVERTER 동작 중 CONVERTER STAK 과열(105℃ ± 5% 이상) 검지시</p>
+<p>● CONVERTER 동작 중 GATING 회로 고장 검지시</p>
+<p>아래 항목의 고장 검지시 GATING 제어를 중지하고 5초, GATING 제어를 재기하며, 30초 이내 고장이 재 발생하면, 
+ 52KVA INVERTER은 차단된다.</p>
+<p>● INVERTER 동작 중 입력 과전류(140A± 5% 이상) 검지시</p>
+<p>● INVERTER 동작 중 출력 과전류(111A± 5% 이상) 검지시</p>
+<p>● INVERTER 동작 중 STAK 과열(110℃± 10% 이상) 검지시, 검지시 20초 이상 경과시 시스템 정지</p>
+<p>● INVERTER 동작 중 제어기 고장 검지시</p>
+<p>● 단, 아래의 고장에 의해 보조블럭이 차단된 경우 보조블럭 차단고장은 검지하지 않는다.</p>
+<p>● 보조블럭 그룹1 혹은 그룹2 접지고장</p>
+<p>● 보조블럭이 주변압기 130℃ 과온고장 검지</p>
+<p>7.37.6 고장의 결과</p>
+<p>● 동력차에 해당 고장이 발생 시 95-51-09 코드가 저장된다.</p>
+<p>● &quot;보조블럭 차단&quot; 메시지 현시 - DU2</p>
+<p>● 보조 전력 변환 장치의 기동이 금지된다. 한쪽 동력차의 컨버터 1, 2군이 동시에 고장시 반대편 동력차 1, 2군의 컨버터에서 
+ 전원을 공급 받는다.</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.37.7 진단 </p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot17997" class="glossterm">CB-AUX-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot17997', 'POPUP17997');
+//]]></script><span class="glosstext" id="POPUP17997" style="display: none;"> [운전실 배전반]Circuit Breaker For AUX Converter 1 / [객차 배전반]Circuit Breaker For 440V Auxiliaries Circuit Contactor</span>, <a href="javascript:TextPopup(this)" id="HotSpot8982" class="glossterm">CB-AUX-02</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot8982', 'POPUP8982');
+//]]></script><span class="glosstext" id="POPUP8982" style="display: none;"> [운전실 배전반]Circuit Breaker For AUX Converter 2 / [객차 배전반]Circuit Breaker For 440V Auxiliaries Circuit Contactor</span> 트립 여부 확인</p>
+<p>● 기타 차단신호 인가여부 점검</p>
+<p>7.37.8 고장수리 및 시험</p>
+<p>● 고장부품을 교체한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2600-T-383</p>
+<p>● 필요시, 다음 항목의 시험을 추가한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>단독 제동 시험</p>
+<p>견인 시험</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

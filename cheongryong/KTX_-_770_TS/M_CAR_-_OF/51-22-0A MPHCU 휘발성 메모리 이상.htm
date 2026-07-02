@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../../gate-check.js" data-root="../../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content="../.."/>
+	<meta name="gCommonRootRelPath" content="../.."/>
+  <meta name="gTopicId" content="1.8.0_152"/>
+  <script type="text/javascript" src="../../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../../template/single_page/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>51-22-0A: MPHCU 휘발성 메모리 이상</title>
+<meta name="rh-index-keywords" content="51-22-0A"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX - 770 TS">
+        <span>KTX - 770 TS</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+<p>1.83. 51-22-0A: MPHCU 휘발성 메모리 이상<br/>1.83.1. 회로도</p>
+<p>1.83.2. 블록 다이아그램</p>
+<p><br/>1.83.3. 고장검지 로직<br/>51-64-06 = 1 if /MPHCU_COM_FLT * 휘발성 메모리 이상 * T2 = 1<br/>1) MPHCU_COM_FLT(1) : MPHCU 통신 고장<br/>2) 휘발성 메모리 이상(1) : MPHCU 휘발성 메모리 이상<br/>3) T2 : 2초 지연</p>
+<p>1.83.4. 검지원칙<br/>위상제어기는 휘발성/비휘발성 메모리를 내장하여 위상제어 및 계측 기능을 수행하며, 메모리 감시를 통해 자가진단을 수행한다. 메모리 영역의 데이터 무결성을 확인하기 위해 Checksum 연산을 주기적으로 하며 저장된 Checksum과 맞지 않을 경우 위상제어 등 정상적인 동작을 수행할 수 없기 때문에 차량 TCMS에 알람을 발생 시키고, 자체적으로 Bypass 동작을 한다. 중고장이긴 하나 Bypass 기능을 내외부에 보유하고 있기 때문에 MCB를 차단하는 등의 중대한 동작은 하지 않는다.</p>
+<p>1.83.5. 고장의 결과<br/>1) TCMS에 고장을 알린다.<br/>2) 자체적 Bypass를 수행한다.<br/>3) 차량용 Bypass를 수행하여 차량 운행에 차질 없도록 한다.</p>
+<p>1.83.6. 진단<br/>TCMS에서 위상제어기 메모리 이상 상태를 확인한다.</p>
+<p>1.83.7. 고장수리 및 시험<br/>1) 위상제어기 RESET 후 동일현상 발생을 확인한다.<br/>2) 위상제어기 제어전원을 OFF→ON 한 후 동일현상 발생을 확인한다.<br/>3) 제조사 문의 후 보드교체하며 동일현상 발생을 확인한다.</p>
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

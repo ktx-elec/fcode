@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../../gate-check.js" data-root="../../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content="../.."/>
+	<meta name="gCommonRootRelPath" content="../.."/>
+  <meta name="gTopicId" content="1.6.0_11"/>
+  <script type="text/javascript" src="../../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../../template/single_page/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>D1-46-01: 차축비회전</title>
+</head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX - 770 TS">
+        <span>KTX - 770 TS</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+<p>1.10. D1-46-01: 차축비회전<br/>1.10.1. 회로도</p>
+<p> </p>
+<p>1.10.2. 블록 다이아그램</p>
+<p><br/>1.10.3. 고장검지 로직<br/>D1-46-01 = 1 if ((/SPD_OV160 * (WSPx_NONROT_A1 * WSPx_NONROT_A2) + (WSPx_ NONROT_B1 * WSPx_NONROT_B2) * /BGCUTx * /SAVED_BGCUTx)+(SPD_OV160 * (PRE_ NONROTx + ((WSPx_NONROT_A1 * WSPx_NONROT_A2) + (WSPx_NONROT_B1 * WSPx_NONROT_ B2) * /BGCUTx * /SAVED_BGCUTx)))) * T5 = 1<br/>1) BGCUTx(1) : x번 대차 차단<br/>2) SAVED_BGCUTx(1) : x번 대차 차단상태가 이미 기록되어 있는 경우<br/>3) SPD_OV160(1) : 열차속도 160km/h 이상<br/>4) PRE_NONROTx(1) : x번 대차 비회전 이미 검지된 상태<br/>5) WSPx_NONROT_A1(1) : 해당대차 A축 비회전 고장 전송<br/>6) WSPx_NONROT_A2(1) : 인접대차 A축 비회전 고장 전송<br/>7) WSPx_NONROT_B1(1) : 해당대차 B축 비회전 고장 전송<br/>8) WSPx_NONROT_B2(1) : 인접대차 B축 비회전 고장 전송<br/>9) T5 : 5초 지연</p>
+<p>1.10.4. 검지원칙<br/>WSP는 입력되는 4축[해당 대차의 2개 축, 인접 대차의 2개 축]의 속도를 연산하여 축 속도가 “기준속도 x 0.15 + 40km/h”이상으로 속도 차가 28초(객차 10초) 이상 지속되어 비회전으로 검지한다면 해당 대차의 고착을 판단하고, 이 신호를 통신으로 TCMS로 전송한다. TCMS는 이 신호를 받아 해당 대차가 차단되어 있지 않은 상태 일 때, 고장코드 D1-46-01을 저장한다. 두 대의 WSP는 하나의 대차 속도 센서를 감시하며, 직접적으로 대차를 제어하는 WSP는 해당 대차의 축 비회전을 감시하고, 직접적인 제어를 하지 않는 WSP는 인접 대차의 축 비회전을 감시한다. 두 WSP가 전송하는 해당 대차 축 비회전과 인접 대차 축 비회전이 동시에 SET 되면 고장을 검지한다. 단 통신 정상인 WSP의 축 비회전 정보만 사용한다.</p>
+<p>1.10.5. 고장의 결과<br/>1) 해당 고장이 발생 시 D1-46-01 코드가 저장된다.<br/>2) &quot;차축비회전&quot; 메시지 현시 - DU2<br/>3) 기계적 고장 램프 점등<br/>4) 견인력 차단램프 점등<br/>가) 회전하지 않는 차축이 있다면 열차이동금지<br/>5) 발생 위치 : 모든 대차</p>
+<p>1.10.6. 진단<br/>1) 해당 차호의 차륜에 회전이 안 되어 차륜답면 찰상 여부를 확인<br/>2) 해당 차축의 센서연결 커넥터의 접합여부를 확인 (핀 밀림 등)<br/>3) 속도센서(=활주방지용 센서)의 저항치를 측정하여 단선 (∞) 또는 단락 (0) 여부확인<br/>4) 구동차 활주방지용 센서(YJ2475)를 차량에서 분리하여 점검한다.<br/>5) 차축 비회전 고장이 발생된 MB의 CN3 커넥터 점검<br/>6) DIO2 BOARD의 P4 커넥터 점검<br/>7) DIO2 BOARD 점검<br/>8) INVERTER BOARD 점검<br/>9) MASTER BOARD 점검</p>
+<p>1.10.7. 고장수리 및 시험<br/>진단 결과에 따라 필요 시 해당 부분을 수정 보완 작업을 실시한 후 아래 순서에 의하여 확인 시험을 실시한다.<br/>1) 속도센서 교체 - K22-4-U2500-HQ-T-607<br/>- 속도센서 유지보수 매뉴얼을 참조하여 활주 방지용 속도센서를 교체한다.<br/>2) 활주방지제어장치 점검 및 교체 - K22-4-U2600-HQ-T-603<br/>- 유지보수 매뉴얼을 참조하여 활주방지제어장치를 점검한다.<br/>3) 아래의 항목의 시험을 실시한다. <br/>- 견인시험<br/>- 전반정비 시험<br/>4) 40km/h 이상 차량속도로 28초(객차 10초) 이상 주행 시 이상이 없으면 정상<br/>5) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+
+</body></html>

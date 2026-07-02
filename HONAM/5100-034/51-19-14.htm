@@ -1,0 +1,249 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>51-19-14 : 객차 축전지 충전기(BCH) 모듈2 고장</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "10.0_3";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-034 기타 고장(OF) - 2/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>51-19-14 : 객차 축전지 충전기(BCH) 모듈2 고장</h1>
+<p>7.3 51-19-14 : 객차 축전지 충전기(BCH) 모듈2 고장</p>
+<p>7.3.1 참고 문서</p>
+<p>● K3-1-U2200-T-027 &#160;&#160;객차 전기회로 [EC08, EC08-1]</p>
+<p>● K3-1-U2200-T-061 &#160;&#160;보조 전력</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2600-T-381 &#160;&#160;축전지 충전기</p>
+<p>● KII-1-U3100-T-021 &#160;축전지 충전기 진단시험기</p>
+<p>7.3.2 회로도</p>
+<p>7.3.3 블록 다이어그램</p>
+<p>그림 5. 10kW 모듈 다이어그램</p>
+<p>그림은 모듈의 기본 다이어그램이며, 각종 데이타를 검지하는 센서류를 나타내고 있다.</p>
+<p>그림 6. 객차 축전지 충전기 모듈 2 고장 검지 다이어그램</p>
+<p>그림 7. 객차 축전지 충전기 모듈 2 고장 블록 다이어그램(1)</p>
+<p>그림 8. 객차 축전지 충전기 모듈 2 고장 블록 다이어그램(2)</p>
+<p>7.3.4 고장코드 출력 논리식</p>
+<p>51-19-14 = 1, if IV_BCHFA02 * T3 = 1</p>
+<p>● IV_BCHFA02(1) : 객차 축전지 충전기 모듈 2 고장</p>
+<p>● T3 : 3초 지연</p>
+<p>7.3.5 검지 원칙</p>
+<p>객차 축전지 충전기 모듈2 고장신호가 HIGH이면 고장코드 51-19-14가 저장된다. 객차에는 축전지의 전압을 일정하게 
+ 안정시키고 유지시켜 주는 축전지 충전기가 설치되어 있다. (유지전압 : 72V ~ 83V) 축전지 충전기의 내부는 10kW 모듈 
+ 충전기 5개로 구성되어 있다. 각 모듈에서 중고장이 발생할 경우 고장신호를 차량으로 전송하고 모듈은 정지하게 된다.</p>
+<p>모듈 고장에 해당하는 중고장은 다음과 같다.</p>
+<table dir="ltr" style="table-layout: fixed; font-size: 13px; font-family: Arial, sans, sans-serif; 
+		 border-collapse: collapse; border: 1px solid #ccc;" cellspacing="0">
+	<colgroup>	<col width="100" />
+		<col width="100" />
+		<col width="100" />
+		<col width="100" />
+		<col width="100" />
+	</colgroup>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-top: 1px solid #353535; 
+			 border-right: 1px solid #353535; border-bottom: 1px solid #787878; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;" bgcolor="#D6D6D6">분류</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-top: 1px solid #353535; 
+			 border-right: 1px solid #353535; border-bottom: 1px solid #787878; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;" bgcolor="#D6D6D6">고장명</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-top: 1px solid #353535; 
+			 border-right: 1px solid #353535; border-bottom: 1px solid #787878; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;" bgcolor="#D6D6D6">후속<br />
+		조치사항</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-top: 1px solid #353535; 
+			 border-right: 1px solid #353535; border-bottom: 1px solid #787878; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;" bgcolor="#D6D6D6">강제 Reset 여부</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-top: 1px solid #353535; 
+			 border-bottom: 1px solid #787878; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;" 
+			 bgcolor="#D6D6D6">비고</td>
+	</tr>
+	<tr style="height: 21px;">
+		<td rowspan="3" style="padding: 2px 3px 2px 3px; vertical-align: bottom; 
+			 border-right: 1px solid #353535; border-bottom: 1px solid #353535; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;"><div style="max-height: 110px;">
+			<span>경고장</span>
+		</div></td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">입력 
+		 과전류(25A 이상)</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">충전기<br />
+		정지제어</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">강제 
+		 Reset 가능</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-bottom: 1px solid #353535; 
+			 text-align: left; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">3분 3회 발생시 중고장<br />
+		2회이내 고장은 자동 재기동</td>
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">전체 
+		 출력 과전류(180A)</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">충전기<br />
+		정지제어</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">강제 
+		 Reset 가능</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-bottom: 1px solid #353535; 
+			 text-align: left; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">3분 3회 발생시 중고장<br />
+		2회이내 고장은 자동 재기동</td>
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">DRV 
+		 Fault<br />
+		(IGBT Gate Fault)</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">충전기<br />
+		정지제어</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">강제 
+		 Reset 불가능</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-bottom: 1px solid #353535; 
+			 text-align: left; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">3분 3회 발생시 중고장<br />
+		2회이내 고장은 자동 재기동</td>
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">중고장</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">컨텍터 
+		 소손</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">충전기<br />
+		정지제어</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">강제 
+		 Reset 불가능</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-bottom: 1px solid #353535; 
+			 text-align: left; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">완전 정지 제어</td>
+	</tr>
+</table>
+표 2. 모듈고장 발생조건
+<p>7.3.6 고장의 결과</p>
+<p>● 객차에 해당 고장이 발생 시 51-19-14 코드가 저장된다.</p>
+<p>● &quot;축전지 충전기 모듈2 고장&quot; 메시지 현시 - DU2</p>
+<p>● 발생 위치 : T2, T7 (중련 편성시 T12, T17)</p>
+<p>7.3.7 진단</p>
+<p>● 고장현시 메시지를 확인</p>
+<p>● SW-REBC-01을 취급하여 축전지 충전기를 Reset 한다.</p>
+<p>● 전기회로에서의 진단</p>
+<p><a href="javascript:TextPopup(this)" id="HotSpot57826" class="glossterm">ISW-BA-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot57826', 'POPUP57826');
+//]]></script><span class="glosstext" id="POPUP57826" style="display: none;"> [객차 Under Frame]Battery Isolation Switch</span> 차단기 투입 및 연결 상태를 확인한다.</p>
+<p>CB-SIBA-01의 투입 및 작동 상태를 확인한다.</p>
+<p>만약 CB-SIBA-01이 트립되어 있으면, FU-BA-01의 상태를 점검한다.</p>
+<p>D-BA-01 다이오드의 상태를 점검한다.</p>
+<p>FU-CHBA-01의 상태를 점검한다.</p>
+<p>● 충전기 모듈 2 고장여부 점검</p>
+<p>가. LED 확인</p>
+<p>고장발생 모듈 Control Board의 LED를 점검한다.</p>
+<p>■ LED 7 &quot;OFF&quot; : 2번 모듈 고장</p>
+<p>■ LED11 &quot;OFF&quot; : Reset 가능한 중고장 발생(입력 과전류, 전체출력 과전류)</p>
+<p>■ LED30 &quot;ON&quot;, LED31 &quot;ON&quot;, LED38 &quot;ON&quot; : 
+ Reset 불가능한 중고장 발생(DRV 고장)</p>
+<p>■ LED27 &quot;ON&quot; : 퓨즈고장 발생시</p>
+<p>나. Trace Data 확인</p>
+<p>LED만으로 확인이 곤란할 경우, 고장발생 모듈 Control Board와 노트북을 연결하여 축전지 충전기 모니터링 프로그램 
+ TDView를 이용하여 Trace Data를 다운받아 어떤 고장이 발생하였는지 확인한다.</p>
+<p>☞ KII-1-U3100-1-T-021</p>
+<p>● 증상별 고장 점검 사항</p>
+<p>가. 과전류 고장</p>
+<p>전류센서 점검</p>
+<p>연결커넥터 점검</p>
+<p>Control Board 점검</p>
+<p>나. DRV 고장</p>
+<p>IGBT 점검</p>
+<p>Switching TR 점검</p>
+<p>GDU 점검</p>
+<p>Control Board 점검</p>
+<p>다. 퓨즈 고장</p>
+<p>퓨즈 점검</p>
+<p>커넥터 점검</p>
+<p>Control Board 점검</p>
+<p>7.3.8 고장수리 및 시험</p>
+<p>● 충전기 모듈 2를 교체한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2600-T-381</p>
+<p>● 충전기 기동 후 모듈의 정상동작을 확인한다.</p>
+<p>(LED7 &quot;ON&quot;시 정상동작중임)</p>
+<p>● 객차 축전지 충전기 및 모듈교체 후 시험 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2600-T-381</p>
+<p>● 객차 축전지 충전기 시험 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>● 수리 후 동일 고장 발생여부를 확인한다.</p>
+</body>
+</html>

@@ -1,0 +1,4 @@
+(function() {
+var toc =  [ { "type" : "item", "name" : "91-12-02 : 차상신호장치(PSTK) A 통신고장", "url" : "5100-021/91-12-02.htm" }, { "type" : "item", "name" : "91-12-03 : 차상신호장치(PSTK) B 통신고장", "url" : "5100-021/91-12-03.htm" }, { "type" : "item", "name" : "91-13-10 : ATESS 통신고장", "url" : "5100-021/91-13-10.htm" }, { "type" : "item", "name" : "93-41-01 : 제동장치 통신고장", "url" : "5100-021/93-41-01.htm" }, { "type" : "item", "name" : "93-42-01 : 블렌딩 제어장치 통신고장", "url" : "5100-021/93-42-01.htm" }, { "type" : "item", "name" : "94-31-05 : 모터블럭 통신고장", "url" : "5100-021/94-31-05.htm" }, { "type" : "item", "name" : "95-51-0B : 보조블럭 통신고장", "url" : "5100-021/95-51-0B.htm" }, { "type" : "item", "name" : "98-11-01 : VCU 통신고장", "url" : "5100-021/98-11-01.htm" }, { "type" : "item", "name" : "98-11-03 : CCU 통신고장", "url" : "5100-021/98-11-03.htm" } ];
+window.rh.model.publish(rh.consts('KEY_TEMP_DATA'), toc, { sync:true });
+})();

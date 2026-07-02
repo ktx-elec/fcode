@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../../gate-check.js" data-root="../../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content="../.."/>
+	<meta name="gCommonRootRelPath" content="../.."/>
+  <meta name="gTopicId" content="1.3.0_408"/>
+  <script type="text/javascript" src="../../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../../template/single_page/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>57-62-0F: VOD 모니터 13 고장</title>
+<meta name="rh-index-keywords" content="57-62-0F"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX - 770 TS">
+        <span>KTX - 770 TS</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+<p>1.239. 57-62-0F: VOD 모니터 13 고장<br/>1.239.1. 회로도</p>
+<p>1.239.2. 블록 다이아그램</p>
+<p><br/>1.239.3. 고장검지 로직<br/>57-62-0F = 1 if /VODS_COM_FLT * Vodm13_Status * T2 = 1<br/>1) VODS_COM_FLT(1) : VODS 통신 고장<br/>2) Vodm13_Status(1) ; 장애<br/>3) T2 : 2초 지연</p>
+<p>1.239.4. 검지원칙<br/>1) 입력전압이 정상조건으로 들어오면 VOD모니터에 전원이 들어오고 부팅을 시작한다.<br/>2) 부팅 완료 후 VOD 서버와 연결을 시도한다.<br/>3) VOD 서버에서는 해당 모니터가 연결이 되지 않으면 고장으로 저장한다.<br/>4) VOD 모니터와 VOD 서버가 연결 중 VOD 모니터는 연결 상태를 갱신하는데, 정보가 T2초간 갱신되지 않으면 고장으로 검지한다.<br/>5) VOD 서버에서는 MVB 통신으로 해당 정보를 전달한다.<br/>1.239.5. 고장의 결과<br/>1) 객차에 해당 고장이 발생 시 57-62-0F 코드가 저장된다.<br/>2) &quot;VOD 모니터 13 고장&quot; 메시지 현시</p>
+<p>1.239.6. 고장수리 및 시험<br/>1) VOD모니터 고장수리 절차서에 의거 고장부품 교체 K22-2-U2600-HQ-T-306<br/>2) VOD모니터 기동 후 모듈의 정상 동작을 확인한다.<br/>3) 수리 후 동일 고장 발생여부를 확인한다.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+<br/>
+<p style="font-size:70%; text-align: center; color: blue;">수도권철도차량정비단 품질안전처 신뢰성관리부 </p>
+
+
+
+
+</body></html>

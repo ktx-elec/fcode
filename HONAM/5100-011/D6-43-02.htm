@@ -1,0 +1,147 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>D6-43-02 : 주공기압축기 100% 상실</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "1.0_30";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-011 동력차 주요 고장(MF)" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>D6-43-02 : 주공기압축기 100% 상실</h1>
+<p>7.30 D6-43-02 : 주공기압축기 100% 상실</p>
+<p>7.30.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC33]</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-071 &#160;&#160;공압 설비</p>
+<p>● K3-1-U2200-T-072 &#160;&#160;편성 공압회로</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-420 &#160;&#160;공압장치 검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2500-T-520 &#160;&#160;제동장치 및 공압계통</p>
+<p>● K3-1-U2500-T-540 &#160;&#160;주공기압축기</p>
+<p>7.30.2 회로도</p>
+<p>7.30.3 블록 다이어그램</p>
+<p>그림 53. 정보 인터페이스</p>
+<p>7.30.4 고장코드 출력 논리식</p>
+<p>D6-43-02 = 1, if CM1_FLT * CM2_FLT * CM3_FLT * CM4_FLT * T3 = 1</p>
+<p>CM1_FLT = (/IC_SWCPIS11 + IC_RTHCP01 + IC_RMJF01) * PC_CAR1</p>
+<p>CM2_FLT = (/IC_SWCPIS21 + IC_RTHCP02 + IC_RMJF02) * PC_CAR1</p>
+<p>CM3_FLT = (/IC_SWCPIS11 + IC_RTHCP01 + IC_RMJF01) * PC_CAR2</p>
+<p>CM4_FLT = (/IC_SWCPIS21 + IC_RTHCP02 + IC_RMJF02) * PC_CAR2</p>
+<p>● CMx_FLT : 주공기압축기x 고장</p>
+<p>● IC_SWCPIS11, IC_SWCPIS21(1) : 주공기압축기 차단 스위치 &quot;ON&quot;</p>
+<p>● IC_RTHCP01, IC_RTHCP02(1) : 주공기압축기 115C 과온</p>
+<p>● IC_RMJF01, IC_RMJF02(1) : 주공기압축기 제어용 인버터 중고장</p>
+<p>● T3 : 3초 지연</p>
+<p>● PC_CARx(1) : 해당 동력차</p>
+<p>7.30.5 검지 원칙</p>
+<p>TDCS는 주공기압축기 차단스위치(SW-CP-IS-01) 상태와 주공기압축기의 과온상태(<a href="javascript:TextPopup(this)" id="HotSpot43801" class="glossterm">TT-CP-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot43801', 'POPUP43801');
+//]]></script><span class="glosstext" id="POPUP43801" style="display: none;"> [주공기압축기]Main Compressor Thermostat 01</span>, TT-CP-02에 
+ 의한 R-TH-CP-01, R-TH-CP-02 여자(ON)) 및 주공기압축기 제어용 인버터의 상태(IC_RMJF01, IC_RMJF02)를 
+ 확인하여 차단스위치가 "OFF" 위치에 있거나, 주공기압축기 과온이 검지되거나, 주공기압축기 제어용 인버터에 
+ 중고장이 검지된 경우 해당 주공기압축기의 고장으로 검지한다. 10량 1편성 기준으로 편성내에 총 4개의 주공기압축기 모두가 고장으로 
+ 검지된 경우 "주공기압축기 100% 상실" 고장을 검지하고, 화면에 현시 및 저장한다.</p>
+<p>7.30.6 고장의 결과</p>
+<p>● 동력차에 해당 고장이 발생 시 D6-43-02 코드가 저장된다.</p>
+<p>● 주공기압축기의 기능을 모두 상실한다.</p>
+<p>● &quot;주공기압축기 100% 상실&quot; 메시지 현시 - DU2</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.30.7 진단</p>
+<p>● 양쪽 동력차 72V 전원의 유무를 CB-CPCO-01, CB-CPCO-02의 앞단 1106번 라인에서 확인한다.</p>
+<p>● 양쪽 동력차 배전반의 CB-CPCO-01, CB-CPCO-02 트립 여부를 확인한다.</p>
+<p>● 양쪽 동력차의 <a href="javascript:TextPopup(this)" id="HotSpot45294" class="glossterm">SW-CPIS-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot45294', 'POPUP45294');
+//]]></script><span class="glosstext" id="POPUP45294" style="display: none;"> [운전실 배전반]Switch For Compressor Isolating</span> 스위치의 위치를 확인한다.</p>
+<p>● 주공기압축기의 과온 센서 <a href="javascript:TextPopup(this)" id="HotSpot21861" class="glossterm">TT-CP-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot21861', 'POPUP21861');
+//]]></script><span class="glosstext" id="POPUP21861" style="display: none;"> [주공기압축기]Main Compressor Thermostat 01</span>, TT-CP-02의 접점의 동작 및 배선 상태를 점검한다.</p>
+<p>온도 스위치 점검</p>
+<p>필요시, 공기/기름 냉각기 점검과 병행 실시한다.</p>
+<p>☞ K3-1-U2500-T-540</p>
+<p>● 양쪽 동력차의 52KVA INVERTER 1, 52KVA INVERTER 2의 제어 전원측 <a href="javascript:TextPopup(this)" id="HotSpot24540" class="glossterm">CB-COINV-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot24540', 'POPUP24540');
+//]]></script><span class="glosstext" id="POPUP24540" style="display: none;"> [보조블럭]Circuit Breaker For 52kVA Vent Inverter1</span> 과 CB-COINV-02의 
+ 트립 여부를 확인한다.</p>
+<p>● 양쪽 동력차 보조블럭 내부의 52KVA INVERTER 1, 52KVA INVERTER 2의 제어 전원측 CB-AINV-01과 
+ CB-AINV-02의 트립 여부를 확인한다.</p>
+<p>● 양쪽 동력차 보조블럭 내부의 52KVA INVERTER 1, 52KVA INVERTER 2의 입력 전원측 FU-AFU-01 
+ 과 FU-AFU-02의 상태를 확인한다.</p>
+<p>☞ K3-1-U2400-T-410</p>
+<p>● 52KVA INVERTER 1, 52KVA INVERTER 2 출력상태 점검한다.</p>
+<p>● 주공기압축기의 배기전자밸브, 및 전동기를 점검한다.</p>
+<p>☞ K3-1-U2500-T-540</p>
+<p>● 주공기압축기 압력 스위치(<a href="javascript:TextPopup(this)" id="HotSpot8543" class="glossterm">PS-RGCP-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot8543', 'POPUP8543');
+//]]></script><span class="glosstext" id="POPUP8543" style="display: none;"> [공압장치 BLOCK]Pressure Switch 1 For Main Compressor Control</span>) 점검 및 조정</p>
+<p>● 주공기압축기 조절모드 압력 스위치(<a href="javascript:TextPopup(this)" id="HotSpot43374" class="glossterm">PS-RGCP-03</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot43374', 'POPUP43374');
+//]]></script><span class="glosstext" id="POPUP43374" style="display: none;"> [공압장치 BLOCK]Pressure Switch 3 For Main Compressor Control</span>) 점검 및 조정</p>
+<p>● 주공기압축기 안전밸브(VA-SY-CP-02) 점검 및 교체</p>
+<p>☞ K3-1-U2500-T-520</p>
+<p>● 주공기압축기 점검 필요시, </p>
+<p>☞ K3-1-U2500-T-540</p>
+<p>● 고장코드 D6-43-01, 55-53-01, 55-53-02, 56-43-03, 56-43-04 이 존재할 가능성이 있으니 
+ 연계하여 점검한다.</p>
+<p>7.30.8 고장수리 및 시험</p>
+<p>● 고장부품을 교체한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2600-T-540</p>
+<p>● 아래 항목의 시험을 실시한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>공기압축기 제어</p>
+<p>주공기압축기(필요시)</p>
+<p>제동장치시험</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

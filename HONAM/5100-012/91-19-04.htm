@@ -1,0 +1,138 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>91-19-04 : 동력차 축전지 충전기 고장</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "2.0_21";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-012 동력차 주요 보완 고장(MCF)" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>91-19-04 : 동력차 축전지 충전기 고장</h1>
+<p>7.21 91-19-04 : 동력차 축전지 충전기 고장</p>
+<p>7.21.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC03]</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-061 &#160;&#160;보조 전력</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2600-T-381 &#160;&#160;축전지 충전기</p>
+<p>7.21.2 회로도</p>
+<p>7.21.3 블록 다이어그램</p>
+<p>그림 29. 차량 ↔ 충전기 인터페이스 블록 다이어그램</p>
+<p>그림 30. 동력차 축전지 충전기 ↔ 차량 인터페이스</p>
+<p>그림 31. 정보 인터페이스</p>
+<p>7.21.4 고장코드 출력 논리식</p>
+<p>91-19-04 = 1, if ((IC_BACFA01 * IC_BACFA02 * IC_BACFA03 * T3) + (OC_PCHST01 
+ * /IC_BACOK01 * T20)) * IV_RMV01 = 1</p>
+<p>● IC_BACFA01, IC_BAC_FA02, IC_BACFA03(1) : 동력차 축전지 충전기 각 모듈 정상</p>
+<p>● OC_PCHST01(1) : <a href="javascript:TextPopup(this)" id="HotSpot33408" class="glossterm">TDCS</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot33408', 'POPUP33408');
+//]]></script><span class="glosstext" id="POPUP33408" style="display: none;"> [장치 용어]열차 진단 및 제어장치(Train Diagnostic and Contorl System)</span> <a href="javascript:TextPopup(this)" id="HotSpot18217" class="glossterm">CCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot18217', 'POPUP18217');
+//]]></script><span class="glosstext" id="POPUP18217" style="display: none;"> [장치 용어]TDCS 중앙장치(Central Control Unit)</span> 충전기 Start 출력</p>
+<p>● IC_BACOK01(1) : 동력차 축전지 충전기 정상</p>
+<p>● IC-RMV01(1) : 보조블럭 670VDC 정상출력 상태</p>
+<p>● Tx : x초 지연</p>
+<p>7.21.5 검지 원칙</p>
+<p>동력차의 축전지 충전기의 개별 모듈 3개의 고장정보(<a href="javascript:TextPopup(this)" id="HotSpot32833" class="glossterm">IC-BACFA01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot32833', 'POPUP32833');
+//]]></script><span class="glosstext" id="POPUP32833" style="display: none;"> [CCU 입출력 신호]Battery Charger의 No.1 Module 고장</span> ~ 03)가 3초이상 고장으로 입력되거나, 보조블럭의 
+ 670VDC 정상출력(<a href="javascript:TextPopup(this)" id="HotSpot18903" class="glossterm">IV-RMV01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot18903', 'POPUP18903');
+//]]></script><span class="glosstext" id="POPUP18903" style="display: none;"> [VCU 입출력 신호]670VDC 전압정상 검지(T2,3,5,7, from AUX Block)</span>) 상태에서 CCU가 충전기 기동을 출력한 후 20초 이상 충전기 정상출력(IC-BCOK01)이 
+ HIGH로 입력되지 않으면 고장으로 검지하고 기록한다.</p>
+<p>따라서, 동력차 충전기의 고장전 모듈 1, 2, 3의 고장이 먼저 발생되는 것이 정상이다.</p>
+<p>모듈의 고장이 발생하지 않는 상황에서 동력차 충전기 고장이 발생하는 원인은 다음과 같다. [블록 다이어그램 참조]</p>
+<p>● 충전기 외부조건</p>
+<p>축전지 과전류 발생시(축전지 입력단 Fuse 융단 또는 <a href="javascript:TextPopup(this)" id="HotSpot15988" class="glossterm">CB-SIBA-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot15988', 'POPUP15988');
+//]]></script><span class="glosstext" id="POPUP15988" style="display: none;"> [축전지 판넬 1]Circuit Breaker 01 For Battery Signaling / [객차 Under Frame]Circuit Breaker For Battery Signalling</span> 트립시)</p>
+<p>입력전원 750V 이상시</p>
+<p>입력전원 620V 이하시</p>
+<p>제어전압 90V 이상시</p>
+<p>제어전압 50V 이하시</p>
+<p>● 충전기 내부조건</p>
+<p>Relay Board 고장시</p>
+<p>Connector 불량시</p>
+<p>Fan 고장시 (충전기 내부 과열시, 스택온도 85℃ 이상시)</p>
+<p>7.21.6 고장의 결과</p>
+<p>● 동력차에 해당 고장이 발생 시 91-19-04 코드가 저장된다.</p>
+<p>● &quot;동력차 축전지 충전기 고장&quot; 메시지 현시 - DU2</p>
+<p>● 동력차 축전지 충전기는 각 모듈의 상태를 CCU로 출력하고 모듈 3개가 모두 고장 시 해당 동력차의 충전기 고장으로 기록한다.</p>
+<p>● 충전기 내부 소자에 이상이 없다면 입력전원 또는 제어 전압은 정상조건에 들어오면 재 기동 한다.</p>
+<p>● 충전기 내부 과열시 스택온도가 70℃ 이하가 되면 재 기동 한다.</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.21.7 진단 </p>
+<p>● 3개 모듈 고장 발생시 - 모듈 고장코드(51-19-01, 또는 51-19-02, 또는 51-19-03) 설명서 참조</p>
+<p>● 모듈 고장 없이 동력차 충전기 고장 발생시</p>
+<p>축전지 입출력 스위치 &quot;ON&quot; 확인</p>
+<p>● D-BA-11 뒷단의 1109 라인의 72V전압을 멀티테스터로 점검한다.</p>
+<p>Relay Board 확인</p>
+<p>커넥터 확인</p>
+<p>입력 전원 정상 여부 확인</p>
+<p>제어 전원 정상 여부 확인</p>
+<p>● 필요시, 축전지충전기 모니터링 프로그램 TDViewer를 이용하여 Trace DATA 점검</p>
+<p>☞ 축전지 충전기 진단시험기 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;KII-1-U3100-1-T-021</p>
+<p>7.21.8 고장수리 및 시험</p>
+<p>● 고장부품 교체 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2600-T-381</p>
+<p>● 충전기 기동 후 모듈의 정상 동작을 확인한다.</p>
+<p>(LED38, 39, 40 &quot;OFF&quot; 시 정상작동 중임, 고장코드 51-19-01, 또는 51-19-02, 
+ 또는 51-19-03의 그림 참조)</p>
+<p>● 동력차 축전지 충전기 및 모듈 교체 후 시험 &#160;&#160;&#160;&#160;K3-1-U2600-T-381</p>
+<p>● 동력차 축전지 충전기 시험 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

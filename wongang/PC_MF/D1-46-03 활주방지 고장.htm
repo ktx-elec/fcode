@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="1.0_21"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>D1-46-03 : 활주방지 고장</title>
+</head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+
+
+<p>1.20. D1-46-03 : 활주방지 고장<br/>1.20.1. 참고 문서<br/>1) K14-1-U2200-T-011 동력차<br/>2) K14-1-U2200-T-012 동력차 저전압 전기회로 [EC27, EC36 ~ EC38] <br/>3) K14-1-U2200-T-041 견인 및 전기제동<br/>4) K14-1-U2200-T-071 공압 설비<br/>5) K14-1-U2200-T-072 편성 공압회로<br/>6) K14-1-U2200-T-081 데이터 관리 및 전송<br/>7) K14-1-U2400-T-410 전기장치 전반검수<br/>8) K14-1-U2400-T-450 전반검수 시험<br/>9) K14-1-U2500-T-402 열차진단제어장치<br/>10) K14-1-U2500-T-603 제동장치 및 공압계통<br/>11) K14-1-U2600-T-632 활주방지용 센서<br/>1.20.2. 회로도 <br/> <br/> </p>
+<p><br/>1.20.3. 회로도 <br/> <br/> </p>
+<p><br/>1.20.4. 블록 다이어그램</p>
+<p>그림 26. 인터페이스 연결 개념도 (산천)</p>
+<p>그림 27. 인터페이스 연결 개념도 ( )</p>
+<p><br/>그림 28. 활주방지 고장 블록 다이어그램</p>
+<p>그림 29. 정보 인터페이스<br/>1.20.5. 고장코드 출력조건 <br/> <br/> </p>
+<p>D1-46-03 = 1, if /BGCUTx * (ECUx_ANTISKID_F1 + ECUx_ANTISKID_F2) * /SAVED_BGCUTx * T1 = 1<br/>1) BGCUTx(1) : x번 대차 차단상태<br/>2) ECUx_ANTISKID_F1(1) : 제동장치가 MVB로 x번 해당대차 활주방지 고장전송<br/>3) ECUx_ANTISKID_F2(1) : 제동장치가 MVB로 x번 인접대차 활주방지 고장전송<br/>4) SAVED_BGCUTx(1) : x번 대차 차단상태가 이미 기록되어 있는 경우<br/>5) T1 : 1초 지연</p>
+<p>1.20.6. 고장코드 출력조건 <br/> <br/> </p>
+<p>D1-46-03 = 1, if /BGCUTx * (WSPx_ANTISKID_F1 + WSPx_ANTISKID_F2) * /SAVED_BGCUTx * T1 = 1<br/>1) BGCUTx(1) : x번 대차 차단상태<br/>2) WSPx_ANTISKID_F1(1) : 활주방지 제어장치가 MVB로 x번 해당대차 활주방지 고장전송<br/>3) WSPx_ANTISKID_F2(1) : 활주방지 제어장치가 MVB로 x번 인접대차 활주방지 고장전송<br/>4) SAVED_BGCUTx(1) : x번 대차 차단상태가 이미 기록되어 있는 경우<br/>5) T1 : 1초 지연</p>
+<p>1.20.7. 검지 원칙 <br/>편성내 임의 대차에 대하여 산천 I/II 는 제동장치(ECU), 의 경우 활주방지 제어장치(WSP)가 활주방지 고장을 검지하여 MVB 통신을 통해 TDCS로 전송하면 TDCS는 활주방지 고장을 검지한다. 단, 이때 해당 대차가 차단상태에 있거나, 차단상태가 내부 메모리에 기록되어 있는 경우는 고장을 검지하지 않으며, 하나의 대차에 대하여 제동장치/활주방지 제어장치 로부터 해당대차 활주방지와 인접대차 활주방지 고장이 전송된 경우에 검지하도록 한다.<br/>활주제어는 차륜의 찰상 방지를 위하여 해당대차의 차축속도 2개와 인접대차의 차축속도 2개를 축에 장착된 속도센서로부터 주파수를 입력받아 축간 속도차 및 감속도를 연산하여 활주를 검지하고, 활주 제어 밸브를 구동하여 활주가 검지된 차축의 속도를 회복시키는 제어를 의미한다. 해당대차를 제어하는 제어장치에서 해당대차 활주고장 검지와 백업제어를 수행하는 인접대차 제어장치에서 인접대차 활주제어고장이 동시에 수신되면 &quot;활주방지고장&quot;이 운전실 DU 화면에 현시되고, 내부 메모리에 해당 고장코드가 저장된다.</p>
+<p>1.20.8. 고장의 결과<br/>1) 동력차에 해당 고장이 발생 시 D1-46-03 코드가 저장된다.<br/>2) &quot;활주방지 고장&quot; 메시지 현시 - DU2<br/>3) 활주방지 램프점등 - DU1<br/>4) 해당대차 차단(BC COCK 또는 SR COCK 차단)<br/>5) 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>1.20.9. 진단<br/>1) 해당 차호의 차륜답면 찰상 여부를 확인<br/>2) 해당 차축의 센서연결 커넥터의 접합여부를 확인 (핀 밀림 등)<br/>3) 속도센서(=활주방지용 센서)의 저항치를 측정하여 단선 (∞) 또는 단락 (0) 여부확인<br/>4) 동력차 활주방지용 센서(PHS7-6C)를 차량에서 분리하여 점검한다.<br/>가) 센서 내부 점검 및 이물질 제거<br/>가) 센서 점검 및 교체 K14-1-U2600-T-632, K14-1-U2600-T-407<br/>(1) 휴대용 제동시험기 KII-1-U3100-T-601</p>
+<p><br/>그림 1. 속도 센서 내부 블록 다이어그램<br/>나) 검지간극 측정 및 조정 K14-1-U2600-T-632<br/>5) 덤프밸브(MV-AN-01) 코일 단선, shot 점검<br/>6) 덤프밸브 해당대차, 인접대차 배선(단선, Shot) 점검(1419, SH1419,1423, SH1423)<br/>5) ECU(산천Ⅰ,Ⅱ), WSP( ) IF1, IF2 카드 점검 및 교환다음문서를 참조한다. K14-1-U2600-T-631<br/>6) CPU Board 전면 LED 디스플레이 정보의 스위치 SW8(B), SW9(1)로 돌리면 고장정보 &quot;0&quot; 현시(산천Ⅰ, Ⅱ) K14-1-U2500-T-603<br/>7) CPU Board 전면 LED 디스플레이 보고 스위치 SW2스위치를 누르면 L5~L7 LED조합이 바뀌게 되는데 아래 표에 나타난 LED가 켜질 때까지 반복하여 누른다. 자차 활주방지밸브에 고장이 발생할 경우 L8 LED에 고장정보 &quot;ON&quot; 현시.( )</p>
+<p>L5~L7(Bit 조합)<br/> 해당 기능<br/> L8(해당기능 상태 출력)<br/>1H(100)<br/>L5:ON, L6:OFF, L7:OFF<br/>자차 밸브 폴트<br/>OFF : 정상<br/>ON : 고장</p>
+<p>7) 덤프밸브(활주방지 밸브)를 분해 점검한다. K14-1-U2600-T-631<br/>8) 동력차 활주방지용 센서(PHS7-6C) 핀 배열표</p>
+<p><br/>1.20.10. 고장수리 및 시험<br/>1) 교체 후 시험 K14-1-U2600-T-631<br/>2) 아래의 항목의 시험을 실시한다. K14-1-U2400-T-450<br/>가) 활주방지시험<br/>나) 제동장치시험<br/>다) 견인 시험 <br/>3) 활주 방지용 센서 교체 후 시험 K14-1-U2600-T-632<br/>가) 구내시운전<br/>1) 수리 후 동일고장 발생여부를 확인한다.<br/>
+
+
+
+</p><p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

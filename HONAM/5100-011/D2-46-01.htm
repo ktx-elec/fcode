@@ -1,0 +1,332 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>D2-46-01 : 차축 비회전</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "1.0_22";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-011 동력차 주요 고장(MF)" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>D2-46-01 : 차축 비회전</h1>
+<p>7.22 D2-46-01 : 차축 비회전</p>
+<p>7.22.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC27]</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2600-T-523 &#160;&#160;활주방지용 센서</p>
+<p>7.22.2 회로도</p>
+<p>7.22.3 블록 다이어그램</p>
+<p>그림 39. 차축 비회전 블록 다이어그램</p>
+<p>그림 40. 정보 인터페이스</p>
+<p>7.22.4 고장코드 출력 논리식</p>
+<p>D2-46-01 = 1, if ( (MBx_NONROT_FT * /(IC_RMBISx + MB_SW_STOP + MB_ISO_ST) 
+ * /BGCUTx * /SAVED_BGCUTx * /SPD_OV160) + (SPD_OV160 * (PRE_NOTROTx + 
+ (MBx_NONROT_FT * /(IC_RMBISx + MB_SW_STOP + MB_ISO_ST) * /BGCUTx * /SAVED_BGCUTx))) 
+ ) * T5</p>
+<p>● MBx_NONROT_FT(1) : 모터블럭이 MVB로 x번 대차 비회전 고장 전송</p>
+<p>● IC_RMBISx(1) : x 모터블럭 차단상태, IC_RMBIS01 또는 IC_RMBIS02</p>
+<p>● MB_SW_STOP(1) : 모터블럭 스위치 STOP 위치</p>
+<p>● MB_ISO_ST(1) : 모터블럭 격리 상태</p>
+<p>● BGCUTx(1) : x번 대차 차단</p>
+<p>● SAVED_BGCUTx(1) : x번 대차 차단상태가 이미 기록되어 있는 경우</p>
+<p>● SPD_OV160(1) : 열차속도 160km/h 이상</p>
+<p>● PRE_NONROTx(1) : x번 대차 비회전 이미 검지된 상태</p>
+<p>● T5 : 5초 지연</p>
+<p>7.22.5 검지 원칙</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot38204" class="glossterm">MB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot38204', 'POPUP38204');
+//]]></script><span class="glosstext" id="POPUP38204" style="display: none;"> [장치 용어]주전력변환장치(Motor Block)</span> 차축 비회전 검지</p>
+<p>MB에서는 차량의 4축의 속도 센서 신호 중 최고속도와 인접 모터블럭 1축의 최저 속도차이가 아래의 조건을 만족하는 경우 
+ 차축 비회전으로 검지한다.</p>
+<p>[Vref - Vmin &gt; 40+0.15× Vref]</p>
+<p>(Vref : 4축 최고속도, Vmin : 인접대차 최저속도)</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot41840" class="glossterm">MB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot41840', 'POPUP41840');
+//]]></script><span class="glosstext" id="POPUP41840" style="display: none;"> [장치 용어]주전력변환장치(Motor Block)</span> 제어기에서는 4축의 속도 중 최고 속도와 인접대차의 최저속도를 이용하여 상기 수식에 대입하여 조건식을 만족하는 경우 
+ 2.8초 후와 28초 후에 TDCS에 각각 송부한다.</p>
+<p>7.22.6 고장의 결과</p>
+<p>● 동력차에 해당 고장이 발생 시 D2-46-01 코드가 저장된다.</p>
+<p>● &quot;대차 비회전&quot; 메시지 현시 - DU2</p>
+<p>● 기계적 고장 램프 점등</p>
+<p>● 해당대차 모터블럭 자동차단</p>
+<p>● 견인력 차단램프 점등</p>
+<p>회전하지 않는 차축이 있다면 열차이동금지</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.22.7 진단 </p>
+<p>● 해당 차호의 차륜에 회전이 안 되어 차륜답면 찰상 여부를 확인</p>
+<p>● 해당 차축의 센서연결 커넥터의 접합여부를 확인 (핀 밀림 등)</p>
+<p>● 속도센서(=활주방지용 센서)의 저항치를 측정하여 단선 (∞) 또는 단락 (0) 여부확인</p>
+<p>● 동력차 활주방지용 센서(PHS7-6C)를 차량에서 분리하여 점검한다.</p>
+<p>센서 내부 점검 및 이물질 제거</p>
+<p>센서 점검 및 교체</p>
+<p>☞ K3-1-U2600-T-523, K3-1-U2600-T-405</p>
+<p>☞ 휴대용 제동시험기 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;KII-1-U3100-T-601</p>
+<p>그림 41. 속도 센서 내부 블록 다이어그램</p>
+<p>검지간극 측정 및 조정</p>
+<p>☞ K3-1-U2600-T-523</p>
+<p>● FAULT TRACE DATA를 검토하여 관련 신호등의 외부 요인이 없는지 파악한다. </p>
+<p>☞ 주전력변환장치 고장분석용 프로그램 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;KII-1-U3100-T-025</p>
+<p>● 차축 비회전 고장이 발생된 MB의 CN3 커넥터 점검(핀 No. : A1 ∼ H4)</p>
+<p>● DIO2 BOARD의 P4 커넥터 점검(핀 No. : 27 ∼ 50)</p>
+<p>● DIO2 BOARD 점검</p>
+<p>● INVERTER BOARD 점검</p>
+<p>● MASTER BOARD 점검</p>
+<p>● 동력차 속도 센서(PHS7-6C) 핀 배열표</p>
+<table dir="ltr" style="table-layout: fixed; font-size: 13px; font-family: Arial, sans, sans-serif; 
+		 border-collapse: collapse; border: 1px solid #ccc;" cellspacing="0">
+	<colgroup>	<col width="100" />
+		<col width="100" />
+		<col width="100" />
+		<col width="100" />
+		<col width="100" />
+		<col width="100" />
+		<col width="100" />
+	</colgroup>
+	<tr style="height: 21px;">
+		<td rowspan="2" style="padding: 2px 3px 2px 3px; vertical-align: bottom; 
+			 border-top: 1px solid #353535; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #787878; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;" 
+			 bgcolor="#D6D6D6"><div style="max-height: 41px;">
+			<span>SIG No</span>
+		</div></td>
+		<td rowspan="2" style="padding: 2px 3px 2px 3px; vertical-align: bottom; 
+			 border-top: 1px solid #353535; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #787878; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;" 
+			 bgcolor="#D6D6D6"><div style="max-height: 41px;">
+			<span>USAGE</span>
+		</div></td>
+		<td colspan="4" style="padding: 2px 3px 2px 3px; vertical-align: bottom; 
+			 border-top: 1px solid #353535; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;" 
+			 bgcolor="#D6D6D6">Pin Number</td>
+		<td rowspan="2" style="padding: 2px 3px 2px 3px; vertical-align: bottom; 
+			 border-top: 1px solid #353535; border-bottom: 1px solid #787878; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;" bgcolor="#D6D6D6"><div style="max-height: 41px;">
+			<span>Color of Internal Wire</span>
+		</div></td>
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #787878; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;" 
+			 bgcolor="#D6D6D6">Vcc(+)</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #787878; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;" 
+			 bgcolor="#D6D6D6">GROUND(-)</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #787878; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;" 
+			 bgcolor="#D6D6D6">SIG-OUT</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #787878; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;" 
+			 bgcolor="#D6D6D6">SHIELD</td>
+		
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">S1</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">BCU1</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">S</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">T</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">U</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">V</td>
+		<td rowspan="6" style="padding: 2px 3px 2px 3px; vertical-align: bottom; 
+			 border-bottom: 1px solid #353535; text-align: left; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;"><div 
+			 style="max-height: 125px;">
+			<span>RED = Vcc(+)<br />
+			Blue = GROUND<br />
+			WHITE = SIG-OUT</span>
+		</div></td>
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">S2</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">BCU2</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">W</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">X</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">Y</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">Z</td>
+		
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">S3</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">MB1</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">A</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">B</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">C</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">D</td>
+		
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">S4</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">MB2</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">E</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">F</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">G</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">H</td>
+		
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">S5</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">MB3</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">J</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">K</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">L</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #5d5d5d; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">M</td>
+		
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">S6</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">MB4</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">N</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">P</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">Q</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #5d5d5d; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">R</td>
+		
+	</tr>
+</table>
+<p>● 고장코드 53-41-2A, 53-41-2B, 53-41-2C, 53-41-2D 가 존재할 가능성이 있으니 연계하여 점검한다.</p>
+<p>7.22.8 고장수리 및 시험</p>
+<p>진단 결과에 따라 필요시 해당 부분을 수정 보완 작업을 실시한 후 아래 순서에 의하여 확인 시험을 실시한다.</p>
+<p>● 모터블럭 제어 전원 인가 후 &quot;동력대차 비회전&quot; 고장 해제 확인(운전석 모니터)</p>
+<p>● 모터블럭 제어기 하단 IFU(Interface Unit)상 FAULT LED(RED) 및 ISO LED(Yellow)가 
+ 소등되는지 확인한다.</p>
+<p>● 모터블럭 제어기 하단 IFU(Interface Unit)상 RUN LED(Green)가 점등되는지 확인한다.</p>
+<p>● 아래의 항목의 시험을 실시한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>견인 시험</p>
+<p>● 속도 센서 교체 후 시험 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2600-T-523</p>
+<p>구내시운전</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

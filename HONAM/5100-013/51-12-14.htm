@@ -1,0 +1,130 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>51-12-14 : PSTK 비상제동 체결(시스템 고장)</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "3.0_6";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-013 동력차 기타 고장(OF) - 1/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>51-12-14 : PSTK 비상제동 체결(시스템 고장)</h1>
+<p>7.6 51-12-14 : PSTK 비상제동 체결(시스템 고장)</p>
+<p>7.6.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;&#160;동력차 저전압 전기회로 [EC36]</p>
+<p>● K3-1-U2200-T-025 &#160;&#160;&#160;열차 무선통신</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2500-T-407 &#160;&#160;&#160;신호장치 및 신호현시장치</p>
+<p>● K3-1-U2600-T-402 &#160;&#160;&#160;신호장치 및 센서</p>
+<p>7.6.2 회로도</p>
+<p>7.6.3 블록 다이어그램</p>
+<p>● 하기 고장코드 관련 블록 다이어그램 참조</p>
+<p>휠 센서 및 레이더 관련 : 51-12-15</p>
+<p>BTM 및 BTM 안테나 관련 : 51-12-22</p>
+<p>DMI(MMI) 관련 : 51-12-2A</p>
+<p>PSTK(MTORE) 관련 : 51-12-2F</p>
+<p>EVC <a href="javascript:TextPopup(this)" id="HotSpot20156" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot20156', 'POPUP20156');
+//]]></script><span class="glosstext" id="POPUP20156" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> BOX 관련 : 51-12-30</p>
+<p>TVM 2G/BSP 센서 관련 : 51-12-37</p>
+<p>7.6.4 고장코드 출력 논리식</p>
+<p>51-12-14 = 1, if PSTK_RELCV_MAJOR_F * T2</p>
+<p>● PSTK_RELCV_MAJOR_F(1) : PSTK가 시스템 중고장 상태를 MVB로 전송한 정보</p>
+<p>● T2 : 2초 지연</p>
+<p>IF <a href="javascript:TextPopup(this)" id="HotSpot14764" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot14764', 'POPUP14764');
+//]]></script><span class="glosstext" id="POPUP14764" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span>(RELCV = 3), THEN PSTK_RELCV_MAJOR_F = 1</p>
+<p>● RELCV : 비상제동 차량 릴레이 재확인 내부 변수</p>
+<p>0 : 비상 제동 OK</p>
+<p>1 : 비상 제동 경고장</p>
+<p>2 : 비상 제동 중고장</p>
+<p>3 : 비상 제동 시스템 고장</p>
+<p>7.6.5 검지 원칙</p>
+<p>ATS, <a href="javascript:TextPopup(this)" id="HotSpot18167" class="glossterm">ATC</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot18167', 'POPUP18167');
+//]]></script><span class="glosstext" id="POPUP18167" style="display: none;"> [장치 용어]Automatic Train Control의 약어로 차상장치(PSTK)의 하나의 구성기능</span>, ATP 장치에서 비상 제동 신호(RFU)를 주고 열차의 실제 비상제동 라인을 구동하는 비상 제동 릴레이(<a href="javascript:TextPopup(this)" id="HotSpot39929" class="glossterm">R-EB-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot39929', 'POPUP39929');
+//]]></script><span class="glosstext" id="POPUP39929" style="display: none;"> [운전실 배전반]Relay 1 For Emergency Braking</span>) 
+ 및 (<a href="javascript:TextPopup(this)" id="HotSpot43873" class="glossterm">R-EB-02</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot43873', 'POPUP43873');
+//]]></script><span class="glosstext" id="POPUP43873" style="display: none;"> [운전실 배전반]Relay 2 For Emergency Braking</span>)의 상태 정보(RELCV1), (RELCV2)를 차량으로부터 재차 확인 받는다.</p>
+<p>신호장치에 의한 비상제동 인가가 출력되는 상황에서 (RELCV1), (RELCV2)의 두신호가 모두 비상제동 인가됨을 인지하지 
+ 않을 때 비상제동 체결 시스템의 고장을 검지하고, RELCV 변수가 3이 되어 통신으로 TDCS로 전송되고, TDCS는 고장코드 
+ 51-12-14를 기록한다.</p>
+<p>7.6.6 고장의 결과</p>
+<p>● 차량 비상 제동 릴레이(<a href="javascript:TextPopup(this)" id="HotSpot32667" class="glossterm">R-EB-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot32667', 'POPUP32667');
+//]]></script><span class="glosstext" id="POPUP32667" style="display: none;"> [운전실 배전반]Relay 1 For Emergency Braking</span>) 및 (<a href="javascript:TextPopup(this)" id="HotSpot39605" class="glossterm">R-EB-02</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot39605', 'POPUP39605');
+//]]></script><span class="glosstext" id="POPUP39605" style="display: none;"> [운전실 배전반]Relay 2 For Emergency Braking</span>)의 작동상태의 재확인 시 시스템고장이 검지</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.6.7 진단 </p>
+<p>● PSTK와 차량 장치와의 배선 상태를 점검한다.</p>
+<p>● 관련 신호장치 구성품간 연결 상태 점검</p>
+<p>● 신호장치에 의한 비상제동 체결여부 확인</p>
+<p>● PSTK-A, PSTK-B 모듈 상태를 점검</p>
+<p>☞ K3-1-U2500-T-407</p>
+<p>● PC-SAM S/W를 이용하여 Mid file을 다운 받아 고장원인을 분석한다.</p>
+<p>● 신호장치 구성품 관련 문제일 경우</p>
+<p>☞ K3-1-U2600-T-402</p>
+<p>7.6.8 고장수리 및 시험</p>
+<p>● 고장부품을 교체한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2600-T-402</p>
+<p>● ATS/<a href="javascript:TextPopup(this)" id="HotSpot51743" class="glossterm">ATC</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot51743', 'POPUP51743');
+//]]></script><span class="glosstext" id="POPUP51743" style="display: none;"> [장치 용어]Automatic Train Control의 약어로 차상장치(PSTK)의 하나의 구성기능</span>/ATP 시험                                 K3-1-U2400-T-450</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

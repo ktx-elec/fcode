@@ -1,0 +1,106 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>91-21-04 : 팬터상승 전원공급 차단</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "2.0_23";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-012 동력차 주요 보완 고장(MCF)" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>91-21-04 : 팬터상승 전원공급 차단</h1>
+<p>7.23 91-21-04 : 팬터상승 전원공급 차단</p>
+<p>7.23.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC07]</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2500-T-600 &#160;&#160;팬터그래프</p>
+<p>7.23.2 회로도</p>
+<p>7.23.3 블록 다이어그램</p>
+<p>그림 34. 정보 인터페이스</p>
+<p>7.23.4 고장코드 출력 논리식</p>
+<p>91-21-04 = 1, if /IC_CBPT01 * T2 = 1</p>
+<p>● IC_CBPT01(1) : 팬터 제어회로 전원공급 CB &quot;ON&quot;</p>
+<p>● T2 : 2초 지연</p>
+<p>7.23.5 검지 원칙</p>
+<p>반대 동력차의 팬터 상승제어회로의 전원공급 회로차단기(<a href="javascript:TextPopup(this)" id="HotSpot47665" class="glossterm">CB-PT-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot47665', 'POPUP47665');
+//]]></script><span class="glosstext" id="POPUP47665" style="display: none;"> [운전실 배전반]Circuit Breaker For Pantograph Control</span>)이 트립된 경우 CCU는 고장을 검지하여 현시 및 저장한다.</p>
+<p>7.23.6 고장의 결과</p>
+<p>● 동력차에 해당 고장이 발생 시 91-21-04 코드가 저장된다.</p>
+<p>● &quot;팬터상승 전원공급 차단&quot; 메시지 현시 - DU2</p>
+<p>● 현위치 동력차 정상팬터 선택인 경우 상기 메시지만 현시</p>
+<p>● 현위치 동력차 비상팬터 선택인 경우 고장발생 편성에서</p>
+<p>&quot;팬터하강&quot; 현시 - DU2</p>
+<p>&quot;주회로 차단기 개방&quot; 현시 - DU1</p>
+<p>&quot;가선전압 0V&quot; 현시 - DU1</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.23.7 진단 </p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot58728" class="glossterm">CB-PT-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot58728', 'POPUP58728');
+//]]></script><span class="glosstext" id="POPUP58728" style="display: none;"> [운전실 배전반]Circuit Breaker For Pantograph Control</span> 트립 여부 확인</p>
+<p>● 트립 시 하부 배선에 접지 또는 관련부품 이상 점검</p>
+<p>● 팬터그래프용 공압제어장치 작동 상태 점검</p>
+<p>☞ K3-1-U2500-T-600</p>
+<p>7.23.8 고장수리 및 시험</p>
+<p>● 접지를 제거하거나 고장부품을 교체한다.</p>
+<p>● 팬터그래프 시험 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>● 팬터그래프 동작관련 시험 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2500-T-600 
+ </p>
+<p>(압상력, 동작, 상승/하강시간, 공기누설, 유지력 측정, 상승높이제한)</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

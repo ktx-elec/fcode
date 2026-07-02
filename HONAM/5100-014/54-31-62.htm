@@ -1,0 +1,106 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>54-31-62 : (MB1-MB8) MB 송풍팬 과온</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "4.0_54";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-014 동력차 기타 고장(OF) - 2/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>54-31-62 : (MB1-MB8) MB 송풍팬 과온</h1>
+<p>7.54 54-31-62 : (MB1-MB8) <a href="javascript:TextPopup(this)" id="HotSpot52188" class="glossterm">MB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot52188', 'POPUP52188');
+//]]></script><span class="glosstext" id="POPUP52188" style="display: none;"> [장치 용어]주전력변환장치(Motor Block)</span> 송풍팬 과온</p>
+<p>7.54.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC24]</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-042 &#160;&#160;동력차 동력 및 보조회로 [EC85]</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2600-T-300 &#160;&#160;주전력변환장치</p>
+<p>● 161511M01-11412000-E1350T001 &#160;&#160;&#160;&#160;부품설명서 - 주전력변환장치 
+ 제어기</p>
+<p>● 161511M01-11412300-E5330X001 &#160;&#160;&#160;&#160;검사 및 시험기준서 - 
+ 주전력변환장치</p>
+<p>7.54.2 블록 다이어그램</p>
+<p>7.54.3 고장코드 출력 논리식</p>
+<p>54-31-62 = 1, if MBFAN_FT * T1 = 1</p>
+<p>● MBFAN_FT(1) : 모터블럭이 MVB로 전송하는 송풍팬 고장</p>
+<p>● T1 : 1초 지연</p>
+<p>7.54.4 검지 원칙</p>
+<p>모터블럭이 자체적으로 송풍팬 고장을 검지하여 MVB로 진단제어장치에 전송하면 54-31-62 고장이 검지되고, <a href="javascript:TextPopup(this)" id="HotSpot35129" class="glossterm">CCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot35129', 'POPUP35129');
+//]]></script><span class="glosstext" id="POPUP35129" style="display: none;"> [장치 용어]TDCS 중앙장치(Central Control Unit)</span> 내부 
+ 메모리에 저장된다.</p>
+<p>7.54.5 고장의 결과</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot14326" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot14326', 'POPUP14326');
+//]]></script><span class="glosstext" id="POPUP14326" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> 통신을 통하여 TDCS에 고장기록을 전송</p>
+<p>● 운전실 고장기록 화면에 "<a href="javascript:TextPopup(this)" id="HotSpot36506" class="glossterm">MB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot36506', 'POPUP36506');
+//]]></script><span class="glosstext" id="POPUP36506" style="display: none;"> [장치 용어]주전력변환장치(Motor Block)</span> 송풍팬 고장" 현시</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.54.6 진단</p>
+<p>● 인접 동력대차 속도센서 (1번(13번) 대차에서 고장발생 시 SE-SP-01, 2번(12번) 대차에서 고장발생 시 SE-SP-03) 
+ 점검</p>
+<p>● 센서연결 커넥터의 핀 밀림 등 접합여부 점검</p>
+<p>● 센서의 저항치를 측정하여 단선(∞) 또는 단락(0) 여부 확인</p>
+<p>7.54.7 고장수리 및 시험</p>
+<p>● 고장부품을 교체한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2600-T-528</p>
+<p>● 10㎞/h 이상 속도로 10초간 주행시험 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

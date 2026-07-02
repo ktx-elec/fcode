@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="3.0_56"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>51-13-30 : ATESS JRU 기록 시퀀스 고장검지</title>
+<meta name="rh-index-keywords" content="51-13-30"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+<p>1.56. 51-13-30 : ATESS JRU 기록 시퀀스 고장검지<br/>1.56.1. 참고 문서<br/>1) K14-1-U2200-T-011 동력차<br/>2) K14-1-U2200-T-012 동력차 저전압 전기회로 [EC53]<br/>3) K14-1-U2200-T-025 열차 무선통신<br/>4) K14-1-U2200-T-081 데이터 관리 및 전송<br/>5) K14-1-U2400-T-410 전기장치 전반검수<br/>6) K14-1-U2400-T-450 전반검수 시험<br/>7) K14-1-U2500-T-402 열차진단제어장치<br/>8) K14-1-U2500-T-404 속도계 및 속도연산장치<br/>9) K14-1-U2600-T-408 속도연산장치<br/>1.56.2. 회로도</p>
+<p>1.56.3. 블록 다이어그램</p>
+<p><br/>CJRU 보드</p>
+<p><br/>1.56.4. 고장코드 출력 논리식<br/>51-13-30 = 1, if SB_KEY_ON * JRU_SEQ_DEFAULT * T1 = 1<br/>1) SB_KEY_ON(1) : SB 투입 동력차<br/>2) JRU_SEQ_DEFAULT(1) : JRU 시퀀스고장<br/>3) T1 : 1초 지연</p>
+<p>JRU_SEQ_DEFAULT = 1, if MVB(FAULT 14 = 1) , WHEN [E_JRU_WRITE_ERROR +E_JRU_WRITE_TOO_LONG + E_JRU_LOST_MESSAGE + E_JRU_MEMORY_FULL + E_JRU_EVC_TIME_OUT + E_JRU_PROFIBUS_A + E_JRU_PROFIBUS_B + E_JRU_READ_ERROR = 1]<br/>1) FAULT 14 : ATESS JRU 기록 시퀀스 감시 내부 변수<br/>2) E_JRU_WRITE_ERROR : JRU 루트 기록 오류 내부 변수<br/>3) E_JRU_WRITE_TOO_LONG : 기록 시간 내부 변수<br/>4) E_JRU_LOST_MESSAGE : 기록 중인 메시지 유실 내부 변수<br/>5) E_JRU_MEMORY_FULL : 새 메시지 기록 불가 내부 변수<br/>6) E_JRU_EVC_TIME_OUT : EVC 시간 초과 내부 변수<br/>7) E_JRU_PROFIBUS_A : Profibus A 내부 변수<br/>8) E_JRU_PROFIBUS_B : Profibus B 내부 변수<br/>9) E_JRU_READ_ERROR : 법적 메시지 읽기 오류 내부 변수</p>
+<p>1.56.5. 검지 원칙 <br/>SB가 투입된 동력차에서 데이터 기록의 일관성을 점검하여 오류를 검출한다. 또는 FLASH 메모리에 JRU 루트의 기록시 오류가 발생한다. 또는 기록 시간이 2초 이상이다. 또는 기록 중인 메시지의 유실 또는 새로운 메시지의 기록이 불가능하다. 또는 EVC와 동기화 시간이 너무 길거나 대화내용의 상실, 또는 PROFIBUS A 혹은 B 라인에 결함이 있다 또는 법적 메시지 읽는 중에 오류가 발생 할 때 내부고장코드 FAULT 1의 변수가 1이 되어 통신으로 TDCS로 전송되고, TDCS는 고장코드 51-13-30를 기록한다.</p>
+<p>1.56.6. 고장의 결과<br/>1) EVC(신호장치)와 통신이 단절 되어 있다. <br/>2) 8일 또는 24시간 파일에서 메시지를 기록하는 중에 오류가 발생한다.<br/>3) 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>1.56.7. 진단 <br/>1) ALEN 카드 전면의 LED &quot;ON&quot; 상태를 점검한다.<br/>2) CJRU 카드, ELEN 카드 전면의 LED &quot;ON&quot; 상태를 점검한다.<br/>3) MVA 소프트웨어로 ATESS 내부 결함 기록을 조사한다.<br/>4) CJRU 카드 전면의 디스플레이 창에 &quot;DEF&quot;가 표시되는지 확인한다.<br/>5) CJRU 카드 전면의 디스플레이 창에 &quot;D14&quot;가 표시되는지 확인한다.<br/>6) 랙 뒷면의 H 커넥터의 배선 및 접촉 여부를 점검한다.<br/>1) CJRU 카드의 점검 및 교체 K14-1-U2500-T-400, K14-1-U2600-T-408<br/>1.56.8. 고장수리 및 시험<br/>1) MVA 소프트웨어로 ATESS 내부 결함 기록을 삭제한다.<br/>1) 아래 항목의 시험을 실시한다. K14-1-U2400-T-450<br/>가) TSL<br/>나) 운전자 경계장치<br/>2) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+
+</body></html>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../../gate-check.js" data-root="../../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content="../.."/>
+	<meta name="gCommonRootRelPath" content="../.."/>
+  <meta name="gTopicId" content="1.2.0_37"/>
+  <script type="text/javascript" src="../../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../../template/single_page/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>91-22-04: MCB 투입불량</title>
+<meta name="rh-index-keywords" content="91-22-04"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX - 770 TS">
+        <span>KTX - 770 TS</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+<p>1.51. 91-22-04: MCB 투입불량<br/>1.51.1. 회로도</p>
+<p>1.51.2. 고장검지 로직<br/>91-22-04 = 1 if SB_KEY_ON * IV_RPT01 * IV_RRSE01 * (IC_RCOMCB01 +IC_RCOMCB02) * /IC_RMCBCS01 * T1<br/>1) SB_KEY_ON(1) : 주제어 운전실<br/>2) IV_RPT-01(1) : 팬터그래프 상승<br/>3) IV_RRSE01(1) : 가선 정상검지<br/>4) IC_RCOMCB-01(1) : MCB투입명령01<br/>5) IC_RCOMCB-02(1) : MCB투입명령02<br/>6) IC_RMCBCS01(0) : 주차단기(MCB) 투입상태 아님<br/>7) T1 : 1초 지연</p>
+<p>1.51.3. 검지원칙<br/>MCB 투입 명령을 인가하였으나 MCB 투입 불가</p>
+<p>1.51.4. 고장의 결과<br/>MCB가 투입 불가</p>
+<p>1.51.5. 진단<br/>DU2 화면 고장현시 확인</p>
+<p>1.51.6. 고장수리 및 시험<br/>MCB가 투입 제어 회로 점검<br/>MCB 고장상태 확인<br/>
+
+
+</p><p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

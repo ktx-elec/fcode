@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="8.0_24"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>95-52-04 : 송풍부족으로 객차용 인버터(CVCF) 정지</title>
+<meta name="rh-index-keywords" content="95-52-04"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+<p>1.22. 95-52-04 : 송풍부족으로 객차용 인버터(CVCF) 정지<br/>1.22.1. 참고 문서<br/>1) K14-1-U2200-T-027 객차 전기회로 [EC03]<br/>2) K14-1-U2200-T-061 보조 전력변환장치<br/>3) K14-1-U2400-T-410 전기장치 전반검수<br/>4) K14-1-U2400-T-450 전반검수 시험<br/>5) K14-1-U2500-T-402 열차진단제어장치<br/>6) K14-1-U2600-T-202 인버터</p>
+<p>1.22.2. 회로도 <br/> <br/> </p>
+<p><br/>1.22.3. 회로도 <br/> <br/> </p>
+<p><br/>1.22.4. 블록 다이어그램</p>
+<p>그림 46. 송풍부족으로 객차용 인버터(CVCF) 정지 블록 다이어그램</p>
+<p>그림 47. 정보 인터페이스<br/>1.22.5. 고장코드 출력 논리식<br/>95-52-04 = 1, if ( (F_TCAR3 * /F_TCAR5) + (/F_TCAR3 * F_TCAR5) ) * T3 = 1<br/>F_TCAR3 = (HVAC_VENT_PRESURE_F + HVAC_VENTFAN_CONTROL_F + HVAC_VENTFAN_ PRESURE_F + HVAC_VENTFLAP_F) * IV_MJFR01_TCAR3 * /IV_MJFR01_TCAR5 * T1 = 1<br/>F_TCAR5 = (HVAC_VENT_PRESURE_F + HVAC_VENTFAN_CONTROL_F + HVAC_VENTFAN_ PRESURE_F + HVAC_VENTFLAP_F) * /IV_MJFR01_TCAR3 * IV_MJFR01_TCAR5 * T1 = 1<br/>1) HVAC_VENT_PRESURE_F(1) : HVAC가 통신으로 전송하는 배기풍압 이상 정보<br/>2) HVAC_VENTFAN_CONTROL_F(1) : HVAC가 통신으로 전송하는 배기팬 제어이상 정보<br/>3) HVAC_VENTFAN_PRESURE_F(1) : HVAC가 통신으로 전송하는 배기팬 풍압이상 정보<br/>4) HVAC_VENTFLAP_F(1) : HVAC가 통신으로 전송하는 배기플랩 이상 정보<br/>5) IV_MJFR01_TCAR3, IV_MJFR01_TCAR5(1) : 각각 T3호차와 T5호차에 장착된 객차용 인버터(CVCF)가 중고장 검지 시 출력(IV_RMJF01)하는 상태 정보<br/>6) Tx : x초 지연<br/>1.22.6. 검지 원칙<br/>T3 혹은 T5에 장착된 VCU는 각 차량에 설치된 객차 HVAC와 RS-485 시리얼통신으로 HVAC의 동작 상태를 감시하며, HVAC로부터 자차의 배기풍압, 또는 배기팬 제어고장, 또는 배기팬 풍압이상 신호가 전송된 경우, 또는 T3/T5 각 차량의 객차용 인버터의 중고장신호가 전송된 경우에 해당 차량의 VCU는 HVAC 배기팬 고장에 의한 인버터 차단(OV-INVFA01) 신호를 인버터 제어장치로 출력한다. 이때 TDCS는 해당 고장코드를 저장한다.<br/>참고로, 객실 인버터(CVCF) 차단 정보를 SB-KEY가 투입된 동력차의 CCU로 전송하고, 그 CCU는 T5의 VCU로 연장급전 접촉기 투입 내부명령(OV-KAUXCP01)을 WTB 네트워크로 전송한다.</p>
+<p><br/>1.22.7. 고장의 결과<br/>1) 객차에 해당 고장이 발생 시 95-52-04 코드가 저장된다.<br/>2) &quot;송풍부족으로 객차용 인버터 정지&quot; 고장 메시지 현시 - DU2<br/>3) 객차 HVAC로부터 배기풍압, 배기팬 제어고장 신호를 통신으로 VCU에서 인가하면, VCU는 CCU로 보내서 고장코드를 발생한다.<br/>가) 이때 VCU는 CVCF를 정지 시킨다.<br/>4) 발생 위치 : T3, T5 (중련 편성시 T13, T15)</p>
+<p>1.22.8. 진단<br/>1) 해당 차량에 HVAC 배기팬 풍압이상 고장코드(51-15-51) 또는 HVAC 배기팬 제어 이상 고장코드(51-15-52) 또는 HVAC 배기 풍압 이상(51-15-53)이 저장되었나 확인하고 해당 고장코드 설명서를 참고하여 고장 조치한다.<br/>2) 객차 공기조화장치의 배기팬 정상작동 여부 확인<br/>1.22.9. 고장수리 및 시험<br/>1) 해당 객차 HVAC의 고장을 수리한다.<br/>1) 아래의 항목에 대한 시험을 실시한다. K14-1-U2400-T-450<br/>가) 객차 인버터 연장급전 시험<br/>나) 주변압기 냉각송풍 및 오일펌프 작동 시험<br/>다) 견인 시험<br/>2) 수리 후 동일 고장 발생여부를 확인한다.</p>
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+
+</body></html>

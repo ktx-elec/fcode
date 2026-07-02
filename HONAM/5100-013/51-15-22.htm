@@ -1,0 +1,102 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>51-15-22 : 운전실 HVAC 실외 온도센서 소손</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "3.0_61";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-013 동력차 기타 고장(OF) - 1/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+<h1>51-15-22 : 운전실 HVAC 실외 온도센서 소손</h1>
+<p>7.61 51-15-22 : 운전실 HVAC 실외 온도센서 소손</p>
+<p>7.61.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC46, EC47]</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2500-T-200 &#160;&#160;공기조화장치</p>
+<p>● K3-1-U2600-T-200 &#160;&#160;운전실 공기조화장치</p>
+<p>● KII-1-U3100-T-004 &#160;HVAC 검증 소프트웨어</p>
+<p>7.61.2 회로도</p>
+<p>7.61.3 블록 다이어그램</p>
+<p>DI != DO : DI 신호와 DO 신호가 일치하지 않을 때,</p>
+<p>IDO &amp;&amp; DI : DO 신호가 없고 DI 신호는 들어올 때</p>
+<p>DI : DI 신호가 들어올 때</p>
+<p>7.61.4 고장코드 출력 논리식</p>
+<p>51-15-22 = 1, if HVAC_OUT_TEMPSENSOR_F * T15 = 1</p>
+<p>● HVAC_OUT_TEMPSENSOR_F(1) : 실외 온도센서 이상(소손)</p>
+<p>● T15 : 15초 지연</p>
+<p>HVAC_OUT_TEMPSENSOR_F = TS-OTDA-01 &lt; 4mA, TS-INDA-01 &gt; 20mA,</p>
+<p>● TS-OTDA-01 : 실외 온도센서 입력</p>
+<p>● mA : 전류</p>
+<p>7.61.5 검지 원칙</p>
+<p>TS-OTDA-01 입력 값이 4mA보다 작거나 20mA보다 클 경우 알람을 발생한다.</p>
+<p>이 고장신호는 통신을 통하여 TDCS로 전송되고, TDCS는 고장코드 51-15-22를 저장한다.</p>
+<p>7.61.6 고장의 결과</p>
+<p>● 자동 운전 정지</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.61.7 진단 </p>
+<p>● Laptop PC용 유지보수 프로그램을 이용하여 9.61.4항 온도센서 입력신호 확인</p>
+<p>☞ HVAC 검증 소프트웨어 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;KII-1-U3100-T-004</p>
+<p>● 점검 사항:</p>
+<p>TS-OTDA-01 입/출력 및 센서 점검(1496C, 1496D, 1496E, SH1496)</p>
+<p>☞ K3-1-U2500-T-200</p>
+<p>● 필요시, 공기조화장치 관련 구성품 탈거하여 점검</p>
+<p>☞ K3-1-U2600-T-200</p>
+<p>7.61.8 고장 수리 후 시험</p>
+<p>● 기밀시험, 진공, 냉매충진 필요시 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2600-T-200</p>
+<p>● 냉방․난방 시험 운전 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2500-T-200</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다. </p>
+</body>
+</html>

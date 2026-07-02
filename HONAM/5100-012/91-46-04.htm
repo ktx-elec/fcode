@@ -1,0 +1,114 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>91-46-04 : 차축발열</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "2.0_31";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-012 동력차 주요 보완 고장(MCF)" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>91-46-04 : 차축발열</h1>
+<p>7.31 91-46-04 : 차축발열</p>
+<p>7.31.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC36]</p>
+<p>● K3-1-U2200-T-031 &#160;&#160;롤링 설비</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2600-T-620 &#160;&#160;차축교환</p>
+<p>7.31.2 회로도</p>
+<p>7.31.3 블록 다이어그램</p>
+<p>그림 43. 정보 인터페이스</p>
+<p>7.31.4 고장코드 출력 논리식</p>
+<p>91-46-04 = 1, if PSTK_HOTBOX * T1 = 1</p>
+<p>● PSTK_HOTBOX(1) : PSTK가 차축발열 감지를 MVB로 전송한 상태</p>
+<p>● T1 : 1초 지연</p>
+<p>7.31.5 검지 원칙</p>
+<p>선로에 고정 설치된 장비가 액슬박스의 온도를 검지할 수 있도록, 측정 부위가 차축 베어링 박스 케이싱 아래에 설치되어 있다. 
+ 차축 발열 감지 장치는 열차 통과 전후에 선로 회로에 의해 작동여부가 결정된다. 모터 기어에 영향을 미치는 오류가 일어났을 때 
+ 측면(왼쪽 혹은 오른쪽)에 따라 경보를 3 레벨로 만드는 설비 캐비닛에서 센서에 의해 수신되는 모든 정보가 처리된다.</p>
+<p>● &quot;위험 경보&quot;는 매우 뜨겁고 위험한 액슬박스 상태임(온도 &gt;= 90℃)</p>
+<p>● &quot;단순 경보&quot;는 연속적인 위험을 야기 시킬 수 있는 비정상적으로 뜨거운 액슬박스 상태임(60℃에서 89℃ 
+ 사이)</p>
+<p>● &quot;기술 경보&quot;는 동일한 차륜세트에 설치된 다른 액슬박스와 비교하여 비정상적으로 온도가 상승하는 액슬박스</p>
+<p>경보가 울릴 경우, 열차내 경보의 형식과 위치는 열차 제어실에 신호를 보낸다. 열차 통제실의 제어기는 궤도 신호를 이용하여 
+ 열차 정지를 요청하며 현장에서 액슬박스 이나 박스의 과열을 검사할 수 있는 기장에게 경보 상태를 보고한다.</p>
+<p>차상신호장치로부터 차축발열 정보가 MVB로 전송되면, CCU는 해당 고장을 검지하여 화면현시 및 저장하고, 상용제동 60%의 
+ 제동이 동작하도록 디지털 출력(OC-RBKHB01)을 수행한다. 이 경우 차량은 상용제동의 60%의 제동력이 동작되고, 차량의 
+ 속도가 35Km/h 이하인 경우는 전기제동이 동작되지 않고, 공기제동이 동작된다.</p>
+<p>차축발열에 의해 상용제동 60%의 제동이 동작하는 경우 차상신호장치의 MMI에서 인지버튼을 취급하면 차축발열 정보가 차상신호장치로부터 
+ TDCS로 전달되지 않게 되고, 이 때 TDCS의 상용제동 60% 출력은 LOW가된다.</p>
+<p>7.31.6 고장의 결과</p>
+<p>● 동력차에 해당 고장이 발생 시 92-46-04 코드가 저장된다.</p>
+<p>● &quot;차축발열&quot; 메시지 현시 - DU2</p>
+<p>● 차축발열 램프점등 - DU1</p>
+<p>● 차상신호장치 MMI 차축발열 램프 점등 - MMI</p>
+<p>● 차축발열이 검지되면 신호장치의 차축발열 감지 신호에 의하여 CCU제어에 의해 추진 및 제동장치가 제동 60%를 체결한다.</p>
+<p>● 기장은 차축발열 감지의 경우 운전 매뉴얼의 절차를 적용한다.</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.31.7 진단 </p>
+<p>● 진행방향 기지로 회송한다.</p>
+<p>● 고장이 발생한 차축을 점검한다.</p>
+<p>☞ K3-1-U2600-T-620</p>
+<p>7.31.8 고장수리 및 시험</p>
+<p>● 고장부품을 교체한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2600-T-620</p>
+<p>● ATS/<a href="javascript:TextPopup(this)" id="HotSpot12473" class="glossterm">ATC</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot12473', 'POPUP12473');
+//]]></script><span class="glosstext" id="POPUP12473" style="display: none;"> [장치 용어]Automatic Train Control의 약어로 차상장치(PSTK)의 하나의 구성기능</span>/ATP 시험                               K3-1-U2400-T-450</p>
+<p>● 견인 시험 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

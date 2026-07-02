@@ -1,0 +1,115 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>51-62-35 : 방송장치 CON1 고장</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "10.0_21";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-034 기타 고장(OF) - 2/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+<h1>51-62-35 : 방송장치 CON1 고장</h1>
+<p>7.21 51-62-35 : 방송장치 CON1 고장</p>
+<p>7.21.1 참고 문서</p>
+<p>● K3-1-U2200-T-024 &#160;&#160;열차 방송장치</p>
+<p>● K3-1-U2200-T-027 &#160;&#160;객차 전기회로 [EC40, EC41, EC42]</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-406 &#160;&#160;방송/비디오, 인터콤, 알람장치</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>7.21.2 회로도</p>
+<p>7.21.3 블록 다이어그램</p>
+<p>7.21.4 고장코드 출력 논리식</p>
+<p>51-62-35 = 1, if PA_CON1_FT * T1 = 1</p>
+<p>● PA_CON1_FT(1) : 방송장치 CON1 고장</p>
+<p>● T1 : 1초 지연</p>
+<p>7.21.5 검지 원칙</p>
+<p>● 방송 제어랙 내의 RS-485통신(&quot;DownLink&quot;라 함)의 제어권을 가진 PA CPU2의 응답요구에 
+ PA CPU1이 연속 5회 이상 응답하지 않을 경우</p>
+<p>● TDCS로 고장보고</p>
+<p>7.21.6 고장의 결과</p>
+<p>● PA CPU1을 통한 방송장치제어불가</p>
+<p>PA CPU1을 통한 화재나 비상시 경보음 표출 불가</p>
+<p>PA CPU1을 통한 절연구간 등 주의를 요하는 구간의 진입 전 경고음 표출</p>
+<p>PA CPU1을 통한 승무원의 기관사 호출 및 통화 불가</p>
+<p>PA CPU1을 통한 기관사의 승무원 호출 및 통화 불가</p>
+<p>PA CPU1을 통한 기관사의 다른 운전실 기관사 호출 및 통화 불가</p>
+<p>PA CPU1을 통한 기관사의 대승객 육성방송 불가</p>
+<p>PA CPU1을 통한 기관사나 승무원의 대승객 방송 모니터링 표출 불가</p>
+<p>PA CPU1을 통한 터널 통과 시 방송 음량 자동 조정 기능 불가</p>
+<p>발생 위치 : T1 ~ T8 (중련 편성시 T1 ~ T16)</p>
+<p>7.21.7 진단</p>
+<p>● PA CPU1의 전원 확인</p>
+<p>S1램프 점등 확인 : DC 5V</p>
+<p>S2램프 점등 확인 : DC 3.3V</p>
+<p>● PA CPU1의 프로세서 동작 확인</p>
+<p>제어권이 있을 때 일정간격으로 S11 램프가 짧게 점등 후 소등</p>
+<p>제어권이 없을 때 일정간격으로 S11 램프가 길게 점등 후 소등</p>
+<p>● PA CPU1의 DownLink 동작 확인</p>
+<p>수신될 때 마다 S7이 점등하고 전송할 때마다 S6 점등</p>
+<p>제어권이 있으면 일정간격으로 전송하는지 S6 점등으로 확인</p>
+<p>제어권이 없으면 응답하는지 S6 점등으로 확인</p>
+<p>☞ K3-1-U2500-T-406 (필요시)</p>
+<p>7.21.8 고장수리 및 시험</p>
+<p>● 수리</p>
+<p>PA CPU1 카드 교체</p>
+<p>● 아래의 항목을 시험한다.</p>
+<p>화재나 비상시 경고음 표출 확인</p>
+<p>절연구간 등 주의를 요하는 구간의 진입 전 경고음 표출 확인</p>
+<p>승무원의 기관사 호출 및 통화 확인</p>
+<p>기관사의 승무원 호출 및 통화 확인</p>
+<p>기관사의 다른 운전실 기관사 호출 및 통화 확인</p>
+<p>기관사의 대승객 육성방송 확인</p>
+<p>기관사나 승무원 대승객 방송 모니터링 표출 확인</p>
+<p>터널 통과 시 방송 음량 자동 조정 기능 확인</p>
+<p>수리 후 TDCS에 동일 고장기록 발생유무 확인</p>
+</body>
+</html>

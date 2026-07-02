@@ -1,0 +1,165 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>51-12-39 : PSTK 알람메시지8 : MVB 고장</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "3.0_37";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-013 동력차 기타 고장(OF) - 1/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>51-12-39 : PSTK 알람메시지8 : MVB 고장</h1>
+<p>7.37 51-12-39 : PSTK 알람메시지8 : <a href="javascript:TextPopup(this)" id="HotSpot40870" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot40870', 'POPUP40870');
+//]]></script><span class="glosstext" id="POPUP40870" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> 고장</p>
+<p>7.37.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;&#160;동력차 저전압 전기회로 [EC54]</p>
+<p>● K3-1-U2200-T-025 &#160;&#160;&#160;열차 무선통신</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2500-T-407 &#160;&#160;&#160;신호장치 및 신호현시장치</p>
+<p>● K3-1-U2600-T-402 &#160;&#160;&#160;신호장치 및 센서</p>
+<p>7.37.2 회로도</p>
+<p>7.37.3 블록 다이어그램</p>
+<p>7.37.4 고장코드 출력 논리식</p>
+<p>51-12-39 = 1, if PSTK_MSG8_MVB_DEF * T2 = 1</p>
+<p>● PSTK_MSG8_MVB_DEF(1) : PSTK가 <a href="javascript:TextPopup(this)" id="HotSpot51627" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot51627', 'POPUP51627');
+//]]></script><span class="glosstext" id="POPUP51627" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> 고장 메시지 MVB로 전송</p>
+<p>● T2 : 2초 지연</p>
+<p>PSTK_MSG8_MVB_DEF = 1, IF <a href="javascript:TextPopup(this)" id="HotSpot34675" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot34675', 'POPUP34675');
+//]]></script><span class="glosstext" id="POPUP34675" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span>(MSG8_MVB_DEF = 1), WHEN [(MVB_A_STATE 
+ = 2) * </p>
+<p>(MVB_B_STATE = 2) = 1]</p>
+<p>● MSG8_MVB_DEF : 알람 메시지8 <a href="javascript:TextPopup(this)" id="HotSpot46618" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot46618', 'POPUP46618');
+//]]></script><span class="glosstext" id="POPUP46618" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> 결함 내부 변수</p>
+<p>0 : 정상</p>
+<p>1 : 결함 (양쪽 통신 라인을 통하여 <a href="javascript:TextPopup(this)" id="HotSpot13666" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot13666', 'POPUP13666');
+//]]></script><span class="glosstext" id="POPUP13666" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> 박스와 EVC간에 어떠한 정보의 교환 할 수 없음을 의미함)</p>
+<p>● MVB_A_STATE : 신호장치(EVC) <a href="javascript:TextPopup(this)" id="HotSpot43985" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot43985', 'POPUP43985');
+//]]></script><span class="glosstext" id="POPUP43985" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> 박스 A 상태 내부 변수</p>
+<p>0 : <a href="javascript:TextPopup(this)" id="HotSpot47103" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot47103', 'POPUP47103');
+//]]></script><span class="glosstext" id="POPUP47103" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> 박스 A 상태 OK</p>
+<p>1 : <a href="javascript:TextPopup(this)" id="HotSpot33943" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot33943', 'POPUP33943');
+//]]></script><span class="glosstext" id="POPUP33943" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> 박스 A 초기화</p>
+<p>2 : <a href="javascript:TextPopup(this)" id="HotSpot18767" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot18767', 'POPUP18767');
+//]]></script><span class="glosstext" id="POPUP18767" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> 박스 A 결함</p>
+<p>● MVB_B_STATE : 신호장치(EVC) <a href="javascript:TextPopup(this)" id="HotSpot47056" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot47056', 'POPUP47056');
+//]]></script><span class="glosstext" id="POPUP47056" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> 박스 B 상태 내부 변수</p>
+<p>0 : <a href="javascript:TextPopup(this)" id="HotSpot11712" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot11712', 'POPUP11712');
+//]]></script><span class="glosstext" id="POPUP11712" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> 박스 B 상태 OK</p>
+<p>1 : <a href="javascript:TextPopup(this)" id="HotSpot21425" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot21425', 'POPUP21425');
+//]]></script><span class="glosstext" id="POPUP21425" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> 박스 B 초기화</p>
+<p>2 : <a href="javascript:TextPopup(this)" id="HotSpot5438" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot5438', 'POPUP5438');
+//]]></script><span class="glosstext" id="POPUP5438" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> 박스 B 결함</p>
+<p>7.37.5 검지 원칙</p>
+<p>신호 장치(EVC)와 열차진단제어장치(<a href="javascript:TextPopup(this)" id="HotSpot31474" class="glossterm">TDCS</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot31474', 'POPUP31474');
+//]]></script><span class="glosstext" id="POPUP31474" style="display: none;"> [장치 용어]열차 진단 및 제어장치(Train Diagnostic and Contorl System)</span>)는 <a href="javascript:TextPopup(this)" id="HotSpot53932" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot53932', 'POPUP53932');
+//]]></script><span class="glosstext" id="POPUP53932" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> 버스를 통하여 통신을 하는데, PSTK-A 랙에 연결된 <a href="javascript:TextPopup(this)" id="HotSpot25512" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot25512', 'POPUP25512');
+//]]></script><span class="glosstext" id="POPUP25512" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> A 
+ 박스의 상태에 결함이 발생하면, MVB_A_STATE 변수가 2가 되어 통신으로 TDCS로 전송되고, TDCS는 고장코드 51-12-30을 
+ 기록하고, PSTK-B 랙에 연결된 <a href="javascript:TextPopup(this)" id="HotSpot35277" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot35277', 'POPUP35277');
+//]]></script><span class="glosstext" id="POPUP35277" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> B 박스의 상태에 결함이 발생하면, MVB_B_STATE 변수가 2가 되어 통신으로 
+ TDCS로 전송되고, TDCS는 고장코드 51-12-31을 기록한다. 이때, 동시에 MVB_A_STATE 변수가 2가 되고, 
+ MVB_B_STATE 변수가 2가 되면 MSG8_MVB_DEF 변수는 1이 되어 통신으로 TDCS로 전송되고, TDCS는 고장코드 
+ 51-12-39를 저장한다.</p>
+<p>7.37.6 고장의 결과</p>
+<p>● 양쪽 통신라인을 통해 MVB박스와 EVC간에 어떠한 정보도 교환할 수 없다.</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.37.7 진단 </p>
+<p>● PSTK 랙의 전원 공급라인 <a href="javascript:TextPopup(this)" id="HotSpot8009" class="glossterm">CB-PSTKC1-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot8009', 'POPUP8009');
+//]]></script><span class="glosstext" id="POPUP8009" style="display: none;"> [운전실 배전반]Circuit Breaker 01 For PSTKC1</span>, <a href="javascript:TextPopup(this)" id="HotSpot4030" class="glossterm">CB-PSTKC2-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot4030', 'POPUP4030');
+//]]></script><span class="glosstext" id="POPUP4030" style="display: none;"> [운전실 배전반]Circuit Breaker 01 For PSTKC2</span>, 및 SW-PSTK-01을 점검하여 공급전압 
+ 상태를 확인한다.</p>
+<p>● PSTK-A 랙과 PSTK-B 랙의 CCTE 카드의 LED 점등 상태를 점검한다.</p>
+<p>☞ K3-1-U2200-T-081, K3-1-U2500-T-407</p>
+<p>● PSTK-A 랙과 <a href="javascript:TextPopup(this)" id="HotSpot31778" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot31778', 'POPUP31778');
+//]]></script><span class="glosstext" id="POPUP31778" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> BOX1 간의 배선 상태를 점검한다, 또한 PSTK-B 랙과 <a href="javascript:TextPopup(this)" id="HotSpot32745" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot32745', 'POPUP32745');
+//]]></script><span class="glosstext" id="POPUP32745" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> BOX2 간의 배선 상태를 
+ 점검한다.</p>
+<p>● PCSAM 소프트웨어로 PSTK 내부 결함 기록을 조사한다.</p>
+<p>● PSTK-A 랙, 또는 <a href="javascript:TextPopup(this)" id="HotSpot13492" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot13492', 'POPUP13492');
+//]]></script><span class="glosstext" id="POPUP13492" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> BOX1의 작동 상태 점검 및 교체 또한 PSTK-B 랙, 또는 <a href="javascript:TextPopup(this)" id="HotSpot22733" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot22733', 'POPUP22733');
+//]]></script><span class="glosstext" id="POPUP22733" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> BOX2의 작동 
+ 상태 점검 및 교체</p>
+<p>7.37.8 고장수리 및 시험</p>
+<p>● 고장부품을 교체한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2600-T-402</p>
+<p>● ATS/<a href="javascript:TextPopup(this)" id="HotSpot35628" class="glossterm">ATC</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot35628', 'POPUP35628');
+//]]></script><span class="glosstext" id="POPUP35628" style="display: none;"> [장치 용어]Automatic Train Control의 약어로 차상장치(PSTK)의 하나의 구성기능</span>/ATP 시험                                K3-1-U2400-T-450</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

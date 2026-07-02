@@ -1,0 +1,100 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>91-1A-17 : 객차 주공기관 압력스위치 결함 혹은 CB 차단</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "8.0_12";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-032 주요 보완 고장(MCF)" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>91-1A-17 : 객차 주공기관 압력스위치 결함 혹은 CB 차단</h1>
+<p>7.12 91-1A-17 : 객차 주공기관 압력스위치 결함 혹은 CB 차단</p>
+<p>7.12.1 참고 문서</p>
+<p>● K3-1-U2200-T-027 &#160;&#160;객차 전기회로 [EC47]</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>7.12.2 회로도</p>
+<p>7.12.3 블록 다이어그램</p>
+<p>그림 25. 정보 인터페이스</p>
+<p>7.12.4 고장코드 출력 논리식</p>
+<p>91-1A-17 = 1, if IC_PSRGCP03 * /IV_PSMA01 * T5 = 1</p>
+<p>● IC_PSRGCP03(1) : 주공기 압축기 7.0Bar 이상인 상태</p>
+<p>● IV_PSMA01(1) : 객실 주공기 압력 정상(5.5Bar) 이상 상태</p>
+<p>● T5 : 5초 지연</p>
+<p>7.12.5 검지 원칙</p>
+<p>주공기 압축기 7.0Bar 이상인 상태에서, 객차 주공기관 압력이 5Bar 이하가 되어, 동력차 주공기관 압력 정상신호(<a href="javascript:TextPopup(this)" id="HotSpot16813" class="glossterm">IC-PSRGCP03</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot16813', 'POPUP16813');
+//]]></script><span class="glosstext" id="POPUP16813" style="display: none;"> [CCU 입출력 신호]RP 정상 상태</span>)와 
+ 객차 주공기관 압력 신호(<a href="javascript:TextPopup(this)" id="HotSpot38260" class="glossterm">IV-PSMA01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot38260', 'POPUP38260');
+//]]></script><span class="glosstext" id="POPUP38260" style="display: none;"> [VCU 입출력 신호]객실 메인공기압(RP) 정상 검지</span>) 가 상호 다른 경우가 5초 이상 지속되면, TDCS는 해당 고장코드를 저장한다.</p>
+<p>7.12.6 고장의 결과</p>
+<p>● 객차에 해당 고장이 발생 시 91-1A-17 코드가 저장된다.</p>
+<p>● &quot;주공기관 압력스위치 결함&quot; 메시지 현시 - DU2</p>
+<p>● 발생 위치 : T1 ~ T8</p>
+<p>7.12.7 진단</p>
+<p>● 고장발생 객차의 <a href="javascript:TextPopup(this)" id="HotSpot19265" class="glossterm">VCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot19265', 'POPUP19265');
+//]]></script><span class="glosstext" id="POPUP19265" style="display: none;"> [장치 용어]TDCS 단말장치(Vehicle Control Unit)</span> VD1-2-21 LED가 점등되는지 확인한다.</p>
+<p>● CB-SIFI-01의 투입상태 및 입력 전원의 상태를 점검한다.</p>
+<p>● 압력스위치 PS-MA-01의 개폐 값과 실제 압력을 점검한다.</p>
+<p>● 동력차 주공기압이 정상인지 점검한다.</p>
+<p>7.12.8 고장수리 및 시험</p>
+<p>● 고장부품 교체 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2600-T-381</p>
+<p>● 주공기관 압력이 정상인지 확인한다.</p>
+<p>● 수리완료 후 비누거품으로 누설부위가 없는지 확인한다.</p>
+<p>● 제동장치시험 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>● 수리 후 동일 고장 발생여부를 확인한다.</p>
+</body>
+</html>

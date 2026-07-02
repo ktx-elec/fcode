@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../../gate-check.js" data-root="../../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content="../.."/>
+	<meta name="gCommonRootRelPath" content="../.."/>
+  <meta name="gTopicId" content="1.1.0_8"/>
+  <script type="text/javascript" src="../../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../../template/single_page/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>D1-45-01: 대차불안정 검지</title>
+<meta name="rh-index-keywords" content="D1-45-01"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX - 770 TS">
+        <span>KTX - 770 TS</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+<p>1.15. D1-45-01: 대차불안정 검지<br/>1.15.1. 회로도</p>
+<p><br/>1.15.2. 블록 다이아그램</p>
+<p><br/>1.15.3. 고장검지 로직<br/>D1-45-01 = 1 if SPD_OV270 * (SAVED_BHx + (BHx * T5)) * T2 = 1<br/>1) SPD_0V270 : 열차속도 270km/h 초과 상태<br/>2) SAVED_BHx : x대차에서 보기헌팅 이미 검지되어 기록되어 있는 상태<br/>3) BHx : x대차에 보기헌팅 검지<br/>4) T5 : 5초 지연<br/>5) T2 : 2초 지연</p>
+<p>1.15.4. 검지원칙<br/>대차에 설치 된 가속도 센서1(SE-IB-01), 센서2(SE-IB-02)의 Analog 신호를 EVAI 보드에서 읽어 270Km/h 이상의 속도 조건에서 센서1과 센서2의 가속도 값이 + 또는 - 방향으로 0.8G 이상으로 5초 이상 지속되는 경우 대차불안정으로 판단하며 이 상태가 2초 이상 지속되는 경우 열차상태 모니터에 &quot;대차불안정&quot; 표시등을 현시하고 해당 고장코드를 저장한다.</p>
+<p>1.15.5. 고장의 결과<br/>1) 대차에 해당 고장이 발생 시 D1-45-01 코드가 저장된다.<br/>2) &quot;대차불안정&quot; 메시지 현시 - DU2<br/>3) 대차불안정 램프 점등 - DU1<br/>4) 270km/h 이상 주행 시, 270km/h 이하 속도 주행요구 메시지 현시<br/>5) 발생 위치 : TC1 ~ TC2 (중련 편성 시 TC1 ~ TC4)</p>
+<p>1.15.6. 진단<br/>1) 차량의 종합제어장치(TCMS)와 화면장치(DU)에 전원(DC 100ㅍ)이 켜져 있고 정상적으로 동작하는지 확인한다.<br/>2) 타격기로 대차불안정 센서 케이블 결합부의 반대편에 충격을 가한다.<br/>3) 타격기로 충격을 가할 시에 화면장치(DU)의 해당 장치의 주파수가 변화하면 정상이다.</p>
+<p>1.15.7. 고장수리 및 시험<br/>1) 대차불안정 검지시험<br/>2) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

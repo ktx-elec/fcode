@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="8.0_10"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>91-19-A2: 객차 축전지 출력 저전압</title>
+<meta name="rh-index-keywords" content="91-19-A2"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+<p>1.1. 91-19-A2: 객차 축전지 출력 저전압<br/>1.1.1. 참고 문서<br/>1) K14-1-U2200-T-027 객차 전기회로 [EC06]<br/>2) K14-1-U2400-T-410 전기장치 전반검수<br/>3) K14-1-U2400-T-450 전반검수 시험<br/>4) K14-1-U2500-T-201 배터리<br/>5) K14-1-U2500-T-402 열차진단제어장치</p>
+<p>1.1.2. 회로도</p>
+<p>1.1.3. 고장코드 출력 논리식<br/>D1-17-03 = 1 if /IC_BALVD01 * /CAR_COM_FLT * T60 = 1<br/>1) IC_BALVD01(0) : 축전지 저전압 상태<br/>2) CAR_COM_FLT(1) : 해당 차량 통신 고장<br/>3) T60 : 60초 지연</p>
+<p>1.1.4. 검지원칙<br/>TDCS에서는 T2, T7의 축전지 저전압 신호(IC-BALVD01)을 감시한다. 해당 신호가 1로 60초 이상 입력되는 경우 TDCS가 해당 고장을 검지한다.</p>
+<p>1.1.5. 고장의 결과<br/>1) 해당 고장이 발생 시 91-19-A2 코드가 저장된다.<br/>2) 발생 위치 : T2, T7 (중련 편성 시 T2, T7, T12, T17)</p>
+<p>1.1.6. 고장수리 및 시험<br/>1) 고장부품을 교체한다. K14-1-U2500-T-201<br/>2) 필요시, 다음 항목의 시험을 추가한다. K14-1-U2500-T-201<br/>
+
+</p><p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+</body></html>

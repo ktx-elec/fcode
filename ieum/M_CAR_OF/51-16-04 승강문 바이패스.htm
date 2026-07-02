@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="8.0_56"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/emu260/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>51-16-04: 승강문 바이패스</title>
+<meta name="rh-index-keywords" content="51-16-04"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-이음 고장코드">
+        <span>KTX-이음 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+<p>1.107. 51-16-04: 승강문 바이패스<br/>1.107.1. 회로도</p>
+<p>1.107.2. 블록 다이아그램</p>
+<p>1.107.3. 고장검지 로직<br/>51-16-04 = 1 if (/IC/V_LDIS01 + /IC/V_RDIS01) * /CAR_COM_FLT * T2 = 1<br/>1) IC/V_LDIS01(1) : 좌측 승강문 격리 아님<br/>2) IC/V_RDIS01(1) : 우측 승강문 격리 아님<br/>3) CAR_COM_FLT(1) : 해당 차량 통신 고장<br/>4) T2 : 2초 지연</p>
+<p>1.107.4. 검지원칙<br/>SB-01이 투입된 운전실의 CCU는 입력된 차량의 속도를 계산하여 차량의 속도가 5km/h 이하인 경우에 해당 정보를 각 구동차의 VCU로 전송하여 각 VCU로 하여금 열차속도 5km/h 이하를 나타내는 신호(OV-5KPH01)를 출력하도록 제어한다.<br/>이 신호를 받은 각 차량의 승강문 제어 장치(DCU)는 차량이 정차 상태인 것으로 판단하고, 이 상태에서 인가되는 승강문 Release 신호(IV-PBLDRE01 /IV-PBRDRE01) 및 승강문 열림 명령(IV-PBLDOP01/IV-PBRDOP01)에 따라 승강문 제어를 진행한다.</p>
+<p>1.107.5. 고장의 결과<br/>1) 구동차에 해당 고장이 발생 시 51-16-04 코드가 저장된다.<br/>2) &quot;승강문 바이패스&quot; 메시지 현시 - DU2<br/>3) 좌측 혹은 우측 승강문이 열리지 않는다.</p>
+<p>1.107.6. 진단<br/>1) DU1 화면에 바이패스 되어 있는 승강문의 위치를 확인한다.<br/>2) 바이패스 스위치를 복귀한다. <br/>3) 해당 승강문 개폐가 가능한지 점검한다.<br/>4) 승강문 개폐 작동과 관련된 리미트 스위치 및 프리플디바이스의 작동 상태를 DCU 진단 소프트웨어(HARDI)로 진단한 뒤에 필요한 고장조치를 실시한다.<br/>5) 승강문과 관련된 다른 기타고장코드가 발생하였는지 점검한다.</p>
+<p>1.107.7. 고장수리 및 시험<br/>1) 고장부품 교체 K20-3-U2600-HQ-T-808<br/>2) 해당 구동차에서 도어의 개별 작동 버튼으로 열림/닫힘 행정을 반복하여 시험한다.<br/>3) 운전실에서 일괄 제어하여 작동에 정상적으로 차량에 현시되는지 확인한다.<br/>4) 승강문 기능시험 K20-2-U2400-HQ-T-302<br/>5) 수리 후 동일 고장 발생여부를 확인한다.</p>
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+</body></html>

@@ -1,0 +1,104 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>51-12-1E : PSTK RADAR A 상태(채널2) 고장</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "3.0_16";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-013 동력차 기타 고장(OF) - 1/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>51-12-1E : PSTK RADAR A 상태(채널2) 고장</h1>
+<p>7.16 51-12-1E : PSTK RADAR A 상태(채널2) 고장</p>
+<p>7.16.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;&#160;동력차 저전압 전기회로 [EC56]</p>
+<p>● K3-1-U2200-T-025 &#160;&#160;&#160;열차 무선통신</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2500-T-407 &#160;&#160;&#160;신호장치 및 신호현시장치</p>
+<p>● K3-1-U2600-T-402 &#160;&#160;&#160;신호장치 및 센서</p>
+<p>7.16.2 회로도</p>
+<p>7.16.3 블록 다이어그램</p>
+<p>7.16.4 고장코드 출력 논리식</p>
+<p>51-12-1E = 1, if PSTK_RADAR_A2_STATE * T2 = 1</p>
+<p>● PSTK_RADAR_A2_STATE(1) : PSTK가 RADAR 2A 고장 MVB로 전송</p>
+<p>● T2 : 2초 지연</p>
+<p>IF <a href="javascript:TextPopup(this)" id="HotSpot22272" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot22272', 'POPUP22272');
+//]]></script><span class="glosstext" id="POPUP22272" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span>(RADAR_A2_STATE = 1), THEN PSTK_RADAR_A2_STATE = 1</p>
+<p>● RADAR_A2_STATE : 레이더 A (채널2) 상태 내부 변수</p>
+<p>0 : 레이더 정상</p>
+<p>1 : 레이더 결함</p>
+<p>7.16.5 검지 원칙</p>
+<p>도플러 레이더, 또는 ODMV 카드에 이상 있거나, 배선에 문제가 있어 속도 정보가 전달이 되지 않을 때 RADAR_A2_STATE 
+ 변수가 1이 되어 통신으로 TDCS로 전송되고, TDCS는 고장코드 51-12-1E를 기록한다.</p>
+<p>7.16.6 고장의 결과</p>
+<p>● 레이더 중 이 채널만 고장이라면 속도를 계산하여 주변 장치로 속도 정보를 송신하는 장애는 없다.</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.16.7 진단 </p>
+<p>● ODMV 카드 전면에 적색 LED가 &quot;ON&quot; 인지 점검한다.</p>
+<p>☞ K3-1-U2200-T-081, K3-1-U2500-T-407</p>
+<p>● PCSAM 소프트웨어로 PSTK 내부 결함 기록을 조사한다.</p>
+<p>● 도플러 레이더와 ODMV 카드의 연결 및 작동 상태 점검 및 교체</p>
+<p>● 해당 센서의 설치상태를 점검한다.</p>
+<p>☞ K3-1-U2600-T-402</p>
+<p>7.16.8 고장수리 및 시험</p>
+<p>● 고장부품을 교체한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2600-T-402</p>
+<p>● ATS/<a href="javascript:TextPopup(this)" id="HotSpot9841" class="glossterm">ATC</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot9841', 'POPUP9841');
+//]]></script><span class="glosstext" id="POPUP9841" style="display: none;"> [장치 용어]Automatic Train Control의 약어로 차상장치(PSTK)의 하나의 구성기능</span>/ATP 시험                                 K3-1-U2400-T-450</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

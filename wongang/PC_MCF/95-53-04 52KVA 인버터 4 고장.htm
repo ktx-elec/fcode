@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="2.0_40"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>95-53-04 : 52KVA 인버터 4 고장</title>
+<meta name="rh-index-keywords" content="95-53-04"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+1.39. 95-53-04 : 52KVA 인버터 4 고장<br/>1.39.1. 참고 문서<br/>1) K14-1-U2200-T-011 동력차<br/>2) K14-1-U2200-T-012 동력차 저전압 전기회로 [EC32]<br/>3) K14-1-U2200-T-041 견인 및 전기제동<br/>4) K14-1-U2200-T-061 보조 전력<br/>5) K14-1-U2200-T-081 데이터 관리 및 전송<br/>6) K14-1-U2400-T-410 전기장치 전반검수<br/>7) K14-1-U2400-T-450 전반검수 시험<br/>8) K14-1-U2500-T-102 저항기<br/>9) K14-1-U2500-T-105 고압 접촉기<br/>10) K14-1-U2500-T-402 열차진단제어장치<br/>11) K14-1-U2600-T-203 보조 전력변환장치<br/>1.39.2. 회로도<p></p>
+<p>1.39.3. 블록 다이어그램</p>
+<p><br/>그림 58. 52KVA 인버터 4 고장 블록 다이어그램</p>
+<p>그림 59. 정보 인터페이스<br/>1.39.4. 고장코드 출력 논리식<br/>95-53-04 = 1, if IC_RMJF04 * T1 = 1<br/>1) IC_RMJF04(1) : 52KVA 인버터 4 중고장<br/>2) T1 : 1초 지연</p>
+<p>1.39.5. 검지 원칙<br/>INVERTER 정상조건에서 670V 정상신호가 인가되면 기동 CONTACTOR ACHK 제어용 신호를 출력하고 이후, 초기 충전전압 정상이 검지되면, LINE CONTACTOR ALK 제어용 신호를 출력하고, 기동 CONTACTOR 제어용 신호를 &quot;OFF&quot; 시킨다. 단 기동 CONTACTOR 제어용 신호 출력 1초 후, 초기 충전전압이 620V 이상으로 검지되지 않으면, 기동회로 이상으로 검지하여 INVERTER 제어를 중지하고 기동 CONTACTOR 제어용 신호를 &quot;OFF&quot; 시킨다.<br/>아래의 항목의 고장 검지시는 GATING 제어를 중지하고 5초 후, GATING 제어를 재기하며, 30초 이내에 고장이 발생하면 INVERTER 고장으로 검지하여 INVERTER를 차단시킨다.<br/>1) 입력 과전류 (140A± 5% 이상시 검지)<br/>2) 출력 과전류 (111A± 5% 이상시 검지)<br/>3) STACK 과열 (110℃± 10% 이상시 검지, 검지시 20초 이상 경과시 시스템 정지)<br/>4) 제어기 고장 검지시<br/>5) 기동회로 이상 검지시<br/>52KVA 인버터 4에 고장이 발생하면 52KVA 인버터의 OUTPUT SIGNAL 모듈에서 고장 신호가 출력되어 R-MJF-04 릴레이를 여자 시키고, CCU는 이 고장신호(IC-RMJF04)를 인지하여, 해당 고장코드를 저장한다.</p>
+<p>1.39.6. 고장의 결과<br/>1) 동력차에 해당 고장이 발생 시 95-53-04 코드가 저장된다.<br/>2) 연장급전<br/>3) 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)<br/>1.39.7. 진단<br/>1) MTF/AUX 냉각용 모터 2번이 정지되었는지 점검한다.<br/>2) 52KVA 인버터 제어 전압 CB-VTINV-02의 투입 상태 및 공급 전압을 점검한다.<br/>3) 보조블럭 내부의 제어 전압 CB-AINV-04의 투입 상태 및 공급 전압을 점검한다.<br/>4) R-MV-01 또는 R-MV-02 릴레이의 여자 상태 및 관련 보조접점의 &quot;ON&quot; 여부를 점검한다.<br/>1) 인버터 입력 고전압 퓨즈 FU-AFU-04의 융단 여부를 점검한다. K14-1-U2400-T-410<br/>2) K-ACHK-04 및 K-ALK-04 컨텍터의 작동 상태 및 소손 상태를 점검한다. K14-1-U2500-T-105<br/>3) Z-ACHR-04 저항의 소손 상태 및 저항 값을 Z-ACHR-01과 비교한다. K14-1-U2500-T-102<br/>5) MTF/AUX 냉각용 모터 2번 VF-MT-02, VF-AUX-02의 권선의 절연 상태를 점검한다.<br/>6) R-MJF-04 계전기 여자 되었는지 점검한다.</p>
+<p>1.39.8. 고장수리 및 시험<br/>1) 고장부품을 교체한다. K14-1-U2600-T-203<br/>2) 필요시, 다음 항목의 시험을 추가한다. K14-1-U2400-T-450<br/>가) 단독 제동 시험<br/>나) 견인 시험<br/>1) 수리 후 동일고장 발생여부를 확인한다.<br/>2. 특수 공구<br/>1) KII-1-U3000-T-001 진단장비 일반사항<br/>2) KII-1-U3100-T-001 지상분석장치<br/>3) KII-1-U3100-T-003 Window용 MVA 소프트웨어<br/>4) KII-1-U3100-T-004 HVAC 검증 소프트웨어<br/>5) KII-1-U3100-T-006 NM5584 유지보수 설명서(산천 EMCO)<br/>6) KII-1-U3100-T-020 보조블럭 진단 시험기<br/>7) KII-1-U3100-T-021 축전지 충전기 진단시험기<br/>8) KII-1-U3100-T-022 객차 인버터 시험기<br/>9) KII-1-U3100-T-025 주전력변환장치 고장분석용 프로그램<br/>10) KII-1-U3100-T-028 Monitoring Program for ECU &amp; BBCU<br/>11) KII-1-U3100-T-031 해치커버 진단 프로그램(SCHAKU SDT)<br/>12) KII-1-U3100-T-034 팬터그래프 유지보수 소프트웨어<br/>13) K14-1-U3100-T-243 차상신호장치 시험기(PCSAM)<br/>14) KII-1-U3100-T-246 통신시스템 분석기(모토로라 R2600 시리즈)<br/>15) K14-1-U3100-T-252 열차무선장치 진단장치 및 프로그램<br/>16) KII-1-U3100-T-211 오일굳기 제어용 휴대형 스핀터미터<br/>17) KII-1-U3100-T-232 분석 및 제어용 오일 샘플링 케이스<br/>18) KII-1-U3100-T-240 주전력변환장치 계측장비<br/>19) KII-1-U3100-T-253 메모리하이코더<br/>20) KII-1-U3100-T-520 냉매누설 탐지기<br/>21) KII-1-U3100-T-601 휴대형 제동시험기<br/>22) KII-1-U3100-T-620 BBCU 시험기<br/>23) KII-1-U3100-T-621 공기압력 측정기</p>
+<p>3. 특수재료 및 소모품<br/>● 해당 사항 없음.<br/>4. 부록<br/>4.1. 용어 정의 및 약어<br/>4.1.1. 용어 정의<br/>1) PWM:제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호<br/>2) TCN:Train Communication Network의 약어로 차량네트워크의 국제 표준으로 최근 많이 사용하는 차량 네트워크이다. TCN은 차량 내에 인터페이스 되는 제어기기 사이에 연결되는 MVB와 차량과 차량사이에 연결되는 WTB의 구성을 TCN라 정의한다.<br/>3) WTB :Wired Train Bus의 약어로 차량과 차량 사이의 네트워크<br/>4) MVB :Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크<br/>5) RS-485 통신 방식: 9600 bps 에서 115200 bps의 전송속도를 가진 half duplex 방식으로 2가닥의 +/-선을 한 통신선로로 이용한다. 통신거리가 1.2Km로 비교적 장거리 통신에 적합니다.<br/>6) RS-422 통신 방식:9600 bps 에서 115200 bps의 전송속도를 가진 full duplex 방식으로 4가닥의 RX+, TX+/RX-, TX- 이중방식으로 통신하고, RS-485와 동일하지만 전송과 수신이 동시에 이루어지는 장점이 있다. 통신거리가 1.2Km로 비교적 장거리 통신에 적합니다.<br/>4.1.2. 약어<br/>1) TDCS : 열차 진단 및 제어장치 (Train Diagnostic &amp; Contorl System)<br/>2) CCU : TDCS 중앙장치 (Central Control Unit)<br/>3) VCU : TDCS 단말장치 (Vehicle Control Unit)<br/>4) VCU : TDCS 단말장치 (Vehicle Control Unit)<br/>5) DU : TDCS 화면장치 (Display Unit)<br/>6) MB : 주전력변환장치(Motor Block)<br/>7) AUX : 보조전력변환장치(Auxiliary Block)<br/>8) ECU : 제동제어장치 (Electric Control Unit)<br/>9) BBCU : 제동 블렌딩 제어장치 (Brake Blending Control Unit)<br/>10) CVCF : 객실 인버터 (Constant Variable Constant Frequency)<br/>11) DCU : 승강문 제어장치 (Door Control Unit)<br/>12) FDU : 화재감지장치 (Fire Detection Unit)<br/>13) ATC : Automatic Train Control의 약어로 차상장치(PSTK)의 하나의 구성기능<br/>14) RTD : 무선송신장치 (Remote Transmit Device)<br/>15) TMD : 승무원표시기 (Train Master Display)<br/>16) WSP : 활주방지 제어장치(Wheel Slide Protection)<br/>17) BMS : 축전지 관리장치(Battery Management System)<br/>18) BCH : 축전지 충전기(Battery Charger)</p>
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

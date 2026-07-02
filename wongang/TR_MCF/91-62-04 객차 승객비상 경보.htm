@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="8.0_18"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>91-62-04 : 객차 승객비상 경보</title>
+<meta name="rh-index-keywords" content="91-62-04"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+<p>1.17. 91-62-04 : 객차 승객비상 경보<br/>1.17.1. 참고 문서<br/>1) K14-1-U2200-T-024 열차 방송장치<br/>2) K14-1-U2200-T-027 객차 전기회로 [EC40, EC41]<br/>3) K14-1-U2400-T-410 전기장치 전반검수<br/>4) K14-1-U2400-T-450 전반검수 시험<br/>5) K14-1-U2500-T-808 방송/비디오, 인터콤, 알람장치<br/>6) K14-1-U2500-T-402 열차진단제어장치<br/>1.17.2. 회로도 <br/> <br/> </p>
+<p><br/>1.17.3. 회로도 <br/> <br/> </p>
+<p><br/>1.17.4. 블록 다이어그램</p>
+<p>그림 34. 정보 인터페이스<br/>1.17.5. 고장코드 출력조건<br/>91-62-04 = 1, if IV_CBSIAL01 * /IV_ASTR01 * T1 = 1 <br/>1) IV_CBSIAL01(1) : 객차 승객비상 알람 전원공급 회로차단기 CB ON<br/>2) IV_ASTR01(0) : 객차 승객비상 알람 스위치를 동작<br/>3) T1 : 1초 지연</p>
+<p>1.17.6. 검지 원칙 <br/>승객비상 레버(IV-ASTR01)는 정상상태일 때 HIGH로 VCU에 인가되고, 레버를 당기면 LOW로 VCU에 인가된다. VCU는 해당 정보가 LOW로 인가되면 고장을 검지한다.</p>
+<p>1.17.7. 고장의 결과<br/>1) 객차에 해당 고장이 발생 시 91-62-04 코드가 저장된다.<br/>2) &quot;승객비상 경보&quot; 검지 메시지 현시 - DU2<br/>3) 경보음 출력<br/>4) 발생 위치 : T1 ~ T8 (중련 편성시 T1 ~ T16)</p>
+<p>1.17.8. 진단 <br/>1) 각 객차의 AS-TR-01/02 점검 및 인통선 점검<br/>2) 각 객차의 AS-TR-01/02 취급 시 VCU의 입력신호(IV_ASTR01) 점검<br/>1) 승객 비상레버 조작시 경고음 표출 기능 점검 K14-1-U2500-T-808<br/>1.17.9. 고장수리 및 시험<br/>1) 고장부품을 교체한다. K14-1-U2500-T-808<br/>2) 알람장치 시험 K14-1-U2400-T-410<br/>1) 수리 후 동일 고장 발생여부를 확인한다.</p>
+
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

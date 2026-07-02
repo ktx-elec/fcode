@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="3.0_318"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/emu260/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>53-41-29: 제동 논리이상</title>
+</head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-이음 고장코드">
+        <span>KTX-이음 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+<p>1.284. 53-41-29: 제동 논리이상<br/>1.284.1. 회로도</p>
+<p>1.284.2. 블록 다이아그램</p>
+<p>1.284.3. 고장검지 로직<br/>53-41-29 = 1 if /ECU_COM_FLT * F_ReadPwrBkSameTime * T1 = 1<br/>1) ECU_COM_FLT(1) : ECU 통신 고장<br/>2) F_ReadPwrBkSameTime(1) : 제동 논리이상<br/>3) T1 : 1초 지연</p>
+<p>1.284.4. 검지원칙<br/>차량 주행속도가 20km/h 이상에서 역행모드 신호와 제동 모드 신호가 동시에 입력되는 조건이 1초 이상 지속되면 검지함. 이 고장신호는 통신을 통하여 TCMS에 전송되고, TCMS는 고장코드 53-41-29를 저장한다.</p>
+<p>1.284.5. 고장의 결과<br/>1) MVB 통신으로 TCMS에 고장정보를 지속적으로 출력한다.<br/>2) CPU Board 전면 FND 디스플레이에 SW1(0), SW2(0)으로 돌려놓으면 ‘FLT’와 ‘4302’를 반복하여 점멸한다.<br/>3) 제동장치는 제동을 우선으로 체결한다.<br/>4) 발생 위치 : 모든 대차</p>
+<p>1.284.6. 진단<br/>1) 역행모드(POWER MODE 1223D, 1224D) 신호와 제동모드 신호(BL BRAKE MODE 1229B, 1230B)가 동시 입력되는지 점검<br/>2) ECU IF1 Board 점검 및 교환 <br/>3) 필요시, 모니터링 프로그램을 이용하여 고장기록 및 상태 DATA 점검</p>
+<p>1.284.7. 고장수리 및 시험<br/>1) 차량으로부터 제동장치로 입력되는 제동신호(B),추진신호(P) 배선점검<br/>2) 교체 후 시험 K20-4-U2600-HQ-T-602<br/> - IF보드 교체 후 점검<br/> - CPU보드 교체 후 점검 <br/>3) 아래 항목의 시험을 실시한다. <br/> - 제동장치시험<br/>4) 수리 후 동일고장 발생여부를 확인한다.<br/>
+
+</p><p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+</body></html>

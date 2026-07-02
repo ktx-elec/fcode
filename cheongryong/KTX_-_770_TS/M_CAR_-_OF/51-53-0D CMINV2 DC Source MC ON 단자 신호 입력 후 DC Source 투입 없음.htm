@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../../gate-check.js" data-root="../../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content="../.."/>
+	<meta name="gCommonRootRelPath" content="../.."/>
+  <meta name="gTopicId" content="1.8.0_175"/>
+  <script type="text/javascript" src="../../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../../template/single_page/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>51-53-0D: CMINV2 DC Source MC ON 단자 신호 입력 후 DC Source 투입 없음</title>
+<meta name="rh-index-keywords" content="51-53-0D"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX - 770 TS">
+        <span>KTX - 770 TS</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+<p>1.98. 51-53-0D: CMINV2 DC Source MC ON 단자 신호 입력 후 DC Source 투입 없음<br/>1.98.1. 회로도</p>
+<p>1.98.2. 블록 다이아그램</p>
+<p><br/>1.98.3. 고장검지 로직<br/>51-53-0D=1 if((fMC_CHK_ON == 1) &amp;&amp; (fDcSeqOk == 3)) PI_SQF = 1<br/>1) fMC_CHK_ON : CMINV2 MC ON 신호 입력<br/>2) fDcSeqOk : 설정시간(60s) 이내 주전원(670VDC) 투입이 되었는지 검지<br/>3) PI_SQF : DC Source MC ON 단자 신호 입력 후 DC source 투입 없음 고장</p>
+<p>1.98.4. 검지원칙<br/>CMINV2 초기 동작시 DC source가 투입 된다는 MC ON 신호가 먼저 입력 후 설정시간(60s) 안에 DC source가 투입되어야 정상적으로 동작 시퀀스에 맞춰 순차적인 동작이 이루어진다. MC ON 신호가 입력되었지만 DC source가 설정시간(60s)이 지나도록 투입되지 않으면 CMINV2의 주전원(670VDC)을 투입하는 장치에 이상이 생겼다고 판다하거나 초기 동작에 대한 이상 지령이 입력되었다고 판단하여 다음에 수행되어야 할 동작을 진행하지 않는다.</p>
+<p>1.98.5. 고장의 결과<br/>1) 해당 고장이 발생 시 51-53-0D 코드가 저장된다.<br/>2) 해당 고장이 발생 시 CMINV2의 동작이 이루어지지 않는다.</p>
+<p><br/>1.98.6. 고장수리 및 시험<br/>1) 주전원 커넥터가 연결되었는지 확인한다. <br/>2) 1)번 사항에 대하여 이상이 없다면 CMINV2의 주전원을 투입해주는 장치의 이상 <br/> 유무를 확인한다.<br/>3) 2)번 사항에 대하여 이상이 없다면 CMINV2 내부의 고장으로 판단되는 부품(제어 모듈/도면번호:REG60004FX0)을 교체한다.<br/>4) 필요시 아래의 시험을 실시한다.<br/> - 제어 시퀀스 시험<br/>5) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

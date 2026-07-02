@@ -1,0 +1,134 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>51-13-11 : TSL 고장 CB 트립(CB_FATSL_01 트립)</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "3.0_40";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-013 동력차 기타 고장(OF) - 1/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+<h1>51-13-11 : TSL 고장 CB 트립(CB_FATSL_01 트립)</h1>
+<p>7.40 51-13-11 : TSL 고장 CB 트립(CB_FATSL_01 트립)</p>
+<p>7.40.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC22]</p>
+<p>● K3-1-U2200-T-025 &#160;&#160;열차 무선통신</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2600-T-402 &#160;&#160;신호장치 및 센서</p>
+<p>7.40.2 회로도</p>
+<p>7.40.3 블록 다이어그램</p>
+<p>속도제한장치(TSL)는 두 개의 기능을 관리한다.</p>
+<p>● 알람 신호와 비상 제동 출력</p>
+<p>● 두 개의 속도 신호(3km/h, 30km/h) 출력</p>
+<p>TSL 시스템은 세 개의 채널사이에 차이(deviation)를 표시하는 고장 출력 신호를 제공한다. (이 출력은 시스템의 
+ 정상 운행 중 짧은 펄스를 제공할 수 있으며, 이러한 이유로 신호의 오류를 방지하기 위해 필터회로가 사용된다). TSL 시스템은 
+ 전원 투입 후 7초 만에 작동한다.</p>
+<p>1) 알람 기능</p>
+<p>가. 입력</p>
+<p>FP30-1, FP30-3, FP30-3</p>
+<p>차량 속도가 30km/h 이하일 때 공기제동(pneumatic brake) 입력신호</p>
+<p>VIT : 속도연산기로부터 차량속도 입력(V1, V2, V3), 주파수 신호</p>
+<p>CVA-1, CVA-2, CVA-3 :속도 제어 입력 신호(채널1, 2, 3)</p>
+<p>MMS-1, MMS-2, MMS-3: &quot;동력차 단독 운행(power car running alone)&quot; 
+ 입력 신호(채널1, 2, 3)</p>
+<p>나. 기능설명</p>
+<p>TSL 기능은 세 가지 운전 규칙(driving rule)에 대한 어플리케이션을 확인할 책임이 있다.</p>
+<p>■ 속도 제어가 서비스 중이 아니면(고장이 발생하였을 경우), 기관사는 시야로 운전해야 한다.</p>
+<p>■ 동력차 단독운행 시, 기관사는 시야로 운전해야 한다.</p>
+<p>■ 기관사는 차량을 멈추기 위해서 단지 전기 제동만을 사용해서는 안된다.</p>
+<p>모든 입력 신호는 세 개의 TSL 채널이 서로 차이가 발생하지 않고 데이터를 획득하기 위해 25ms로 조정되어야 한다.</p>
+<p>다. 출력</p>
+<p>ALTSL : 운전실 데스크상에 TSL 알람 신호 출력</p>
+<p>FU : TSL 비상 제동을 위한 신호 출력</p>
+<p>SOS TSL : 운전실 데스크상에 SOSTSL 알람 신호 출력</p>
+<p>2) 임계속도 기능</p>
+<p>가. 입력</p>
+<p>VIT : 속도연산기로부터의 입력되는 차량 속도(V1, V2, V3), 주파수 신호</p>
+<p>나. 기능설명</p>
+<p>TSL은 &quot;non-failsafe&quot; 임계속도(3km/h, 30km/h)를 요구하는 장비에게 보낸다.</p>
+<p>다. 출력</p>
+<p>3km/h : 3km/h 임계속도 신호 출력</p>
+<p>30km/h : 30km/h 임계속도 신호 출력</p>
+<p>7.40.4 고장코드 출력 논리식</p>
+<p>51-13-11 = 1, if /CBFATSL * SWTSL_ON * T5 = 1</p>
+<p>● /CBFATSL(0) : TSL 고장 CB 트립</p>
+<p>● SWTSL_ON(1) : SW-TSL &quot;ON&quot; 상태</p>
+<p>● T5 : 5초 지연</p>
+<p>7.40.5 검지 원칙</p>
+<p>차량로직과 연결된 입력과 속도신호입력이 TSL 보드 3개의 채널에 동시에 입력이 되는데, TSL 동작 중, 이 3개의 채널 
+ 사이에 불일치가 발생하면 고장출력을 내어놓게 되며, CB-FATSL-01이 트립된다, 이때, 해당 고장코드가 저장된다.</p>
+<p>7.40.6 고장의 결과</p>
+<p>● 동력차에 해당 고장이 발생 시 51-13-11 코드가 저장된다.</p>
+<p>● &quot;TSL 고장 CB 트립&quot; 메시지 현시 - DU2</p>
+<p>● TSL의 3개 채널 중 1개 채널이 다른 채널과 비교시 일치하지 않는다.</p>
+<p>● TSL 고장 CB인 CB-FATSL-01이 트립된다.</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.40.7 진단</p>
+<p>● TSL 보드 전면의 LED 점등상태를 점검한다.</p>
+<p>● TSL 기능 중 다음의 고장을 점검한다.</p>
+<p>☞ K3-1-U2600-T-407</p>
+<p>- 기동시 TSL 기능 고장</p>
+<p>- Q.DEF.TSL 불일치 출력 고장</p>
+<p>- CVA 속도 제어 입력의 오작동</p>
+<p>- FP30 전기 제동 입력 고장</p>
+<p>- FU.TSL 비상제동 출력 고장</p>
+<p>7.40.8 고장수리 및 시험</p>
+<p>● MVA 소프트웨어로 ATESS 내부 결함 기록을 삭제한다.</p>
+<p>● 아래 항목의 시험을 실시한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>- TSL</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

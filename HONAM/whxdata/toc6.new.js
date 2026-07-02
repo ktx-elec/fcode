@@ -1,0 +1,4 @@
+(function() {
+var toc =  [ { "type" : "item", "name" : "51-15-01 : 운전실 공조장치(HVAC) 통신고장", "url" : "5100-022/51-15-01.htm" }, { "type" : "item", "name" : "51-15-02 : 공조장치(HVAC) 통신고장", "url" : "5100-022/51-15-02.htm" }, { "type" : "item", "name" : "51-16-01 : (DCU Master) 승강문 제어장치 통신고장", "url" : "5100-022/51-16-01.htm" }, { "type" : "item", "name" : "51-62-01 : 운전실 방송제어장치(PACR) 통신고장", "url" : "5100-022/51-62-01.htm" }, { "type" : "item", "name" : "51-62-02 : 방송제어장치(PACR) 통신고장", "url" : "5100-022/51-62-02.htm" }, { "type" : "item", "name" : "51-62-03 : 승무원 현시장치(TMD1-TMD3) 통신고장", "url" : "5100-022/51-62-03.htm" }, { "type" : "item", "name" : "51-63-01 : 화재감지장치(FDU) 통신고장", "url" : "5100-022/51-63-01.htm" }, { "type" : "item", "name" : "55-52-01 : 객차용 인버터(CVCF) 통신고장", "url" : "5100-022/55-52-01.htm" } ];
+window.rh.model.publish(rh.consts('KEY_TEMP_DATA'), toc, { sync:true });
+})();

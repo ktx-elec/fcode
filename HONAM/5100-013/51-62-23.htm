@@ -1,0 +1,103 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>51-62-23 : 운전실 방송장치 PA AMP1 고장</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "3.0_114";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-013 동력차 기타 고장(OF) - 1/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+<h1>51-62-23 : 운전실 방송장치 PA AMP1 고장</h1>
+<p>7.114 51-62-23 : 운전실 방송장치 PA AMP1 고장</p>
+<p>7.114.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC50]</p>
+<p>● K3-1-U2200-T-024 &#160;&#160;열차 방송장치</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2500-T-406 &#160;&#160;방송/비디오, 인터컴, 알람장치</p>
+<p>7.114.2 회로도</p>
+<p>7.114.3 블록 다이어그램</p>
+<p>7.114.4 고장코드 출력 논리식</p>
+<p>51-62-23 = 1, if AMP1_FT * T1 = 1</p>
+<p>● AMP1_FT(1) : AMP1 고장</p>
+<p>● T1 : 1초 지연</p>
+<p>7.114.5 검지 원칙</p>
+<p>● PA AMP1에서 출력되는 전원상태 신호가 &quot;0&quot;이면 PA CPU1 카드가 PA AMP1이 불량인 것을 
+ 검지하고 해당 PA AMP1를 비활성화한다.</p>
+<p>● PA AMP1이 불량인 것을 검지한 PA CPU1 카드는 방송 제어랙 내의 PA CPU2 카드로 고장정보를 전달하고 TDCS로 
+ 고장보고를 한다.</p>
+<p>● PA CPU1 카드의 고장을 검지한 PA CPU2는 자신에 속한 PA AMP2를 활성화 시킨다.</p>
+<p>7.114.6 고장의 결과</p>
+<p>● PA AMP1의 비활성화</p>
+<p>● PA AMP2의 활성화</p>
+<p>● TDCS로 고장보고</p>
+<p>● PA AMP1의 동작 불가</p>
+<p>PA AMP1을 통한 화재나 비상시 경고음 표출 불가</p>
+<p>PA AMP1을 통한 기관사나 승무원의 대승객 방송 모니터링 표출 불가</p>
+<p>PA AMP1을 통한 절연구간 등 주의를 요하는 구간의 진입 전 경고음 표출 불가</p>
+<p>7.114.7 진단 </p>
+<p>● PA AMP1에 전원이 공급되는지 점검</p>
+<p>● PA AMP1 전원 스위치 &quot;ON/OFF&quot; 점검</p>
+<p>☞ K3-1-U2500-T-406(필요시)</p>
+<p>7.114.8 고장수리 및 시험</p>
+<p>● 수리</p>
+<p>PA AMP1 교체</p>
+<p>● 아래의 항목을 시험한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2500-T-406</p>
+<p>화재나 비상시 경고음 표출 확인</p>
+<p>● 절연구간 등 주의를 요하는 구간의 진입 전 경고음 표출 확인</p>
+<p>● 기관사나 승무원 대승객 방송 모니터링 표출 확인</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

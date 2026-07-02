@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../../gate-check.js" data-root="../../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content="../.."/>
+	<meta name="gCommonRootRelPath" content="../.."/>
+  <meta name="gTopicId" content="1.1.0_2"/>
+  <script type="text/javascript" src="../../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../../template/single_page/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>D1-14-03: 운전방향 불일치</title>
+<meta name="rh-index-keywords" content="D1-14-03"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX - 770 TS">
+        <span>KTX - 770 TS</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+<p>1.4. D1-14-03: 운전방향 불일치<br/>1.4.1. 회로도</p>
+<p>1.4.2. 블록 다이아그램</p>
+<p>1.4.3. 고장검지 로직<br/>D1-14-03 = 1 if SB_KEY_ON * IC_RF01 * IC_RRE01 * T1 = 1<br/>1) SB_KEY_ON(1) : 주제어 운전실<br/>2) IC_RF01(1) : 전진방향<br/>3) IC_RRE01(1) : 후진방향<br/>4) T1 : 1초 지연</p>
+<p>1.4.4. 검지원칙<br/>차량의 주제어 운전실에서 역전기 전진 신호(IC-RF01)와 후진 신호(IC-RRE01)가 동시에 CCU로 인가되면 CCU는 해당 고장을 검지하며 검지 즉시 추진 차단을 한다.</p>
+<p>1.4.5. 고장의 결과<br/>1) 부수제어차에 해당 고장이 발생 시 D1-14-03 코드가 저장된다.<br/>2) “운전방향 불일치” 메시지 현시 - DU2<br/>3) 추진 차단 원인 현시 - DU1<br/>4) 발생 위치 : TC1 ~ TC2 (중련 편성 시 TC1, TC2, TC3, TC4)</p>
+<p>1.4.6. 고장수리 및 시험<br/>1) 전기 회로도 200, 201을 참조하여 관련 라인에 혼촉이 발생했는지 확인한다.<br/>2) 전기 회로도 200, 201을 참조하여 관련 계전기(R-F-01, R-RE-02)가 정상인지 확인한다.</p>
+
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

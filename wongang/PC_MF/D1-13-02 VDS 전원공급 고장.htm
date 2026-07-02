@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="1.0_2"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>D1-13-02 : VDS 전원공급 고장</title>
+<meta name="rh-index-keywords" content="D1-13-02"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+<p>1.2. D1-13-02 : VDS 전원공급 고장<br/>1.2.1. 참고 문서<br/>1) K14-1-U2200-T-011 동력차<br/>2) K14-1-U2200-T-012 동력차 저전압 전기회로 [EC21]<br/>3) K14-1-U2200-T-025 열차 무선통신<br/>4) K14-1-U2200-T-041 견인 및 전기제동<br/>5) K14-1-U2200-T-081 데이터 관리 및 전송<br/>6) K14-1-U2400-T-410 전기장치 전반검수<br/>7) K14-1-U2400-T-450 전반검수 시험<br/>8) K14-1-U2500-T-406 운전자 경계장치<br/>9) K14-1-U2500-T-402 열차진단제어장치<br/>10) K14-1-U2600-T-408 속도연산장치<br/>1.2.2. 회로도 <br/> <br/> </p>
+<p><br/>1.2.3. 회로도 <br/> <br/> </p>
+<p><br/>1.2.4. 블록 다이어그램</p>
+<p><br/>1) 입력 데이터<br/>가) 속도연산기(Tachymetry Unit)속도연산기는 세 개의 채널(V1, V2, V3)를 통해 속도값을 수신한다. VACMA 안전 모니터링 시스템(Safety monitoring system)은 속도연산기에 의해 계산된 속도가 3km/h를 넘으면 작동한다.<br/>나) 축전지축전지(BT1.VA, BT2.VA, BT3.VA)는 VACMA 시스템의 비상 제동 제어 단계(Emergency braking control stage)를 공급한다.<br/>다) +5V1, +5V2, +5V3속도연산장치로부터 VACMA 저전압(Low voltage) 공급<br/>라) MA1.VA, MA2.VA, MA3.VA세 개의 채널에 대해 누름 버튼 유지(Maintain) 신호 입력<br/>마) RA1.VA, RA2.VA, RA13.VA세 개의 채널에 대해 누름 버튼 풀림(Release) 신호 입력<br/>바) ES1.VA, ES2.VA, ES3.VA세 개의 채널에 대한 VACMA 시험 단자 신호 입력<br/>사) A1.AL.VA, A2.AL.VA, A3.AL.VA세 개의 채널에 대해 Radio 알람 취소 신호 입력<br/>아) Q1.VA, Q2.VA, Q3.VA세 개의 채널에 대해 계전기 Q.VA 상태. 축전지 로직 신호<br/>1) 출력 데이터<br/>가) 운전 콘솔(driving console)VACMA는 규정된 시간을 초과할 때 다음의 신호를 출력한다.<br/>(1) 조작스위치가 55초 이상 유지될 때 Audio 알람 SN.VA 출력<br/>(2) 조작스위치가 2.5초 이상 취급되지 않을 때 KX.VA 출력<br/>가) RadioVACMA는 Radio에 알림 신호 AL.VA를 출력한다.<br/>나) VACMA 비상 제동 계전기VACMA는 비상 제동 신호 FU.VA를 출력한다.<br/>다) VACMA는 Radio 알람 신호가 전송되었는지를 확인하기 위해 계전기 상태를 판독한다.<br/>라) 고장 표시 출력고장 표시 출력(DEF.VA)은 VACMA의 세 개 채널사이의 차이를 표시한다. VACMA가 작동하는 동안, 고장 출력은 최대 5초 동안 작동한다.Signaling을 위해 사용되는 회로차단기(circuit breaker)는 온도에 의해 동작하는 열동형(thermal type)이 사용된다. 자기식-열동형(magnetic- thermal type)은 사용 불가</p>
+<p>그림 3. 정보 인터페이스<br/>1.2.5. 고장코드 출력 논리식<br/>D1-13-02 = 1, if/IC_CBVA01 * SB_KEY_ON * T1 = 1<br/>1) IC_CBVA01(1) : VDS 전원공급 CB &quot;ON&quot; <br/>2) SB_KEY_ON(1) : SB 투입 동력차<br/>3) T1 : 1초 지연</p>
+<p>1.2.6. 검지 원칙<br/>SB키 투입된 동력차에서 VDS 전원공급 CB가 트립된 경우가 1초 이상 유지된 경우 고장으로 검지한다.</p>
+<p>1.2.7. 고장의 결과<br/>1) 동력차에 해당 고장이 발생 시 D1-13-02 코드가 저장된다.<br/>2) &quot;VDS 전원공급 고장&quot; 메시지 현시 - DU2<br/>3) EB 표시등 점등 - DU1<br/>가) VDS 기능이 동작하지 않는다.<br/>나) 비상제동에 의하여 정지한다.<br/>4) 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)<br/>1.2.8. 진단 <br/>1) 동력차 72V 전원의 유무를 CB-VA-01의 앞단 1108번 라인에서 확인한다.<br/>2) 동력차 배전반의 CB-VA-01 트립 여부를 확인한다.<br/>3) 트립 시 재 투입하고 운전자 경계장치를 확인한다.<br/>가) VAC 보드 전면의 LED 상태를 점검한다.<br/>가) VACMA 기능은 아래의 고장을 일으킬 수 있다. K14-1-U2600-T-408<br/>4) VACMA 보드 고장(우선순위 기준으로 점검)<br/>5) Q.DEF.VA 불일치 출력 고장<br/>6) RA 접촉 해제 입력 고장<br/>7) MA 접촉 유지 입력 고장<br/>8) ES.VA 시험 입력 고장<br/>9) BP.A.AL.VA 무선 알람 취소 입력 고장<br/>10) KX 혼 출력 고장<br/>11) SN 알람 출력 고장<br/>12) FU.VA 비상 제동 출력 고장<br/>13) AL.VA 무선 알람 출력 고장</p>
+<p>1.2.9. 고장수리 및 시험<br/>1) MVA 소프트웨어로 ATESS 내부 결함 기록을 삭제한다.<br/>1) 아래 항목의 시험을 실시한다.전반검수 시험 K14-1-U2400-T-450<br/>가) 운전자 경계장치<br/>3) 수리 후 동일고장 발생여부를 확인한다.<br/>
+
+
+
+</p><p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

@@ -1,0 +1,139 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>53-41-23 : (ECU1-ECU26) 초기화시 자기진단에러 검지(활주방지 체크)</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "3.0_121";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-013 동력차 기타 고장(OF) - 1/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>53-41-23 : (ECU1-ECU26) 초기화시 자기진단에러 검지(활주방지 체크)</h1>
+<p>7.121 53-41-23 : (ECU1-ECU26) 초기화시 자기진단에러 검지(활주방지 체크)</p>
+<p>7.121.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC27, EC37, EC38]</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-071 &#160;&#160;공압 설비</p>
+<p>● K3-1-U2200-T-072 &#160;&#160;편성 공압회로</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-420 &#160;&#160;공압장치 검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2500-T-520 &#160;&#160;제동장치 및 공압계통</p>
+<p>● K3-1-U2600-T-523 &#160;&#160;활주방지용 센서</p>
+<p>● K3-1-U2600-T-528 &#160;&#160;제동 제어, 작동장치(제동 중계밸브 포함)</p>
+<p>7.121.2 회로도</p>
+<p>7.121.3 블록 다이어그램</p>
+<p>그림 17. 활주방지 밸브 개요도</p>
+<p>7.121.4 고장코드 출력 논리식</p>
+<p>53-41-23 = 1, if ECU_SELFTEST_ERROR * T1 = 1</p>
+<p>● ECU_SELFTEST_ERROR(1) : 초기화시 자기진단 에러검지</p>
+<p>● T1 : 1초 지연</p>
+<p>ECU_SELFTEST_ERROR = 1,  if <a href="javascript:TextPopup(this)" id="HotSpot36446" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot36446', 'POPUP36446');
+//]]></script><span class="glosstext" id="POPUP36446" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> (jkerf = 1), when (opcod0 xor fbreg 
+ = 1)</p>
+<p>● jkerf : 활주방지장치 고장 플래그</p>
+<p>● opcod0 : 덤프밸브 제어 bit</p>
+<p>● fbreg : 덤프밸브 피드백 check bit</p>
+<p>7.121.5 검지 원칙</p>
+<p>차량 초기전원 인가 시 자기진단을 실시하여 활주방지 밸브에 순간 제어 전원을 공급하여 피드백 되는 밸브 동작 전류를 CHECK하여 
+ 피드백 신호가 검지되지 않으면 고장검지함 제어 고장신호는 통신을 통하여 TDCS로 전송되고, TDCS는 고장코드 53-41-23을 
+ 저장한다.</p>
+<p>7.121.6 고장의 결과</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot36015" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot36015', 'POPUP36015');
+//]]></script><span class="glosstext" id="POPUP36015" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> Network Line(통신)으로 TDCS에 고장정보를 지속적으로 출력한다.</p>
+<p>● CPU Board 전면 LED 디스플레이 정보의 스위치 SW8(B), SW9(0)로 돌리면 고장정보 &quot;1&quot; 
+ 현시 </p>
+<p>☞ K3-1-U2500-T-520</p>
+<p>● 활주 방지 기능 상실</p>
+<p>● 고장기록에 활주제어장치 고장으로 현시, 인접대차에서 백업 제어를 수행하며 인접대차에서도 활주방지 밸브 고장이 현시되면 
+ 활주제어장치 고장이 <a href="javascript:TextPopup(this)" id="HotSpot28762" class="glossterm">DU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot28762', 'POPUP28762');
+//]]></script><span class="glosstext" id="POPUP28762" style="display: none;"> [장치 용어]TDCS 화면장치(Display Unit)</span> 화면상에 현시됨.</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.121.7 진단</p>
+<p>● 덤프밸브(<a href="javascript:TextPopup(this)" id="HotSpot38549" class="glossterm">MV-AN-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot38549', 'POPUP38549');
+//]]></script><span class="glosstext" id="POPUP38549" style="display: none;"> [제동제어장치]Anti-slide Magnet Valve 01</span>) 코일 단선, shot 점검</p>
+<p>● 덤프밸브 해당대차, 인접대차 배선(단선, Shot) 점검</p>
+<p>(1419A, 1419B, 1423A, 1423B)</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot15339" class="glossterm">ECU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot15339', 'POPUP15339');
+//]]></script><span class="glosstext" id="POPUP15339" style="display: none;"> [장치 용어]제동제어장치(Electric Control Unit)</span> IF2 Board, CPU Board 점검 및 교환</p>
+<p>● 덤프밸브(활주방지 밸브)를 분해 점검한다.</p>
+<p>☞ K3-1-U2600-T-528</p>
+<p>● 정상 상태 시 CPU Board 전면 LED 디스플레이 정보의 스위치 SW8(B), SW9(0)로 돌리면 고장정보 &quot;0&quot; 
+ 현시 </p>
+<p>☞ K3-1-U2500-T-520</p>
+<p>● 필요시, 모니터링 프로그램을 이용하여 고장기록 및 상태 DATA 점검</p>
+<p>☞ Monitoring Program for <a href="javascript:TextPopup(this)" id="HotSpot15847" class="glossterm">ECU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot15847', 'POPUP15847');
+//]]></script><span class="glosstext" id="POPUP15847" style="display: none;"> [장치 용어]제동제어장치(Electric Control Unit)</span> & <a href="javascript:TextPopup(this)" id="HotSpot31490" class="glossterm">BBCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot31490', 'POPUP31490');
+//]]></script><span class="glosstext" id="POPUP31490" style="display: none;"> [장치 용어]제동 블렌딩 제어장치(Brake Blending Control Unit)</span>           KII-1-U3100-1-T-028</p>
+<p>● 필요시 동력차 활주 방지용 센서를 차량에서 분리하여 점검한다.</p>
+<p>센서 내부 점검 및 이물질 제거</p>
+<p>센서 점검 및 교체</p>
+<p>검지간극 측정 및 조정</p>
+<p>☞ K3-1-U2600-T-523</p>
+<p>7.121.8 고장수리 및 시험</p>
+<p>● 교체 후 시험 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2600-T-528</p>
+<p>● 아래 항목의 시험을 실시한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>활주방지시험</p>
+<p>제동장치시험</p>
+<p>견인 시험</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

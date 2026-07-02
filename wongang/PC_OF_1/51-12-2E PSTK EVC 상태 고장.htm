@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="3.0_26"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>51-12-2E : PSTK EVC 상태 고장</title>
+<meta name="rh-index-keywords" content="51-12-2E"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+<p>1.26. 51-12-2E : PSTK EVC 상태 고장<br/>1.26.1. 참고 문서<br/>1) K14-1-U2200-T-011 동력차<br/>2) K14-1-U2200-T-012 동력차 저전압 전기회로 [EC54]<br/>3) K14-1-U2200-T-025 열차 무선통신<br/>4) K14-1-U2200-T-081 데이터 관리 및 전송<br/>5) K14-1-U2400-T-410 전기장치 전반검수<br/>6) K14-1-U2400-T-450 전반검수 시험<br/>7) K14-1-U2500-T-402 열차진단제어장치<br/>8) K14-1-U2500-T-403 신호장치 및 신호현시장치<br/>9) K14-1-U2600-T-403 신호장치 및 센서<br/>1.26.2. 회로도</p>
+<p>1.26.3. 블록 다이어그램</p>
+<p><br/>1) 하기 고장코드 관련 블록 다이어그램 참조<br/>가) 휠 센서 및 레이더 관련 : 51-12-15<br/>나) BTM 및 BTM 안테나 관련 : 51-12-22<br/>다) DMI(MMI) 관련 : 51-12-2A<br/>라) PSTK(MTORE) 관련 : 51-12-2F<br/>마) EVC MVB BOX 관련 : 51-12-30<br/>바) TVM 2G/BSP 센서 관련 : 51-12-37<br/>1.26.4. 고장코드 출력 논리식<br/>51-12-2E = 1, if PSTK_CSD_STATE * T2 = 1<br/>1) PSTK_CSD_STATE(1) : PSTK가 CSD 시스템 고장 MVB로 전송<br/>2) T2 : 2초 지연</p>
+<p>IF MVB(CSD_STATE = 3), THEN PSTK_CSD_STATE = 1<br/>1) CSD_STATE : EVC 상태 내부 변수0 : EVC 초기화1 : EVC 동작 상태3 : 결함</p>
+<p>1.26.5. 검지 원칙 <br/>PSTK 랙 논리 연산 처리를 담당하는 동작초기화 경우에는 CSD_STATE 변수가 0이 되고, PSTK 랙이 동작을 하면 CSD_STATE 변수가 1이 되고 PSTK는 차량에 기본적인 작동을 하게 된다. 이 경우를 제외하면, CSD_STATE 변수가 3이 되어 통신으로 TDCS로 전송되고, TDCS는 고장코드 51-12-2E를 기록한다.</p>
+<p>1.26.6. 고장의 결과<br/>1) PSTK-A 랙, PSTK-B 랙에 있는 장치의 문제가 있어 PSTK가 정상 작동을 하지 않는다.<br/>2) 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>1.26.7. 진단 <br/>1) PSTK 랙의 전원 공급라인 CB-PSTKC1-01, CB-PSTKC2-01, 및 SW-PSTK-01을 점검하여 공급전압 상태를 확인한다.<br/>2) PSTK-A 랙과 PSTK-B 랙의 CCTE 카드의 LED 점등 상태를 비교 점검한다.<br/>3) PCSAM 소프트웨어로 PSTK 내부 결함 기록을 조사한다.<br/>1) PSTK-A 랙, PSTK-B 랙, CCTE 카드의 작동 상태 점검 및 교체 K14-1-U2500-T-403<br/>1.26.8. 고장수리 및 시험<br/>1) 고장부품을 교체한다. K14-1-U2600-T-403<br/>2) ATS/ATC/ATP 시험 K14-1-U2400-T-450<br/>3) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+
+</body></html>

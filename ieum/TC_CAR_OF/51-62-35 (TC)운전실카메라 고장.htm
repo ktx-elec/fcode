@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="3.0_306"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/emu260/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+<meta name="rh-index-keywords" content="51-62-35"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-이음 고장코드">
+        <span>KTX-이음 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+1.444. 51-62-35: (TC)운전실카메라 고장<br/>1.444.1. 회로도<p></p>
+<p>1.444.2. 블록 다이아그램</p>
+<p><br/>1.444.3. 고장검지 로직<br/>51-62-35 = 1 if /AVC_COM_FLT * /NVR_COM_FLT * DCAM * T1 = 2<br/>1) AVC_COM_FLT(1) : AVC 통신 고장<br/>2) DCAM(1) : (TC)운전실카메라 고장<br/>3) T1 : 1초 지연</p>
+<p>1.444.4. 검지원칙<br/>운전실카메라는 장치 부팅 후 이더넷 통신으로 영상 데이터를 송출하며 네트워크 비디오 레코더(NVR)는 이 영상 데이터를 수신하여 저장한다. 영상 데이터가 정상적으로 수신/저장되지 않을 경우 네트워크 비디오 레코더(NVR)는 이상 상태를 이더넷 통신을 통해 통합제어기(AVC)에 전달하며, 통합제어기(AVC)는 고장으로 판단하여 해당 고장 코드를 발생한다. 고장 상태 정보는 MVB 통신을 통하여 TCMS 중앙제어장치(CCU)를 거쳐 TCMS 화면장치(DU2)에 현시된다.</p>
+<p>1.444.5. 고장의 결과<br/>1) 객차에 해당 고장이 발생 시 51-62-35 코드가 저장된다.<br/>2) TCMS 화면장치2의 통신상태 페이지에서“DCAM” 글자색 변경 파랑 --&gt; 노랑 <br/>3) 해당 차량 운전실카메라 기능상실<br/>4) 발생 위치 : TC1, TC2</p>
+<p>1.444.6. 진단<br/>1) 해당 차량의 운전실카메라의 이상 유무를 점검한다. <br/>2) 해당 차량의 운전실카메라의 입력 전압을 점검한다.<br/>3) 해당 차량의 운전실카메라의 이더넷 통신 연결 부위의 결합 상태를 점검한다.<br/>4) 운전실카메라와 이더넷 스위치 사이의 이더넷 통신 케이블 배선 상태를 점검한다.</p>
+<p>1.444.7. 고장수리 및 시험<br/>1) CCTV장치 고장수리 절차서에 의거 고장부품 또는 장치를 교체한다.<br/> K20-2-U2600-HQ-T-308<br/>2) 운전실카메라 기동 후 장치 정상 동작을 확인한다.<br/>3) CCTV장치 기능설명서를 참고하여 기능검사를 진행한다.<br/> K20-2-U2600-HQ-T-308<br/>4) 수리 후 동일 고장 발생여부를 확인한다.<br/></p></body></html>

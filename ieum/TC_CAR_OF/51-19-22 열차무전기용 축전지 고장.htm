@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="3.0_185"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/emu260/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>51-19-22: 열차무전기용 축전지 고장</title>
+<meta name="rh-index-keywords" content="51-19-22"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-이음 고장코드">
+        <span>KTX-이음 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+<p>1.278. 51-19-22: 열차무전기용 축전지 고장<br/>1.278.1. 회로도</p>
+<p><br/>1.278.2. 블록 다이아그램</p>
+<p><br/>1.278.3. 고장검지 로직<br/>51-19-22 = 1 if ((IC_RADIOBA * T5) + (/IC_RADIOBA * T5)) * /CCU_COM_FLT * T1 = 1<br/>1) IC_RADIOBA(0/1) : 열차무전기용 축전지 정상(0, 1 스윙함)<br/>2) T5 : 5초 지연<br/>3) CCU_COM_FLT(1) : CCU 통신 고장<br/>4) T1 : 1초 지연</p>
+<p>1.278.4. 검지원칙<br/>축전지의 셀 전압이 최댓값과 최솟값의 차이가 200mV이상 차이가 나게 되면 검지된다.</p>
+<p>1.278.5. 고장의 결과<br/>축전지의 충전 접촉기(CK), 방전 접촉기(DCK), 돌입전류 방지 접촉기(PRE-DCK)가 OPEN되어 충전 및 방전이 불가능하게 된다.<br/>1.278.6. 고장수리 및 시험<br/>문제가 되는 셀의 모듈을 축전지에서 제거한 뒤 충전 또는 방전을 통하여 셀의 전압을 최대한 동일하게 맞추어 재조립한다. 또는 모듈을 정상품으로 교체한다. 이 후 차량의 TCMS를 통하여 해당 알람을 확인한다.</p>
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+</body></html>

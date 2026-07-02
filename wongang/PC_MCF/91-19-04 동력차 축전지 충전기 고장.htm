@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="2.0_21"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>91-19-04 : 동력차 축전지 충전기 고장</title>
+<meta name="rh-index-keywords" content="91-19-04"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+1.21. 91-19-04 : 동력차 축전지 충전기 고장<br/>1.21.1. 참고 문서<br/>1) K14-1-U2200-T-011 동력차<br/>2) K14-1-U2200-T-012 동력차 저전압 전기회로 [EC03]<br/>3) K14-1-U2200-T-041 견인 및 전기제동<br/>4) K14-1-U2200-T-042 동력차 동력 및 보조회로 [EC88]<br/>5) K14-1-U2200-T-061 보조 전력<br/>6) K14-1-U2200-T-081 데이터 관리 및 전송<br/>7) K14-1-U2400-T-410 전기장치 전반검수<br/>8) K14-1-U2400-T-450 전반검수 시험<br/>9) K14-1-U2500-T-402 열차진단제어장치<br/>10) K14-1-U2600-T-201 축전지 충전기<br/>1.21.2. 회로도 <br/> <br/> <p></p>
+<p><br/>1.21.3. 회로도 <br/> <br/> </p>
+<p><br/>1.21.4. 블록 다이어그램 <br/> <br/> </p>
+<p> </p>
+<p>그림 28. 차량 ↔ 충전기 인터페이스 블록 다이어그램</p>
+<p>그림 29. 동력차 축전지 충전기 ↔ 차량 인터페이스</p>
+<p>그림 30. 정보 인터페이스<br/>1.21.5. 블록 다이어그램 <br/> <br/> </p>
+<p><br/>그림 31. 차량 ↔ 충전기 인터페이스 블록 다이어그램</p>
+<p>그림 32. 동력차 축전지 충전기 고장 블록 다이어그램<br/>1.21.6. 고장코드 출력 논리식 <br/> <br/> </p>
+<p>91-19-04 = 1, if ((IC_BACFA01 * IC_BACFA02 * IC_BACFA03 * T3) + (OC_PCHST01 * /IC_BACOK01 * T20)) * IV_RMV01 = 1<br/>1) IC_BACFA01, IC_BAC_FA02, IC_BACFA03(1) : 동력차 축전지 충전기 각 모듈 정상<br/>2) OC_PCHST01(1) : TDCS CCU 충전기 Start 출력<br/>3) IC_BACOK01(1) : 동력차 축전지 충전기 정상<br/>4) IC-RMV01(1) : 보조블럭 670VDC 정상출력 상태<br/>5) Tx : x초 지연</p>
+<p>1.21.7. 고장코드 출력 논리식 <br/> <br/> </p>
+<p>91-19-04 = 1, if ((M1MJF * M2MJF * M3MJF * T3) + (OC_PCHST01 * /IC_BACOK01 * T20)) * IV_RMV01 = 1<br/>1) M1MJF, M2MJF, M3MJF(1) : 동력차 축전지 충전기 각 모듈 고장<br/>2) OC_PCHST01(1) : TDCS CCU 충전기 Start 출력<br/>3) IC_BACOK01(1) : 동력차 축전지 충전기 정상<br/>4) IC-RMV01(1) : 보조블럭 670VDC 정상출력 상태<br/>5) Tx : x초 지연</p>
+<p>1.21.8. 검지 원칙 <br/> <br/> </p>
+<p>동력차의 축전지 충전기의 개별 모듈 3개의 고장정보(IC-BACFA01 ~ 03)가 3초이상 고장으로 입력되거나, 보조블럭의 670VDC 정상출력(IV-RMV01) 상태에서 CCU가 충전기 기동을 출력한 후 20초 이상 충전기 정상출력(IC-BCOK01)이 HIGH로 입력되지 않으면 고장으로 검지하고 기록한다. <br/>따라서, 동력차 충전기의 고장전 모듈 1, 2, 3의 고장이 먼저 발생되는 것이 정상이다.<br/>모듈의 고장이 발생하지 않는 상황에서 동력차 충전기 고장이 발생하는 원인은 다음과 같다. [블록 다이어그램 참조]<br/>1) 충전기 외부조건<br/>가) 축전지 과전류 발생시(축전지 입력단 Fuse 융단 또는 CB-SIBA-01 트립시)<br/>나) 입력전원 750V 이상시<br/>다) 입력전원 620V 이하시<br/>라) 제어전압 90V 이상시<br/>마) 제어전압 50V 이하시<br/>2) 충전기 내부조건 <br/>가) Relay Board 고장시<br/>나) Connector 불량시<br/>다) Fan 고장시 (충전기 내부 과열시, 스택온도 85℃ 이상시)</p>
+<p>1.21.9. 검지 원칙 <br/> <br/> </p>
+<p>동력차의 축전지 충전기의 고장처리는 보조블럭의 670VDC 정상출력(R-MV-01, R-MV-02) 상태에서 CCU가 충전기 기동(OC1_PCHST01, OC2-PCHST01)을 출력한 후 20초 이상 충전기 정상출력(IC-BACOK01)신호가 HIGH로 출력되지 않으면 고장으로 검지하고 기록한다. 충전기 정상출력 신호(IC-BACOK01)는 충전기 내부 개별 모듈 2개이상 고장(IC-BACFA01∼03)이면 발생한다.<br/>따라서 동력차 충전기의 고장 전 모듈 1, 2, 3의 고장이 먼저 발생되는 것이 정상이다.<br/>모듈의 고장이 발생하지 않는 상황에서 동력차 충전기 고장이 발생하는 원인은 다음과 같다.<br/>1) 충전기 외부조건<br/>가) 축전지 입출력 스위치 OFF시 (축전지 입력단 Fuse 융단 시)<br/>나) 입력전원 900V 이상 시<br/>다) 입력전원 620V 이하 시<br/>라) 제어전압 90V 이상 시<br/>마) 제어전압 50V 이하 시<br/>바) 충전기 내부조건 <br/>사) 충전기 모듈 2개이상 고장 시<br/>아) Relay Board 고장 시<br/>자) Connector 불량 시<br/>차) Fan 고장 시 (충전기 내부 과열 시, 스택온도 85℃ 이상 시)</p>
+<p>1.21.10. 고장의 결과 <br/> <br/> </p>
+<p>1) 동력차에 해당 고장이 발생 시 91-19-04 코드가 저장된다.<br/>2) &quot;동력차 축전지 충전기 고장&quot; 메시지 현시 - DU2<br/>3) 동력차 축전지 충전기는 각 모듈의 상태를 CCU로 출력하고 모듈 3개가 모두 고장 시 해당 동력차의 충전기 고장으로 기록한다.<br/>4) 충전기 내부 소자에 이상이 없다면 입력전원 또는 제어 전압은 정상조건에 들어오면 재 기동 한다.<br/>5) 충전기 내부 과열시 스택온도가 70℃ 이하가 되면 재 기동 한다.<br/>6) 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>1.21.11. 고장의 결과 <br/> <br/> </p>
+<p>1) 동력차에 해당 고장이 발생 시 91-19-04 코드가 저장된다.<br/>2) &quot;동력차 축전지 충전기 고장&quot; 메시지 현시 – DU2<br/>3) 충전기 내부 소자에 이상이 없다면 입력전원 또는 제어 전압이 정상 조건에 들어오면 재 기동 한다.<br/>4) 충전기 내부 과열 스택온도가 85℃ 이하가 되면 재 기동한다.<br/>5) 발생 위치 : PC1, PC2 (중련 편성 PC1, PC2, PC3, PC4)</p>
+<p>1.21.12. 진단 <br/> <br/> </p>
+<p>1) 3개 모듈 고장 발생시 - 모듈 고장코드(51-19-01, 또는 51-19-02, 또는 51-19-03) 설명서 참조<br/>2) 모듈 고장 없이 동력차 충전기 고장 발생시<br/>가) 축전지 입출력 스위치 &quot;ON&quot; 확인<br/>3) D-BA-11 뒷단의 1109 라인의 72V전압을 멀티테스터로 점검한다.<br/>가) Relay Board 확인<br/>나) 커넥터 확인<br/>다) 입력 전원 정상 여부 확인<br/>라) 제어 전원 정상 여부 확인<br/>1) 필요시, 축전지충전기 모니터링 프로그램 TDViewer를 이용하여 Trace DATA 점검 KII-1-U3100-1-T-021</p>
+<p>1.21.13. 진단 <br/> <br/> </p>
+<p>1) 모듈 2개 이상 고장 발생 시<br/>가) 모듈 고장코드(51-19-01, 51-19-02, 51-19-03) 참조<br/>1) 모듈 고장 없이 동력차 충전기 고장 발생 시<br/>나) 축전지 입출력 스위치 ON 확인<br/>2) D-BA-11 뒷단의 1109라인의 72V 전압을 멀티테스터로 점검한다.<br/>다) Relay Board 확인<br/>라) 커넥터 확인<br/>마) 입력 전원 정상 여부 확인<br/>바) 제어 전원 정상 여부 확인<br/>사) 필요 시, 축전지 충전기 모니터링 프로그램 “ 선 축전지 충전기 모니터링”을 이용하여 Trace DATA 점검<br/>축전지 충전기 진단시험기 KII-1-U3100-1-T-021</p>
+<p>1.21.14. 고장수리 및 시험 <br/> <br/> </p>
+<p>1) 고장부품 교체 K14-1-U2600-T-201<br/>1) 충전기 기동 후 모듈의 정상 동작을 확인한다.(LED38, 39, 40 &quot;OFF&quot; 시 정상작동 중임, 고장코드 51-19-01, 또는 51-19-02, 또는 51-19-03의 그림 참조)<br/>2) 동력차 축전지 충전기 및 모듈 교체 후 시험 K14-1-U2600-T-201<br/>3) 동력차 축전지 충전기 시험 K14-1-U2400-T-450<br/>2) 수리 후 동일고장 발생여부를 확인한다.<br/>1.21.15. 고장수리 및 시험 <br/> <br/> </p>
+<p>1) 고장부품 교체 K14-1-U2600-T-201<br/>1) 충전기 기동 후 모듈의 정상 동작을 확인한다.(LD5 ON시 정상동작 중임, 고장코드 51-19-01, 또는 51-19-02, 또는 51-19-03의 그림 참조)<br/>2) 동력차 축전지 충전기 및 모듈 교체 후 시험 K14-1-U2600-T-201<br/>3) 동력차 축전지 충전기 시험 K14-1-U2400-T-450<br/>2) 수리 후 동일고장 발생 여부를 확인한다.</p>
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+</body></html>

@@ -1,0 +1,133 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>D1-23-03 : 주변압기 과압</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "1.0_16";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-011 동력차 주요 고장(MF)" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>D1-23-03 : 주변압기 과압</h1>
+<p>7.16 D1-23-03 : 주변압기 과압</p>
+<p>7.16.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC10]</p>
+<p>● K3-1-U2200-T-031 &#160;&#160;롤링 설비</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2300-T-300 &#160;&#160;배선</p>
+<p>● K3-1-U2300-T-302 &#160;&#160;연결 작업</p>
+<p>● K3-1-U2300-T-305 &#160;&#160;절연유</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-306 &#160;&#160;주변압기</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2600-T-306 &#160;&#160;주 변압기</p>
+<p>7.16.2 회로도</p>
+<p>7.16.3 블록 다이어그램</p>
+<p>[electric diagram]</p>
+<p>&#160;</p>
+<p>그림 23. 주변압기 방압 안전장치</p>
+<p>그림 24. 정보 인터페이스</p>
+<p>7.16.4 고장코드 출력 논리식</p>
+<p>D1-23-03 = 1, if IC_VAMT01 * T1 = 1</p>
+<p>● IC_VAMT01(1) : 주변압기 과압</p>
+<p>● T1 : 1초 지연</p>
+<p>주변압기 방압기 동작조건(0.7Bar)에서 VA-MT-01의 보조접점이 "ON" 이 될 때 <a href="javascript:TextPopup(this)" id="HotSpot50461" class="glossterm">IC-VAMT01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot50461', 'POPUP50461');
+//]]></script><span class="glosstext" id="POPUP50461" style="display: none;"> [CCU 입출력 신호]주변압기(MTF) 과압 검지</span> 
+ = 1 된다.</p>
+<p>7.16.5 검지 원칙</p>
+<p>각 동력차에서, 방압 안전장치는 누유 된 절연유가 동력차 내의 다른 시스템을 손상시키지 않도록 보호커버 내에 설치되어 있으며, 
+ 보호커버에는 OIL DRAIN PIPE가 설치되어 있다 VA-MT-01은 주변압기 오일의 내부 압력을 감시한다. 0.7Bar 
+ 이상의 과 압력이 발생한 경우에 VT-MT-01의 보조접점이 "ON"이 되고 <a href="javascript:TextPopup(this)" id="HotSpot55048" class="glossterm">IC-VAMT01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot55048', 'POPUP55048');
+//]]></script><span class="glosstext" id="POPUP55048" style="display: none;"> [CCU 입출력 신호]주변압기(MTF) 과압 검지</span> = 1이 된다. 
+ 이 신호가 1초 이상 HIGH 인 경우 D1-23-03 코드가 저장된다.</p>
+<p>7.16.6 고장의 결과</p>
+<p>● 동력차에 해당 고장이 발생 시 D1-23-03 코드가 저장된다.</p>
+<p>● &quot;주변압기 과압&quot; 메시지 현시 - DU2</p>
+<p>● 정상(비상)팬터 사용 시 반대편(현위치) 동력차 모터블럭인 경우 &quot;주회로 차단기 차단 램프&quot; 점등 - 
+ DU1 및 &quot;지붕라인 25KV&quot; 개방점등 - DU2</p>
+<p>● 정상(비상)팬터 사용시 현위치(반대편) 동력차 모터블럭인 경우 &quot;주회로 차단기 개방&quot;램프 점등 - DU1 
+ 및 &quot;지붕라인 25KV&quot; 개방 점등 - DU2</p>
+<p>● 견인력 차단램프(MBTT) 점등 - DU1</p>
+<p>주변압기의 압력밸브에 과압이 걸리면, VT-MT-01의 보조접점이 정상(비상)팬터 상승시 R-ISMCB-01을 여자(ON)시키고, 
+ R-ISMCB-01의 보조접점이 &quot;OFF&quot; 되어 MCB를 차단 시킴. VT-MT-01의 보조접점이 &quot;ON&quot; 
+ 되면, R-ISHV-01이 여자(ON) 되어, ISW-HV-01 이 작동된다.</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.16.7 진단 </p>
+<p>● 고장코드 D1-23-01(주변압기 1차권선 과부하) 가 존재하는지 확인한다.</p>
+<p>● 고장이 없다면 주변압기의 오일레벨 등의 분석과 건조기 상태를 확인한다.</p>
+<p>● 유면지시계의 유의를 확인한다.</p>
+<p>● 주변압기의 1, 2차 권선과 주변압기 프레임 사이의 접지고장을 점검한다.</p>
+<p>● 주변압기 연결부-배선-션트 및 저전압 단자를 점검한다.</p>
+<p>☞ 배선 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2300-T-300</p>
+<p>☞ 연결 작업 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2300-T-302</p>
+<p>● 주변압기 오일 누유 여부 점검 및 절연상태를 측정한다.</p>
+<p>☞ K3-1-U2500-T-306</p>
+<p>☞ 절연유 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2300-T-305</p>
+<p>7.16.8 고장수리 및 시험</p>
+<p>● 손상된 부품의 교환 및 수선</p>
+<p>● PB-RSMCB-01을 취급하여 <a href="javascript:TextPopup(this)" id="HotSpot55321" class="glossterm">R-ISMCB-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot55321', 'POPUP55321');
+//]]></script><span class="glosstext" id="POPUP55321" style="display: none;"> [운전실 배전반]Relay For MCB Isolation</span>, <a href="javascript:TextPopup(this)" id="HotSpot21328" class="glossterm">R-ISHV-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot21328', 'POPUP21328');
+//]]></script><span class="glosstext" id="POPUP21328" style="display: none;"> [T8 객차 배전반]Relay For High Voltage Isolating</span>/02를 재 활성화 한다.</p>
+<p>● 아래 항목의 시험을 실시한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>주 변압기 냉각송품 및 오일펌프 모터</p>
+<p>주 변압기 송풍기</p>
+<p>견인 시험</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

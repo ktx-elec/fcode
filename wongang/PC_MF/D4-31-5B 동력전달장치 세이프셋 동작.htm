@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="1.0_25"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>D4-31-5B : 동력전달장치 세이프셋 동작</title>
+<meta name="rh-index-keywords" content="D4-31-5B"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+<p>1.25. D4-31-5B : 동력전달장치 세이프셋 동작<br/>1.25.1. 참고 문서<br/>1) K14-1-U2200-T-011 동력차<br/>2) K14-1-U2200-T-012 동력차 저전압 전기회로 [EC23 ~ EC26]<br/>3) K14-1-U2200-T-041 견인 및 전기제동<br/>4) K14-1-U2200-T-081 데이터 관리 및 전송<br/>5) K14-1-U2400-T-410 전기장치 전반검수<br/>6) K14-1-U2400-T-450 전반검수 시험<br/>7) K14-1-U2500-T-402 열차진단제어장치<br/>8) K14-1-U2500-T-502 동력대차<br/>9) K14-1-U2600-T-107 주전력변환장치<br/>10) 161511M01-11412000-E1350T001 부품설명서 - 주전력변환장치 제어기<br/>11) 161511M01-11412300-E5330X001 검사 및 시험기준서 - 주전력변환장치<br/>1.25.2. 회로도 <br/> <br/> </p>
+<p><br/>1.25.3. 회로도 <br/> <br/> </p>
+<p><br/>1.25.4. 블록 다이어그램</p>
+<p>.<br/>그림 37. 정보 인터페이스<br/>1.25.5. 고장코드 출력 논리식<br/>D4-31-5B = 1, if MBx_TPOD_BKG * T3 = 1<br/>1) MBx_TPOD_BKG(1) : 모터블럭x가 MVB로 동력전달장치 세이프셋 전송<br/>2) T3 : 3초 지연</p>
+<p>MBx_TPOD_BKG = 1, WHEN Tripod_brake_FT1 = ∆V &gt; 20km/h * t&gt;15s<br/>MBx_TPOD_BKG = 1, WHEN Tripod_brake_FT2 = ∆V &gt; 20km/h * t&gt;30s<br/>1) Tripod_brake_FT1 : Tripod 절손 고장에 대한 내부 변수<br/>2) Tripod_brake_FT2 : Tripod 절손 고장에 대한 내부 변수<br/>3) ∆V : 로컬 동력대차의 차축1과 차축2 사이의 속도 차이<br/>4) t&gt;15s : 견인력 차단을 위한 고장 지속 시간<br/>5) t&gt;30s : 고장 검지를 위한 고장 지속 시간</p>
+<p>1.25.6. 검지 원칙<br/>TDCS로부터 전송받은 기준속도와 해당 모터블럭 1, 2 축의 속도차이가 20km/h 이상으로 15초 이상 유지되는 경우에 동력전달장치 세이프셋 동작을 검지한다.<br/>30초 이상 유지되는 경우에 동력전달장치 세이프셋2 동작을 검지한다.<br/>이 고장신호는 통신을 통하여 TDCS로 전송되고, TDCS는 고장코드 D4-31-5B를 저장한다.<br/>1.25.7. 고장의 결과</p>
+<p>구분<br/>검지조건<br/>개선 전<br/>개선 후<br/>통신<br/>(TDCS)<br/>트리포드 <br/>세이프 셋 1<br/>20km/h이상 15초<br/>중고장<br/>타행<br/>(견인력/제동력 차단)<br/>안함<br/>트리포드 <br/>세이프 셋 2<br/>트리포드 세이프 셋 1 검지 후 20km/h이상 15초<br/>없음<br/>중고장<br/>전달</p>
+<p><br/>MB에서는 트리포드 세이프 셋 1 발생시 견인력을 차단하고, 트리포드 세이프 셋 2 발생시 중고장으로 처리하여 격리신호를 차량으로 전송<br/>1) 고장 발생 시점에 대한 FAULT EVENT 및 FAULT TRACE DATA 기록<br/>2) 컨버터 Gate 차단, 인버터 Gate 차단<br/>3) 주 메인 컨텍터 OPEN (K-MK-01, K-MK-02)<br/>4) 모터블럭 격리신호 차량으로 전송<br/>5) 모터블럭 제어기 하단 IFU(Interface Unit)상 FAULT LED(RED)가 점등된다.<br/>6) 모터블럭 제어기 하단 IFU(Interface Unit)상 RUN LED(Green)가 소등된다.<br/>7) 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>1.25.8. 진단<br/>1) FAULT TRACE DATA를 검토하여 관련 신호등의 외부 요인이 없는지 파악한다. 주전력변환장치 고장분석용 프로그램 KII-1-U3100-T-025<br/>1) DU2 화면 휠 값과 휠 실측 값을 비교 확인한다.<br/>2) PG 센서를 점검한다.<br/>3) MB의 CN3 커넥터 점검(핀 No. : A1 ∼ H4)<br/>4) DIO2 BOARD의 P4 커넥터 점검(핀 No. : 27 ∼ 50)<br/>5) DIO2 BOARD 점검<br/>6) INVERTER BOARD 점검<br/>7) MASTER BOARD 점검<br/>8) 트라이포드 불균형 검지장치 동작시, <br/>가) 동력전달장치 검사 K14-1-U2500-T-504<br/>나) 제동명령스토퍼 교환 K14-1-U2600-T-523<br/>1.25.9. 고장수리 및 시험<br/>진단 결과에 따라 필요시 해당 부분을 수정 보완 작업을 실시한 후 아래 순서에 의하여 확인 시험을 실시한다.<br/>1) 모터블럭 제어 전원 인가 후 동력전달장치 세이프셋 동작 고장 해제 확인(운전석 모니터)<br/>2) 모터블럭 제어기 하단 IFU(Interface Unit)상 FAULT LED(RED)가 소등되는지 확인한다.<br/>3) 모터블럭 제어기 하단 IFU(Interface Unit)상 RUN LED(Green)가 점등되는지 확인한다.<br/>1) 단독 제동시험 및 견인시험 K14-1-U2400-T-450<br/>4) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

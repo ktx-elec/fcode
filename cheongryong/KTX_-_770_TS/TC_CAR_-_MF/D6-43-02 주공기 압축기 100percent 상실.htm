@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../../gate-check.js" data-root="../../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content="../.."/>
+	<meta name="gCommonRootRelPath" content="../.."/>
+  <meta name="gTopicId" content="1.1.0_15"/>
+  <script type="text/javascript" src="../../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../../template/single_page/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>D6-43-02: 주공기 압축기 100% 상실</title>
+<meta name="rh-index-keywords" content="D6-43-02"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX - 770 TS">
+        <span>KTX - 770 TS</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+<p>1.9. D6-43-02: 주공기 압축기 100% 상실<br/>1.9.1. 회로도</p>
+<p>1.9.2. 블록 다이아그램</p>
+<p><br/>1.9.3. 고장검지 로직<br/>D6-43-01 = 1 if (CM1_FLT + CM2_FLT + CM3_FLT + CM4_FLT = 4) * T5 = 1<br/>CM1_FLT = (/IV_SWCPIS11 + IV_CMSB1FA) * /CAR_COM_FLT<br/>CM2_FLT = (/IV_SWCPIS21 + IV_CMSB2FA) * /CAR_COM_FLT<br/>CM3_FLT = (/IV_SWCPIS11 + IV_CMSB1FA) * /CAR_COM_FLT<br/>CM4_FLT = (/IV_SWCPIS21 + IV_CMSB2FA) * /CAR_COM_FLT<br/>1) CMx_FLT : 주공기 압축기x 고장<br/>2) IV_SWCPIS11, IV_SWCPIS21(1) : 주공기 압축기 차단 스위치 ON<br/>3) IV_CMSB1FA, IV_CMSB2FA(1) ; CMIB 고장 <br/>4) CAR_COM_FLT(1) : 해당 차량 통신 고장</p>
+<p>1.9.4. 검지원칙<br/>TCMS는 주공기압축기 차단스위치(SW-CP-IS-01) &quot;OFF&quot; 위치에 있거나, CMIB가 고장인 경우 해당 고장을 검지한다. 주공기압축기는 M1, M2차량의 (AIR SUPPLY MODULE 내부) 각각 1SET씩 편성에 4개 SET가 설치되어 있다. 총 4개의 주공기압축기 모두가 고장으로 검지된 경우&quot;주공기압축기 100% 상실&quot; 고장을 검지하고, 화면에 현시 및 저장한다.</p>
+<p>1.9.5. 고장의 결과<br/>1) 부수제어차에 해당 고장이 발생 시 D6-43-02 코드가 저장된다.<br/>1) 주공기압축기의 기능을 모두 상실한다.<br/>2) &quot;주공기압축기 100% 상실&quot; 메시지 현시 - DU2<br/>2) 발생 위치 : TC1, TC2 (중련 편성 시 TC1, TC2, TC3, TC4)<br/>1.9.6. 진단<br/>1) 양쪽 부수차 배전반의 CB-CPCO-01, CB-CPCO-02 트립 여부를 확인한다.<br/>2) 양쪽 부수차의 SW-CPIS-01 스위치의 위치를 확인한다.<br/>3) 주공기압축기의 과온 센서 TT-CP-01, TT-CP-02의 접점의 동작 및 배선 상태를 점검한다.<br/>가) 온도 스위치 점검<br/>나) 필요 시, 공기/기름 냉각기 점검과 병행 실시한다. K22-4-U2500-HQ-T-612<br/>4) 주공기압축기의 배기전자밸브, 및 전동기를 점검한다. K22-4-U2500-HQ-T-612<br/>5) 주공기압축기 압력 스위치(PS-RGCP-01) 점검 및 조정<br/>6) 주공기압축기 조절모드 압력 스위치(PS-RGCP-03) 점검 및 조정<br/>7) 주공기압축기 안전밸브(VA-SY-CP-02) 점검 및 교체 K22-4-U2500-HQ-T-633<br/>8) 주공기압축기 점검 필요 시, K22-4-U2500-HQ-T-612</p>
+<p>1.9.7. 고장수리 및 시험<br/>1) 고장부품을 교체한다. K22-4-U2600-HQ-T-612<br/>2) 아래 항목의 시험을 실시한다. K22-5-U2400-HQ-T-302<br/>가) 공기압축기 제어<br/>나) 주공기압축기(필요 시)<br/>다) 제동장치시험<br/>3) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

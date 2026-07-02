@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="2.0_15"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/emu260/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>91-17-08: 안전스위치(SW-SY-01)차단</title>
+<meta name="rh-index-keywords" content="91-17-08"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-이음 고장코드">
+        <span>KTX-이음 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+<p><br/>1.15. 91-17-08: 안전스위치(SW-SY-01)차단<br/>1.15.1. 회로도</p>
+<p><br/>1.15.2. 블록 다이아그램</p>
+<p>1.15.3. 고장검지 로직<br/>91-17-08 = 1 if (IC_RCOPT01 + IC_RCOPT02 + IC_RCOPT11 + IC_RCOPT12) * /IC_SWSY01 * IC_CBPT01_OC * T10 = 1<br/>1) IC_RCOPT01, IC_RCOPT02, IC_RCOPT11, IC_RCOPT12(1) : 팬터 상승 선택<br/>2) IC_SWSY01(1) : 운전실 SW-SY-01 ON<br/>3) IC_CBPT01_OC(1) : 편성내 반대 운전실 팬터회로 전원공급 CB ON<br/>4) T10 : 10초 지연</p>
+<p>1.15.4. 검지원칙<br/>팬터선택기의 위치가 &quot;0&quot; 외의 위치에 있고, 반대 제어차에서 팬터 회로 전원공급 회로차단기(CB-PT-01)가 정상적으로 투입된 상태에서 SB가 투입된 제어차 측의 안전스위치(SW-SY-01 및 SW-SY-04) 정보가 LOW로 인가된 상태가 10초간 지속되는 경우 CCU는 고장을 검지한다.</p>
+<p>1.15.5. 고장의 결과<br/>1) 제어차에 해당 고장이 발생 시 91-17-08 코드가 저장된다.<br/>2) &quot;안전스위치 차단&quot; 메시지 현시 - DU2<br/>3) 팬터그래프 제어 불가능<br/>4) 발생 위치 : TC1, TC2 (중련 편성 시 TC1, TC2, TC3, TC4)</p>
+<p>1.15.6. 진단<br/>1) SW-PT-01 가선선택 위치 및 해당 접점 상태 점검<br/>2) SW-SY-01이 &quot;ON&quot; 위치인지 점검하여 아닌 경우 &quot;ON&quot; 위치로 한다.<br/>3) 가선 선택 후 MV-SWSY-01의 작동 상태 점검</p>
+<p>1.15.7. 고장수리 및 시험<br/>1) 고장부품을 교체한다.<br/>2) 안전스위치 시험 <br/>3) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

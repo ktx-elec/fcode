@@ -1,0 +1,135 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>54-31-24 : (MB1-MB8) 충전 불량</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "4.0_3";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-014 동력차 기타 고장(OF) - 2/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>54-31-24 : (MB1-MB8) 충전 불량</h1>
+<p>7.3 54-31-24 : (MB1-MB8) 충전 불량</p>
+<p>7.3.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC23 ~ EC26]</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-042 &#160;&#160;동력차 동력 및 보조회로 [EC85]</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-304 &#160;&#160;저항기</p>
+<p>● K3-1-U2500-T-360 &#160;&#160;고압 접촉기</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2600-T-300 &#160;&#160;주전력변환장치</p>
+<p>● 161511M01-11412000-E1350T001 &#160;&#160;&#160;&#160;부품설명서 - 주전력변환장치 
+ 제어기</p>
+<p>● 161511M01-11412300-E5330X001 &#160;&#160;&#160;&#160;검사 및 시험기준서 - 
+ 주전력변환장치</p>
+<p>7.3.2 회로도</p>
+<p>7.3.3 블록 다이어그램</p>
+<p>7.3.4 고장코드 출력 논리식</p>
+<p>54-31-24 = 1, if Vdc_CHFT * T1 = 1</p>
+<p>● Vdc_CHFT(1) : 충전불량</p>
+<p>● T1 : 1초 지연</p>
+<p>Vdc_CHFT = 1, when VDC_CHG_FT = for(DV1*t≒3s) &lt; 1500V</p>
+<p>● VDC_CHG_FT : 컨버터출력 저전압 고장에 대한 내부 변수</p>
+<p>● DV1 : 제어기로 입력된 컨버터 출력 전압</p>
+<p>● t≒3s : 컨버터 출력 전압 확인 시간(약 3초간)</p>
+<p>7.3.5 검지 원칙</p>
+<p>컨버터 기동시 보조컨텍터(<a href="javascript:TextPopup(this)" id="HotSpot15848" class="glossterm">K-AK-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot15848', 'POPUP15848');
+//]]></script><span class="glosstext" id="POPUP15848" style="display: none;"> [모터블럭]Charging Contactor</span>)를 투입하고 일정시간을 대기한 후의 DC Link 충전전압 측정하여 설정치보다 작으면 
+ 고장을 검지한다. 이 고장신호는 통신을 통하여 3분 2회 고장시 TDCS로 전송되고, TDCS는 고장코드 54-31-24를 저장한다.</p>
+<p>7.3.6 고장의 결과</p>
+<p>MB에서는 경고장으로 처리하여 자동 재기동 실시</p>
+<p>● 고장 발생 시점에 대한 FAULT EVENT FAULT TRACE DATA 기록 후 3분 2회 고장시 TDCS로 전송</p>
+<p>● 컨버터 및 인버터 Gate 차단하고 주 메인 컨텍터 OPEN(<a href="javascript:TextPopup(this)" id="HotSpot51472" class="glossterm">K-MK-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot51472', 'POPUP51472');
+//]]></script><span class="glosstext" id="POPUP51472" style="display: none;"> [모터블럭]Main Contactor 1</span>, <a href="javascript:TextPopup(this)" id="HotSpot49196" class="glossterm">K-MK-02</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot49196', 'POPUP49196');
+//]]></script><span class="glosstext" id="POPUP49196" style="display: none;"> [모터블럭]Main Contactor 2</span>) 시킨다.</p>
+<p>● MB에서는 자동 재기동을 실시</p>
+<p>● 자동 재기동을 실시 후 3분내 3회 이상 고장 발생시 중고장으로 처리</p>
+<p>● 중고장이 발생할 경우 모터블럭 제어기 하단 IFU(Interface Unit)상 FAULT LED(RED)가 점등된다.</p>
+<p>● 모터블럭 제어기 하단 IFU(Interface Unit)상 RUN LED(Green)가 소등된다.</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.3.7 진단</p>
+<p>● FAULT TRACE DATA를 검토하여 관련 전압, 전류치의 이상 유무를 확인한다.</p>
+<p>☞ 주전력변환장치 고장분석용 프로그램 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;KII-1-U3100-T-025</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot32334" class="glossterm">K-AK-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot32334', 'POPUP32334');
+//]]></script><span class="glosstext" id="POPUP32334" style="display: none;"> [모터블럭]Charging Contactor</span> 점검 코일저항 185Ω± 8% </p>
+<p>☞ K3-1-U2500-T-360</p>
+<p>● 충전저항 점검 TOTAL RESISTANCE : 5Ω± 5%(25Ω*5P)</p>
+<p>☞ K3-1-U2500-T-304</p>
+<p>● MDCPT1 점검</p>
+<p>● 필터 콘덴서(C-FL-01~04) 점검</p>
+<p>☞ K3-1-U2400-T-410</p>
+<p>● 절연유 누유 흔적이 있는지 확인한다.</p>
+<p>존재하면, 손상된 콘덴서를 교체한다.</p>
+<p>● 표면(몸체)에 변형이 있는지 조사한다.</p>
+<p>부풀음 현상이 5% 이상이면, 손상된 콘덴서를 교체한다.</p>
+<p>● AIO-P3 커넥터 점검(핀 No. : 49-36-10)</p>
+<p>● AIO BOARD 점검</p>
+<p>● CONVERTER BOARD 점검</p>
+<p>● MASTER BOARD 점검</p>
+<p>7.3.8 고장수리 및 시험</p>
+<p>진단 결과에 따라 필요시 해당 부분을 수정 보완 작업을 실시한 후 아래 순서에 의하여 확인 시험을 실시한다.</p>
+<p>● 모터블럭 블랭크 테스트를 실시한다.</p>
+<p>● 모터블럭 제어 전원 인가 후 충전 불량 고장 해제 확인(운전석 모니터)</p>
+<p>● 모터블럭 제어기 하단 IFU(Interface Unit)상 FAULT LED(RED)가 소등되는지 확인한다.</p>
+<p>● 모터블럭 제어기 하단 IFU(Interface Unit)상 RUN LED(Green)가 점등되는지 확인한다.</p>
+<p>● 단독 제동시험 및 견인 시험 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

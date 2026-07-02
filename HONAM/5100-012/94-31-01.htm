@@ -1,0 +1,139 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>94-31-01 : 모터블럭 차단</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "2.0_35";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-012 동력차 주요 보완 고장(MCF)" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>94-31-01 : 모터블럭 차단</h1>
+<p>7.35 94-31-01 : 모터블럭 차단</p>
+<p>7.35.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC23, EC25]</p>
+<p>● K3-1-U2200-T-025 &#160;&#160;열차 무선통신</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2600-T-300 &#160;&#160;주 전력변환장치</p>
+<p>7.35.2 회로도</p>
+<p>7.35.3 블록 다이어그램</p>
+<p>그림 50. 모터블럭 차단 블록 다이어그램</p>
+<p>그림 51. 정보 인터페이스</p>
+<p>7.35.4 고장코드 출력 논리식</p>
+<p>94-31-01 = 1, if IC_RMBISx * /MBx_GND_F * /MBx_TPOD_BKG * /IC_RMBHEATx 
+ * /(MBx_MTR_OILPUMP_F1 * MBx_MTR_OILPUMP_F2) * /MBx_MTR_OVH * /MBx_TPOD_UNBAL 
+ * /MBx_NONROT * T3 = 1</p>
+<p>● IC_RMBISx(1) : 모터블럭x 차단, IC_RMBIS01, IC_RMBIS02</p>
+<p>● MBx_GND_F(1) : 모터블럭x가 MVB로 내부접지고장 전송</p>
+<p>● MBx_TPOD_BKG(1) : 모터블럭x가 MVB로 동력전달장치 세이프셋 전송</p>
+<p>● IC_RMBHEATx(1) : 모터블럭x 열감지, IC_RMBHEAT01, IC_RMBHEAT02</p>
+<p>● MBx_MTR_OILPUMP_F1, MBx_MTR_OILPUMP_F2(1) : 모터블럭x가 주변압기 오일펌프 고장검지하여 
+ MVB로 전송하는 정보</p>
+<p>● MBx_MTR_OVH(1) : 모터블럭x가 주변압기 과열감지하여 <a href="javascript:TextPopup(this)" id="HotSpot22053" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot22053', 'POPUP22053');
+//]]></script><span class="glosstext" id="POPUP22053" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> 로 전송하는 정보</p>
+<p>● MBx_TPOD_UNBAL(1) : 동력전달장치 불균형 검지되어 해당 모터블럭x가 차단된 상태</p>
+<p>● MBx_NONROT(1) : 모터블럭x가 대차 비회전 검지하여 MVB로 전송하는 정보</p>
+<p>● T3 : 3초 지연</p>
+<p>7.35.5 검지 원칙</p>
+<p>모터블럭이 차단된 경우 모터블럭은 차단정보(<a href="javascript:TextPopup(this)" id="HotSpot3683" class="glossterm">IC-RMBIS01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot3683', 'POPUP3683');
+//]]></script><span class="glosstext" id="POPUP3683" style="display: none;"> [CCU 입출력 신호]모터블럭(MB1) 차단</span>, <a href="javascript:TextPopup(this)" id="HotSpot24994" class="glossterm">IC-RMBIS02</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot24994', 'POPUP24994');
+//]]></script><span class="glosstext" id="POPUP24994" style="display: none;"> [CCU 입출력 신호]모터블럭2(MB2) 차단</span>)를 출력하고, TDCS는 이를 읽어 모터블럭의 
+ 차단고장을 검지한다.</p>
+<p>● 모터블럭 AC 접지고장</p>
+<p>● 동력전달장치 절손 고장</p>
+<p>● 모터블럭 열감지 고장</p>
+<p>● 주변압기 오일펌프 2대 고장</p>
+<p>● 주변압기 130도 과온 고장</p>
+<p>● 동력전달장치 불균형 고장</p>
+<p>● 차축비회전(NRD)</p>
+<p>모터블럭에서 IC-RMBIS0 모터블럭 차단신호가 CCU로 인가시, TDCS는 해당 고장코드를 저장한다.</p>
+<p>아래와 같은 조건에서 모터블럭은 차단된다.</p>
+<p>● CONVERTER/INVERTER 중고장 발생시</p>
+<p>● VENTILATION INVERTER 고장 검지시</p>
+<p>● TRIPOD BREAKAGE 검지조건 또는 TRIPOD UNBALANCE 신호 인가시</p>
+<p>● MB 강제차단 스위치 취급신호 인가시</p>
+<p>● 주변압기 과온 130℃ 신호 인가시</p>
+<p>● 주변압기 오일펌프 2대 고장시</p>
+<p>● 운행 방향(전/후진 신호) 제어 신호 오류로 차단시</p>
+<p>● 운전 모드(견인/제동 신호) 제어 신호 오류로 차단시</p>
+<p>● 접지사고 검지시</p>
+<p>● MB내부 닐산 호스에 의한 열감지시</p>
+<p>7.35.6 고장의 결과</p>
+<p>● 동력차에 해당 고장이 발생 시 94-31-01 코드가 저장된다.</p>
+<p>● &quot;모터블럭 차단&quot; 메시지 현시 - DU2</p>
+<p>● 모터블럭 상태 적색 현시 - DU1</p>
+<p>● 견인력차단 램프 점등 - DU1</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.35.7 진단 </p>
+<p>● 모터블럭 정지 - DU1에 적색으로 상태표시</p>
+<p>● DU2 화면에 고장 메시지 확인 후 <a href="javascript:TextPopup(this)" id="HotSpot43815" class="glossterm">TDCS</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot43815', 'POPUP43815');
+//]]></script><span class="glosstext" id="POPUP43815" style="display: none;"> [장치 용어]열차 진단 및 제어장치(Train Diagnostic and Contorl System)</span> 운행기록 분석</p>
+<p>● 모터블럭 IC-RMBISO1 신호추적</p>
+<p>● 모니터링 프로그램 TD Viewer를 이용하여 Trace Data 점검</p>
+<p>☞ 주전력변환장치 고장분석용 프로그램 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;KII-1-U3100-T-025</p>
+<p>7.35.8 고장수리 및 시험</p>
+<p>● 고장부품을 교체한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2600-T-300</p>
+<p>● 필요시, 다음 항목의 시험을 추가한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>단독 제동 시험</p>
+<p>견인 시험</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

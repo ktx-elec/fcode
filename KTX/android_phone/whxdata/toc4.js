@@ -1,0 +1,1 @@
+gXMLBuffer ="<?xml version=\"1.0\" encoding=\"utf-8\" ?><data  src=\"toc.js\"  name=\"APU-8X\"><item name=\"88-91-02: MPU01 통신 고장\" url=\"APU-8X/apu-88-91-02.htm\" /><item name=\"88-91-03: MPU02 통신 고장\" url=\"APU-8X/apu-88-91-03.htm\" /></data>";

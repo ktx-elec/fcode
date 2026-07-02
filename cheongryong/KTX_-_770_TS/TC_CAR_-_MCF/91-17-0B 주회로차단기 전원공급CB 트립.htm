@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../../gate-check.js" data-root="../../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content="../.."/>
+	<meta name="gCommonRootRelPath" content="../.."/>
+  <meta name="gTopicId" content="1.2.0_18"/>
+  <script type="text/javascript" src="../../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../../template/single_page/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>91-17-0B: 주회로차단기 전원공급CB 트립</title>
+<meta name="rh-index-keywords" content="91-17-0B"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX - 770 TS">
+        <span>KTX - 770 TS</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+<p>1.18. 91-17-0B: 주회로차단기 전원공급CB 트립<br/>1.18.1. 회로도</p>
+<p><br/>1.18.2. 블록 다이아그램</p>
+<p>1.18.3. 고장검지 로직<br/>91-17-0B = 1 if SB_KEY_ON * ((IC_RCOPT02 + IC_RCOPT12) * /IC_CBMCB02 + (IC_RCOPT01 + IC_RCOPT11) * /IC_CBMCB02)) * T2 = 1<br/>1) SB_KEY_ON(1) : SB투입 제어차<br/>2) IC_RCOPT01(1) : 팬토 저속선로 비상모드(EEL)<br/>3) IC_RCOPT02(1) : 팬토 저속선로 정상모드(NEL)<br/>4) IC_RCOPT11(1) : 팬토 고속선 비상(EHSL)<br/>5) IC_RCOPT12(1) : 팬토 고속선 정상(NHSL)<br/>6) IC_CBMCB02(1) : 주차단기 제어전원 공급<br/>7) Tx : x초 지연</p>
+<p>1.18.4. 검지원칙<br/>1) CB-EBC-02 고장인 경우 부품 교체한다.<br/>2) R-EM-02 릴레이 고장인 경우 부품 교체한다.<br/>3) 배선 불량인 경우 배선작업 수행한다.<br/>4) 수리 후 운전실 점유 상태에서 동일고장 발생여부를 확인한다.</p>
+<p>1.18.5. 고장의 결과<br/>1) 제어차에 해당 고장이 발생 시 91-17-0B 코드가 저장된다.<br/>2) 주차단기 개방<br/>3) 발생 위치 : TC1, TC2 (중련 편성 시 TC1, TC2, TC3, TC4)</p>
+<p>1.18.6. 진단<br/>1) CB-MCB-02 상태 점검<br/>2) 주회로차단기 제어 전기회로 배선 상태점검 : REC10030FX0 ∼ REC10035FX0 참조</p>
+<p>1.18.7. 고장수리 및 시험<br/>1) CB-MCB-02 고장인 경우 부품 교체한다.<br/>2) 배선 불량인 경우 배선작업 수행한다.<br/>3) 수리 후 운전실 점유 상태에서 동일고장 발생여부를 확인한다.<br/>
+
+</p><p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

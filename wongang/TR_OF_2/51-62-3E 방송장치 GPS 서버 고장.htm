@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="10.0_37"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>51-62-3E : 방송장치 GPS 서버 고장</title>
+<meta name="rh-index-keywords" content="51-62-3E"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+<p>1.29. 51-62-3E : 방송장치 GPS 서버 고장<br/>1.29.1. 참고 문서<br/>1) K14-1-U2200-T-024 열차 방송장치<br/>2) K14-1-U2200-T-027 객차 전기회로 [EC44-1]<br/>3) K14-1-U2400-T-410 전기장치 전반검수<br/>4) K14-1-U2400-T-450 전반검수 시험<br/>5) K14-1-U2500-T-808 방송/비디오, 인터콤, 알람장치<br/>6) K14-1-U2500-T-402 열차진단제어장치<br/>1.29.2. 회로도 <br/> <br/> </p>
+<p><br/>1.29.3. 회로도 <br/> <br/> </p>
+<p><br/>1.29.4. 회로도 <br/> <br/> </p>
+<p><br/>1.29.5. 블록 다이어그램</p>
+<p>그림 31. 방송장치 SysLink 개략도</p>
+<p>그림 32. 고장보고 절차<br/>1.29.6. 고장코드 출력 논리식<br/>51-62-3E = 1, if PA_GPSSERVER_FT * T1 = 1<br/>1) PA_GPSSERVER_FT(1) : GPS 서버 고장<br/>2) T1 : 1초 지연</p>
+<p>1.29.7. 검지 원칙<br/>A/V제어기의 응답요구에 연속 5회 이상 응답이 없을 때</p>
+<p>1.29.8. 고장의 결과<br/>1) 자동 안내 방송기능 불가 (자막방송 불가 ex : 서울, 용산, 대전...)<br/>2) 절연구간 및 주의를 요하는 구간 진입 전 경고음 표출 불가<br/>3) 차량 위치 및 운행경로 표출 불가<br/>4) 발생 위치 : T1 ~ T8 (중련 편성시 T1 ~ T16)</p>
+<p>1.29.9. 진단 <br/>1) GPS 서버 내의 전원 공급이 되는지 확인<br/>2) GPS 서버 내의 전면 &quot;ON/OFF&quot; 스위치 점검<br/>1) GPS 서버 내의 S1 점등(전원 LED 빨강), S2 점멸(통신이 정상일 때 간헐적 점멸, LED 노랑)다음문서를 참조한다. K14-1-U2500-T-808 (필요시)<br/>1.29.10. 고장수리 및 시험<br/>1) 수리<br/>가) GPS 서버 교체<br/>2) 자동 안내 방송기능 확인<br/>3) 절연구간 진입 전 경고음 표출 확인<br/>4) KTX-고속차량(산천Ⅰ, 산천Ⅱ, ) MON 프로그램 진단가능<br/>1) 행선지 안내 표출 확인 (정차역 방송표출 ex : 서울, 용산, 대전...)다음문서를 참조한다. K14-1-U2500-T-808 (필요시)<br/>5) 수리 후 TDCS에 동일 고장기록 발생유무 확인</p>
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

@@ -1,0 +1,188 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>98-11-03 : CCU 통신고장</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "5.0_9";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-021 통신장치 주요 보완 고장(MCF)" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>98-11-03 : CCU 통신고장</h1>
+<p>7.9 98-11-03 : <a href="javascript:TextPopup(this)" id="HotSpot37951" class="glossterm">CCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot37951', 'POPUP37951');
+//]]></script><span class="glosstext" id="POPUP37951" style="display: none;"> [장치 용어]TDCS 중앙장치(Central Control Unit)</span> 통신고장</p>
+<p>7.9.1 참고 문서</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;&#160;&#160;동력차 저전압 전기회로 [EC69]</p>
+<p>● K3-1-U2200-T-025 &#160;&#160;&#160;&#160;열차 무선통신</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;&#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;&#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;&#160;&#160;열차진단제어장치</p>
+<p>7.9.2 회로도</p>
+<p>7.9.3 블록 다이어그램</p>
+<p>7.9.4 고장코드 출력 논리식</p>
+<p>98-11-03 = 1, if CCUx_COMFLT * T5 = 1</p>
+<p>● CCUx_COMFLT(1) : CCUx와 3초 이상 통신 비정상인 상태</p>
+<p>● T5 : 5초 지연</p>
+<p>7.9.5 검지 원칙</p>
+<p>KTX-호남의 경우, 차량과 차량 사이에는 WTB를 통하여 통신하고 있다. WTB는 하나의 마스터에 의해서 관리 되며, 나머지 
+ 모든 노드는 슬레이브 노드가 되며, 자신들이 임의적으로 전송 할 수 없다. 기본주기(Basic Period)가, 고정 25ms인 
+ 주기적 전송구간(Periodic Phase)과 산발적 전송구간(Sporadic Phase)으로 나누어 사용된다. 주기적 전송구간에서는 
+ Process Data가 전송되며, 비주기적 전송구간에서는 Message Data 또는 Supervisory Data가 대역폭을 
+ 할당 받아 전송한다. 기본 주기의 동작은 마스터에 의해 결정되며, 각 슬레이브는 마스터의 폴링에 따라 브로드캐스팅에 응답하는 
+ 형태이다.</p>
+<p>● CCU1과 CCU2간에 통신 이상시 고장 코드 발생</p>
+<p>통신 시 CCUx 장치로부터 통신 확인용 내부 신호가 일정시간(3초) 동안 변하지 않는 조건이 5초 동안 지속되면, 통신 
+ 이상으로 간주하여 해당 통신 고장 코드를 발생한다.</p>
+<p>7.9.6 고장의 결과</p>
+<p>● 해당 고장이 발생 시 98-11-03 코드가 저장된다.</p>
+<p>● "<a href="javascript:TextPopup(this)" id="HotSpot34355" class="glossterm">CCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot34355', 'POPUP34355');
+//]]></script><span class="glosstext" id="POPUP34355" style="display: none;"> [장치 용어]TDCS 중앙장치(Central Control Unit)</span> 통신고장" 현시 - DU2</p>
+<p>● SL이 잡힌 동력차는 정상인 CCU로 절체 되며, 반대편 동력차에는 고장 난 CCU의 통신고장코드가 저장된다.</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.9.7 진단 </p>
+<p>● 해당 차량의 <a href="javascript:TextPopup(this)" id="HotSpot26616" class="glossterm">CCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot26616', 'POPUP26616');
+//]]></script><span class="glosstext" id="POPUP26616" style="display: none;"> [장치 용어]TDCS 중앙장치(Central Control Unit)</span> 장치의 이상 유무를 점검한다.</p>
+<p>● 해당 차량의 <a href="javascript:TextPopup(this)" id="HotSpot33589" class="glossterm">CCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot33589', 'POPUP33589');
+//]]></script><span class="glosstext" id="POPUP33589" style="display: none;"> [장치 용어]TDCS 중앙장치(Central Control Unit)</span> 장치의 입력 전압을 점검한다.</p>
+<p>● 해당 차량의 <a href="javascript:TextPopup(this)" id="HotSpot46464" class="glossterm">CCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot46464', 'POPUP46464');
+//]]></script><span class="glosstext" id="POPUP46464" style="display: none;"> [장치 용어]TDCS 중앙장치(Central Control Unit)</span> 장치 PS72V 카드의 LED "ON" 상태를 점검한다.</p>
+<p>● 해당 차량의 <a href="javascript:TextPopup(this)" id="HotSpot32850" class="glossterm">CCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot32850', 'POPUP32850');
+//]]></script><span class="glosstext" id="POPUP32850" style="display: none;"> [장치 용어]TDCS 중앙장치(Central Control Unit)</span> 장치 VCPU2 카드의 RUN LED "ON" 상태를 점검한다.</p>
+<p>● 해당 차량의 <a href="javascript:TextPopup(this)" id="HotSpot24906" class="glossterm">CCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot24906', 'POPUP24906');
+//]]></script><span class="glosstext" id="POPUP24906" style="display: none;"> [장치 용어]TDCS 중앙장치(Central Control Unit)</span> 장치의 <a href="javascript:TextPopup(this)" id="HotSpot22293" class="glossterm">WTB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot22293', 'POPUP22293');
+//]]></script><span class="glosstext" id="POPUP22293" style="display: none;"> [장치 용어]Wired Train Bus의 약어로 차량과 차량 사이의 네트워크</span> 통신 연결 부위의 결합 상태를 점검한다.</p>
+<p>● 해당 차량 <a href="javascript:TextPopup(this)" id="HotSpot27900" class="glossterm">CCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot27900', 'POPUP27900');
+//]]></script><span class="glosstext" id="POPUP27900" style="display: none;"> [장치 용어]TDCS 중앙장치(Central Control Unit)</span> 장치의 VGW 카드 전면에 있는 <a href="javascript:TextPopup(this)" id="HotSpot30207" class="glossterm">WTB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot30207', 'POPUP30207');
+//]]></script><span class="glosstext" id="POPUP30207" style="display: none;"> [장치 용어]Wired Train Bus의 약어로 차량과 차량 사이의 네트워크</span> 관련 LED "ON" 상태를 점검한다. </p>
+<p>PWR(점등), VME(고속 깜빡임), RUN(점등)</p>
+<p><a href="javascript:TextPopup(this)" id="HotSpot18912" class="glossterm">WTB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot18912', 'POPUP18912');
+//]]></script><span class="glosstext" id="POPUP18912" style="display: none;"> [장치 용어]Wired Train Bus의 약어로 차량과 차량 사이의 네트워크</span> : LA 와 LB(고속 깜빡임), ST(점등), MF(SB 투입 동력차_고속 깜빡임, </p>
+<p>&#160;&#160;&#160;&#160;&#160;&#160;기타 동력차_소등)</p>
+<p><a href="javascript:TextPopup(this)" id="HotSpot25871" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot25871', 'POPUP25871');
+//]]></script><span class="glosstext" id="POPUP25871" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> : LA 와 LB(고속 깜빡임), ST(점등), MF(고속 깜빡임)</p>
+<p>☞ K3-1-U2500-T-409</p>
+<p>① ST - <a href="javascript:TextPopup(this)" id="HotSpot32219" class="glossterm">WTB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot32219', 'POPUP32219');
+//]]></script><span class="glosstext" id="POPUP32219" style="display: none;"> [장치 용어]Wired Train Bus의 약어로 차량과 차량 사이의 네트워크</span> or MVB의 상태를 의미하며 정상적일 경우 점등되어 있다.</p>
+<p>② MF - <a href="javascript:TextPopup(this)" id="HotSpot13480" class="glossterm">WTB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot13480', 'POPUP13480');
+//]]></script><span class="glosstext" id="POPUP13480" style="display: none;"> [장치 용어]Wired Train Bus의 약어로 차량과 차량 사이의 네트워크</span> or MVB의 Master 상태를 의미하며 Master Mode로 세팅되었을 경우에만 고속으로 깜빡인다.</p>
+<p>③ LA, LB - <a href="javascript:TextPopup(this)" id="HotSpot54316" class="glossterm">WTB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot54316', 'POPUP54316');
+//]]></script><span class="glosstext" id="POPUP54316" style="display: none;"> [장치 용어]Wired Train Bus의 약어로 차량과 차량 사이의 네트워크</span> 또는 MVB의 상태를 나타내며 항상 혹은 번갈아 깜빡일 수 있다.</p>
+<p>● 해당 차량 <a href="javascript:TextPopup(this)" id="HotSpot41958" class="glossterm">CCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot41958', 'POPUP41958');
+//]]></script><span class="glosstext" id="POPUP41958" style="display: none;"> [장치 용어]TDCS 중앙장치(Central Control Unit)</span> 장치 인접 장치와의 <a href="javascript:TextPopup(this)" id="HotSpot16338" class="glossterm">WTB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot16338', 'POPUP16338');
+//]]></script><span class="glosstext" id="POPUP16338" style="display: none;"> [장치 용어]Wired Train Bus의 약어로 차량과 차량 사이의 네트워크</span> 통신 케이블 배선 상태를 점검한다. </p>
+<p>☞ K3-1-U2500-T-409</p>
+<p>● 필요시, <a href="javascript:TextPopup(this)" id="HotSpot44538" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot44538', 'POPUP44538');
+//]]></script><span class="glosstext" id="POPUP44538" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> Tester를 이용하여 하부장치와 <a href="javascript:TextPopup(this)" id="HotSpot43020" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot43020', 'POPUP43020');
+//]]></script><span class="glosstext" id="POPUP43020" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> 통신의 상태를 점검한다.</p>
+<p>☞ KII-1-U3100-T-208</p>
+<p><a href="javascript:TextPopup(this)" id="HotSpot16150" class="glossterm">WTB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot16150', 'POPUP16150');
+//]]></script><span class="glosstext" id="POPUP16150" style="display: none;"> [장치 용어]Wired Train Bus의 약어로 차량과 차량 사이의 네트워크</span> 통신점검 방법</p>
+<p>KTX-호남 TDCS의 차량과 차량간 <a href="javascript:TextPopup(this)" id="HotSpot32781" class="glossterm">WTB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot32781', 'POPUP32781');
+//]]></script><span class="glosstext" id="POPUP32781" style="display: none;"> [장치 용어]Wired Train Bus의 약어로 차량과 차량 사이의 네트워크</span> 통신에 이상이 발생했을 경우 아래 그림과 같이 PC1의 CCU1을 기준으로 T1 
+ ~ PC2까지를 순차적으로 PC2로 호차변경 및 <a href="javascript:TextPopup(this)" id="HotSpot33014" class="glossterm">WTB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot33014', 'POPUP33014');
+//]]></script><span class="glosstext" id="POPUP33014" style="display: none;"> [장치 용어]Wired Train Bus의 약어로 차량과 차량 사이의 네트워크</span> 종단처리를 해가면서 통신파형을 오실로스코프로 확인하여 통신케이블 커넥터 
+ 작업상태, 케이블 접지상태, 케이블 뒤바뀜 등을 확인한다. 작업 순서는 아래와 같다.</p>
+<p>① T1부터 PC2까지 <a href="javascript:TextPopup(this)" id="HotSpot30497" class="glossterm">CCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot30497', 'POPUP30497');
+//]]></script><span class="glosstext" id="POPUP30497" style="display: none;"> [장치 용어]TDCS 중앙장치(Central Control Unit)</span>/<a href="javascript:TextPopup(this)" id="HotSpot33235" class="glossterm">VCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot33235', 'POPUP33235');
+//]]></script><span class="glosstext" id="POPUP33235" style="display: none;"> [장치 용어]TDCS 단말장치(Vehicle Control Unit)</span> 전원을 OFF한다.</p>
+<p>② T1의 VCPU2 전면 로터리를 PC2 차량으로 설정하고, VCU의 전원을 리셋한 후 VCU가 재기동 할 때 까지 대기한다.</p>
+<p>③ 노트북을 T1 VGW에 연결하고 프로그램 다운로드 시와 같은 환경을 구성한다.</p>
+<p>④ 노트북에서 WTBHalSetEnd<엔터>를 수행하여 VGW카드 내에 설치되어 있는 <a href="javascript:TextPopup(this)" id="HotSpot44645" class="glossterm">WTB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot44645', 'POPUP44645');
+//]]></script><span class="glosstext" id="POPUP44645" style="display: none;"> [장치 용어]Wired Train Bus의 약어로 차량과 차량 사이의 네트워크</span> 종단 저항을 Close 
+ 한다.</p>
+<p>⑤ DU2 차량상태화면[아래 그림 참조]에서 PC1과 PC2간 통신이 상태를 확인하고, 필요 시 오실로 스코프로 통신파형을 
+ 확인한다. 아래 그림과 같은 유형으로 파형이 나오면 정상으로 판단한다.</p>
+<p>⑥ T1 VGW에서 WTBHalSetInt<엔터>를 수행하여 <a href="javascript:TextPopup(this)" id="HotSpot6508" class="glossterm">WTB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot6508', 'POPUP6508');
+//]]></script><span class="glosstext" id="POPUP6508" style="display: none;"> [장치 용어]Wired Train Bus의 약어로 차량과 차량 사이의 네트워크</span> 종단을 Open 하고, T2 차량에서 상기 
+ 1)부터 6)까지를 반복한다.</p>
+<p>그림 17. <a href="javascript:TextPopup(this)" id="HotSpot24360" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot24360', 'POPUP24360');
+//]]></script><span class="glosstext" id="POPUP24360" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> 통신 점검방법 1</p>
+<p>그림 18. <a href="javascript:TextPopup(this)" id="HotSpot26111" class="glossterm">WTB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot26111', 'POPUP26111');
+//]]></script><span class="glosstext" id="POPUP26111" style="display: none;"> [장치 용어]Wired Train Bus의 약어로 차량과 차량 사이의 네트워크</span> 통신점검 방법 2</p>
+<p>7.9.8 고장수리 및 시험</p>
+<p>● 고장부품을 교체한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2500-T-409</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot25202" class="glossterm">TDCS</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot25202', 'POPUP25202');
+//]]></script><span class="glosstext" id="POPUP25202" style="display: none;"> [장치 용어]열차 진단 및 제어장치(Train Diagnostic and Contorl System)</span> 장치 시험                                     K3-1-U2400-T-410</p>
+<p>● 제동장치 시험 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>● 견인 시험 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>● 수리 후 동일 고장 발생여부를 확인한다.</p>
+</body>
+</html>

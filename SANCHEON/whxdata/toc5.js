@@ -1,0 +1,1 @@
+gXMLBuffer ="<?xml version=\"1.0\" encoding=\"utf-8\" ?><data  src=\"toc.js\"  name=\"KII-1-U5000-T-003 C\"><book  src=\"toc6.js\"  name=\"9\" /><book  src=\"toc7.js\"  name=\"5\" /></data>";

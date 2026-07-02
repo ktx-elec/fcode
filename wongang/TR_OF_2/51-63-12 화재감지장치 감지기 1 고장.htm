@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="10.0_52"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>51-63-12 : 화재감지장치 감지기 1 고장</title>
+<meta name="rh-index-keywords" content="51-63-12"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+<p>1.44. 51-63-12 : 화재감지장치 감지기 1 고장<br/>1.44.1. 참고 문서<br/>1) K14-1-U2200-T-026 열차 화재감지<br/>2) K14-1-U2200-T-027 객차 전기회로 [EC47, EC48]<br/>3) K14-1-U2400-T-410 전기장치 전반검수<br/>4) K14-1-U2400-T-450 전반검수 시험<br/>5) K14-1-U2500-T-808 방송/비디오, 인터콤, 알람장치<br/>6) K14-1-U2500-T-402 열차진단제어장치<br/>1.44.2. 회로도 <br/> <br/> </p>
+<p><br/>1.44.3. 회로도 <br/> <br/> </p>
+<p><br/>1.44.4. 블록 다이어그램</p>
+<p>1.44.5. 고장코드 출력 논리식<br/>51-63-12 = 1, if (CONUNT_ERR = 0), when (COUNT_ERR = (COUNT_ERR –1)) if (REQ_ 1 /= RESPONSE_1)<br/>1) COUNT_ERR : 화재감지기 통신 실패 횟수<br/>2) REQ_1 : 화재수신기에서 요청한 화재감지기 1<br/>3) RESPONSE_1 : 화재감지기에서 응답한 화재감지기 1</p>
+<p>1.44.6. 검지 원칙<br/>화재감지장치의 전원이 인가되고 화재수신기와 화재감지기간의 단선이 확인 되면 고장감지를 한다. 화재수신기의 체크썸의 저장 값과 계산 값이 틀리면 고장감지를 한다. 화재감지장치(FDU)가 내부 고장 정보를 RS-485 통신을 통해 VCU로 전송하면 VCU는 WTB 통신을 통해 정보를 CCU에 전송하고, CCU는 고장정보에 화재감지기 1 고장(51-63-12)을 기록한다. <br/>1.44.7. 고장의 결과<br/>1) 화재수신기 및 화재감지기의 고장은 화재수신기의 메모리에 기록된다.<br/>2) &quot;화재감지장치 감지기 1 고장&quot; 현시 - DU1<br/>3) 발생 위치 : T1 ~ T8 (중련 편성시 T1 ~ T16)<br/>4) 화재수신기 전면의 고장 LED(RED)를 점등한다.</p>
+<p>1.44.8. 진단 <br/>1) 점검 사항 :<br/>가) 고장 기록을 확인한다.<br/>가) 화재감지기의 고장 발생 시 화재감지기의 교체 또는 화재감지기와 화재수신기간의 케이블 단선을 확인한다.<br/>1) 필요시, 2화재감지기 진단 소프트웨어를 이용하면 기록정보를 점검한다.다음문서를 참조한다. KII-1-U3100-T-033</p>
+<p>1.44.9. 고장수리 및 시험<br/>진단 결과에 따라 필요시 해당 부분을 수정 보완 작업을 실시한 후 아래 순서에 의하여 확인 시험을 실시한다.<br/>1) 고장 부품을 교체한다.<br/>1) 시험 K14-1-U2400-T-450<br/>2) 화재수신기의 고장 LED 소등 시 화재감지장치는 정상동작을 하고 있다고 판단한다. <br/>3) 화재감지기의 동작표시 LED가 9초에 한 번씩 점멸하면 정상동작을 하고 있다고 판단한다.<br/>4) 화재감지기에 연기(연기스프레이), 열(헤어드라이기)을 인가하여 화재인식이 되는지 확인한다.<br/>5) 수리 후 동일 고장 발생여부를 확인한다.</p>
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

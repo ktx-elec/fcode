@@ -1,0 +1,251 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>51-15-01 : 운전실 공조장치(HVAC) 통신고장</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "6.0_1";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-022 통신장치 기타 고장(OF)" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>51-15-01 : 운전실 공조장치(HVAC) 통신고장</h1>
+<p>7.1 51-15-01 : 운전실 공조장치(HVAC) 통신고장</p>
+<p>7.1.1 참고 문서</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;&#160;동력차 저전압 전기회로 [EC46]</p>
+<p>● K3-1-U2200-T-025 &#160;&#160;&#160;열차 무선통신</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2600-T-200 &#160;&#160;&#160;운전실 공기조화장치 </p>
+<p>7.1.2 회로도</p>
+<p>7.1.3 블록 다이어그램</p>
+<p>7.1.4 고장코드 출력 논리식</p>
+<p>51-15-01 = 1, if PC_HVAC_COMFLT * T3 = 1</p>
+<p>● PC_HVAC_COMFLT(1) : 동력차 운전실 HVAC와 5초 이상 통신 비정상인 상태</p>
+<p>● T3 : 3초 지연</p>
+<p>7.1.5 검지 원칙</p>
+<p>통신 시 운전실 HVAC 장치로부터 통신 확인용 내부 신호가 일정시간(5초) 동안 변하지 않는 조건이 3초 동안 지속되면, 
+ 통신 이상으로 간주하여 해당 통신 고장 코드를 발생한다.</p>
+<p>7.1.6 고장의 결과</p>
+<p>● 해당 고장이 발생 시 51-15-01 코드가 저장된다.</p>
+<p>● &quot;운전실 공조장치 통신고장&quot; 현시 - DU2</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.1.7 진단 </p>
+<p>● 해당 차량의 운전실 공조장치의 이상 유무를 점검한다.</p>
+<p>● 해당 차량의 운전실 공조장치의 입력 전압을 점검한다.</p>
+<p>● 해당 차량의 운전실 공조장치의 RS-485 통신 연결 부위의 결합 상태를 점검한다.</p>
+<p>● 해당 차량의 운전실 공조장치 MPM 보드의 RS-485 적색 LED의 점등 상태를 점검한다.</p>
+<p>2개의 RS-485 적색 LED(점멸)</p>
+<p>☞ K3-1-U2500-T-200</p>
+<p>● 운전실 공조장치와 CCU1/CCU2 사이의 통신 케이블 배선 상태를 점검한다.</p>
+<p>● 해당 차량의 <a href="javascript:TextPopup(this)" id="HotSpot23917" class="glossterm">CCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot23917', 'POPUP23917');
+//]]></script><span class="glosstext" id="POPUP23917" style="display: none;"> [장치 용어]TDCS 중앙장치(Central Control Unit)</span> 장치 PS72V 카드의 LED "ON" 상태를 점검한다.</p>
+<p>● 해당 차량의 <a href="javascript:TextPopup(this)" id="HotSpot21791" class="glossterm">CCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot21791', 'POPUP21791');
+//]]></script><span class="glosstext" id="POPUP21791" style="display: none;"> [장치 용어]TDCS 중앙장치(Central Control Unit)</span> 장치 VCPU2 카드의 전면에 있는 RS485 관련 LED "ON" 상태를 점검한다. 
+ </p>
+<p>☞ K3-1-U2500-T-409</p>
+<p>① TX1 ~ 4 - 485 신호가 보드에서 출력될 때 점등된다.</p>
+<p>(<a href="javascript:TextPopup(this)" id="HotSpot21890" class="glossterm">TDCS</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot21890', 'POPUP21890');
+//]]></script><span class="glosstext" id="POPUP21890" style="display: none;"> [장치 용어]열차 진단 및 제어장치(Train Diagnostic and Contorl System)</span> → 하부장치)</p>
+<p>② RX1 ~ 4 - 485 신호가 보드로 입력되었을 때 점등된다.</p>
+<p>(하부장치 → <a href="javascript:TextPopup(this)" id="HotSpot6751" class="glossterm">TDCS</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot6751', 'POPUP6751');
+//]]></script><span class="glosstext" id="POPUP6751" style="display: none;"> [장치 용어]열차 진단 및 제어장치(Train Diagnostic and Contorl System)</span>)</p>
+<table dir="ltr" style="table-layout: fixed; font-size: 13px; font-family: Arial, sans, sans-serif; 
+		 border-collapse: collapse; border: 1px solid #ccc;" cellspacing="0">
+	<colgroup>	<col width="100" />
+		<col width="100" />
+		<col width="100" />
+		<col width="100" />
+		<col width="100" />
+		<col width="100" />
+		<col width="100" />
+		<col width="100" />
+		<col width="100" />
+	</colgroup>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-top: 1px solid #353535; 
+			 border-right: 1px solid #353535; border-bottom: 1px solid #353535; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;" bgcolor="#D6D6D6">장치</td>
+		<td colspan="4" style="padding: 2px 3px 2px 3px; vertical-align: bottom; 
+			 border-top: 1px solid #353535; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;" 
+			 bgcolor="#D6D6D6"><a href="javascript:TextPopup(this)" id="HotSpot57378" class="glossterm">CCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot57378', 'POPUP57378');
+//]]></script><span class="glosstext" id="POPUP57378" style="display: none;"> [장치 용어]TDCS 중앙장치(Central Control Unit)</span></td>
+		<td colspan="4" style="padding: 2px 3px 2px 3px; vertical-align: bottom; 
+			 border-top: 1px solid #353535; border-bottom: 1px solid #353535; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;" bgcolor="#D6D6D6"><a href="javascript:TextPopup(this)" id="HotSpot21166" class="glossterm">VCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot21166', 'POPUP21166');
+//]]></script><span class="glosstext" id="POPUP21166" style="display: none;"> [장치 용어]TDCS 단말장치(Vehicle Control Unit)</span></td>
+		
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;" 
+			 bgcolor="#D6D6D6">채널</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;" 
+			 bgcolor="#D6D6D6">CH1</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;" 
+			 bgcolor="#D6D6D6">CH2</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;" 
+			 bgcolor="#D6D6D6">CH3</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;" 
+			 bgcolor="#D6D6D6">CH4</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;" 
+			 bgcolor="#D6D6D6">CH1</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;" 
+			 bgcolor="#D6D6D6">CH2</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;" 
+			 bgcolor="#D6D6D6">CH3</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-bottom: 1px solid #353535; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;" bgcolor="#D6D6D6">CH4</td>
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">장치</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; padding-left: 0px; padding-top: 0px; 
+			 padding-right: 0px; padding-bottom: 0px;">&#160;</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">HVAC</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">PA</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">Fault 
+		 Trans-mission</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; padding-left: 0px; padding-top: 0px; 
+			 padding-right: 0px; padding-bottom: 0px;">&#160;</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">HVAC</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">PATMD</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-bottom: 1px solid #353535; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">FDS</td>
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">보드표시</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">TX1RX1</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">TX2RX2</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">TX3RX3</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">TX4RX4</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">TX1RX1</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">TX2RX2</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">TX3RX3</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-bottom: 1px solid #353535; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">TX4RX4</td>
+	</tr>
+</table>
+<p>표 1. RS-485 차량별 장치 채널</p>
+<p>● 필요하면, 운전실 공조장치에 대하여 LOCAL 통신시험(1:1 통신 시험)을 실시한다.</p>
+<p>1) HVAC 전송파형 측정시험</p>
+<p>아래의 항목별로 송/수신 파형을 기록/측정한다.</p>
+<p>전압 레벨 : Peak to Peak 전압이 2.5V 이상</p>
+<p>파형 모양 : 전송파형의 심한 찌그러짐 현상이 없어야 한다.</p>
+<p>Bit Time 측정(26㎲± 5%)</p>
+<p>2) HVAC 응답시간 측정시험</p>
+<p>아래의 항목별로 각각의 응답시간을 기록/측정 한다.</p>
+<p>SDR end → SD start(20ms 이내)</p>
+<p>SDR 전송주기(300ms± 20%)</p>
+<p>7.1.8 고장수리 및 시험</p>
+<p>● 고장부품을 교체한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2600-T-200</p>
+<p>● 공기조화장치 시험 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>● 수리 후 동일 고장 발생여부를 확인한다.</p>
+</body>
+</html>

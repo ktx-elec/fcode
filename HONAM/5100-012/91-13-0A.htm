@@ -1,0 +1,159 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>91-13-0A : 속도연산부(SPMU) 고장</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "2.0_4";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-012 동력차 주요 보완 고장(MCF)" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>91-13-0A : 속도연산부(SPMU) 고장</h1>
+<p>7.4 91-13-0A : 속도연산부(SPMU) 고장</p>
+<p>7.4.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC51]</p>
+<p>● K3-1-U2200-T-025 &#160;&#160;열차 무선통신</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2600-T-407 &#160;&#160;속도연산장치</p>
+<p>● K3-1-U2600-T-408 &#160;&#160;속도 지령장치</p>
+<p>7.4.2 회로도</p>
+<p>7.4.3 블록 다이어그램</p>
+<p>1) 입력 데이터</p>
+<p>가. 기준속도</p>
+<p>기준속도(reference speed)는 PSTK로부터 제공되며, 이 속도연산기는 속도센서와 레이더센서로부터 속도를 계산한다. 
+ PSTK는 ITMV 보드 에 접속된 3개의 시리얼 링크를 통해 기준속도를 제공한다.</p>
+<p>나. 전원</p>
+<p>동력차 축전지는 세 개의 속도연산기용 전원(+/-BT1.MV, +/-BT2.MV, +/-BT3.MV)에 공급되며, LV 입력은 
+ 전원이 투입될 때 작동한다.</p>
+<p>다. MVA</p>
+<p>유지보수 소프트웨어는 세 개의 RS232 시리얼 접속을 통해 세 개의 속도연산기(MVA1.MV, MVA2.MV, MVA3.MV)의 
+ 상태를 판독한다. 이 소프트웨어는 Windows XP 환경에서 작동한다.</p>
+<p>라. 속도측정 단자</p>
+<p>유지보수 장비를 사용하여 속도연산기에 의해 계산된 속도를 외부에서 측정할 수 있는 단자이다. 측정 채널(V1.ISO, V2.ISO, 
+ V3.ISO)은 구형파 신호이며, 주파수(Hz)는 80 + 10 × &#160;속도(km/h)이다.</p>
+<p>2) 처리 기능</p>
+<p>● 디코딩 속도 정보는 3개의 시리얼 통신으로 사용가능하고 ATP 시스템의 ODMV 보드에 의해 제공된다.</p>
+<p>● 속도신호는 구형파 신호로 주파수는 80 + 10 × &#160;속도(km/h)를 제공한다.</p>
+<p>● 2미터 거리마다 등가주기(period equivalent)의 구형파 신호로 거리 정보를 제공한다.</p>
+<p>3) 출력 데이터</p>
+<p>가. 속도계</p>
+<p>속도계(speed indicator)는 운전실의 데스크 설치되며 속도연산기에 의해 계산된 속도를 수신한다.</p>
+<p>나. 속도지령장치(EMCO/VI)</p>
+<p>EMCO/VI는 속도제한을 설정한다. 속도연산기에 의해 계산된 두 개의 신호(V4.VI, V5.VI)를 수신한다. 이들 신호는 
+ 비절연(un-isolated) 구형파 신호이고, 주파수(Hz)는 80 + 10 × &#160;속도(km/h)이다.</p>
+<p>기록장치(recorder)</p>
+<p>ATESS 안에 있는 장치로써 운전정보에 대한 이벤트(event)와 데이터를 기록한다. 속도연산기에 의해 계산된 두 개의 
+ 신호(V4.ENR, V5.ENR)를 수신한다. 이 신호들은 ATESS 내부의 구형파 신호이고, 주파수(Hz)는 80+10× 속도(km/h)이다.</p>
+<p>운전자 경계장치(VACMA)</p>
+<p>VACMA는 제어안전시스템(safety control system)으로서 속도연산기에 의해 계산된 속도가 3km/h를 넘으면 
+ 작동한다. VACMA 기능은 속도연산기의 세 개 채널(V1, V2, V3)로부터 속도 값을 수신한다.</p>
+<p>고장표시 출력</p>
+<p>속도연산기의 세 개 채널은 고장 출력 신호(DEF.V1, DEF.V2, DEF. V3)를 제공한다. 속도연산기의 작동 중, 
+ 고장표시 출력은 최대 2초 동안 작동한다. Signaling을 위해 사용되는 회로차단기(circuit breaker)는 온도에 
+ 의해 동작하는 열동형(thermal type)이 사용된다. 자기식-열동형(magnetic-thermal type)은 사용 불가</p>
+<p>TSL</p>
+<p>TSL은 ATESS 장치 내에 위치한다. 속도연산기에 의해 계산되는 속도 정보에 일치하는 세 개의 신호(V1, V2, V3)를 
+ 수신한다. 이것은 주파수(Hz)가 80+10× 속도(km/h)를 가진 구형파 신호이다.</p>
+<p><a href="javascript:TextPopup(this)" id="HotSpot57005" class="glossterm">TDCS</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot57005', 'POPUP57005');
+//]]></script><span class="glosstext" id="POPUP57005" style="display: none;"> [장치 용어]열차 진단 및 제어장치(Train Diagnostic and Contorl System)</span></p>
+<p>TDCS는 속도연산기로부터 계산된 두 개의 신호(V4.<a href="javascript:TextPopup(this)" id="HotSpot38043" class="glossterm">TDCS</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot38043', 'POPUP38043');
+//]]></script><span class="glosstext" id="POPUP38043" style="display: none;"> [장치 용어]열차 진단 및 제어장치(Train Diagnostic and Contorl System)</span>, V5. <a href="javascript:TextPopup(this)" id="HotSpot30392" class="glossterm">TDCS</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot30392', 'POPUP30392');
+//]]></script><span class="glosstext" id="POPUP30392" style="display: none;"> [장치 용어]열차 진단 및 제어장치(Train Diagnostic and Contorl System)</span>)를 수신한다. 이 신호의 주파수(Hz)는 
+ 80+10× 속도(km/h)이며, 절연(isolated)된 구형파 신호이다.</p>
+<p>그림 7. 정보 인터페이스</p>
+<p>7.4.4 고장코드 출력 논리식</p>
+<p>91-13-0A = 1, if &#160;SB_KEY_ON * (/IC_CBIV01 + /IC_SWIV01) * T2 = 
+ 1</p>
+<p>● SB_KEY_ON(1) : SB 투입 동력차</p>
+<p>● IC_CBIV01(1) : SPMU 전원공급 CB &quot;ON&quot;</p>
+<p>● IC_SWIV01(1) : SPMU 차단 스위치 &quot;ON&quot;</p>
+<p>● T2 : 2초 지연</p>
+<p>7.4.5 검지 원칙</p>
+<p>SB 투입된 동력차의 SPMU 전원공급 회로차단기(<a href="javascript:TextPopup(this)" id="HotSpot18686" class="glossterm">CB-IV-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot18686', 'POPUP18686');
+//]]></script><span class="glosstext" id="POPUP18686" style="display: none;"> [운전실 배전반]Circuit Breaker For Tachometric Station</span>)이 LOW인 경우이거나 SPMU 차단 스위치(<a href="javascript:TextPopup(this)" id="HotSpot25228" class="glossterm">SW-IV-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot25228', 'POPUP25228');
+//]]></script><span class="glosstext" id="POPUP25228" style="display: none;"> [운전실 배전반]Switch For Tachometric Station</span>)이 
+ "OFF" 위치에 있는 경우 CCU는 "속도연산부(SPMU)" 고장을 검지하여 화면현시 및 
+ 저장한다. 이 때 SPMU로부터 운전데스크에 설치된 속도 현시창에 차량의 속도가 제공되지 않으므로 차량의 속도가 속도 현시창에 
+ 현시되지 않는다.</p>
+<p>7.4.6 고장의 결과</p>
+<p>● 동력차에 해당 고장이 발생 시 91-13-0A 코드가 저장된다.</p>
+<p>● &quot;속도연산부 고장&quot; 메시지 현시 - DU2</p>
+<p>● SPMU 시스템이 동작을 하지 않는다.</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.4.7 진단 </p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot16051" class="glossterm">SW-TSPSTK-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot16051', 'POPUP16051');
+//]]></script><span class="glosstext" id="POPUP16051" style="display: none;"> [운전실 배전반]Switch For On-Board Signal Control Unit Test</span> 이 Normal 위치인지 확인</p>
+<p>● CB-TSPSTK-01 및 <a href="javascript:TextPopup(this)" id="HotSpot31827" class="glossterm">CB-IV-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot31827', 'POPUP31827');
+//]]></script><span class="glosstext" id="POPUP31827" style="display: none;"> [운전실 배전반]Circuit Breaker For Tachometric Station</span> 이 트립 여부 점검</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot22395" class="glossterm">SW-IV-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot22395', 'POPUP22395');
+//]]></script><span class="glosstext" id="POPUP22395" style="display: none;"> [운전실 배전반]Switch For Tachometric Station</span> 이 "ON" 위치인지 확인</p>
+<p>7.4.8 고장수리 및 시험</p>
+<p>● MVA 소프트웨어로 ATESS 내부 결함 기록을 삭제한다.</p>
+<p>● 아래 항목의 시험을 실시한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>속도계 및 속도연산 장치</p>
+<p>견인 시험</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

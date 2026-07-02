@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="2.0_25"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>91-21-06 : 회귀전류(Return Current) 검지</title>
+<meta name="rh-index-keywords" content="91-21-06"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+<p>1.24. 91-21-06 : 회귀전류(Return Current) 검지<br/>1.24.1. 참고 문서<br/>1) K14-1-U2200-T-011 동력차<br/>2) K14-1-U2200-T-012 동력차 저전압 전기회로 [EC10]<br/>3) K14-1-U2200-T-041 견인 및 전기제동<br/>4) K14-1-U2200-T-061 보조 전력<br/>5) K14-1-U2200-T-081 데이터 관리 및 전송<br/>6) K14-1-U2400-T-330 기계장치 제한검수<br/>7) K14-1-U2400-T-410 전기장치 전반검수<br/>8) K14-1-U2400-T-450 전반검수 시험<br/>9) K14-1-U2500-T-402 열차진단제어장치<br/>10) K14-1-U2600-T-104 팬터그래프<br/>11) K14-1-U2600-T-103 주회로 차단기<br/>1.24.2. 회로도</p>
+<p><br/>1.24.3. 블록 다이어그램</p>
+<p>그림 36. 정보 인터페이스<br/>1.24.4. 고장코드 출력 논리식<br/>91-21-06 = 1, if IC_RRCFA01 * T1 = 1<br/>1) IC_RRCFA01(1) : 회귀전류 상태<br/>2) T1 : 1초 지연</p>
+<p>1.24.5. 검지 원칙<br/>Return Current가 발생된 경우 R-RCFA-01 릴레이가 동작하고, 관련 정보가 CCU로 인가되면 CCU는 고장을 검지하고, 현시 및 저장한다.<br/>1.24.6. 고장의 결과<br/>1) 동력차에 해당 고장이 발생 시 91-21-06 코드가 저장된다.<br/>2) &quot;회귀전류 고장검지&quot; 메시지 현시 - DU2<br/>3) 팬터 상승된 차량에서 검지된 경우<br/>가) MCB 차단 램프 점등 - DU1<br/>나) 견인차단 (LS-TT-FA-01) 점등 - DU1<br/>다) 25KV 차단스위치 차단 현시 - DU2<br/>4) 팬터 상승되지 않은 차량에서 검지된 경우<br/>라) 견인차단 (LS-TT-FA-01) 점등 - DU1<br/>마) 25KV 차단스위치 차단 현시 - DU2<br/>바) MCB 차단 램프 점등 - DU1<br/>5) Return Current 가 검지되면 R-RCFA-01을 여자 시키고 RR-RCFA-01 이 여자되면서 MCB가 차단되며 투입도 불가능하다. <br/>6) 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>1.24.7. 진단 <br/>1) MCB 차단 및 R-RCFA-01 Close 여부 점검<br/>2) Z-RC-01, Z-RC-02, Z-RC-03, Z-RC-04의 저항값이 0.82Ω인지 점검 및 교환<br/>1) 회귀전류 장치의 변형, 균열 등 점검 K14-1-U2400-T-330</p>
+<p>1.24.8. 고장수리 및 시험<br/>1) 고장부품을 교체한다. <br/>1) 필요시, 다음 항목의 시험을 추가한다. K14-1-U2400-T-450<br/>가) 단독 제동 시험<br/>나) 견인 시험<br/>2) 수리 후 동일고장 발생여부를 확인한다.<br/>
+
+</p><p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+</body></html>

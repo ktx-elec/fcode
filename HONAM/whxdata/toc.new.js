@@ -1,0 +1,4 @@
+(function() {
+var toc =  [ { "type" : "item", "name" : "First Topic", "url" : "First_Topic.htm" }, { "type" : "book", "name" : "5100-011 동력차 주요 고장(MF)", "key" : "toc1" }, { "type" : "book", "name" : "5100-012 동력차 주요 보완 고장(MCF)", "key" : "toc2" }, { "type" : "book", "name" : "5100-013 동력차 기타 고장(OF) - 1/2", "key" : "toc3" }, { "type" : "book", "name" : "5100-014 동력차 기타 고장(OF) - 2/2", "key" : "toc4" }, { "type" : "book", "name" : "5100-021 통신장치 주요 보완 고장(MCF)", "key" : "toc5" }, { "type" : "book", "name" : "5100-022 통신장치 기타 고장(OF)", "key" : "toc6" }, { "type" : "book", "name" : "5100-031 객차 주요 고장(MF)", "key" : "toc7" }, { "type" : "book", "name" : "5100-032 주요 보완 고장(MCF)", "key" : "toc8" }, { "type" : "book", "name" : "5100-033 기타 고장(OF) - 1/2", "key" : "toc9" }, { "type" : "book", "name" : "5100-034 기타 고장(OF) - 2/2", "key" : "toc10" } ];
+window.rh.model.publish(rh.consts('KEY_TEMP_DATA'), toc, { sync:true });
+})();

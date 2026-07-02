@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="1.0_19"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>D1-45-01 : 대차불안정 검지</title>
+<meta name="rh-index-keywords" content="D1-45-01"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+1.19. D1-45-01 : 대차불안정 검지<br/>1.19.1. 참고 문서<br/>1) K14-1-U2200-T-011 동력차<br/>2) K14-1-U2200-T-012 동력차 저전압 전기회로 [EC66]<br/>3) K14-1-U2200-T-041 견인 및 전기제동<br/>4) K14-1-U2200-T-081 데이터 관리 및 전송<br/>5) K14-1-U2400-T-410 전기장치 전반검수<br/>6) K14-1-U2400-T-450 전반검수 시험<br/>7) K14-1-U2500-T-402 열차진단제어장치<br/>8) K14-1-U2500-T-502 동력 대차 <br/>9) K14-1-U2600-T-301 대차불안정 검지센서<br/>10) K14-1-U2600-T-523 대차 교환<p></p>
+<p>1.19.2. 회로도</p>
+<p><br/>그림 23. 대차불안정 검지 신호 흐름도<br/>1.19.3. 블록 다이어그램</p>
+<p>그림 24. 대차불안정 검지장치 블록 다이어그램</p>
+<p>그림 25. 정보 인터페이스<br/>1.19.4. 고장코드 출력 논리식<br/>D1-45-01 = 1, if SPD_OV270 * (SAVED_BHx + (BHx * T5))<br/>1) SPD_0V270 : 열차속도 270 초과상태<br/>2) SAVED_BHx : x대차에서 보기헌팅 이미 검지되어 기록되어 있는 상태<br/>3) BHx : x대차에 보기헌팅 검지<br/>4) T5 : 5초 지연<br/>보기 헌팅 AI값이 46,000Hz 미만 혹은 54,000Hz 초과상태인 경우 해당 대차 BH 가 SET됨.<br/>1.19.5. 검지 원칙<br/>CCU는 동력대차에 취부된 가속도 센서 SE-IB-01, SE-IB-02의 Analog 신호를 각 각 연산하여, 270Km/h 이상의 속도 조건에서 센서1 과 센서2의 가속도 값이 + 또는 - 방향으로 0.8G 이상으로 1.5초 이상 지속되는 경우, 또는 통신을 통하여 후부동력차 CCU, 객차 VCU로 부터 BOGIE HUNTING 신호가 인가되면 대차불안정으로 검지하여 열차상태 모니터에 &quot;대차불안정&quot; 표시등을 현시하고, 해당 고장코드를 저장한다.<br/>참고로, CCU는 열차 속도가 270km/h 미만으로 검지되면, 상기의 표시등 현시 및 메시지 현시를 중단한다.</p>
+<p>1.19.6. 고장의 결과<br/>1) 동력차에 해당 고장이 발생 시 D1-45-01 코드가 저장된다.<br/>2) &quot;대차불안정&quot; 메시지 현시 - DU2<br/>3) 대차불안정 램프 점등 - DU1<br/>4) 270km/h 이상 주행시, 270km/h 이하 속도 주행요구 메시지 현시<br/>5) 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>1.19.7. 진단 <br/>1) 면밀한 대차검사 (플랩누설, 파손) K14-1-U2500-T-502<br/>2) 차축검사 K14-1-U2600-T-522<br/>3) 불안정 검지장치 이상 유무 확인 K14-1-U2500-T-301<br/>가) SE-IB-01 또는 SE-IB-02와 VCU 간의 신호 케이블 연결 상태 점검<br/>1) TDCS(CCU) 의 VAI 보드에서 LED의 초기상태를 확인한다.<br/>가) 상부 &quot;PWR&quot; 녹색 LED가 점등된다.<br/>나) &quot;VME&quot; 녹색 LED가 점멸한다.<br/>다) &quot;S1&quot; 또는 &quot;S2&quot; 황색 LED가 점등 후 소등된다.<br/>2) &quot;F1&quot;, &quot;F2&quot; 황색 LED가 점등 후 소등된다.<br/>3) 준비된 고무망치로 대차불안정 검지센서를 톡톡 가격을 한다.<br/>4) 고무망치로 타격 시험 시에 VAI 보드에 &quot;S1&quot; 또는 &quot;S2&quot; LED가 깜박거리는지 확인한다.<br/>5) 타격 시험 시에 VAI 보드에 &quot;S1&quot; 또는 &quot;S2&quot; LED가 깜박거리면 정상이다.<br/>1.19.8. 고장수리 및 시험<br/>1) 대차불안정 검지시험 K14-1-U2400-T-450<br/>1) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

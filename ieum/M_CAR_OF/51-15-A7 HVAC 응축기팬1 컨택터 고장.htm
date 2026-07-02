@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="8.0_24"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/emu260/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>51-15-A7: HVAC 응축기팬1 컨택터 고장</title>
+<meta name="rh-index-keywords" content="51-15-A7"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-이음 고장코드">
+        <span>KTX-이음 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+<p>1.183. 51-15-A7: HVAC 응축기팬1 컨택터 고장<br/>1.183.1. 회로도</p>
+<p><br/>1.183.2. 블록 다이아그램</p>
+<p><br/>Pos.<br/>설명<br/>1<br/>Evaporator Coil (증발기 코일)<br/>2<br/>Evaporator Fan Motor Unit 1 (증발기 팬 모터 장치 1)<br/>3<br/>Thermostatic Expansion Valve (온도조절식 팽창 밸브)<br/>4<br/>Compressor (컴프레서)<br/>5<br/>Suction Vibrator Absorber (흡입 진동기 업소버)<br/>6<br/>Discharge Vibrator Absorber (배출 진동기 업소버)<br/>7<br/>Air-Flow Detector Switch (공기 흐름 탐지기 스위치)<br/>8<br/>Dehydrator Filter (건조기 필터)<br/>9<br/>Sight Glass and Moisture Indicator (투시경 및 습도계)<br/>12<br/>Condenser Coil (응축기 코일)<br/>13<br/>Low Pressure Safety Cut-Out (저압 안전 차단장치)<br/>14<br/>Solenoid By-Pass Valve (솔레노이드 바이패스 밸브)<br/>15<br/>High Pressure Safety Cut-Out (고압 안전 차단장치)<br/>16<br/>Electrical Air Heater Frame (전기 에어 히터 프레임)<br/>24<br/>Condenser Fan Motor (응축기 팬 모터)<br/>26<br/>Condenser Fan (응축기 팬)<br/>27<br/>Safety Thermostat (안전 서모스탯)</p>
+<p>1.183.3. 고장검지 로직<br/>51-15-A7 = 1 if /HVAC_COM_FLT * Condenser Fan 1 contactor Fault * T2 = 1<br/>1) HVAC_COM_FLT(1) : HVAC 통신 고장<br/>2) Condenser Fan 1 contactor Fault(1) : HVAC 응축기팬1 컨택터 고장<br/>3) T2 : 2초 지연</p>
+<p>1.183.4. 검지원칙<br/>HVAC 응축기팬1 컨택터 (K-KM13-01)가 고장 난 경우</p>
+<p>1.183.5. 고장의 결과<br/>1) 해당 고장이 발생 시 51-15-A7 코드 저장<br/>2) HVAC 응축기팬1 운전 정지</p>
+<p>1.183.6. 고장수리 및 시험<br/>1) 컨택터(K-KM13-01) 입출력 점검/수리<br/>2) HVAC 응축기팬1 시험운전<br/>
+
+
+</p><p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+</body></html>

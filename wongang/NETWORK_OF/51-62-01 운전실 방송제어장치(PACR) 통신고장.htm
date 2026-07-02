@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="6.0_4"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>51-62-01 : 운전실 방송제어장치(PACR) 통신고장</title>
+<meta name="rh-index-keywords" content="51-62-01"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+<p>1.4. 51-62-01 : 운전실 방송제어장치(PACR) 통신고장<br/>1.4.1. 참고 문서<br/>1) K14-1-U2200-T-012 동력차 저전압 전기회로 [EC50]<br/>2) K14-1-U2200-T-025 열차 무선통신<br/>3) K14-1-U2400-T-410 전기장치 전반검수<br/>4) K14-1-U2400-T-450 전반검수 시험<br/>5) K14-1-U2500-T-808 방송/비디오, 인터콤, 알람장치<br/>6) K14-1-U2500-T-402 열차진단제어장치<br/>1.4.2. 회로도 <br/> <br/> </p>
+<p><br/>1.4.3. 회로도 <br/> <br/> </p>
+<p><br/>1.4.4. 고장코드 출력 논리식<br/>51-62-01 = 1, if PC_PACR_COMFLT * T2 = 1<br/>1) PC_PACR_COMFLT(1) : 운전실 방송장치와 6초 이상 통신 비정상인 상태<br/>2) T2 : 2초 지연</p>
+<p>1.4.5. 검지 원칙<br/>통신 시 운전실 방송 장치로부터 통신 확인용 내부 신호가 일정시간(6초) 동안 변하지 않는 조건이 2초 동안 지속되면, 통신 이상으로 간주하여 해당 통신 고장 코드를 발생한다.</p>
+<p>1.4.6. 고장의 결과<br/>1) 해당 고장이 발생 시 51-62-01 코드가 저장된다.<br/>2) &quot;운전실 방송제어 장치 통신고장&quot; 현시 - DU2<br/>3) 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>1.4.7. 진단 <br/>1) 해당 차량의 운전실 방송제어 장치의 이상 유무를 점검한다. <br/>2) 해당 차량의 운전실 방송제어 장치의 입력 전압을 점검한다.<br/>3) 해당 차량의 운전실 방송제어 장치의 RS-485 통신 연결 부위의 결합 상태를 점검한다.<br/>4) 해당 차량의 운전실 방송제어 장치 CPU 보드의 R0 및 T0 LED의 점등 상태를 점검한다.<br/>가) R0(RDX;점등), T0(TDX;점등) K14-1-U2600-T-406<br/>5) 운전실 방송제어 장치와 CCU1/CCU2 사이의 통신 케이블 배선 상태를 점검한다. <br/>6) 해당 차량의 CCU 장치 PS72V 카드의 LED &quot;ON&quot; 상태를 점검한다.<br/>1) 해당 차량의 CCU 장치 VCPU2 카드의 전면에 있는 RS485 관련 LED &quot;ON&quot; 상태를 점검한다. K14-1-U2500-T-402</p>
+<p><br/>① TX1 ~ 4 - 485 신호가 보드에서 출력될 때 점등된다.(TDCS → 하부장치)<br/>② RX1 ~ 4 - 485 신호가 보드로 입력되었을 때 점등된다.(하부장치 → TDCS)</p>
+<p>장치<br/>CCU<br/>VCU<br/>채널<br/>CH1<br/>CH2<br/>CH3<br/>CH4<br/>CH1<br/>CH2<br/>CH3<br/>CH4<br/>장치</p>
+<p>HVAC<br/>PA<br/>Fault Trans-mission</p>
+<p>HVAC<br/>PATMD<br/>FDS<br/>보드표시<br/>TX1RX1<br/>TX2RX2<br/>TX3RX3<br/>TX4RX4<br/>TX1RX1<br/>TX2RX2<br/>TX3RX3<br/>TX4RX4</p>
+<p>표 3. RS-485 차량별 장치 채널<br/>8) 필요하면, 운전실 방송제어 장치에 대하여 LOCAL통신시험(1:1 통신 시험)을 실시한다.<br/>가) PAU 전송파형 측정시험아래의 항목별로 송/수신 파형을 기록/측정 한다.<br/>(1) 전압 레벨 : Peak to Peak 전압이 2.5V 이상<br/>(2) 파형 모양 : 전송파형의 심한 찌그러짐 현상이 없어야 한다.<br/>(3) Bit Time 측정(26㎲± 5%)<br/>나) PAU 응답시간 측정시험아래의 항목별로 각각의 응답시간을 기록/측정 한다.<br/>(1) SDR end → SD start(20ms 이내)<br/>(2) SDR 전송주기(500ms± 20%)<br/>1.4.8. 고장수리 및 시험<br/>1) 고장부품을 교체한다. K14-1-U2500-T-808<br/>2) 방송/비디오, 인터콤, 알람장치 시험 K14-1-U2400-T-450<br/>1) 수리 후 동일 고장 발생여부를 확인한다.<br/>
+
+
+
+
+</p><p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

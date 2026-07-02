@@ -1,0 +1,95 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>51-21-12 : 팬터 자동 드롭장치 트립(팬터그래프 자동하강장치 트립)</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "3.0_85";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-013 동력차 기타 고장(OF) - 1/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+<h1>51-21-12 : 팬터 자동 드롭장치 트립(팬터그래프 자동하강장치 트립)</h1>
+<p>7.85 51-21-12 : 팬터 자동 드롭장치 트립(팬터그래프 자동하강장치 트립)</p>
+<p>7.85.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC07]</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-071 &#160;&#160;공압 설비</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2500-T-600 &#160;&#160;팬터그래프</p>
+<p>● K3-1-U2600-T-600 &#160;&#160;팬터그래프</p>
+<p>● KII-1-U3100-T-034 &#160;팬터그래프 유지보수 소프트웨어</p>
+<p>7.85.2 회로도</p>
+<p>7.85.3 블록 다이어그램</p>
+<p>7.85.4 고장코드 출력 논리식</p>
+<p>51-21-12 = 1, &#160;if &#160;l_d_ADD_tripped * T2 = 1</p>
+<p>● l_d_ADD_tripped : 팬터그래프 자동하강장치 고장</p>
+<p>● l_e_add_ps(0) : 자동하강장치 압력스위치가 NC</p>
+<p>● l_e_rise(1) : 팬터그래프 상승신호가 유효</p>
+<p>● T2 : 2초 지연</p>
+<p>7.85.5 검지 원칙</p>
+<p>ADD압력스위치가 NC 위치(l_e_add_ps = 0)에 있고 팬터그래프 상승신호가 유효(l_e_rise = 1)할 때 
+ &quot;l_d_add_tripped&quot;가 1일 경우</p>
+<p>7.85.6 고장의 결과</p>
+<p>● 팬터그래프의 ADD 검지밸브에 의해 팬터그래프는 자동 하강한다.</p>
+<p>7.85.7 진단 </p>
+<p>● 팬터그래프 제어유니트(EPCU)의 재기동</p>
+<p>● 팬터그래프 상승 명령</p>
+<p>● ADD 공압 라인에서 미세 누설이 발생하여 팬터그래프의 상승이 되지 않는다면, 집전헤드와 ADD 공압라인 검사</p>
+<p>● 팬터그래프 상승의 고장원인이 전기제어 문제라면, ADD_PS_COM(Pin 6 of X1 커넥터)의 전원(+BATT)을 
+ 검사</p>
+<p>7.85.8 고장수리 및 시험</p>
+<p>● 집전판 또는 ADD 공압라인의 재조립 후 ADD 시험</p>
+</body>
+</html>

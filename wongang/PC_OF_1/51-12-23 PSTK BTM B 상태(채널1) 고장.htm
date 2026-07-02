@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="3.0_21"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>51-12-23 : PSTK BTM B 상태(채널1) 고장</title>
+<meta name="rh-index-keywords" content="51-12-23"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+1.21. 51-12-23 : PSTK BTM B 상태(채널1) 고장<br/>1.21.1. 참고 문서<br/>1) K14-1-U2200-T-011 동력차<br/>2) K14-1-U2200-T-012 동력차 저전압 전기회로 [EC57]<br/>3) K14-1-U2200-T-025 열차 무선통신<br/>4) K14-1-U2200-T-081 데이터 관리 및 전송<br/>5) K14-1-U2400-T-410 전기장치 전반검수<br/>6) K14-1-U2400-T-450 전반검수 시험<br/>7) K14-1-U2500-T-402 열차진단제어장치<br/>8) K14-1-U2500-T-403 신호장치 및 신호현시장치<br/>9) K14-1-U2600-T-403 신호장치 및 센서<br/>1.21.2. 회로도<p></p>
+<p>1.21.3. 블록 다이어그램</p>
+<p>1.21.4. 고장코드 출력 논리식<br/>51-12-23 = 1, if PSTK_BTM_B1_STATE * T2 = 1<br/>1) PSTK_BTM_B1_STATE(1) : PSTK가 BTM B1 고장 MVB로 전송<br/>2) T2 : 2초 지연</p>
+<p>IF MVB(BTM_B1_STATE = 2), THEN PSTK_BTM_B1_STATE = 1<br/>1) BTM_B1_STATE : BTM B (채널1) 상태 내부 변수<br/>0 : BTM 정상<br/>1 : BTM 초기화<br/>2 : BTM 결함<br/>1.21.5. 검지 원칙 <br/>PSTK-B 랙, BTM 랙, BTM 안테나에 이상 있거나, 배선에 문제가 있어 Euro Balise 정보가 전달이 되지 않을 때 BTM_B1_STATE 변수가 2가 되어 통신으로 TDCS로 전송되고, TDCS는 고장코드 51-12-23을 기록한다.</p>
+<p>1.21.6. 고장의 결과<br/>1) BTM 안테나에서 Euro Balise 정보를 검지하여 주변 장치로 해당 정보를 전송할 수 없다.<br/>2) 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>1.21.7. 진단 <br/>1) BTM 랙의 ALBT 카드 전면 녹색 LED를 점검하여 공급전압 상태를 확인한다. K14-1-U2200-T-081, K14-1-U2500-T-403<br/>1) PCSAM 소프트웨어로 PSTK 내부 결함 기록을 조사한다.<br/>2) PSTK-B 랙, BTM 랙 간의 CTODL관련 배선의 결선을 확인한다.<br/>3) PSTK-B 랙, BTM 랙, BTM 안테나 간의 연결 및 작동 상태 점검 및 교체<br/>2) 해당 센서의 설치상태를 점검한다. K14-1-U2600-T-403</p>
+<p>1.21.8. 고장수리 및 시험<br/>1) 고장부품을 교체한다. K14-1-U2600-T-403<br/>2) ATS/ATC/ATP 시험 K14-1-U2400-T-450<br/>1) 수리 후 동일고장 발생여부를 확인한다.<br/>
+
+
+
+</p><p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

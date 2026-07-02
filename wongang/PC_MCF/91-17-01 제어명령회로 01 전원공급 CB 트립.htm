@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="2.0_12"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>91-17-01 : 제어명령회로 01 전원공급 CB 트립</title>
+<meta name="rh-index-keywords" content="91-17-01"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+
+
+<p>1.12. 91-17-01 : 제어명령회로 01 전원공급 CB 트립<br/>1.12.1. 참고 문서<br/>1) K14-1-U2200-T-011 동력차<br/>2) K14-1-U2200-T-012 동력차 저전압 전기회로 [EC01]<br/>3) K14-1-U2200-T-041 견인 및 전기제동<br/>4) K14-1-U2200-T-081 데이터 관리 및 전송<br/>5) K14-1-U2400-T-410 전기장치 전반검수<br/>6) K14-1-U2400-T-450 전반검수 시험<br/>7) K14-1-U2500-T-402 열차진단제어장치<br/>1.12.2. 회로도 <br/> <br/> </p>
+<p><br/>1.12.3. 회로도 <br/> <br/> </p>
+<p><br/>1.12.4. 블록 다이어그램</p>
+<p>그림 17. 정보 인터페이스<br/>1.12.5. 고장코드 출력 논리식<br/>91-17-01 = 1, if SB_KEY_ON * /IC_CBCO01 * T1 = 1<br/>1) SB_KEY_ON(1) : SB 투입 동력차<br/>2) IC_CBCO01(1) : 제어명령회로01 전원공급 CB &quot;ON&quot;<br/>3) T1 : 1초 지연</p>
+<p>1.12.6. 검지 원칙<br/>SB가 투입된 동력차의 SB 제어, 팬터그래프 제어, MCB 제어, F/R 제어, 객차 HVAC / 조명 제어 기능라인에 접지사고 등 이상이 발생하거나, 차량 축전지 전원을 공급하는 CB-CO-01이 정상 작동을 하지 않고 트립 되면, /IC-CBCO01 신호가 HIGH가 되며, 고장코드 91-17-01이 저장된다.</p>
+<p>1.12.7. 고장의 결과<br/>1) 동력차에 해당 고장이 발생 시 91-17-01 코드가 저장된다.<br/>2) 제어명령회로 01 전원공급 CB 트립 메시지 현시 - DU2<br/>3) 현위치 동력차 정상팬터 선택인 경우 고장발생 편성에서<br/>가) 팬터하강 현시 - DU2<br/>나) MCB 차단 현시 - DU1<br/>다) 가선전압 0V 현시 - DU1SB 제어, 팬터그래프 제어, MCB 제어, F/R 제어, 객차 HVAC / 조명 제어 라인으로 CB-CO-01을 통하여 전원이 공급되지 않는다.<br/>4) 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)<br/>1.12.8. 진단<br/>1) SW-ISCO-01 위치가 &quot;ON&quot; 인지 확인<br/>2) 동력차 72V 전원의 유무를 CB-CO-01의 앞단 1101J번 라인에서 확인한다.<br/>3) 배전반의 CB-CO-01 트립 여부를 확인한다.<br/>4) K-BA-01의 작동 상태 및 접점의 동작 상태 및 배선을 점검한다.<br/>5) D-BA-12의 소손 여부를 점검한다.<br/>1) CB-CO-01의 연속 트립 시 뒷단의 관련회로 접지 및 부품 이상을 점검한다. K14-1-U2400-T-410</p>
+<p>1.12.9. 고장수리 및 시험<br/>1) 고장부품을 교체하거나 접지를 제거한다. <br/>1) 견인 시험 K14-1-U2400-T-450 <br/>2) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

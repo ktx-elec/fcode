@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="8.0_15"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>91-1A-19 : 배전반 열감지용 전원공급 CB 차단</title>
+<meta name="rh-index-keywords" content="91-1A-19"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+1.14. 91-1A-19 : 배전반 열감지용 전원공급 CB 차단<br/>1.14.1. 참고 문서<br/>1) K14-1-U2200-T-026 열차 화재감지<br/>2) K14-1-U2200-T-027 객차 전기회로 [EC47]<br/>3) K14-1-U2300-T-503 플라스틱 플렉시블 호스<br/>4) K14-1-U2400-T-410 전기장치 전반검수<br/>5) K14-1-U2400-T-450 전반검수 시험<br/>6) K14-1-U2500-T-402 열차진단제어장치<br/>7) K14-1-U2500-T-603 제동장치 및 공압계통<br/>1.14.2. 회로도 <br/> <br/> <p></p>
+<p><br/>1.14.3. 회로도 <br/> <br/> </p>
+<p><br/>1.14.4. 블록 다이어그램</p>
+<p>그림 31. 정보 인터페이스<br/>1.14.5. 고장코드 출력 논리식<br/>91-1A-19 = 1, if/(/IV_PSFI01 * IV_PSMA01) * /IV_CBSIFI01 * T5 = 1<br/>1) IV_PSFI01(0) : 객실 배전반 열감지<br/>2) IV_PSMA01(1) : 객실 주공기 압력 정상(5.5Bar) 이상 상태<br/>3) IV_CBSIFI01(1) : 객실 배전반 열감지 전원공급 회로 차단기 CB &quot;ON&quot;<br/>4) T5 : 5초 지연</p>
+<p>1.14.6. 검지 원칙<br/>객차에 설비되는 인버터, 배전반 등의 주요장치 내부에는 화재가 발생하는 경우, 이를 검지하여 알람을 발생하고, 표시등 점등, 화재발생 장소 기록 및 해당 차량의 공기조화장치, 인버터, 축전지 충전기 동작을 중지시킨다. 장치 내부의 화재감지는 주공기관에 연결된 공기 호스를 장치 내부에 배선하고, 공기 호스 끝단에 압력센서를 설치하여 공기압을 모니터링 한다.<br/>축전지 전원 투입시, 화재감지 릴레이 R-PEFI-01이 정상 상태로 여자된다.주공기압 정상시의 PS-MA-01 접점은 &quot;ON&quot; 조건에서, 화재 미발생시는 PS-FI-xx접점이 &quot;OFF&quot; 되므로 화재감지 릴레이 R-PEFI-01은 정상적인 여자 상태를 유지하게 된다. 화재 발생으로 인하여 PS-FI-xx접점이 &quot;ON&quot; 되는 경우에는 R-PEFI-01의 단락회로가 구성되어 회로차단기 CB-SIFI-01이 트립되므로 R-PEFI-01이 &quot;OFF&quot; 된다. 이때 릴레이 R-PEFI-01의 &quot;OFF&quot;에 의하여 HVAC 제어 전원 차단에 의한 HVAC 정지, 배기팬 정지가 이루어진다.<br/>정상 시, 화재감지 회로의 CB-SIFI-01이 차단이 발생하면, 객실 주공기관 압력이 5Bar 이상 정상 상태라도 객차 주공기관 압력신호(IV-PSMA01)가 LOW가 되므로 이를 해당객차의 VCU가 인지하면, TDCS는 해당 고장코드를 저장한다.</p>
+<p>1.14.7. 고장의 결과<br/>1) 객차에 해당 고장이 발생 시 91-1A-19 코드가 저장된다.<br/>2) &quot;배전반 열감지용 전원공급 CB 차단&quot; 메시지 현시 - DU2<br/>3) R-PEFI-01 릴레이가 &quot;OFF&quot; 된다. 에어컨 제어전원 차단에 의해 Air-Con이 정지된다. 배기팬이 정지된다. <br/>4) 발생 위치 : T1 ~ T8</p>
+<p>1.14.8. 진단<br/>1) CB-PEFI-01이 차단되었는지 확인한다.<br/>2) 화재감지용 릴산 튜브가 파열된 것은 없는지 점검한다.<br/>3) 압력스위치 PS-FI-01의 개폐 값과 실제 압력을 점검한다.<br/>4) R-PEFI-01 릴레이의 작동상태, PS-FI-01 및 PS-MA-01의 배선 상태를 점검한다.</p>
+<p>1.14.9. 고장수리 및 시험<br/>1) 고장부품을 교체한다. K14-1-U2500-T-603<br/>2) 시험 K14-1-U2400-T-450<br/>1) 수리 후 동일 고장 발생여부를 확인한다.</p>
+
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+
+</body></html>

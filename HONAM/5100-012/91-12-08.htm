@@ -1,0 +1,126 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>91-12-08 : 신호장치 ATP 두 채널 모두 고장(BTM 혹은 EVC ANTENNA)</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "2.0_2";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-012 동력차 주요 보완 고장(MCF)" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>91-12-08 : 신호장치 ATP 두 채널 모두 고장(BTM 혹은 EVC ANTENNA)</h1>
+<p>7.2 91-12-08 : 신호장치 ATP 두 채널 모두 고장(BTM 혹은 EVC ANTENNA)</p>
+<p>7.2.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC57]</p>
+<p>● K3-1-U2200-T-025 &#160;&#160;열차 무선통신</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-407 &#160;&#160;신호장치 및 신호현시 장치</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2600-T-402 &#160;&#160;신호장치 및 센서</p>
+<p>7.2.2 회로도</p>
+<p>7.2.3 블록 다이어그램</p>
+<p>그림 2. 신호장치, BTM, BTM안테나 인터페이스</p>
+<p>그림 3. ATP 차/지상 인터페이스</p>
+<p>그림 4. 신호장치 ATP 두 채널 모두 고장(BTM 혹은 EVC ANTENNA) 블록 다이어그램</p>
+<p>그림 5. 정보 인터페이스</p>
+<p>7.2.4 고장코드 출력 논리식</p>
+<p>91-12-08 = 1, if PSTK_INIT_OK * ( (PSTK_BTM_A1_STATE_F * PSTK_BTM_B1_STATE_F) 
+ + (PSTK_EVC_ANTENA_1_STATE_F * PSTK_EVC_ANTENA_2_STATE_F) ) * SB_KEY_ON 
+ * T2 = 1</p>
+<p>● PSTK_INIT_OK(1) : PSTK 초기화 완료상태</p>
+<p>● SB_KEY_ON(1) : SB 투입 동력차</p>
+<p>● PSTK_BTM_A1_STATE_F(1) : PSTK BTM A1 고장</p>
+<p>● PSTK_BTM_B1_STATE_F(1) : PSTK BTM B1 고장</p>
+<p>● PSTK_EVC_ANTENA_1_STATE_F(1) : PSTK ANTENA 1 고장</p>
+<p>● PSTK_EVC_ANTENA_2_STATE_F(1) : PSTK ANTENA 2 고장</p>
+<p>● T2 : 2초 지연</p>
+<p>7.2.5 검지 원칙</p>
+<p>SB키가 투입된 동력차에서 차상신호장치의 초기화가 완료 후 차상신호장치가 BTM 두 채널(BTM A1, BTM B1) 모두 
+ 고장정보를 전송하거나, ANTENNA 두 채널(ANTENNA1, ANTENNA2) 모두 고장을 MVB로 전송한 경우 CCU는 
+ &quot;신호장치 ATP 두 채널 모두 고장(BTM 혹은 EVC ANTENNA)&quot; 고장을 검지하여 화면현시 및 저장한다.</p>
+<p>7.2.6 고장의 결과</p>
+<p>● 동력차에 해당 고장이 발생 시 91-12-08 코드가 저장된다.</p>
+<p>● &quot;신호장치 ATP 두 채널 모두 고장&quot; 메시지 현시 - DU2</p>
+<p>● SW-ERTMS-01 스위치가 STM 위치에 있을 경우</p>
+<p>고장 메시지만 현시 - DU2, 계속 운행 가능</p>
+<p>● SW-ERTMS-01 스위치가 ERTMS 위치에 있을 경우</p>
+<p>MMI 및 PSTK가 동작 정지</p>
+<p>비상제동 체결</p>
+<p>비상제동 체결 후, <a href="javascript:TextPopup(this)" id="HotSpot58822" class="glossterm">SW-PSTK-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot58822', 'POPUP58822');
+//]]></script><span class="glosstext" id="POPUP58822" style="display: none;"> [운전실 배전반]Switch For On-Board Signal Control Unit</span> 스위치 "ON/OFF" 시키면, 비상제동이 해제되어 정상 운행 가능</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.2.7 진단 </p>
+<p>● 관련 신호장치 구성품간 연결 상태 점검</p>
+<p>☞ K3-1-U2500-T-407</p>
+<p>● 신호장치에 의한 비상제동 체결여부 확인</p>
+<p>● PSTK-A, PSTK-B 모듈 상태를 점검</p>
+<p>● PC SAM 프로그램과 Window용 MVA 소프트웨어를 이용하여 MID 파일, JRU 파일점검</p>
+<p>☞ 차량신호장치 시험기(PCSAM) &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;KII-1-U3100-T-243</p>
+<p>☞ Windows용 MVA 소프트웨어 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;KII-1-U3100-T-003</p>
+<p>● BTM 전원공급 선인 1107선에 DC72V가 공급되고 있는가 확인</p>
+<p>● CB-BTMA-01, CB-BTMB-01 이 트립되어 있는가 확인</p>
+<p>● 트립 된 차단기를 원위치 하여 시스템을 Reset 하여 복귀가 안 되면 고장부품을 교체하여야 한다.</p>
+<p>신호장치 구성품 관련 문제일 경우</p>
+<p>☞ K3-1-U2600-T-402</p>
+<p>7.2.8 고장수리 및 시험</p>
+<p>● 고장부품을 교체한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2600-T-402</p>
+<p>● ATS/<a href="javascript:TextPopup(this)" id="HotSpot31395" class="glossterm">ATC</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot31395', 'POPUP31395');
+//]]></script><span class="glosstext" id="POPUP31395" style="display: none;"> [장치 용어]Automatic Train Control의 약어로 차상장치(PSTK)의 하나의 구성기능</span>/ATP 시험                                   K3-1-U2400-T-450</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="2.0_7"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/emu260/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>91-14-02: 주간제어기(MC-IC-01) 채널2 고장</title>
+<meta name="rh-index-keywords" content="91-14-02"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-이음 고장코드">
+        <span>KTX-이음 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+<p>1.7. 91-14-02: 주간제어기(MC-IC-01) 채널2 고장<br/>1.7.1. 회로도</p>
+<p><br/>1.7.2. 블록 다이아그램<br/>1) 주간제어기(MC-IC)에서 생성된 추진/제동 지령치(4 ∼ 20mA 아날로그 신호)는 TCMS로 전달된다. TCMS는 추진/제동 지령치를 인식하여 네트워크 통신을 이용하여 ECU(제동장치) BTCU, 추진장치에 지령치를 전달한다.</p>
+<p>순<br/>KTX-이음 견인/제동 인터페이스 <br/>1</p>
+<p><br/>2) 중련운전 및 동일차량 구원의 경우<br/>● 동일차량(KTX-이음 130량)의 경우 E 커플러가 체결이 가능하므로 E-COUPLER를 통하여 견인/제동 지령치(통신)를 상대편 편성에 전달할 수 있다.<br/>3) 전동차량 구원<br/>● 차량이 구원/피구원 상태 시 원활한 제동지령 전송을 위하여 3선 지령라인을 12PIN 커넥터와 연결하여 전동차 구원에 필요한 제동지령을 사용할 수 있도록 한다.</p>
+<p>1.7.3. 고장검지 로직<br/>91-14-02 = 1 if /M_PWM_ERR1 * M_PWM_ERR2 * (SB_KEY_ON * T90) * OTHER_CCU_FLT * T2 = 1<br/>1) M_PWM_ERR1(1) : 주제어간1 고장<br/>2) M_PWM_ERR2(1) : 주제어간2 고장<br/>3) (SB_KEY_ON * T90)(1) : 주제어 운전실 + 주제어 운전실 선택 후 90초 지연<br/>4) OTHER_CCU_FLT(1) : 상대편(MASTER/SLAVE) CCU 고장<br/>5) T2 : 2초 지연</p>
+<p>1.7.4. 검지원칙<br/>SB키가 투입된 90초 후부터 CCU는 주간제어기 모듈 고장을 검지하기 시작한다. 운전실 배전반에 설치된 두 대의 주간제어기 제어 모듈 중 1대의 모듈에서 고장이 검지된 경우이다. 주간제어기 제어 모듈2의 전원공급 회로차단기(CB-PS-02)이 트립되거나, 주간제어기 제어 모듈2에서 내부 고장을 검지하여 TCMS로 고장출력 (IC-MCCUFA02)하고, CCU가 해당 채널로 읽은 PWM이 비정상제어경우 주간제어기 제어 모듈2를 고장으로 검지한다. 단, 이 경우 주간제어기 제어 모듈1는 정상상태여야 한다.각 장치는 0 -제100%의 주간제어기 모듈의 명령치를 입력받아, 제10 -제90%의 값을 다시 0 -제100%으로 환산하여 사용한다. 두 대의 모듈 중 1개 이상이 정상인 경우 차량의 견인/제동 동작은 지장을 받지 않는다.</p>
+<p>1.7.5. 고장의 결과<br/>1) 제어차에 해당 고장이 발생 시 91-14-01 코드가 저장된다.<br/>2) &quot;주간제어기 체널2 고장&quot; 메시지 현시 - DU2<br/>3) 발생 위치 : Tc1, Tc2 (중련 편성 시 TC1, TC2, TC3, TC4)</p>
+<p>1.7.6. 진단<br/>1) SR 보드 전면 판넬에 현시된 고장코드를 확인한다. <br/>2) 주간제어기 모듈 장치 또는 MC 보드를 교체한다.<br/>3) 필요 시, 주간제어기 분해 점검</p>
+<p>1.7.7. 고장수리 및 시험<br/>1) 주간제어기 모듈2 교체 K20-2-U2600-HQ-T-309<br/>2) 필요 시, 다음 항목의 시험을 추가한다. K20-5-U2400-HQ-T-302<br/>가) 단독 제동 시험<br/>나) 견인 시험<br/>3) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

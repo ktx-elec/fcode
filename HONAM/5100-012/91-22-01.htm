@@ -1,0 +1,108 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>91-22-01 : 부적절한 MCB 개방명령 지속</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "2.0_28";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-012 동력차 주요 보완 고장(MCF)" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>91-22-01 : 부적절한 MCB 개방명령 지속</h1>
+<p>7.28 91-22-01 : 부적절한 <a href="javascript:TextPopup(this)" id="HotSpot17449" class="glossterm">MCB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot17449', 'POPUP17449');
+//]]></script><span class="glosstext" id="POPUP17449" style="display: none;"> [동력차 옥상]Main Circuit Breaker</span> 개방명령 지속</p>
+<p>7.28.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC58]</p>
+<p>● K3-1-U2200-T-025 &#160;&#160;열차 무선통신</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>7.28.2 회로도</p>
+<p>7.28.3 블록 다이어그램</p>
+<p>그림 39. 정보 인터페이스</p>
+<p>7.28.4 고장코드 출력 논리식</p>
+<p>91-22-01 = 1, if SB_KEY_ON * /IC_SECT01 * /IC_SECT02 * /PSTK_PTDWN * 
+ /PSTK_MCB_OPEN * T5 = 1</p>
+<p>● SB_KEY_ON(1) : SB 투입 동력차</p>
+<p>● IC_SECT01(1) : PSTK 절연구간 제어</p>
+<p>● IC_SECT02(1) : PSTK 절연구간 제어</p>
+<p>● PSTK_PTDWN(1) : PSTK 팬터하강제어 상태 MVB로 전송된 상태</p>
+<p>● PSTK_MCB_OPEN(1) : PSTK <a href="javascript:TextPopup(this)" id="HotSpot31319" class="glossterm">MCB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot31319', 'POPUP31319');
+//]]></script><span class="glosstext" id="POPUP31319" style="display: none;"> [동력차 옥상]Main Circuit Breaker</span> 하강제어 상태 MVB로 전송된 상태</p>
+<p>● T5 : 5초 지연</p>
+<p>7.28.5 검지 원칙</p>
+<p>SB키가 투입된 동력차에서 차상신호장치에 의한 절연구간 처리신호(<a href="javascript:TextPopup(this)" id="HotSpot33200" class="glossterm">IC-SECT01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot33200', 'POPUP33200');
+//]]></script><span class="glosstext" id="POPUP33200" style="display: none;"> [CCU 입출력 신호]신호장치(PSTK) 절연구간 1</span>, <a href="javascript:TextPopup(this)" id="HotSpot21205" class="glossterm">IC-SECT02</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot21205', 'POPUP21205');
+//]]></script><span class="glosstext" id="POPUP21205" style="display: none;"> [CCU 입출력 신호]신호장치(PSTK) 절연구간 2</span>)가 LOW로 입력되고, 
+ 차상신호장치에 의한 팬터그래프 하강제어 상태 정보가 LOW로 MVB를 통해 차상신호장치로부터 전송되는 조건에서 차상신호장치에 
+ 의한 주회로차단기 개방제어 중 정보가 HIGH로 MVB를 통해 5초이상 전송되면 CCU는 고장을 검지 및 저장한다.</p>
+<p>7.28.6 고장의 결과</p>
+<p>● 동력차에 해당 고장이 발생 시 91-22-01 코드가 저장된다.</p>
+<p>● "부적절한 <a href="javascript:TextPopup(this)" id="HotSpot37081" class="glossterm">MCB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot37081', 'POPUP37081');
+//]]></script><span class="glosstext" id="POPUP37081" style="display: none;"> [동력차 옥상]Main Circuit Breaker</span> 개방명령 지속" 메시지 현시 - DU2</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC4)</p>
+<p>7.28.7 진단</p>
+<p>● DU2 화면에 고장 메시지 현시</p>
+<p>● DU1 / DU2 화면에서 주회로 차단기 개방상태 확인</p>
+<p>7.28.8 고장수리 및 시험</p>
+<p>● 고장부품을 교체한다.</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../../gate-check.js" data-root="../../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content="../.."/>
+	<meta name="gCommonRootRelPath" content="../.."/>
+  <meta name="gTopicId" content="1.6.0_10"/>
+  <script type="text/javascript" src="../../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../../template/single_page/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>D1-45-01: 대차불안정 검지</title>
+</head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX - 770 TS">
+        <span>KTX - 770 TS</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+<p>1.9. D1-45-01: 대차불안정 검지<br/>1.9.1. 회로도</p>
+<p> </p>
+<p>1.9.2. 블록 다이아그램</p>
+<p>1.9.3. 고장검지 로직<br/>D1-45-01 = 1 if SPD_OV270 * (SAVED_BHx + (BHx * T5)) = 1<br/>1) SPD_0V270 : 열차속도 270km/h 초과 상태<br/>2) SAVED_BHx : x대차에서 보기헌팅 이미 검지되어 기록되어 있는 상태<br/>3) BHx : x대차에 보기헌팅 검지<br/>4) T5 : 5초 지연<br/>5) T2 : 2초 지연</p>
+<p>1.9.4. 검지원칙<br/>CCU/VCU는 구동대차에 취부된 가속도 센서 SE-IB-01, SE-IB-02의 Analog 신호를 각 각 연산하여, 270Km/h 이상의 속도 조건에서 센서1 과 센서2의 가속도 값이 + 또는 - 방향으로 0.8G 이상으로 1.5초 이상 지속되는 경우, 또는 통신을 통하여 후부구동차 CCU, 동력차 VCU로 부터 BOGIE HUNTING 신호가 인가되면 대차불안정으로 검지하여 열차상태 모니터에 &quot;대차불안정&quot; 표시등을 현시하고, 해당 고장코드를 저장한다.<br/>참고로, CCU는 열차 속도가 270km/h 미만으로 검지되면, 상기의 표시등 현시 및 메시지 현시를 중단한다.</p>
+<p>1.9.5. 고장의 결과<br/>1) 구동차에 해당 고장이 발생 시 D1-45-01 코드가 저장된다.<br/>2) &quot;대차불안정&quot; 메시지 현시 - DU2<br/>3) 대차불안정 램프 점등 - DU1<br/>4) 270km/h 이상 주행 시, 270km/h 이하 속도 주행요구 메시지 현시<br/>5) 발생 위치 : 모든 대차</p>
+<p>1.9.6. 진단<br/>1) 면밀한 대차검사 (플랩누설, 파손) <br/>2) 차축검사 <br/>3) 불안정 검지장치 이상 유무 확인 <br/>가) SE-IB-01 또는 SE-IB-02와 VCU 간의 신호 케이블 연결 상태 점검<br/>4) TCMS(CCU) 의 EVAI 보드에서 LED의 초기상태를 확인한다.<br/>5) 준비된 고무망치로 대차불안정 검지센서를 톡톡 가격을 한다.<br/>6) 고무망치로 타격 시험 시에 VAI 보드에 LED가 깜박거리는지 확인한다.<br/>7) 타격 시험 시에 EVAI 보드에 LED가 깜박거리면 정상이다.</p>
+<p>1.9.7. 고장수리 및 시험<br/>1) 대차불안정 검지시험 <br/>2) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+
+
+
+</body></html>

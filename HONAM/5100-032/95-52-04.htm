@@ -1,0 +1,129 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>95-52-04 : 송풍부족으로 객차용 인버터(CVCF) 정지</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "8.0_22";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-032 주요 보완 고장(MCF)" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>95-52-04 : 송풍부족으로 객차용 인버터(CVCF) 정지</h1>
+<p>7.22 95-52-04 : 송풍부족으로 객차용 인버터(<a href="javascript:TextPopup(this)" id="HotSpot18351" class="glossterm">CVCF</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot18351', 'POPUP18351');
+//]]></script><span class="glosstext" id="POPUP18351" style="display: none;"> [장치 용어]객실 인버터(Constant Variable Constant Frequency)</span>) 정지</p>
+<p>7.22.1 참고 문서</p>
+<p>● K3-1-U2200-T-027 &#160;&#160;객차 전기회로 [EC03]</p>
+<p>● K3-1-U2200-T-061 &#160;&#160;보조 전력</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2600-T-382 &#160;&#160;인버터</p>
+<p>7.22.2 회로도</p>
+<p>7.22.3 블록 다이어그램</p>
+<p>그림 40. 송풍부족으로 객차용 인버터(<a href="javascript:TextPopup(this)" id="HotSpot37927" class="glossterm">CVCF</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot37927', 'POPUP37927');
+//]]></script><span class="glosstext" id="POPUP37927" style="display: none;"> [장치 용어]객실 인버터(Constant Variable Constant Frequency)</span>) 정지 블록 다이어그램</p>
+<p>그림 41. 정보 인터페이스</p>
+<p>7.22.4 고장코드 출력 논리식</p>
+<p>95-52-04 = 1, if ( (F_TCAR3 * /F_TCAR5) + (/F_TCAR3 * F_TCAR5) ) * T3 
+ = 1</p>
+<p>F_TCAR3 = (HVAC_VENT_PRESURE_F + HVAC_VENTFAN_CONTROL_F + HVAC_VENTFAN_ 
+ PRESURE_F + HVAC_VENTFLAP_F) * IV_MJFR01_TCAR3 * /IV_MJFR01_TCAR5 * T1 
+ = 1</p>
+<p>F_TCAR5 = (HVAC_VENT_PRESURE_F + HVAC_VENTFAN_CONTROL_F + HVAC_VENTFAN_ 
+ PRESURE_F + HVAC_VENTFLAP_F) * /IV_MJFR01_TCAR3 * IV_MJFR01_TCAR5 * T1 
+ = 1</p>
+<p>● HVAC_VENT_PRESURE_F(1) : HVAC가 통신으로 전송하는 배기풍압 이상 정보</p>
+<p>● HVAC_VENTFAN_CONTROL_F(1) : HVAC가 통신으로 전송하는 배기팬 제어이상 정보</p>
+<p>● HVAC_VENTFAN_PRESURE_F(1) : HVAC가 통신으로 전송하는 배기팬 풍압이상 정보</p>
+<p>● HVAC_VENTFLAP_F(1) : HVAC가 통신으로 전송하는 배기플랩 이상 정보</p>
+<p>● IV_MJFR01_TCAR3, IV_MJFR01_TCAR5(1) : 각각 T3호차와 T5호차에 장착된 객차용 인버터(<a href="javascript:TextPopup(this)" id="HotSpot30852" class="glossterm">CVCF</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot30852', 'POPUP30852');
+//]]></script><span class="glosstext" id="POPUP30852" style="display: none;"> [장치 용어]객실 인버터(Constant Variable Constant Frequency)</span>)가 
+ 중고장 검지 시 출력(IV_RMJF01)하는 상태 정보</p>
+<p>● Tx : x초 지연</p>
+<p>7.22.5 검지 원칙</p>
+<p>T3 혹은 T5에 장착된 VCU는 각 차량에 설치된 객차 HVAC와 RS-485 시리얼통신으로 HVAC의 동작 상태를 감시하며, 
+ HVAC로부터 자차의 배기풍압, 또는 배기팬 제어고장, 또는 배기팬 풍압이상 신호가 전송된 경우, 또는 T3/T5 각 차량의 
+ 객차용 인버터의 중고장신호가 전송된 경우에 해당 차량의 VCU는 HVAC 배기팬 고장에 의한 인버터 차단(<a href="javascript:TextPopup(this)" id="HotSpot24321" class="glossterm">OV-INVFA01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot24321', 'POPUP24321');
+//]]></script><span class="glosstext" id="POPUP24321" style="display: none;"> [VCU 입출력 신호]냉각팬 고장에 의한 CVCF 동작정지 출력</span>) 
+ 신호를 인버터 제어장치로 출력한다. 이때 TDCS는 해당 고장코드를 저장한다.</p>
+<p>참고로, 객실 인버터(<a href="javascript:TextPopup(this)" id="HotSpot42129" class="glossterm">CVCF</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot42129', 'POPUP42129');
+//]]></script><span class="glosstext" id="POPUP42129" style="display: none;"> [장치 용어]객실 인버터(Constant Variable Constant Frequency)</span>) 차단 정보를 SB-KEY가 투입된 동력차의 CCU로 전송하고, 그 CCU는 T5의 VCU로 
+ 연장급전 접촉기 투입 내부명령(<a href="javascript:TextPopup(this)" id="HotSpot32943" class="glossterm">OV-KAUXCP01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot32943', 'POPUP32943');
+//]]></script><span class="glosstext" id="POPUP32943" style="display: none;"> [VCU 입출력 신호]CVCF 연장급전 접촉기 투입</span>)을 <a href="javascript:TextPopup(this)" id="HotSpot51488" class="glossterm">WTB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot51488', 'POPUP51488');
+//]]></script><span class="glosstext" id="POPUP51488" style="display: none;"> [장치 용어]Wired Train Bus의 약어로 차량과 차량 사이의 네트워크</span> 네트워크로 전송한다.</p>
+<p>7.22.6 고장의 결과</p>
+<p>● 객차에 해당 고장이 발생 시 95-52-04 코드가 저장된다.</p>
+<p>● &quot;송풍부족으로 객차용 인버터 정지&quot; 고장 메시지 현시 - DU2</p>
+<p>● 객차 HVAC로부터 배기풍압, 배기팬 제어고장 신호를 통신으로 VCU에서 인가하면, VCU는 CCU로 보내서 고장코드를 
+ 발생한다.</p>
+<p>이때 VCU는 CVCF를 정지 시킨다.</p>
+<p>● 발생 위치 : T3, T5 (중련 편성시 T13, T15)</p>
+<p>7.22.7 진단</p>
+<p>● 해당 차량에 HVAC 배기팬 풍압이상 고장코드(51-15-51) 또는 HVAC 배기팬 제어 이상 고장코드(51-15-52) 
+ 또는 HVAC 배기 풍압 이상(51-15-53)이 저장되었나 확인하고 해당 고장코드 설명서를 참고하여 고장 조치한다.</p>
+<p>● 객차 공기조화장치의 배기팬 정상작동 여부 확인</p>
+<p>7.22.8 고장수리 및 시험</p>
+<p>● 해당 객차 HVAC의 고장을 수리한다.</p>
+<p>● 아래의 항목에 대한 시험을 실시한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>객차 인버터 연장급전 시험</p>
+<p>주변압기 냉각송풍 및 오일펌프 작동 시험</p>
+<p>견인 시험</p>
+<p>● 수리 후 동일 고장 발생여부를 확인한다.</p>
+</body>
+</html>

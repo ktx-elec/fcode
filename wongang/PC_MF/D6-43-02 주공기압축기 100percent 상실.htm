@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="1.0_30"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>D6-43-02 : 주공기압축기 100% 상실</title>
+<meta name="rh-index-keywords" content="D6-43-02"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+<p>1.30. D6-43-02 : 주공기압축기 100% 상실<br/>1.30.1. 참고 문서<br/>1) K14-1-U2200-T-011 동력차<br/>2) K14-1-U2200-T-012 동력차 저전압 전기회로 [EC33]<br/>3) K14-1-U2200-T-041 견인 및 전기제동<br/>4) K14-1-U2200-T-071 공압 설비<br/>5) K14-1-U2200-T-072 편성 공압회로<br/>6) K14-1-U2200-T-081 데이터 관리 및 전송<br/>7) K14-1-U2400-T-410 전기장치 전반검수<br/>8) K14-1-U2400-T-420 공압장치 검수<br/>9) K14-1-U2400-T-450 전반검수 시험<br/>10) K14-1-U2500-T-402 열차진단제어장치<br/>11) K14-1-U2500-T-603 제동장치 및 공압계통<br/>12) K14-1-U2500-T-605 주공기압축기<br/>1.30.2. 회로도 <br/> <br/> </p>
+<p><br/>1.30.3. 회로도 <br/> <br/> </p>
+<p><br/>1.30.4. 블록 다이어그램</p>
+<p>그림 45. 정보 인터페이스<br/>1.30.5. 고장코드 출력 논리식<br/>D6-43-02 = 1, if CM1_FLT * CM2_FLT * CM3_FLT * CM4_FLT * T3 = 1<br/>CM1_FLT = (/IC_SWCPIS11 + IC_RTHCP01 + IC_RMJF01) * PC_CAR1<br/>CM2_FLT = (/IC_SWCPIS21 + IC_RTHCP02 + IC_RMJF02) * PC_CAR1<br/>CM3_FLT = (/IC_SWCPIS11 + IC_RTHCP01 + IC_RMJF01) * PC_CAR2<br/>CM4_FLT = (/IC_SWCPIS21 + IC_RTHCP02 + IC_RMJF02) * PC_CAR2<br/>1) CMx_FLT : 주공기압축기 x 고장<br/>2) IC_SWCPIS11, IC_SWCPIS21(1) : 주공기압축기 차단 스위치 &quot;ON&quot;<br/>3) IC_RMJF01, IC_RMJF02(1) : 주공기압축기 제어용 인버터 중고장<br/>4) T3 : 3초 지연<br/>5) PC_CARx(1) : 해당 동력차</p>
+<p>1.30.6. 검지 원칙<br/> TDCS는 주공기압축기 차단스위치(SW-CP-IS-01) 상태 및 주공기압축기 제어용 인버터의 상태(IC_RMJF01, IC_RMJF02)를 확인하여 차단스위치가 &quot;OFF&quot; 위치에 있거나, 주공기압축기 제어용 인버터에 중고장이 검지된 경우 해당 주공기압축기의 고장으로 검지한다. 10량 1편성 기준으로 편성내에 총 4개의 주공기압축기 중 3대가 고장으로 검지된 경우 &quot;주공기압축기 75% 상실&quot; 고장을 검지하고, 화면에 현시 및 저장한다.</p>
+<p>1.30.7. 고장의 결과<br/>1) 동력차에 해당 고장이 발생 시 D6-43-02 코드가 저장된다.<br/>2) 주공기압축기의 기능을 모두 상실한다.<br/>3) &quot;주공기압축기 100% 상실&quot; 메시지 현시 - DU2<br/>4) 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>1.30.8. 진단<br/>1) 양쪽 동력차 72V 전원의 유무를 CB-CPCO-01, CB-CPCO-02의 앞단 1106번 라인에서 확인한다. <br/>2) 양쪽 동력차 배전반의 CB-CPCO-01, CB-CPCO-02 트립 여부를 확인한다.<br/>3) 양쪽 동력차의 SW-CPIS-01 스위치의 위치를 확인한다.<br/>4) 주공기압축기의 과온 센서 TT-CP-01, TT-CP-02의 접점의 동작 및 배선 상태를 점검한다.<br/>가) 온도 스위치 점검<br/>가) 필요시, 공기/기름 냉각기 점검과 병행 실시한다. K14-1-U2500-T-605<br/>5) 양쪽 동력차의 52KVA INVERTER 1, 52KVA INVERTER 2의 제어 전원측 CB-COINV-01 과 CB-COINV-02의 트립 여부를 확인한다.<br/>6) 양쪽 동력차 보조블럭 내부의 52KVA INVERTER 1, 52KVA INVERTER 2의 제어 전원측 CB-AINV-01과 CB-AINV-02의 트립 여부를 확인한다.<br/>1) 양쪽 동력차 보조블럭 내부의 52KVA INVERTER 1, 52KVA INVERTER 2의 입력 전원측 FU-AFU-01 과 FU-AFU-02의 상태를 확인한다. K14-1-U2400-T-410<br/>7) 52KVA INVERTER 1, 52KVA INVERTER 2 출력상태 점검한다.<br/>2) 주공기압축기의 배기전자밸브, 및 전동기를 점검한다. K14-1-U2500-T-605<br/>8) 주공기압축기 압력 스위치(PS-RGCP-01) 점검 및 조정<br/>9) 주공기압축기 조절모드 압력 스위치(PS-RGCP-03) 점검 및 조정<br/>3) 주공기압축기 안전밸브(VA-SY-CP-02) 점검 및 교체 K14-1-U2500-T-603<br/>4) 주공기압축기 점검 필요시, K14-1-U2500-T-605<br/>10) 고장코드 D6-43-01, 55-53-01, 55-53-02, 56-43-03, 56-43-04 이 존재할 가능성이 있으니 연계하여 점검한다.</p>
+<p>1.30.9. 고장수리 및 시험<br/>1) 고장부품을 교체한다. K14-1-U2600-T-635<br/>2) 아래 항목의 시험을 실시한다. K14-1-U2400-T-450<br/>가) 공기압축기 제어<br/>나) 주공기압축기(필요시)<br/>다) 제동장치시험<br/>1) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

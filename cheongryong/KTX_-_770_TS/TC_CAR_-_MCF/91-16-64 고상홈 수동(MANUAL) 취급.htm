@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../../gate-check.js" data-root="../../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content="../.."/>
+	<meta name="gCommonRootRelPath" content="../.."/>
+  <meta name="gTopicId" content="1.2.0_10"/>
+  <script type="text/javascript" src="../../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../../template/single_page/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>91-16-64: 고상홈 수동(MANUAL) 취급</title>
+<meta name="rh-index-keywords" content="91-16-64"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX - 770 TS">
+        <span>KTX - 770 TS</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+<p>1.10. 91-16-64: 고상홈 수동(MANUAL) 취급<br/>1.10.1. 회로도</p>
+<p><br/>1.10.2. 블록 다이아그램</p>
+<p>1.10.3. 고장검지 로직<br/>91-16-64 = 1 if /DCU_COM_FLT * DOR_USTEP_EMOP * SPD_OV5 * T1 = 1<br/>1) DCU_COM_FLT(1) : DCU 통신 고장<br/>2) DOR_USTEP_EMOP(1) : 고상홈 발판 매뉴얼 취급<br/>3) SPD_OV5(1) : 차량속도 5km/h이상<br/>4) T1 : 1초 지연</p>
+<p>1.10.4. 검지원칙<br/>열차 편성 내 고상홈 발판은 승강문 시스템당 각 1SET씩 설치되어 있다. 승강문 DCU는 차량에서 DC 100V 전원을 공급받아 MVB통신으로 TCMS와 정보를 교환한다. <br/>승강문 발판에 고장(본 사항은 고상홈 발판 매뉴얼 취급)이 발생하면 DCU에서 TCMS에 고장코드(본 사항은 고상홈 발판 매뉴얼 취급)를 보내고 TCMS는 해당 고장코드(본 사항은 고상홈 발판 매뉴얼 취급)를 저장한다.</p>
+<p>1.10.5. 고장의 결과<br/>1) 해당 고장이 발생 시 91-16-64 코드가 저장된다.<br/>2) &quot;고상홈 발판 매뉴얼 취급&quot; 메시지 현시 - DU2<br/>3) 승무원 정보현시 장치로 해당 정보를 전송한다.<br/>4) 발생 위치 : 각 승강문 시스템<br/>1.10.6. 진단<br/>1) DU2 화면 고장현시(고상홈 발판 매뉴얼 취급) 확인<br/>2) 발판 매뉴얼 취급 상태 점검<br/>가) 해당 차량으로 가서 발판 매뉴얼 취급 상태 여부 확인 <br/>나) 발판 고장 발생 시 발판 차단 취급 및 승강문 판넬에 있는 차단키 작동 시켜 해당 승강문 폐쇄. <br/>다) 발판 문제 없을 시 발판 정상 상태 취급 후 발판 정상동작 여부 확인 (해당 승강문 개별 취급 후 발판 및 승강문 열린/닫힘 동작 여부 확인)<br/>1.10.7. 고장수리 및 시험<br/>1) 승강문 발판 동작 시험 실시 <br/>2) 동작 시험 시 제대로 작동하지 않을 시 수리 후 동일 고장 발생여부를 확인한다.<br/>
+
+</p><p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

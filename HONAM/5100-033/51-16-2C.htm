@@ -1,0 +1,115 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>51-16-2C : Master DCU Minor 고장(B)</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "9.0_51";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-033 기타 고장(OF) - 1/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>51-16-2C : Master DCU Minor 고장(B)</h1>
+<p>7.51 51-16-2C : Master <a href="javascript:TextPopup(this)" id="HotSpot43780" class="glossterm">DCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot43780', 'POPUP43780');
+//]]></script><span class="glosstext" id="POPUP43780" style="display: none;"> [장치 용어]승강문 제어장치(Door Control Unit)</span> Minor 고장(B)</p>
+<p>7.51.1 참고 문서</p>
+<p>● K3-1-U2200-T-021 &#160;&#160;열차 승강문</p>
+<p>● K3-1-U2200-T-027 &#160;&#160;객차 전기회로 [EC26, EC27, EC28]</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-181 &#160;&#160;승강문</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2600-T-180 &#160;&#160;승강문</p>
+<p>7.51.2 회로도</p>
+<p>7.51.3 블록 다이어그램</p>
+<p>7.51.4 고장코드 출력 논리식</p>
+<p>51-16-2B = 1, if DCU_F_B * T1 = 1</p>
+<p>● DCU_F_B(1) : <a href="javascript:TextPopup(this)" id="HotSpot40819" class="glossterm">DCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot40819', 'POPUP40819');
+//]]></script><span class="glosstext" id="POPUP40819" style="display: none;"> [장치 용어]승강문 제어장치(Door Control Unit)</span> Failure B 전송</p>
+<p>● T1 : 1초 지연</p>
+<p>7.51.5 검지 원칙</p>
+<p>Door Control Unit가 차량의 공급전압이 90V DC 이상을 감지하면 F_VOLT_HIGH 변수가 1이 되어 통신으로 
+ TDCS로 전송되고, TDCS는 고장코드 51-16-2B를 기록한다. 이는 도어 시스템의 이상/고장의 개념 보다는 차량에서 DCU에 
+ 공급되는 전원의 전압이 정격 전압을 초과하였음을 의미한다.</p>
+<p>7.51.6 고장의 결과</p>
+<p>● 고장코드 51-16-2C를 기록</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot14029" class="glossterm">DCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot14029', 'POPUP14029');
+//]]></script><span class="glosstext" id="POPUP14029" style="display: none;"> [장치 용어]승강문 제어장치(Door Control Unit)</span> 내부에 과전압을 차단하는 기능이 장착되어 있으나 과전압의 크기 및 차단기능 작동 시차로 <a href="javascript:TextPopup(this)" id="HotSpot44631" class="glossterm">DCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot44631', 'POPUP44631');
+//]]></script><span class="glosstext" id="POPUP44631" style="display: none;"> [장치 용어]승강문 제어장치(Door Control Unit)</span> 내부 손상이 있을 
+ 가능성도 있다.</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot44101" class="glossterm">DCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot44101', 'POPUP44101');
+//]]></script><span class="glosstext" id="POPUP44101" style="display: none;"> [장치 용어]승강문 제어장치(Door Control Unit)</span> 내부 손상이 있다면, 정상작동인식이 불가하고, <a href="javascript:TextPopup(this)" id="HotSpot7727" class="glossterm">DCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot7727', 'POPUP7727');
+//]]></script><span class="glosstext" id="POPUP7727" style="display: none;"> [장치 용어]승강문 제어장치(Door Control Unit)</span> 전원이 투입되지 않는다.</p>
+<p>● 승강문의 이상작동 및 기능 상실</p>
+<p>● 발생 위치 : T1 ~ T8 (중련 편성시 T1 ~ T16)</p>
+<p>7.51.7 진단 </p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot26940" class="glossterm">DCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot26940', 'POPUP26940');
+//]]></script><span class="glosstext" id="POPUP26940" style="display: none;"> [장치 용어]승강문 제어장치(Door Control Unit)</span> 입력 전압측 CB-DC-01, CB-DC-02의 작동 상태를 점검한다.</p>
+<p>● 입력 전압을 CB-DC-01, CB-DC-02 앞단에서 멀티 테스터로 점검한다.</p>
+<p>● 입력전압에 문제가 없으면, 진단 소프트웨어를 이용하여 고장 내역을 점검한다.</p>
+<p>☞ KII-1-U3100-T-032</p>
+<p>● 과전압으로 인한 DCU의 내부 손상 확인은 불가하므로 DCU를 교체하여 도어 정상작동을 가능하게 한다.</p>
+<p>☞ K3-1-U2600-T-180</p>
+<p>☞ K3-1-U2500-T-181</p>
+<p>7.51.8 고장수리 및 시험</p>
+<p>● 해당 객차에서 도어의 개별 작동 버튼으로 열림/닫힘 행정을 반복하여 시험한다.</p>
+<p>● 운전실에서 일괄 제어로 작동이 정상적으로 차량에 현시되는지 확인한다.</p>
+<p>● 고장진단에 따른 시험 실시 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2600-T-180</p>
+<p>● 수리 후 동일 고장 발생여부를 확인한다.</p>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="3.0_1"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>51-12-01 : (PSTKA-PSTKB) 신호장치 고장기록 있음</title>
+<meta name="rh-index-keywords" content="51-12-01"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+<p>1.1. 51-12-01 : (PSTKA-PSTKB) 신호장치 고장기록 있음<br/>1.1.1. 참고 문서<br/>1) K14-1-U2200-T-011 동력차<br/>2) K14-1-U2200-T-012 동력차 저전압 전기회로 [EC58]<br/>3) K14-1-U2200-T-025 열차 무선통신<br/>4) K14-1-U2200-T-081 데이터 관리 및 전송<br/>5) K14-1-U2400-T-410 전기장치 전반검수<br/>6) K14-1-U2400-T-450 전반검수 시험<br/>7) K14-1-U2500-T-402 열차진단제어장치<br/>8) K14-1-U2600-T-403 신호장치 및 센서<br/>1.1.2. 회로도 <br/> <br/> </p>
+<p><br/>1.1.3. 회로도 <br/> <br/> </p>
+<p><br/>1.1.4. 블록 다이어그램</p>
+<p><br/>1) 하기 고장코드 관련 블록 다이어그램 참조<br/>가) 휠 센서 및 레이더 관련 : 51-12-15<br/>나) BTM 및 BTM 안테나 관련 : 51-12-22<br/>다) DMI(MMI) 관련 : 51-12-2A<br/>라) PSTK(MTORE) 관련 : 51-12-2F<br/>마) EVC MVB BOX 관련 : 51-12-30<br/>바) TVM 2G/BSP 센서 관련 : 51-12-37</p>
+<p>1.1.5. 고장코드 출력 논리식<br/>51-12-01 = 1, if (IC_CBFAC102 + IC_CBFAC202) * T2 = 1<br/>1) IC_CBFAC102, IC_CBFAC202(1) : PSTK 고장기록 있음.<br/>2) T2 : 2초 지연</p>
+<p>1.1.6. 검지 원칙<br/>SB 키 투입된 동력차에서 차상신호장치 A랙 또는 B랙의 고장기록이 있으며 IC_CBFAC102 또는 IC_CBFAC202가 High로 인가된다.<br/>* 운행에 영향을 주지 않는 신호장치 고장 발생시, 함께 생성되는 고장코드이다.</p>
+<p>1.1.7. 고장의 결과<br/>1) 동력차에 해당 고장이 발생 시 51-12-01 코드가 저장된다.<br/>2) &quot;신호장치 고장기록 있음&quot; 메시지 현시 - DU2<br/>3) PSTK-A 랙 또는 B 랙에서 고장기록이 있다.<br/>4) 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)<br/>1.1.8. 진단 <br/>1) 관련 신호장치 구성품간 연결 상태 점검<br/>2) 신호장치에 의한 비상제동 체결여부 확인<br/>1) PSTK-A, PSTK-B 모듈 상태를 점검 K14-1-U2500-T-403<br/>3) PC-SAM S/W를 이용하여 Mid file을 다운 받아 고장원인을 분석한다.<br/>4) CB-PSTK-01, CB-PSTK-02 이 트립되어 있는가 확인<br/>5) 트립 된 차단기를 원위치 하여 시스템을 Reset 하여 복귀가 안 되면 고장부품을 교체하여야 한다. <br/>가) 신호장치 구성품 관련 문제일 경우 K14-1-U2600-T-403</p>
+<p>1.1.9. 고장수리 및 시험<br/>1) 고장부품을 교체한다. K14-1-U2600-T-403<br/>2) ATS/ATC/ATP 시험 K14-1-U2400-T-450<br/>3) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+
+</body></html>

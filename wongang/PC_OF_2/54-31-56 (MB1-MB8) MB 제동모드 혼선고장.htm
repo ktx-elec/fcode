@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="4.0_66"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>54-31-56 : (MB1-MB8) MB 제동모드 혼선고장</title>
+<meta name="rh-index-keywords" content="54-31-56"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+
+<p>1.49. 54-31-56 : (MB1-MB8) MB 제동모드 혼선고장<br/>1.49.1. 참고 문서<br/>1) K14-1-U2200-T-011 동력차<br/>2) K14-1-U2200-T-012 동력차 저전압 전기회로 [EC37]<br/>3) K14-1-U2200-T-041 견인 및 전기제동<br/>4) K14-1-U2200-T-042 동력차 동력 및 보조회로 [EC85]<br/>5) K14-1-U2200-T-081 데이터 관리 및 전송<br/>6) K14-1-U2400-T-410 전기장치 전반검수<br/>7) K14-1-U2400-T-450 전반검수 시험<br/>8) K14-1-U2500-T-402 열차진단제어장치<br/>9) K14-1-U2600-T-107 주전력변환장치<br/>10) 161511M01-11412000-E1350T001 <br/> 부품설명서 - 주전력변환장치 제어기(산천Ⅰ, Ⅱ)<br/>11) 161511M01-11412300-E5330X001<br/> 검사 및 시험기준서 – 주전력변환장치(산천Ⅰ, Ⅱ)<br/>1) K14-111431-E1330-T-003 부품설명서-주전력변환장치제어기( )<br/>2) REDV205056 검사 및 시험절차서-주전력변환장치 제어기( )<br/>1.49.2. 회로도 <br/> <br/> </p>
+<p><br/>1.49.3. 회로도 <br/> <br/> </p>
+<p><br/>1.49.4. 고장코드 출력 논리식<br/>54-31-56 = 1, if MIX_BRAKING * T1 = 1<br/>1) MIX_BRAKING(1) : 모터블럭이 MVB로 전송하는 제동모드 혼선 고장<br/>2) T1 : 1초 지연</p>
+<p>1.49.5. 검지 원칙<br/>1) 운행 중에 견인/제동 모드가 동시에 입력되면 모드 불일치를 &quot;OF 고장&quot;으로 검지하여 네트워크로 TDCS 장치로 전송한다. 검지기준은 모드 불일치가 3초 이상 유지된 경우에 검지하여 전송한다. <br/>2) 고장 기록은 &quot;OF 고장&quot;으로 처리하여 기록만 수행함.<br/>3) 정지상태에서 차량기동 시 견인모드와 제동 모드가 동시에 검지되면 구배기동을 고려하여 10Km/h 이하에서는 견인 모드로 동작하고, 10km/h 이상에서 견인모드와 제동 모드가 동시에 검지되면 제동모드로 동작<br/>4) 10km/h 이상에서 운행 중 견인/제동 모드가 동시에 입력되면 제동 우선에 의해 제동이 체결되어 차량 이동 불가<br/>5) 견인/제동 모드 동시 입력되어 차량 운행 불가 경우 비상취급스위치 취급(SW-ECMB-01)<br/>6) 이 스위치를 취급하면 제동 우선에서 견인 우선으로 명령 수행함.<br/>7) 견인/제동 모드 동시 입력되어도 견인을 수행하여 정상 운행 가능<br/>8) 비상취급스위치(SW-ECMB-01) 취급 시<br/>가) 제동 수행조건 변경P/B를 동시에 인식할 경우에 견인을 수행, 제동신호만이 인지되었을 경우에 제동지령과 제동 PWM (기본값 이상의 PWM) 동시 입력 시에 제동을 수행<br/>나) SW-ECMB-01 취급 시 BBCU PWM은 사용하지 않음.<br/>다) P/B 신호가 3초 이상 입력 시, &quot;OF 고장&quot;을 네트워크로 전송</p>
+<p>1.49.6. 고장의 결과<br/>1) MVB 통신을 통하여 TDCS에 고장기록을 전송<br/>2) 운전실 고장기록 화면에 &quot;MB 제동모드 혼선 고장&quot; 현시<br/>3) 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)<br/>1.49.7. 진단<br/>1) 인접 동력대차 속도센서 (1번(13번) 대차에서 고장발생 시 SE-SP-01, 2번(12번) 대차에서 고장발생 시 SE-SP-03) 점검<br/>2) 센서연결 커넥터의 핀 밀림 등 접합여부 점검<br/>3) 센서의 저항치를 측정하여 단선(∞) 또는 단락(0) 여부 확인</p>
+<p>1.49.8. 고장수리 및 시험<br/>1) 고장부품을 교체한다. K14-1-U2600-T-631<br/>2) 10㎞/h 이상 속도로 10초간 주행시험 K14-1-U2400-T-450<br/>1) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+
+</body></html>

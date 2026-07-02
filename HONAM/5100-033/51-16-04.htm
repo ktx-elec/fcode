@@ -1,0 +1,130 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>51-16-04 : 승강문 바이패스</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "9.0_39";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-033 기타 고장(OF) - 1/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>51-16-04 : 승강문 바이패스</h1>
+<p>7.39 51-16-04 : 승강문 바이패스</p>
+<p>7.39.1 참고 문서</p>
+<p>● K3-1-U2200-T-021 &#160;&#160;열차 승강문</p>
+<p>● K3-1-U2200-T-027 &#160;&#160;객차 전기회로 [EC26]</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-181 &#160;&#160;승강문</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2600-T-180 &#160;&#160;승강문</p>
+<p>● KII-1-U3100-T-032 &#160;승강문 진단 소프트웨어</p>
+<p>7.39.2 회로도</p>
+<p>7.39.3 블록 다이어그램</p>
+<p>그림 1. 승강문 결선 블록 다이어그램</p>
+<p>그림 2. 승강문 시스템 결선도</p>
+<p>7.39.4 고장코드 출력 논리식</p>
+<p>51-16-04 = 1, if MR_OV7 * (IV_LDIS01 + IV_RDIS01) * T3 = 1</p>
+<p>● MR_OV7(1) : 주공기압 7.0Bar 이상(IC_RMRPS01)</p>
+<p>● IV_LDIS01(0) : 좌측문 바이패스 상태</p>
+<p>● IV_RDIS01(0) : 우측문 바이패스 상태</p>
+<p>● T3 : 3초 지연</p>
+<p>7.39.5 검지 원칙</p>
+<p>SB-01이 투입된 운전실의 CCU는 입력된 차량의 속도를 계산하여 차량의 속도가 5km/h 이하인 경우에 해당 정보를 각 
+ 객차의 VCU로 전송하여 각 VCU로 하여금 열차속도 5km/h 이하를 나타내는 신호(<a href="javascript:TextPopup(this)" id="HotSpot59859" class="glossterm">OV-5KPH01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot59859', 'POPUP59859');
+//]]></script><span class="glosstext" id="POPUP59859" style="display: none;"> [VCU 입출력 신호]열차속도 5km/h 이하(for DCU)</span>)를 출력하도록 제어한다.</p>
+<p>이 신호를 받은 각 차량의 승강문 제어 장치(<a href="javascript:TextPopup(this)" id="HotSpot22627" class="glossterm">DCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot22627', 'POPUP22627');
+//]]></script><span class="glosstext" id="POPUP22627" style="display: none;"> [장치 용어]승강문 제어장치(Door Control Unit)</span>)는 차량이 정차 상태인 것으로 판단하고, 이 상태에서 인가되는 승강문 
+ Release 신호(<a href="javascript:TextPopup(this)" id="HotSpot38850" class="glossterm">IV-PBLDRE01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot38850', 'POPUP38850');
+//]]></script><span class="glosstext" id="POPUP38850" style="display: none;"> [VCU 입출력 신호]좌측 출입문 Release 명령(운전데스크 PB)</span> /<a href="javascript:TextPopup(this)" id="HotSpot38334" class="glossterm">IV-PBRDRE01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot38334', 'POPUP38334');
+//]]></script><span class="glosstext" id="POPUP38334" style="display: none;"> [VCU 입출력 신호]우측 출입문 Release 명령(운전데스크 PB)</span>) 및 승강문 열림 명령(<a href="javascript:TextPopup(this)" id="HotSpot38908" class="glossterm">IV-PBLDOP01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot38908', 'POPUP38908');
+//]]></script><span class="glosstext" id="POPUP38908" style="display: none;"> [VCU 입출력 신호]좌측 출입문 열림 명령(운전데스크 PB)</span>/<a href="javascript:TextPopup(this)" id="HotSpot38222" class="glossterm">IV-PBRDOP01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot38222', 'POPUP38222');
+//]]></script><span class="glosstext" id="POPUP38222" style="display: none;"> [VCU 입출력 신호]우측 출입문 열림 명령(운전데스크 PB)</span>)에 
+ 따라 승강문 제어를 진행한다. 주공기압 7.0Bar 이상에서, 객차 좌측 혹은 우측 승강문의 바이패스 상태가 VCU로 입력되면 
+ TDCS는 해당 고장코드를 저장한다.</p>
+<p>7.39.6 고장의 결과</p>
+<p>● 객차에 해당 고장이 발생 시 51-16-04 코드가 저장된다.</p>
+<p>● &quot;승강문 바이패스&quot; 메시지 현시 - DU2</p>
+<p>● 좌측 혹은 우측 승강문이 열리지 않는다.</p>
+<p>● 발생 위치 : T1 ~ T8 (중련 편성시 T1 ~ T16)</p>
+<p>7.39.7 진단</p>
+<p>● DU1 화면에 바이패스 되어 있는 승강문의 위치를 확인한다.</p>
+<p>● 바이패스 스위치를 복귀한다.</p>
+<p>● 해당 승강문 개폐가 가능한지 점검한다.</p>
+<p>● 승강문 개폐 작동과 관련된 리미트 스위치 및 프리플디바이스의 작동 상태를 <a href="javascript:TextPopup(this)" id="HotSpot56238" class="glossterm">DCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot56238', 'POPUP56238');
+//]]></script><span class="glosstext" id="POPUP56238" style="display: none;"> [장치 용어]승강문 제어장치(Door Control Unit)</span> 진단 소프트웨어(HARDI)로 진단한 
+ 뒤에 필요한 고장조치를 실시한다.</p>
+<p>☞ KII-1-U3100-T-032</p>
+<p>☞ K3-1-U2600-T-180</p>
+<p>☞ K3-1-U2500-T-181</p>
+<p>● 승강문과 관련된 다른 기타고장코드가 발생하였는지 점검한다.</p>
+<p>승강문 DCU관련 고장코드 : </p>
+<p>51-16-21, 51-16-22, 51-16-23, 51-16-24, 51-16-25, 51-16-26, 51-16-27, 
+ 51-16-28, 51-16-29, 51-16-2A, 51-16-2B, 51-16-2C, 51-16-2D, 51-16-2E, 
+ 51-16-2F, 51-16-30, 51-16-31, 51-16-32, 51-16-33, 51-16-34, 51-16-35, 
+ 51-16-36, 51-16-37, 51-16-38</p>
+<p>해당 고장코드 설명서 참조</p>
+<p>7.39.8 고장수리 및 시험</p>
+<p>● 고장부품 교체 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2600-T-180</p>
+<p>● 해당 객차에서 도어의 개별 작동 버튼으로 열림/닫힘 행정을 반복하여 시험한다.</p>
+<p>● 운전실에서 일괄 제어하여 작동에 정상적으로 차량에 현시되는지 확인한다.</p>
+<p>● 승강문 기능시험 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2600-T-180</p>
+<p>● 수리 후 동일 고장 발생여부를 확인한다.</p>
+</body>
+</html>

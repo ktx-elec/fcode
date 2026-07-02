@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="2.0_4"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/emu260/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>91-12-09: 차상신호장치(PSTK) 제어랙 A 고장</title>
+<meta name="rh-index-keywords" content="91-12-09"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-이음 고장코드">
+        <span>KTX-이음 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+<p><br/>1.4. 91-12-09: 차상신호장치(PSTK) 제어랙 A 고장<br/>1.4.1. 회로도</p>
+<p><br/>1.4.2. 블록 다이아그램</p>
+<p>1.4.3. 고장검지 로직<br/>91-12-09 = 1 if DMI_A_STATE * TCMS_A_STATE * T2 = 1<br/>1) DMI_A_STATE(2) : 신호장치 MMI A 고장<br/>2) TCMS_A_STATE(2) : 신호장치 A와 TCMS간 통신 고장<br/>3) T2 : 2초 지연</p>
+<p>1.4.4. 검지원칙<br/>SB 키 투입된 동력차에서 차상신호장치 제어랙 A에 내부고장이 발생하였을 경우 해당 고장코드가 저장된다.<br/>* 운행에 영향을 주지 않는 신호장치 고장 발생 시 함께 생성되는 고장코드이다.</p>
+<p>1.4.5. 고장의 결과<br/>1) 부수제어차에 해당 고장이 발생 시 91-12-09 코드가 저장된다.<br/>2) &quot;차상신호장치 제어랙 A 고장&quot; 메시지 현시 – DU2<br/>1) 발생 위치 : TC1, TC2 (중련 편성 시 TC1, TC2, TC3, TC4)</p>
+<p>1.4.6. 진단<br/>1) 관련 신호장치 구성품간 연결 상태 점검<br/>2) 신호장치에 의한 비상제동 체결여부 확인<br/>1) PSTK-A, PSTK-B 모듈 상태를 점검 <br/>3) 트립 된 차단기를 원위치 하여 시스템을 Reset 하여 복귀가 안 되면 고장부품을 교체하여야 한다. <br/>가) 신호장치 구성품 관련 문제일 경우 K20-2-U2600-HQ-T-401<br/> <br/>1.4.7. 고장수리 및 시험<br/>1) 고장부품을 교체한다. <br/>2) ATS/ATC/ATP 시험 <br/>3) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+
+</body></html>

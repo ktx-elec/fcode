@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="1.0_18"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>D1-23-07 : 주변압기 과온 고장(130℃)</title>
+<meta name="rh-index-keywords" content="D1-23-07"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+
+<p>1.18. D1-23-07 : 주변압기 과온 고장(130℃)<br/>1.18.1. 참고 문서<br/>1) K14-1-U2200-T-011 동력차<br/>2) K14-1-U2200-T-012 동력차 저전압 전기회로 [EC30]<br/>3) K14-1-U2200-T-041 견인 및 전기제동<br/>4) K14-1-U2200-T-081 데이터 관리 및 전송<br/>5) K14-1-U2300-T-300 배선<br/>6) K14-1-U2300-T-302 연결 작업<br/>7) K14-1-U2300-T-305 절연유<br/>8) K14-1-U2400-T-410 전기장치 전반검수<br/>9) K14-1-U2400-T-450 전반검수 시험<br/>10) K14-1-U2500-T-103 주변압기<br/>11) K14-1-U2500-T-402 열차진단제어장치<br/>12) K14-1-U2600-T-108 주 변압기</p>
+<p>1.18.2. 회로도</p>
+<p>1.18.3. 블록 다이어그램</p>
+<p><br/>그림 21. 제어회로 전원 공급 결선</p>
+<p>그림 1. 주변압기 과온 고장(130℃) 블록 다이어그램</p>
+<p>그림 22. 정보 인터페이스</p>
+<p>1.18.4. 고장코드 출력 논리식<br/>D1-23-07 = 1, if ((MB1_MTROVH_F + MB2_MTROVH_F) * (IC_RMBIS01 + +C_RMBIS02) * /IC_AUXOK01) * T1 = 1<br/>1) MB1_MTROVH_F(1) : 모터블럭1이 MVB로 전송한 주변압기 과온 고장<br/>2) MB2_MTROVH_F(1) : 모터블럭2가 MVB로 전송한 주변압기 과온 고장<br/>3) IC_RMBIS01(1) : 모터블럭1 차단<br/>4) IC_RMBIS02(1) : 모터블럭2 차단<br/>5) IC_AUXOK01(1) : 보조블럭 1군 및 2군 정상<br/>6) T1 : 1초 지연<br/>1.18.5. 검지 원칙<br/>1) 동력차에 장착된 두 대의 모터블럭 중 1대 이상에서 주변압기 130도 과온 고장이 MVB 통신을 통해 전송되고, 두 대의 모터블럭 중 1대 이상이 차단(R-MBIS-01, R-MBIS-02) 상태 및 보조블럭 차단(IC-AUXOK01 = 0)가 검지된 경우 CCU는 &quot;주변압기 과온(130)&quot; 을 검지한다.<br/>가) 차량에서 주변압기의 온도센서(130℃에서 접점동작)로부터 과온 고장 신호를 MB CN1 커넥터(선번 : 1301D-1301E, 핀 No. : L1-L2)로 입력된다.<br/>나) CN1 커넥터로 입력된 과온 고장 신호는 제어기의 DIO1 보드로 입력된다.<br/>다) 제어기에서는 DIO1 P3 커넥터(선번 : 1301D-1301E, 핀 No. 2-3)로 입력된 과온 고장 접점에서 신호가 인가될 경우 과온 고장이 검지된다.<br/>2) 주변압기에서 과온(130℃)이 발생하면 주변압기 온도센서의 접점 신호가 모터블럭 으로 전송되어 주변압기 과온 고장을 검지한다. 이 고장신호는 모터블럭과 CCU 랙 간의 MVB 통신을 통하여 TDCS로 전송되고, TDCS는 해당 고장코드를 저장한다.</p>
+<p>1.18.6. 고장의 결과<br/>1) 동력차에 해당 고장이 발생 시 D1-23-07 코드가 저장된다.<br/>2) 모터블럭 1, 2와 보조블럭이 차단된다.<br/>3) &quot;주변압기 과온고장&quot; 메시지 현시 - DU2<br/>4) &quot;모터블럭 차단&quot; 현시 - DU1<br/>5) &quot;견인력차단&quot;램프 점등 - DU1<br/>6) 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)MB에서는 중고장으로 처리하여 격리신호를 차량으로 전송<br/>7) 고장 발생 시점에 대한 FAULT EVENT 및 FAULT TRACE DATA 기록<br/>8) 컨버터 및 인버터 Gate 차단하고 주 메인 컨텍터 OPEN (K-MK-01, K-MK-02)시킨다.<br/>9) 모터블럭 제어기 하단 IFU(Interface Unit)상 FAULT LED(RED) 및 ISO LED(Yellow)가 점등된다.<br/>10) 모터블럭 제어기 하단 IFU(Interface Unit)상 RUN LED(Green)가 소등된다.<br/>1.18.7. 진단 <br/>1) FAULT TRACE DATA를 검토하여 관련 신호등의 외부 요인이 없는지 파악한다.주전력변환장치 고장분석용 프로그램 KII-1-U3100-T-025<br/>1) 주변압기의 비정상 온도는 변압기 내부의 실질적인 열에 의하여 일어난다.<br/>2) 주변압기 유지보수 매뉴얼을 참고하여 냉각유 수준/오염도를 확인한다. K14-1-U2500-T-103<br/>가) 절연유 K14-1-U2300-T-305<br/>3) 주변압기 냉각유 순환상태 점검 K14-1-U2500-T-103<br/>2) 주변압기의 온도센서(TT-MT-31 및 TT-MT-32)의 작동상태 및 배선 상태 점검<br/>3) MB의 CN1 커넥터 점검(핀 No. : L1-L2)<br/>4) DIO1 BOARD의 P3 커넥터 점검(핀 No. 2-3)<br/>5) DIO1 BOARD 점검<br/>6) ACON BOARD 점검<br/>7) MASTER BOARD 점검</p>
+<p>1.18.8. 고장수리 및 시험<br/>1) 손상된 부품의 교체 및 수선진단 결과에 따라 필요시 해당 부분을 수정 보완 작업을 실시한 후 아래 순서에 의하여 확인 시험을 실시한다.<br/>가) 모터블럭 제어 전원 인가 후 변압기 과온 고장 해제 확인(운전석 모니터)<br/>나) 모터블럭 제어기 하단 IFU(Interface Unit)상 FAULT LED(RED) 및 ISO LED (Yellow)가 소등되는지 확인한다.<br/>다) 모터블럭 제어기 하단 IFU(Interface Unit)상 RUN LED(Green)가 점등되는지 확인한다.<br/>1) 아래 항목의 시험을 실시한다. K14-1-U2400-T-450<br/>가) 주 변압기 냉각송품 및 오일펌프 모터<br/>나) 주 변압기 송풍기<br/>다) 견인 시험<br/>1) 수리 후 동일고장 발생여부를 확인한다.<br/>
+
+
+</p><p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

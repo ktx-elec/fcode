@@ -1,0 +1,135 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>53-42-02 : (BBCU1-BBCU8) 블렌딩 제어장치 고장상태</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "3.0_135";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-013 동력차 기타 고장(OF) - 1/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>53-42-02 : (BBCU1-BBCU8) 블렌딩 제어장치 고장상태</h1>
+<p>7.135 53-42-02 : (BBCU1-BBCU8) 블렌딩 제어장치 고장상태</p>
+<p>7.135.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC40, EC41]</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-071 &#160;&#160;공압 설비</p>
+<p>● K3-1-U2200-T-072 &#160;&#160;편성 공압회로</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2400-T-420 &#160;&#160;공압장치 검수</p>
+<p>● K3-1-U2500-T-520 &#160;&#160;제동장치 및 공압계통</p>
+<p>● K3-1-U2600-T-524 &#160;&#160;제동블렌딩장치</p>
+<p>7.135.2 회로도</p>
+<p>7.135.3 블록 다이어그램</p>
+<p>그림 33. 제동블렌딩 제어장치 블록 다이어그램</p>
+<p>그림 34. <a href="javascript:TextPopup(this)" id="HotSpot43386" class="glossterm">BBCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot43386', 'POPUP43386');
+//]]></script><span class="glosstext" id="POPUP43386" style="display: none;"> [장치 용어]제동 블렌딩 제어장치(Brake Blending Control Unit)</span> 시스템 고장시 제동 다이어그램</p>
+<p>MB는 제동지령에 상응하는 전기 제동력을 체결한다. 또한 각 대차에서는 제동지령에 상응하는 공기 제동력을 체결한다.</p>
+<p>이때 동력대차 ECU는 MB로부터 전기제동 피드백 신호를 자체적으로 수신하고 전기제동 달성 값을 감한 후 공기제동을 체결한다.</p>
+<p>7.135.4 고장코드 출력 논리식</p>
+<p>53-42-02 = 1, if SB_KEY_ON * (/IC_BBCUOK01 + /IC_BBCUOK02) * T5 = 1</p>
+<p>● SB_KEY_ON(1) : SB 투입 동력차</p>
+<p>● IC-BBCUOK01(0) : BBCU01 정상 아님</p>
+<p>● IC-BBCUOK02(0) : BBCU02 정상 아님</p>
+<p>● T5 : 5초 지연</p>
+<p>7.135.5 검지 원칙</p>
+<p>BBCU는 주간제어기 전기제동지령(PWM1) 및 제동레버 제동지령(PWM2)을 수신하여 차량 전체에 필요한 제동력을 연산하여 
+ 전기제동력과 공기제동력을 적정 배분하는 장치이다. BBCU는 <a href="javascript:TextPopup(this)" id="HotSpot44421" class="glossterm">PWM</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot44421', 'POPUP44421');
+//]]></script><span class="glosstext" id="POPUP44421" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> 요구 제동력을 연산하여 연산한 값을 우선적으로 모터블럭에 
+ 회생제동력으로 요구하고 회생제동 요구력과 각 모터블럭으로부터 수신한 모터블럭 제어 제동력을 비교한다. 또한, 회생제동 요구력과 
+ 모터블럭 제어 제동력 차이 발생 부분은 회생제동 수용 가능한 범위 내에서 최대한 사용하고 부족한 제동력은 공기 제동력으로 보충하도록 
+ 제어한다.</p>
+<p>BBCU에서 IC-BBCUOK01 신호 또는 IC-BBCUOK02 신호의 비인가 혹은 <a href="javascript:TextPopup(this)" id="HotSpot10346" class="glossterm">ECU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot10346', 'POPUP10346');
+//]]></script><span class="glosstext" id="POPUP10346" style="display: none;"> [장치 용어]제동제어장치(Electric Control Unit)</span> 전원 모듈에 전원 공급이 차단이 
+ 되어 IC-BBCUOK01 또는 IC-BBCUOK02의 신호가 LOW가 되면 해당 고장코드가 기록된다.</p>
+<p>참고로, 차량제어 로직에 의해 비상제동 신호가 인가되면 제동 블렌딩 제어를 중지한다.</p>
+<p>7.135.6 고장의 결과</p>
+<p>● 동력차에 해당 고장이 발생 시 53-42-02 코드가 저장된다.</p>
+<p>● &quot;블렌딩 제어장치 고장&quot; 메시지 현시 - DU2</p>
+<p>● 제동레버 및 보조 제동레버 제동지령(PWM2)을 수신하여 차량 전체에 필요한 제동력을 연산하여 전기 제동력과 공기 제동력을 
+ 분해할 수 없다.</p>
+<p>● Master 고장 시 자동 Slave 절환으로 정상 동작함.</p>
+<p>● Master와 Slave 동시 고장 시 제동장치는 BBCU에서 제어하는 편성단위의 블렌딩 제어가 수행되지 않으며 <a href="javascript:TextPopup(this)" id="HotSpot58793" class="glossterm">ECU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot58793', 'POPUP58793');
+//]]></script><span class="glosstext" id="POPUP58793" style="display: none;"> [장치 용어]제동제어장치(Electric Control Unit)</span> 
+ 자체적인 제동프로파일을 수행한다.</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.135.7 진단</p>
+<p>● CB-<a href="javascript:TextPopup(this)" id="HotSpot18612" class="glossterm">BBCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot18612', 'POPUP18612');
+//]]></script><span class="glosstext" id="POPUP18612" style="display: none;"> [장치 용어]제동 블렌딩 제어장치(Brake Blending Control Unit)</span>-01, CB-<a href="javascript:TextPopup(this)" id="HotSpot28199" class="glossterm">BBCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot28199', 'POPUP28199');
+//]]></script><span class="glosstext" id="POPUP28199" style="display: none;"> [장치 용어]제동 블렌딩 제어장치(Brake Blending Control Unit)</span>-02 차단여부 점검</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot48840" class="glossterm">BBCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot48840', 'POPUP48840');
+//]]></script><span class="glosstext" id="POPUP48840" style="display: none;"> [장치 용어]제동 블렌딩 제어장치(Brake Blending Control Unit)</span> 전면 CPU Board 디스플레이 점등 상태 동작 확인</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot57682" class="glossterm">BBCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot57682', 'POPUP57682');
+//]]></script><span class="glosstext" id="POPUP57682" style="display: none;"> [장치 용어]제동 블렌딩 제어장치(Brake Blending Control Unit)</span> Power Board, CPU Board 점검 및 교환</p>
+<p>☞ K3-1-U2500-T-520</p>
+<p>☞ K3-1-U2600-T-524</p>
+<p>7.135.8 고장수리 및 시험</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot30345" class="glossterm">BBCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot30345', 'POPUP30345');
+//]]></script><span class="glosstext" id="POPUP30345" style="display: none;"> [장치 용어]제동 블렌딩 제어장치(Brake Blending Control Unit)</span> 카드 교체 후 시험                           K3-1-U2600-T-524</p>
+<p>● 아래 항목의 시험을 실시한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>제동장치시험</p>
+<p>단독제동 시험</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

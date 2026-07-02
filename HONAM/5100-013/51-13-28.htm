@@ -1,0 +1,110 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>51-13-28 : ATESS Clock 고장검지</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "3.0_48";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-013 동력차 기타 고장(OF) - 1/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>51-13-28 : ATESS Clock 고장검지</h1>
+<p>7.48 51-13-28 : ATESS Clock 고장검지</p>
+<p>7.48.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC53]</p>
+<p>● K3-1-U2200-T-025 &#160;&#160;열차 무선통신</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2500-T-400 &#160;&#160;속도계 및 속도연산장치</p>
+<p>● K3-1-U2600-T-407 &#160;&#160;속도연산장치</p>
+<p>7.48.2 회로도</p>
+<p>7.48.3 블록 다이어그램</p>
+<p>7.48.4 고장코드 출력 논리식</p>
+<p>51-13-28 = 1, if SB_KEY_ON * CLOCK_DEFAULT * T1 = 1</p>
+<p>● SB_KEY_ON(1) : SB 투입 동력차</p>
+<p>● CLOCK_DEFAULT(1) : CLOCK 고장</p>
+<p>● T1 : 1초 지연</p>
+<p>CLOCK_DEFAULT = 1, if <a href="javascript:TextPopup(this)" id="HotSpot17769" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot17769', 'POPUP17769');
+//]]></script><span class="glosstext" id="POPUP17769" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span>(FAULT 5 = 1), WHEN [E_CIRCUIT + E_INC_HORLOGE 
+ = 1]</p>
+<p>● FAULT 5 : ATESS clock 고장검지 내부 변수</p>
+<p>● E_CIRCUIT : 전원 투입 시 캘린더 클락 결함 내부 변수</p>
+<p>● E_INC_HORLOGE : ECOS 시간과 캘린더 클락 시간 비교 내부 변수</p>
+<p>7.48.5 검지 원칙</p>
+<p>SB가 투입된 동력차에서 전원 투입 후 OS ECOS에 의해 전송된 시간과 날짜 데이터는 경계 밖에 있거나 ECOS 시간을 
+ 캘린더 클락 시간과 비교하여 캘린더 클락의 시간이 증가하지 않을 때 내부고장코드 FAULT 5의 변수가 1이 되어 통신으로 TDCS로 
+ 전송되고, TDCS는 고장코드 51-13-28을 기록한다.</p>
+<p>7.48.6 고장의 결과</p>
+<p>● 캘린더 클락을 읽을 때 마다 (초당 몇 차례) 이 결함이 검지된다.</p>
+<p>● 이것은 캘린더 클락 정보가 잘못되었다는 것을 나타낸다.</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.48.7 진단 </p>
+<p>● CJRU 카드 전면의 LED &quot;ON&quot; 상태를 점검한다.</p>
+<p>● MVA 소프트웨어로 ATESS 내부 결함 기록을 조사한다.</p>
+<p>● CJRU 카드 전면의 디스플레이 창에 &quot;DEF&quot;가 표시되는지 확인한다.</p>
+<p>● CJRU 카드 전면의 디스플레이 창에 &quot;D04&quot;가 표시되는지 확인한다.</p>
+<p>● CJRU 카드의 점검 및 교체</p>
+<p>● K7EN 카드의 점검 및 교체</p>
+<p>● K7EN 카세트의 장착상태 점검 및 교환</p>
+<p>☞ K3-1-U2500-T-400, K3-1-U2600-T-407</p>
+<p>7.48.8 고장수리 및 시험</p>
+<p>● MVA 소프트웨어로 ATESS 내부 결함 기록을 삭제한다.</p>
+<p>● 아래 항목의 시험을 실시한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>TSL</p>
+<p>운전자 경계장치</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

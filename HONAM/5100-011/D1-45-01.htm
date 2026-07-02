@@ -1,0 +1,128 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>D1-45-01 : 대차불안정 검지</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "1.0_19";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-011 동력차 주요 고장(MF)" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>D1-45-01 : 대차불안정 검지</h1>
+<p>7.19 D1-45-01 : 대차불안정 검지</p>
+<p>7.19.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC66]</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2500-T-621 &#160;&#160;동력 대차</p>
+<p>● K3-1-U2600-T-626 &#160;&#160;대차불안정 검지센서</p>
+<p>● K3-1-U2600-T-621 &#160;&#160;대차 교환</p>
+<p>7.19.2 회로도</p>
+<p>그림 32. 대차불안정 검지 신호 흐름도</p>
+<p>7.19.3 블록 다이어그램</p>
+<p>그림 33. 대차불안정 검지장치 블록 다이어그램</p>
+<p>그림 34. 정보 인터페이스</p>
+<p>7.19.4 고장코드 출력 논리식</p>
+<p>D1-45-01 = 1, if SPD_OV270 * (SAVED_BHx + (BHx * T5))</p>
+<p>● SPD_0V270 : 열차속도 270 초과상태</p>
+<p>● SAVED_BHx : x대차에서 보기헌팅 이미 검지되어 기록되어 있는 상태</p>
+<p>● BHx : x대차에 보기헌팅 검지</p>
+<p>● T5 : 5초 지연</p>
+<p>* 보기 헌팅 AI값이 46, 000Hz 미만 혹은 54,000Hz 초과상태인 경우 해당 대차 BH &#160;&#160;&#160;가 
+ SET됨.</p>
+<p>7.19.5 검지 원칙</p>
+<p>CCU는 동력대차에 취부된 가속도 센서 <a href="javascript:TextPopup(this)" id="HotSpot19997" class="glossterm">SE-IB-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot19997', 'POPUP19997');
+//]]></script><span class="glosstext" id="POPUP19997" style="display: none;"> [대차]Sensor For Bogie Instability 01</span>, SE-IB-02의 Analog 신호를 각 각 연산하여, 270Km/h 
+ 이상의 속도 조건에서 센서1 과 센서2의 가속도 값이 + 또는 - 방향으로 0.8G 이상으로 1.5초 이상 지속되는 경우, 또는 
+ 통신을 통하여 후부동력차 <a href="javascript:TextPopup(this)" id="HotSpot28995" class="glossterm">CCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot28995', 'POPUP28995');
+//]]></script><span class="glosstext" id="POPUP28995" style="display: none;"> [장치 용어]TDCS 중앙장치(Central Control Unit)</span>, 객차 VCU로 부터 BOGIE HUNTING 신호가 인가되면 대차불안정으로 검지하여 열차상태 
+ 모니터에 "대차불안정" 표시등을 현시하고, 해당 고장코드를 저장한다.</p>
+<p>참고로, CCU는 열차 속도가 270km/h 미만으로 검지되면, 상기의 표시등 현시 및 메시지 현시를 중단한다.</p>
+<p>7.19.6 고장의 결과</p>
+<p>● 동력차에 해당 고장이 발생 시 D1-45-01 코드가 저장된다.</p>
+<p>● &quot;대차불안정&quot; 메시지 현시 - DU2</p>
+<p>● 대차불안정 램프 점등 - DU1</p>
+<p>● 270km/h 이상 주행시, 270km/h 이하 속도 주행요구 메시지 현시</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.19.7 진단 </p>
+<p>● 면밀한 대차검사 (플랩누설, 파손) &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2500-T-621</p>
+<p>● 차축검사 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2600-T-620</p>
+<p>● 불안정 검지장치 이상 유무 확인 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2500-T-626</p>
+<p><a href="javascript:TextPopup(this)" id="HotSpot15836" class="glossterm">SE-IB-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot15836', 'POPUP15836');
+//]]></script><span class="glosstext" id="POPUP15836" style="display: none;"> [대차]Sensor For Bogie Instability 01</span> 또는 SE-IB-02와 <a href="javascript:TextPopup(this)" id="HotSpot41024" class="glossterm">VCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot41024', 'POPUP41024');
+//]]></script><span class="glosstext" id="POPUP41024" style="display: none;"> [장치 용어]TDCS 단말장치(Vehicle Control Unit)</span> 간의 신호 케이블 연결 상태 점검</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot14319" class="glossterm">TDCS</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot14319', 'POPUP14319');
+//]]></script><span class="glosstext" id="POPUP14319" style="display: none;"> [장치 용어]열차 진단 및 제어장치(Train Diagnostic and Contorl System)</span>(<a href="javascript:TextPopup(this)" id="HotSpot54078" class="glossterm">CCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot54078', 'POPUP54078');
+//]]></script><span class="glosstext" id="POPUP54078" style="display: none;"> [장치 용어]TDCS 중앙장치(Central Control Unit)</span>) 의 VAI 보드에서 LED의 초기상태를 확인한다.</p>
+<p>상부 &quot;PWR&quot; 녹색 LED가 점등된다.</p>
+<p>&quot;VME&quot; 녹색 LED가 점멸한다.</p>
+<p>&quot;S1&quot; 또는 &quot;S2&quot; 황색 LED가 점등 후 소등된다.</p>
+<p>● &quot;F1&quot;, &quot;F2&quot; 황색 LED가 점등 후 소등된다.</p>
+<p>● 준비된 고무망치로 대차불안정 검지센서를 톡톡 가격을 한다.</p>
+<p>● 고무망치로 타격 시험 시에 VAI 보드에 &quot;S1&quot; 또는 &quot;S2&quot; LED가 깜박거리는지 
+ 확인한다.</p>
+<p>● 타격 시험 시에 VAI 보드에 &quot;S1&quot; 또는 &quot;S2&quot; LED가 깜박거리면 정상이다.</p>
+<p>7.19.8 고장수리 및 시험</p>
+<p>● 대차불안정 검지시험 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

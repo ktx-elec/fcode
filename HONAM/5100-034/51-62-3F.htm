@@ -1,0 +1,100 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>51-62-3F : 방송장치 AV 제어기 고장</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "10.0_30";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-034 기타 고장(OF) - 2/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+<h1>51-62-3F : 방송장치 AV 제어기 고장</h1>
+<p>7.30 51-62-3F : 방송장치 AV 제어기 고장</p>
+<p>7.30.1 참고 문서</p>
+<p>● K3-1-U2200-T-024 &#160;&#160;열차 방송장치</p>
+<p>● K3-1-U2200-T-027 &#160;&#160;객차 전기회로 [EC44-1]</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-406 &#160;&#160;방송/비디오, 인터콤, 알람장치</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>7.30.2 회로도</p>
+<p>7.30.3 블록 다이어그램</p>
+<p>그림 31. 방송장치 SysLink 개략도</p>
+<p>그림 32. 고장보고 절차</p>
+<p>7.30.4 고장코드 출력 논리식</p>
+<p>51-62-3F = 1, if PA_AVCONTROL_FT * T1 = 1</p>
+<p>● PA_AVCONTROL_FT(1) : AV 제어기 고장</p>
+<p>● T1 : 1초 지연</p>
+<p>7.30.5 검지 원칙</p>
+<p>● 방송 제어랙 내의 PA CPU는 상위 장치인 A/V제어기의 상태요구에 응답하도록 되어 있으며 일정시간(약 5초) 동안 
+ A/V제어기로부터 전송되는 신호가 없으면 A/V제어기 고장을 TDCS로 보고한다.</p>
+<p>7.30.6 고장의 결과</p>
+<p>● TDCS와 시간이 틀어짐.</p>
+<p>● 자동 안내 방송기능 불가</p>
+<p>● 시트 오디오 마이크 방송 불가</p>
+<p>● 객실 내 동영상 컨텐츠 음향 표출 불가</p>
+<p>● 차량속도 표출 불가</p>
+<p>● 발생 위치 : T1 ~ T8 (중련 편성시 T1 ~ T16)</p>
+<p>7.30.7 진단 </p>
+<p>● AV제어기의 전원 공급이 되는지 점검</p>
+<p>☞ K3-1-U2500-T-406 (필요시)</p>
+<p>7.30.8 고장수리 및 시험</p>
+<p>● 수리</p>
+<p>AV 제어기 교체</p>
+<p>● TDCS와 시간이 맞는지 확인</p>
+<p>● 자동 안내 방송기능 확인</p>
+<p>● 시트 오디오 마이크 방송 확인</p>
+<p>● 객실 내 동영상 컨텐츠 음향 표출 확인</p>
+<p>● 차량속도 표출 확인</p>
+<p>☞ K3-1-U2500-T-406 (필요시)</p>
+<p>● 수리 후 TDCS에 동일 고장기록 발생유무 확인</p>
+</body>
+</html>

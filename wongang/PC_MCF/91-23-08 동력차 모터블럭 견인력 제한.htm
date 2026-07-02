@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="2.0_31"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>91-23-08 : 동력차 모터블럭 견인력 제한</title>
+<meta name="rh-index-keywords" content="91-23-08"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+
+<p>1.30. 91-23-08 : 동력차 모터블럭 견인력 제한<br/>1.30.1. 참고 문서<br/>1) K14-1-U2200-T-011 동력차<br/>2) K14-1-U2200-T-012 동력차 저전압 전기회로 [EC30]<br/>3) K14-1-U2200-T-025 열차 무선통신<br/>4) K14-1-U2200-T-041 견인 및 전기제동<br/>5) K14-1-U2200-T-081 데이터 관리 및 전송<br/>6) K14-1-U2400-T-410 전기장치 전반검수<br/>7) K14-1-U2400-T-450 전반검수 시험<br/>8) K14-1-U2500-T-402 열차진단제어장치<br/>9) K14-1-U2600-T-522 차축교환<br/>1.30.2. 회로도</p>
+<p>1.30.3. 블록 다이어그램 <br/> <br/> </p>
+<p><br/>1.30.4. 블록 다이어그램 <br/> <br/> </p>
+<p> </p>
+<p>그림 43. 정보 인터페이스<br/>1.30.5. 고장코드 출력 논리식 <br/> <br/> </p>
+<p>91-23-08 = 1, if (MBx_MTR_OVH + MBx_OILPUMP_F1EA) * T2 = 1<br/>1) MBx_MTR_OVH(1) : 모터블럭x가 주변압기 과열에 의한 견인력 제한 MVB로 전송한 경우<br/>2) MBx_OILPUMP_F1EA(1) : 모터블럭x가 오일펌프 1대 고장에 의한 견인력 제한 MVB로 전송한 경우<br/>1) T2 : 2초 지연</p>
+<p>1.30.6. 고장코드 출력 논리식 <br/> <br/> </p>
+<p>TROTH_Powerlimit = TROTH_FT1 = TROTH_FT2<br/>1) TROTH_Powerlimit : 주변압기 과열 검지에 의한 견인력 제한에 대한 내부 변수<br/>2) TROT_FT1, TROT_FT2 : 제어기로 입력된 주변압기 온도 센서신호<br/>91-23-08 = 1, if (MBx_MTR_OVH + MBx_OILPUMP_F1EA) * T2 = 1<br/>1) MBx_MTR_OVH(1) : 모터블럭 그룹x가 주변압기 과열에 의한 견인력 제한 MVB로 전송한 경우<br/>2) MBx_OILPUMP_F1EA(1) : 모터블럭 그룹x가 오일펌프 1대 고장에 의한 견인력 제한 MVB로 전송한 경우<br/>3) T2 : 2초 지연<br/>1.30.7. 검지 원칙<br/>모터블럭은 주변압기 과열 감지 혹은 주변압기 오일펌프 1대 고장을 검지한 경우 해당 모터블럭의 견인력을 제한하고, 관련 정보를 MVB로 TDCS에 전송한다. TDCS는 이 정보를 이용하여 모터블럭 견인력 제한 고장을 검지하여 화면현시 및 저장한다.<br/>주변압기의 온도센서(120℃에서 접점동작)로부터 과온 접점 신호를 인가 받을 경우 주변압기 과열검지에 의하여 최대 전력을 75%로 제한한다.</p>
+<p>1.30.8. 고장의 결과 <br/> <br/> </p>
+<p>1) 동력차에 해당 고장이 발생 시 91-23-08 코드가 저장된다.<br/>2) &quot;동력차 모터블럭 견인력 제한&quot; 메시지 현시 - DU2<br/>3) &quot;MB-TT&quot; 램프점등 - DU1<br/>4) 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>1.30.9. 고장의 결과 <br/> <br/> </p>
+<p>본 사항은 고장으로 처리하지 않고 주변압기 과열 검지에 의해 모터블록은 최대 전력 제한을 수행</p>
+<p>1.30.10. 진단 <br/> <br/> </p>
+<p>1) R-THMT-21/22가 여자되었는지 확인한다.<br/>2) RR-OT-01/02가 소자되었는지 확인한다.<br/>1) 모니터링 프로그램 TD Viewer를 이용하여 Trace Data 점검 KII-1-U3100-T-025<br/>가) 주변압기 과온고장<br/>나) 주변압기 오일펌프 1 &amp; 2 고장<br/>3) 고장코드 D1-23-03, 51-23-04, 51-23-05 이 존재할 가능성이 있으니 연계하여 점검한다.</p>
+<p>1.30.11. 진단 <br/> <br/> </p>
+<p>주변압기 점검, 주변압기 온도 센서 점검</p>
+<p>1.30.12. 고장수리 및 시험<br/>1) 고장부품을 교체한다. K14-1-U2600-T-522<br/>2) 견인 시험 K14-1-U2400-T-450<br/>1) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

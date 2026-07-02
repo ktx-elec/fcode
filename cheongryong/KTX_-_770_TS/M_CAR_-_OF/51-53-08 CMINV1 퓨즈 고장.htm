@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../../gate-check.js" data-root="../../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content="../.."/>
+	<meta name="gCommonRootRelPath" content="../.."/>
+  <meta name="gTopicId" content="1.8.0_170"/>
+  <script type="text/javascript" src="../../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../../template/single_page/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>51-53-08: CMINV1 퓨즈 고장</title>
+<meta name="rh-index-keywords" content="51-53-08"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX - 770 TS">
+        <span>KTX - 770 TS</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+<p>1.93. 51-53-08: CMINV1 퓨즈 고장<br/>1.93.1. 회로도</p>
+<p>1.93.2. 블록 다이아그램</p>
+<p>1.93.3. 고장검지 로직<br/>51-53-08=1 if(fFUSE_OPEN == 1) PI_FUSE = 1<br/>1) fFUSE_OPEN : CMINV1 퓨즈 고장 입력 신호<br/>2) PI_FUSE : CMINV1 퓨즈 고장</p>
+<p>1.93.4. 검지원칙<br/>CMINV1 퓨즈 상태 접점 정보를 받아 퓨즈고장 유무를 검지한다. 퓨즈의 상태가 정상일 경우 평상시에 B접점 상태로 접점 신호는 LOW를 유지하고 퓨즈가 고장이 발생하면 접점이 OPEN 되어 접점 신호는 HIGH 레벨로 변경됨에 따라 퓨즈의 고장 상태를 검지하여 CMINV1의 동작을 정지하고 출력을 차단한다.</p>
+<p>1.93.5. 고장의 결과<br/>1) 해당 고장이 발생 시 51-53-08 코드가 저장된다.<br/>2) 해당 고장이 발생 시 CMINV1의 모든 동작 상태는 초기화 된다.<br/>3) 해당 고장은 중고장으로 고장 발생 시 재기동 하지 않는다.<br/>1.93.6. 고장수리 및 시험<br/>1) 고장 부품(퓨즈:1000GH-80SUL)을 교체한다.<br/>2) 1)번 사항 조치 후 동일 고장이 발생되면 CMINV1 내부의 고장으로 판단되는 부<br/> 품(파워모듈/도면번호:REG60002FX0)을 교체한다.<br/>3) 필요시 아래의 시험을 실시한다.<br/> - 제어 시퀀스 시험<br/>4) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

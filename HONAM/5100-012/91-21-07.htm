@@ -1,0 +1,129 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>91-21-07 : 보조 공기압축기 고장</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "2.0_25";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-012 동력차 주요 보완 고장(MCF)" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>91-21-07 : 보조 공기압축기 고장</h1>
+<p>7.25 91-21-07 : 보조 공기압축기 고장</p>
+<p>7.25.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC33]</p>
+<p>● K3-1-U2200-T-071 &#160;&#160;공압 설비</p>
+<p>● K3-1-U2200-T-072 &#160;&#160;편성 공압회로</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2500-T-520 &#160;&#160;제동장치 및 공압계통</p>
+<p>● K3-1-U2600-T-542 &#160;&#160;보조 공기압축기</p>
+<p>7.25.2 회로도</p>
+<p>7.25.3 블록 다이어그램</p>
+<p>그림 36. 정보 인터페이스</p>
+<p>7.25.4 고장코드 출력 논리식</p>
+<p>91-21-07 = 1, if (IC_RCOPT01 + IC_RCOPT02 + IC_RCOPT11 + IC_RCOPT12) 
+ * /IC_RRSE01 * /IC_PSRGCP03 * /IC_PSRGAUX01 * T5MIN = 1</p>
+<p>● IC_RCOPT01, IC_RCOPT02, IC_RCOPT11, IC_RCOPT12(1) : 팬터 상승 선택</p>
+<p>● IC_RRSE01(1) : 팬터상승 선택된 동력차 가선정상검지</p>
+<p>● IC_PSRGCP03(1) : 팬터상승 선택된 동력차 주공기 압력 8.2 Bar 이상</p>
+<p>● IC_PSRGAUX01(1) : 팬터상승 선택된 동력차 보조공기통 압력 7.4 Bar 이상</p>
+<p>● T5MIN : 5분 지연</p>
+<p>7.25.5 검지 원칙</p>
+<p>팬터 선택기의 위치가 "O" 이외의 위치에 있는 상태에서 팬터가 상승되어 가선정상검지 릴레이(<a href="javascript:TextPopup(this)" id="HotSpot49740" class="glossterm">RR-SE-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot49740', 'POPUP49740');
+//]]></script><span class="glosstext" id="POPUP49740" style="display: none;"> [보조블럭]Relay For Sensing Current Fault Repetition 01</span>)가 
+ 미 입력되고, 차량의 주공기 압력이 8.2 Bar 미만을 나타내는 압력스위치 정보(<a href="javascript:TextPopup(this)" id="HotSpot14139" class="glossterm">PS-RGCP-03</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot14139', 'POPUP14139');
+//]]></script><span class="glosstext" id="POPUP14139" style="display: none;"> [공압장치 BLOCK]Pressure Switch 3 For Main Compressor Control</span>)가 LOW로 입력되고, 
+ 팬터 상승될 동력차의 보조공기 압력통 압력이 7.4 Bar 미만을 나타내는 압력스위치(<a href="javascript:TextPopup(this)" id="HotSpot23936" class="glossterm">PS-RGAUX-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot23936', 'POPUP23936');
+//]]></script><span class="glosstext" id="POPUP23936" style="display: none;"> [공압장치 BLOCK]Pressure Switch For Auxiliary Compressor Control</span>)이 LOW로 입력되는 
+ 상태가 5분간 유지된 경우 CCU는 보조 공기압축기의 고장으로 간주하여 고장검지하여 현시 및 저장한다.</p>
+<p>7.25.6 고장의 결과</p>
+<p>● 동력차에 해당 고장이 발생 시 91-21-07 코드가 저장된다.</p>
+<p>● &quot;보조 공기압축기 고장&quot; 메시지 현시 - DU2</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.25.7 진단 </p>
+<p>● CB-CPAUX-01, CB-CPAUX-02 트립 및 관련 릴레이 동작 여부 점검</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot25070" class="glossterm">SW-PT-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot25070', 'POPUP25070');
+//]]></script><span class="glosstext" id="POPUP25070" style="display: none;"> [운전실 DESK]Switch For Pantograph Mode Select</span> 취급 후 5분 이상 가선검지가 되지 않을 경우</p>
+<p>보조 공기압축기 공기 필터 및 오일레벨 점검</p>
+<p>☞ K3-1-U2500-T-520</p>
+<p>보조 공기압축기 전동기 정류자 실, 카본브러쉬, 및 전선 단자함 점검</p>
+<p>☞ K3-1-U2500-T-520</p>
+<p>필요시, 전동기 교체</p>
+<p>☞ K3-1-U2600-T-542</p>
+<p>보조 공기압축기 압력스위치(<a href="javascript:TextPopup(this)" id="HotSpot46982" class="glossterm">PS-RGAUX-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot46982', 'POPUP46982');
+//]]></script><span class="glosstext" id="POPUP46982" style="display: none;"> [공압장치 BLOCK]Pressure Switch For Auxiliary Compressor Control</span>) 점검 및 조정</p>
+<p>■ 압축기 정지시 압력값 : 7Bar +0 ~ -0.3</p>
+<p>■ 압축기 기동시 압력값 : 6.2Bar 0 ~ +0.3</p>
+<p>☞ K3-1-U2500-T-520</p>
+<p>보조 공기압축기 안전밸브(VA-SY-AUX-01) 점검 및 교체</p>
+<p>■ 개방 압력 : 8.2 ~ 9.6Bar</p>
+<p>■ 분출량 점검 : 안전밸브 30초 동안 작동</p>
+<p>☞ K3-1-U2500-T-520</p>
+<p>7.25.8 고장수리 및 시험</p>
+<p>● 고장부품을 교체한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2600-T-542</p>
+<p>● 팬터 선택하여 기동 공압회로 점검 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2500-T-520</p>
+<p>● 다음 항목의 시험을 실시한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>팬터그래프</p>
+<p>제동장치 시험</p>
+<p>견인 시험</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

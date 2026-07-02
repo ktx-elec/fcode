@@ -1,0 +1,260 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>D1-23-07 : 주변압기 과온 고장(130℃)</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "1.0_18";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-011 동력차 주요 고장(MF)" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>D1-23-07 : 주변압기 과온 고장(130℃)</h1>
+<p>7.18 D1-23-07 : 주변압기 과온 고장(130℃)</p>
+<p>7.18.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC30]</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2300-T-300 &#160;&#160;배선</p>
+<p>● K3-1-U2300-T-302 &#160;&#160;연결 작업</p>
+<p>● K3-1-U2300-T-305 &#160;&#160;절연유</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-306 &#160;&#160;주변압기</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2600-T-306 &#160;&#160;주 변압기</p>
+<p>7.18.2 회로도</p>
+<p>7.18.3 블록 다이어그램</p>
+<table dir="ltr" style="table-layout: fixed; font-size: 13px; font-family: Arial, sans, sans-serif; 
+		 border-collapse: collapse; border: 1px solid #ccc;" cellspacing="0">
+	<colgroup>	<col width="100" />
+		<col width="100" />
+		<col width="100" />
+		<col width="100" />
+		<col width="100" />
+	</colgroup>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-top: 1px solid #353535; 
+			 border-right: 1px solid #353535; border-bottom: 1px solid #787878; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;" bgcolor="#D6D6D6">접점</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-top: 1px solid #353535; 
+			 border-right: 1px solid #353535; border-bottom: 1px solid #787878; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;" bgcolor="#D6D6D6">기능</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-top: 1px solid #353535; 
+			 border-right: 1px solid #353535; border-bottom: 1px solid #787878; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;" bgcolor="#D6D6D6">동작온도</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-top: 1px solid #353535; 
+			 border-right: 1px solid #353535; border-bottom: 1px solid #787878; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;" bgcolor="#D6D6D6">복귀온도</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-top: 1px solid #353535; 
+			 border-bottom: 1px solid #787878; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;" 
+			 bgcolor="#D6D6D6">허용공차</td>
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">NC</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">유량스위치신호 
+		 무시</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">13℃</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">2℃</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-bottom: 1px solid #353535; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">± 4℃/11℃</td>
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">NC</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">송풍</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">70℃</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">59℃</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-bottom: 1px solid #353535; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">± 4℃/11℃</td>
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">NO</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">알람</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">120℃</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">103℃</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-bottom: 1px solid #353535; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">± 4.5℃/17℃</td>
+	</tr>
+	<tr style="height: 21px;">
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">NO</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">트립</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">130℃</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-right: 1px solid #353535; 
+			 border-bottom: 1px solid #353535; text-align: center; padding-left: 0px; 
+			 padding-top: 0px; padding-right: 0px; padding-bottom: 0px;">113℃</td>
+		<td style="padding: 2px 3px 2px 3px; vertical-align: bottom; border-bottom: 1px solid #353535; 
+			 text-align: center; padding-left: 0px; padding-top: 0px; padding-right: 0px; 
+			 padding-bottom: 0px;">± 4.5℃/17℃</td>
+	</tr>
+</table>
+<p>표 2. 온도검지 진단용 센서 및 접점(온도별 제어 조건)</p>
+<p>그림 29. 제어회로 전원 공급 결선</p>
+<p>그림 30. 주변압기 과온 고장(130℃) 블록 다이어그램</p>
+<p>그림 31. 정보 인터페이스</p>
+<p>7.18.4 고장코드 출력 논리식</p>
+<p>D1-23-07 = 1, if ((MB1_MTROVH_F + MB2_MTROVH_F) * (IC_RMBIS01 + +C_RMBIS02) 
+ * /IC_AUXOK01) * T1 = 1</p>
+<p>● MB1_MTROVH_F(1) : 모터블럭1이 MVB로 전송한 주변압기 과온 고장</p>
+<p>● MB2_MTROVH_F(1) : 모터블럭2가 MVB로 전송한 주변압기 과온 고장</p>
+<p>● IC_RMBIS01(1) : 모터블럭1 차단</p>
+<p>● IC_RMBIS02(1) : 모터블럭2 차단</p>
+<p>● IC_AUXOK01(1) : 보조블럭 1군 및 2군 정상</p>
+<p>● T1 : 1초 지연</p>
+<p>7.18.5 검지 원칙</p>
+<p>● 동력차에 장착된 두 대의 모터블럭 중 1대 이상에서 주변압기 130도 과온 고장이 <a href="javascript:TextPopup(this)" id="HotSpot30849" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot30849', 'POPUP30849');
+//]]></script><span class="glosstext" id="POPUP30849" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> 통신을 통해 전송되고, 두 대의 
+ 모터블럭 중 1대 이상이 차단(<a href="javascript:TextPopup(this)" id="HotSpot21009" class="glossterm">R-MBIS-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot21009', 'POPUP21009');
+//]]></script><span class="glosstext" id="POPUP21009" style="display: none;"> [모터블럭]Relay For MB Isolation</span>, R-MBIS-02) 상태 및 보조블럭 차단(<a href="javascript:TextPopup(this)" id="HotSpot8160" class="glossterm">IC-AUXOK01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot8160', 'POPUP8160');
+//]]></script><span class="glosstext" id="POPUP8160" style="display: none;"> [CCU 입출력 신호]670VDC Converter 정상동작(AUXB Group1 및 Group2 정상 상태)</span> = 0)가 검지된 
+ 경우 CCU는 "주변압기 과온(130)" 을 검지한다.</p>
+<p>차량에서 주변압기의 온도센서(130℃에서 접점동작)로부터 과온 고장 신호를 MB CN1 커넥터(선번 : 1301D-1301E, 
+ 핀 No. : L1-L2)로 입력된다.</p>
+<p>CN1 커넥터로 입력된 과온 고장 신호는 제어기의 DIO1 보드로 입력된다.</p>
+<p>제어기에서는 DIO1 P3 커넥터(선번 : 1301D-1301E, 핀 No. 2-3)로 입력된 과온 고장 접점에서 신호가 
+ 인가될 경우 과온 고장이 검지된다.</p>
+<p>● 주변압기에서 과온(130℃)이 발생하면 주변압기 온도센서의 접점 신호가 모터블럭으로 전송되어 주변압기 과온 고장을 검지한다. 
+ 이 고장신호는 모터블럭과 <a href="javascript:TextPopup(this)" id="HotSpot15334" class="glossterm">CCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot15334', 'POPUP15334');
+//]]></script><span class="glosstext" id="POPUP15334" style="display: none;"> [장치 용어]TDCS 중앙장치(Central Control Unit)</span> 랙 간의 <a href="javascript:TextPopup(this)" id="HotSpot29749" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot29749', 'POPUP29749');
+//]]></script><span class="glosstext" id="POPUP29749" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> 통신을 통하여 TDCS로 전송되고, TDCS는 해당 고장코드를 저장한다.</p>
+<p>7.18.6 고장의 결과</p>
+<p>● 동력차에 해당 고장이 발생 시 D1-23-07 코드가 저장된다.</p>
+<p>● 모터블럭 1, 2와 보조블럭이 차단된다.</p>
+<p>● &quot;주변압기 과온고장&quot; 메시지 현시 - DU2</p>
+<p>● &quot;모터블럭 차단&quot; 현시 - DU1</p>
+<p>● &quot;견인력차단&quot;램프 점등 - DU1</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>MB에서는 중고장으로 처리하여 격리신호를 차량으로 전송</p>
+<p>● 고장 발생 시점에 대한 FAULT EVENT 및 FAULT TRACE DATA 기록</p>
+<p>● 컨버터 및 인버터 Gate 차단하고 주 메인 컨텍터 OPEN (<a href="javascript:TextPopup(this)" id="HotSpot38003" class="glossterm">K-MK-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot38003', 'POPUP38003');
+//]]></script><span class="glosstext" id="POPUP38003" style="display: none;"> [모터블럭]Main Contactor 1</span>, <a href="javascript:TextPopup(this)" id="HotSpot26717" class="glossterm">K-MK-02</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot26717', 'POPUP26717');
+//]]></script><span class="glosstext" id="POPUP26717" style="display: none;"> [모터블럭]Main Contactor 2</span>) 시킨다.</p>
+<p>● 모터블럭 제어기 하단 IFU(Interface Unit)상 FAULT LED(RED) 및 ISO LED(Yellow)가 
+ 점등된다.</p>
+<p>● 모터블럭 제어기 하단 IFU(Interface Unit)상 RUN LED(Green)가 소등된다.</p>
+<p>7.18.7 진단 </p>
+<p>● FAULT TRACE DATA를 검토하여 관련 신호등의 외부 요인이 없는지 파악한다.</p>
+<p>☞ 주전력변환장치 고장분석용 프로그램 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;KII-1-U3100-T-025</p>
+<p>● 주변압기의 비정상 온도는 변압기 내부의 실질적인 열에 의하여 일어난다.</p>
+<p>● 주변압기 유지보수 매뉴얼을 참고하여 냉각유 수준/오염도를 확인한다.</p>
+<p>☞ K3-1-U2500-T-306</p>
+<p>☞ 절연유 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2300-T-305</p>
+<p>● 주변압기 냉각유 순환상태 점검</p>
+<p>☞ K3-1-U2500-T-306</p>
+<p>● 주변압기의 온도센서(<a href="javascript:TextPopup(this)" id="HotSpot22957" class="glossterm">TT-MT-31</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot22957', 'POPUP22957');
+//]]></script><span class="glosstext" id="POPUP22957" style="display: none;"> [주변압기]MTF Thermostat 31</span> 및 <a href="javascript:TextPopup(this)" id="HotSpot24569" class="glossterm">TT-MT-32</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot24569', 'POPUP24569');
+//]]></script><span class="glosstext" id="POPUP24569" style="display: none;"> [주변압기]MTF Thermostat 32</span>)의 작동상태 및 배선 상태 점검</p>
+<p>● MB의 CN1 커넥터 점검(핀 No. : L1-L2)</p>
+<p>● DIO1 BOARD의 P3 커넥터 점검(핀 No. 2-3)</p>
+<p>● DIO1 BOARD 점검</p>
+<p>● ACON BOARD 점검</p>
+<p>● MASTER BOARD 점검</p>
+<p>7.18.8 고장수리 및 시험</p>
+<p>● 손상된 부품의 교체 및 수선</p>
+<p>진단 결과에 따라 필요시 해당 부분을 수정 보완 작업을 실시한 후 아래 순서에 의하여 확인 시험을 실시한다.</p>
+<p>모터블럭 제어 전원 인가 후 변압기 과온 고장 해제 확인(운전석 모니터)</p>
+<p>모터블럭 제어기 하단 IFU(Interface Unit)상 FAULT LED(RED) 및 ISO LED (Yellow)가 
+ 소등되는지 확인한다.</p>
+<p>모터블럭 제어기 하단 IFU(Interface Unit)상 RUN LED(Green)가 점등되는지 확인한다.</p>
+<p>● 아래 항목의 시험을 실시한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>주 변압기 냉각송품 및 오일펌프 모터</p>
+<p>주 변압기 송풍기</p>
+<p>견인 시험</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

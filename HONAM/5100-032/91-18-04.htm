@@ -1,0 +1,104 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>91-18-04 : 객실 화재감지</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "8.0_2";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-032 주요 보완 고장(MCF)" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>91-18-04 : 객실 화재감지</h1>
+<p>7.2 91-18-04 : 객실 화재감지</p>
+<p>7.2.1 참고 문서</p>
+<p>● K3-1-U2200-T-026 &#160;&#160;열차 화재감지</p>
+<p>● K3-1-U2200-T-027 &#160;&#160;객차 전기회로 [EC47, EC48]</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-406 &#160;&#160;방송/비디오, 인터콤, 알람장치</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● KII-1-U3100-T-033 &#160;화재감지기 진단 소프트웨어</p>
+<p>7.2.2 회로도</p>
+<p>7.2.3 블록 다이어그램</p>
+<p>그림 4. 정보 인터페이스</p>
+<p>7.2.4 고장코드 출력 논리식</p>
+<p>91-18-04 = 1, if TCAR_FDUx_FIRE_PROOM * T2 = 1</p>
+<p>● TCAR_FDUx_FIRE_PROOM(1) : 객실 화재감지기(<a href="javascript:TextPopup(this)" id="HotSpot25437" class="glossterm">FDU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot25437', 'POPUP25437');
+//]]></script><span class="glosstext" id="POPUP25437" style="display: none;"> [장치 용어]화재감지장치(Fire Detection Unit)</span>)가 RS-485 통신으로 객실 화재감지 상태를 전송한 
+ 상태</p>
+<p>● T2 : 2초 지연</p>
+<p>7.2.5 검지 원칙</p>
+<p>● 화재감지 장치(<a href="javascript:TextPopup(this)" id="HotSpot26998" class="glossterm">FDU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot26998', 'POPUP26998');
+//]]></script><span class="glosstext" id="POPUP26998" style="display: none;"> [장치 용어]화재감지장치(Fire Detection Unit)</span>)로부터 객실 화재감지 정보가 RS-485 통신으로 TDCS에 전송되고, TDCS는 고장코드 91-18-04를 
+ 저장한다.</p>
+<p>7.2.6 고장의 결과</p>
+<p>● 객차에 해당 고장이 발생 시 91-18-04 코드가 저장된다.</p>
+<p>● &quot;객실 화재감지&quot; 메시지 현시 - DU2</p>
+<p>● VCU로 화재발생 신호가 입력되고, 화재감지 표시등이 점등되며, 운전실에 Alarm 신호가 발생한다.</p>
+<p>● 발생 위치 : T1 ~ T8 (중련 편성시 T1 ~ T16)</p>
+<p>7.2.7 진단</p>
+<p>● CB-RCFI-01 이 트립 되었는지 확인한다.</p>
+<p>● 화재감지기(S1, S2, S3, S4)의 상태가 양호한지 점검한다.</p>
+<p>정상표시 : 약 9초 마다 점멸</p>
+<p>화재감지 표시 : 점등, 축적모드에서 &quot;ON/OFF&quot;</p>
+<p>● 필요시, 화재감지기 진단 소프트웨어를 이용하여 기록 정보를 점검한다.</p>
+<p>☞ KII-1-U3100-T-033</p>
+<p>● 객차 화재감지 시, 방송장치 기능 점검</p>
+<p>☞ K3-1-U2500-T-406</p>
+<p>7.2.8 고장수리 및 시험</p>
+<p>● 고장부품을 교체한다.</p>
+<p>● 시험 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</p>
+<p>● 수리 후 동일 고장기록 발생여부를 확인한다.</p>
+</body>
+</html>

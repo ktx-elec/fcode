@@ -1,0 +1,133 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>55-51-34 : (AUX1 Group1-AUX4 Group2) IGBT 고장 검지</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "4.0_65";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-014 동력차 기타 고장(OF) - 2/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>55-51-34 : (AUX1 Group1-AUX4 Group2) IGBT 고장 검지</h1>
+<p>7.65 55-51-34 : (AUX1 Group1-AUX4 Group2) IGBT 고장 검지</p>
+<p>7.65.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC28, EC29]</p>
+<p>● K3-1-U2200-T-042 &#160;&#160;동력차 동력 및 보조회로 [EC86, EC87]</p>
+<p>● K3-1-U2200-T-061 &#160;&#160;보조 전력</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2500-T-302 &#160;&#160;전력반도체소자</p>
+<p>● K3-1-U2600-T-383 &#160;&#160;보조 전력변환장치</p>
+<p>7.65.2 회로도</p>
+<p>그림 41. 보조블럭 1군 제어기</p>
+<p>그림 42. 보조블럭 2군 제어기</p>
+<p>7.65.3 블록 다이어그램</p>
+<p>그림 43. SENSOR Board Block Diagram</p>
+<p>그림 44. MON & <a href="javascript:TextPopup(this)" id="HotSpot5988" class="glossterm">TCN</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot5988', 'POPUP5988');
+//]]></script><span class="glosstext" id="POPUP5988" style="display: none;"> [장치 용어]Train Communication Network의 약어로 차량네트워크의 국제 표준으로 최근 많이 사용하는 차량 네트워크이다. TCN은 차량 내에 인터페이스 되는 제어기기 사이에 연결되는 MVB와 차량과 차량사이에 연결되는 WTB의 구성을 TCN라 정의한다.</span> Board Block Diagram</p>
+<p>7.65.4 고장코드 출력 논리식</p>
+<p>55-51-34 = 1, if GDUF * T1 = 1</p>
+<p>● GDUF(1) : <a href="javascript:TextPopup(this)" id="HotSpot45082" class="glossterm">AUX</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot45082', 'POPUP45082');
+//]]></script><span class="glosstext" id="POPUP45082" style="display: none;"> [장치 용어]보조블럭(Auxiliary Block)</span> IGBT 고장검지</p>
+<p>● T1 : 1초 지연</p>
+<p>GDUF = 1, if IGBT OF AUX1 Group 1 IS ABNORMAL or IDU FOR DRIVING IGBT 
+ IS ABNORMAL</p>
+<p>7.65.5 검지 원칙</p>
+<p>1) 고장 내용</p>
+<p>센서명 : Gate Driver Unit(GDU)의 고장 발생 및 IGBT 고장 발생</p>
+<p>LED 현시 : DOUT 보드의 GDF(게이트 고장 FAULT) LED ON 현시</p>
+<p>Gate Drive Fault는 IGBT소자 소손, Optic Cable 접속 상태 불량, IGBT에 흐르는 전류가 과전류 
+ 발생시 Drive내에서 DSP Board로 Fault신호를 전송하여 주회로 컨텍터 및 Gate Enable 신호를 &quot;OFF&quot; 
+ 시켜 보조전력변환장치를 기동정지 시킨다.</p>
+<p>2) 고장 검지시 제어 시퀀스 전송 경로</p>
+<p>상기 조건으로 1군 중고장시 제어기를 통해 <a href="javascript:TextPopup(this)" id="HotSpot39742" class="glossterm">TCN</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot39742', 'POPUP39742');
+//]]></script><span class="glosstext" id="POPUP39742" style="display: none;"> [장치 용어]Train Communication Network의 약어로 차량네트워크의 국제 표준으로 최근 많이 사용하는 차량 네트워크이다. TCN은 차량 내에 인터페이스 되는 제어기기 사이에 연결되는 MVB와 차량과 차량사이에 연결되는 WTB의 구성을 TCN라 정의한다.</span> NETWORK 차량 <a href="javascript:TextPopup(this)" id="HotSpot56550" class="glossterm">CCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot56550', 'POPUP56550');
+//]]></script><span class="glosstext" id="POPUP56550" style="display: none;"> [장치 용어]TDCS 중앙장치(Central Control Unit)</span>, <a href="javascript:TextPopup(this)" id="HotSpot31585" class="glossterm">DU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot31585', 'POPUP31585');
+//]]></script><span class="glosstext" id="POPUP31585" style="display: none;"> [장치 용어]TDCS 화면장치(Display Unit)</span> 고장 상태 네트워크 전송</p>
+<p>7.65.6 고장의 결과</p>
+<p>● 1회 경고장 자동 재기동, 3분 3회 차단 격리</p>
+<p>● MON <a href="javascript:TextPopup(this)" id="HotSpot40564" class="glossterm">TCN</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot40564', 'POPUP40564');
+//]]></script><span class="glosstext" id="POPUP40564" style="display: none;"> [장치 용어]Train Communication Network의 약어로 차량네트워크의 국제 표준으로 최근 많이 사용하는 차량 네트워크이다. TCN은 차량 내에 인터페이스 되는 제어기기 사이에 연결되는 MVB와 차량과 차량사이에 연결되는 WTB의 구성을 TCN라 정의한다.</span> 네트워크 <a href="javascript:TextPopup(this)" id="HotSpot35533" class="glossterm">TCN</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot35533', 'POPUP35533');
+//]]></script><span class="glosstext" id="POPUP35533" style="display: none;"> [장치 용어]Train Communication Network의 약어로 차량네트워크의 국제 표준으로 최근 많이 사용하는 차량 네트워크이다. TCN은 차량 내에 인터페이스 되는 제어기기 사이에 연결되는 MVB와 차량과 차량사이에 연결되는 WTB의 구성을 TCN라 정의한다.</span> NETWORK로 1회 경고장 및 중고장 전송</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.65.7 진단 </p>
+<p>● Test Monitoring Program으로 중고장 처리 격리 고장 기록을 조사한다.</p>
+<p>☞ 보조블럭 진단 시험기 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;KII-1-U3100-T-020</p>
+<p>● Gate Driver Unit 의 신호를 점검 한다.</p>
+<p>● IGBT Module의 소손여부를 육안 또는 테스터기로 확인한다.</p>
+<p>☞ K3-1-U2500-T-302</p>
+<p>● Gate Driver Unit에서 DSP 보드 광케이블로 가는 배선 상태를 점검한다.</p>
+<p>● 중고장 처리 SW-<a href="javascript:TextPopup(this)" id="HotSpot32864" class="glossterm">AUX</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot32864', 'POPUP32864');
+//]]></script><span class="glosstext" id="POPUP32864" style="display: none;"> [장치 용어]보조블럭(Auxiliary Block)</span>-01을 통하여 제어전원 RESET 한다.</p>
+<p>7.65.8 고장수리 및 시험</p>
+<p>● 하드웨어, 또는 제어기 문제시 고장수리 교체 후 제어전원 시험을 한다.</p>
+<p>● 제어전원 시험시에는 Test Mode로 시험을 진행한다.</p>
+<p>● ※ 고압 미 투입 여부 절대 확인</p>
+<p>● Test Mode 시 정상적인 시퀀스 여부를 확인한다.</p>
+<p>● Test Mode 시퀀스 시험 완료 후 고압투입 후 Normal Mode로 시험한다.</p>
+<p>● 장치 내 정상상태 여부 확인 후 차량 정적 및 동적 시험을 수행한다.</p>
+<p>● 적용 문서</p>
+<p>검사 및 시험기준서 - 보조전력변환장치 &#160;161511M01-11421000-P3100X001</p>
+<p>부품설명서 - 보조전력변환장치 제어기 161511M01-11421U00-E1350T008</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

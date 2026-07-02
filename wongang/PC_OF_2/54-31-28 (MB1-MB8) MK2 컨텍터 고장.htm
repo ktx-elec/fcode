@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="4.0_23"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>54-31-28 : (MB1-MB8) MK2 컨텍터 고장</title>
+</head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+1.6. 54-31-28 : (MB1-MB8) MK2 컨텍터 고장 <br/> <br/> <p></p>
+<p>1.6.1. 참고 문서<br/>1) K14-1-U2200-T-011 동력차<br/>2) K14-1-U2200-T-012 동력차 저전압 전기회로 [EC23 ~ EC26]<br/>3) K14-1-U2200-T-041 견인 및 전기제동<br/>4) K14-1-U2200-T-042 동력차 동력 및 보조회로 [EC85]<br/>5) K14-1-U2200-T-081 데이터 관리 및 전송<br/>6) K14-1-U2400-T-410 전기장치 전반검수<br/>7) K14-1-U2400-T-450 전반검수 시험<br/>8) K14-1-U2500-T-105 고압접촉기<br/>9) K14-1-U2500-T-402 열차진단제어장치<br/>10) K14-1-U2600-T-107 주전력변환장치<br/>11) 161511M01-11412000-E1350T001 <br/> 부품설명서 - 주전력변환장치 제어기(산천Ⅰ, Ⅱ)<br/>12) 161511M01-11412300-E5330X001<br/> 검사 및 시험기준서 – 주전력변환장치(산천Ⅰ, Ⅱ)<br/>1.6.2. 회로도</p>
+<p>1.6.3. 블록 다이어그램</p>
+<p>1.6.4. 고장코드 출력 논리식<br/>54-31-28 = 1 = 1, if MK2_FT * T1 = 1<br/>1) MK2_FT(1) : MK2 컨텍터 고장<br/>2) T1 : 1초 지연</p>
+<p>MK2_FT = 1, when MK2_FT = (MK2_C = 0) &amp; MK1_R = 1<br/>1) MK2_FT : 주컨텍터(K-MK-02) 고장에 대한 내부 변수<br/>2) MK2_C : 제어기로 입력된 주컨텍터(K-MK-02) 보조접점 신호<br/>3) MK1_R : 제어기로 입력된 주컨텍터 동작 지령 신호</p>
+<p>1.6.5. 검지 원칙<br/>주컨텍터(K-MK-02)의 CLOSE 접점을 지령과 비교하여 컨텍터 고장을 검지한다. 이 고장신호는 3분 2회 고장시 통신을 통하여 TDCS로 전송되고, TDCS는 고장코드 54-31-28을 저장한다.</p>
+<p>1.6.6. 고장의 결과<br/>MB에서는 경고장으로 처리하여 자동 재기동 실시<br/>1) 고장 발생 시점에 대한 FAULT EVENT 및 FAULT TRACE DATA 기록 후 3분 2회 고장시 TDCS로 전송<br/>2) 컨버터 및 인버터 Gate 차단하고 주 메인 컨텍터 OPEN(K-MK-01, K-MK-02)시킨다.<br/>3) MB에서는 자동 재기동을 실시<br/>4) 자동 재기동을 실시 후 3분내 3회 이상 고장 발생시 중고장으로 처리<br/>5) 중고장이 발생할 경우 모터블럭 제어기 하단 IFU(Interface Unit)상 FAULT LED(RED)가 점등된다.<br/>6) 모터블럭 제어기 하단 IFU(Interface Unit)상 RUN LED(Green)가 소등된다.<br/>7) 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)<br/>1.6.7. 진단<br/>1) K-MKR-01 점검(선번 : MK1RA, 단자 No. : A1)<br/>1) K-MK-02 점검(선번 : P72BX, 단자 No. : A1) 코일저항 측정 48.4Ω± 8% K14-1-U2500-T-105 <br/>2) 주전력변환장치 주접촉기 외관검사<br/>가) 아크슈트를 빼서 다음사항을 확인한다.<br/>(1) 잠금장치가 스토퍼에 올바르게 닿아 있는지 확인한다.<br/>(2) 브라이드에 다른 움직임이 있는지 확인한다.<br/>나) 아크슈트를 분리한다.<br/>다음 사항을 확인한다.<br/>(1) 큰 아크로 패인 자국(깊이)이 있는지 확인한다.<br/>(2) 커버 안쪽 면의 마찰 흔적이 있으면 접촉기를 교환한다.<br/>(3) 접촉부분의 용손, 균열, 바닥 혼 블레이드의 아크를 확인한다.<br/>흔적이 있으면, 아크슈트를 교환한다.<br/>주접촉편 마모측정-주접점부가 열린 상태에서 14 ~ 16.5mm GO, NO－GO 게이지를 이용하여 기준범위 안에 들어가는지 확인한다.16mm가 통과하면 접촉편을 교환<br/>다) 다음 현상이 있는지 살펴본다.<br/>(1) 절연부(애자) 및 플렌지(가장자리 옆구리)의 열화 흔적<br/>(2) 용손, 균열 또는 로울러의 분실<br/>(3) 스프링 및 스프링 고정장치(중앙 스터드 볼트 접시머리의 마모로 인한 구멍의 결함)의 변형 또는 균열(스프링 축의 어긋남)<br/>결함이 있으면 접촉기를 교환한다.<br/>라) 접촉편 홀더 레버 핀(축)들의 올바른 안전성 고정성(너트, 코터 핀, 스프링 핀 또는 원형 핀의 유무)을 확인한다.<br/>마) 접촉편에 아크 또는 발열 흔적이 있는지 확인한다.<br/>4) RELAY-P3 커넥터 점검(핀 No. : 3)<br/>5) RELAY BOARD 점검<br/>6) DIO2-P3 커넥터 점검(핀 No. : 4)<br/>7) DIO2 BOARD 점검<br/>8) ACON BOARD 점검<br/>9) MASTER BOARD 점검<br/>4) 모니터링 프로그램 TD Viewer를 이용하여 Trace Data 점검다음문서를 참조한다.주전력변환장치 고장분석용 프로그램 KII-1-U3100-T-025</p>
+<p>1.6.8. 고장수리 및 시험<br/>진단 결과에 따라 필요시 해당 부분을 수정 보완 작업을 실시한 후 아래 순서에 의하여 확인 시험을 실시한다.<br/>1) 모터블럭 제어 전원 인가 후 MK2 컨텍터 고장 해제 확인(운전석 모니터)<br/>2) 모터블럭 제어기 하단 IFU(Interface Unit)상 FAULT LED(RED)가 소등되는지 확인한다.<br/>3) 모터블럭 제어기 하단 IFU(Interface Unit)상 RUN LED(Green)가 점등되는지 확인한다. <br/>1) 단독 제동시험 및 견인 시험 K14-1-U2400-T-450 <br/>4) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

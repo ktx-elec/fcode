@@ -1,0 +1,179 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>D1-23-06 : 주변압기 Oil 펌프 2대 고장</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "1.0_17";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-011 동력차 주요 고장(MF)" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>D1-23-06 : 주변압기 Oil 펌프 2대 고장</h1>
+<p>7.17 D1-23-06 : 주변압기 Oil 펌프 2대 고장</p>
+<p>7.17.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC30]</p>
+<p>● K3-1-U2200-T-031 &#160;&#160;롤링 설비</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2300-T-300 &#160;&#160;배선</p>
+<p>● K3-1-U2300-T-302 &#160;&#160;연결 작업</p>
+<p>● K3-1-U2300-T-305 &#160;&#160;절연유1</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-306 &#160;&#160;주변압기</p>
+<p>● K3-1-U2400-T-362 &#160;&#160;냉각용 팬 전동기</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2600-T-306 &#160;&#160;주 변압기</p>
+<p>● K3-1-U2600-T-366 &#160;&#160;주변압기 오일펌프</p>
+<p>7.17.2 회로도</p>
+<p>7.17.3 블록 다이어그램</p>
+<p>그림 25. 차량 내 주변압기 냉각회로 전원공급 개요도</p>
+<p>그림 26. 주변압기 내부 냉각회로 전원 공급 결선 개요도</p>
+<p>그림 27. 주변압기 Oil 펌프 2대 고장 블록 다이어그램</p>
+<p>그림 28. 정보 인터페이스</p>
+<p>7.17.4 고장코드 출력 논리식</p>
+<p>D1-23-06 = 1, if ((MB1_OILPUMP1_F + MB2_OILPUMP1_F) * (MB1_OILPUMP2_F 
+ + MB2_OILPUMP2_F) * (IC_RMBIS01 + IC_RMBIS02) * /IC_AUXOK01) * T1 = 1</p>
+<p>● MB1_OILPUMP1_F(1) : 모터블럭1이 MVB로 전송한 오일펌프1 고장</p>
+<p>● MB2_OILPUMP1_F(1) : 모터블럭2가 MVB로 전송한 오일펌프1 고장</p>
+<p>● MB1_OILPUMP2_F(1) : 모터블럭1이 MVB로 전송한 오일펌프2 고장</p>
+<p>● MB2_OILPUMP2_F(1) : 모터블럭2가 MVB로 전송한 오일펌프2 고장</p>
+<p>● IC_RMBIS01(1) : 모터블럭1 차단</p>
+<p>● IC_RMBIS02(1) : 모터블럭2 차단</p>
+<p>● IC_AUXOK01(1) : 보조블럭 1군 및 2군 정상</p>
+<p>● T1 : 1초 지연</p>
+<p>7.17.5 검지 원칙</p>
+<p>동력차에 장착된 두 대의 모터블럭으로부터 오일펌프1 고장과 오일펌프2 고장이 <a href="javascript:TextPopup(this)" id="HotSpot36387" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot36387', 'POPUP36387');
+//]]></script><span class="glosstext" id="POPUP36387" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> 통신을 통해 전송되고 두 대의 모터블럭 
+ 중 1대 이상 고장(<a href="javascript:TextPopup(this)" id="HotSpot42998" class="glossterm">R-MBIS-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot42998', 'POPUP42998');
+//]]></script><span class="glosstext" id="POPUP42998" style="display: none;"> [모터블럭]Relay For MB Isolation</span>, R-MBIS-02) 상태 및 보조블럭 차단(<a href="javascript:TextPopup(this)" id="HotSpot27050" class="glossterm">IC-AUXOK01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot27050', 'POPUP27050');
+//]]></script><span class="glosstext" id="POPUP27050" style="display: none;"> [CCU 입출력 신호]670VDC Converter 정상동작(AUXB Group1 및 Group2 정상 상태)</span> = 0) 상태가 검지된 
+ 경우 CCU는 해당 동력차의 주변압기 오일펌프 2대 고장을 검지한다.</p>
+<p>7.17.6 고장의 결과</p>
+<p>● 동력차에 해당 고장이 발생 시 D1-23-06 코드가 저장된다.</p>
+<p>● 모터블럭 1, 2와 보조블럭이 차단된다.</p>
+<p>● &quot;주변압기 OIL펌프 2대 고장&quot; 메시지 현시 - DU2</p>
+<p>● 모터블럭 차단현시 - DU1</p>
+<p>● 견인력차단 램프점등 - DU1</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>MB에서는 오일펌프 1, 2 모두 고장일 경우 중고장으로 처리하여 격리신호를 차량으로 전송</p>
+<p>● 고장 발생 시점에 대한 FAULT EVENT 및 FAULT TRACE DATA 기록</p>
+<p>● 컨버터 및 인버터 Gate 차단하고 주 메인 컨텍터 OPEN(<a href="javascript:TextPopup(this)" id="HotSpot35747" class="glossterm">K-MK-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot35747', 'POPUP35747');
+//]]></script><span class="glosstext" id="POPUP35747" style="display: none;"> [모터블럭]Main Contactor 1</span>, <a href="javascript:TextPopup(this)" id="HotSpot40984" class="glossterm">K-MK-02</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot40984', 'POPUP40984');
+//]]></script><span class="glosstext" id="POPUP40984" style="display: none;"> [모터블럭]Main Contactor 2</span>) 시킨다.</p>
+<p>● 모터블럭 제어기 하단 IFU(Interface Unit)상 FAULT LED(RED) 및 ISO LED(Yellow)가 
+ 점등된다.</p>
+<p>● 모터블럭 제어기 하단 IFU(Interface Unit)상 RUN LED(Green)가 소등된다.</p>
+<p>7.17.7 진단 </p>
+<p>● 모터블럭에서 점검 사항</p>
+<p>FAULT TRACE DATA를 검토하여 관련 신호등의 외부 요인이 없는지 파악한다.</p>
+<p>☞ 주전력변환장치 고장분석용 프로그램 &#160;&#160;&#160;&#160;&#160;KII-1-U3100-T-025</p>
+<p>오일펌프1, 2 점검</p>
+<p>■ MB의 CN1 점검(핀 No. : M3, M4)</p>
+<p>■ DIO1 BOARD의 P3 커넥터 점검(핀 No. : 4, 5)</p>
+<p>■ ACON BOARD 점검 및 교체</p>
+<p>■ MASTER BOARD 점검 및 교체</p>
+<p>● 전기회로에서 점검 사항</p>
+<p><a href="javascript:TextPopup(this)" id="HotSpot35534" class="glossterm">RT-OI-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot35534', 'POPUP35534');
+//]]></script><span class="glosstext" id="POPUP35534" style="display: none;"> [보조블럭]Relay 1 For MTF Oil Pump Thermal Protection</span>, <a href="javascript:TextPopup(this)" id="HotSpot7268" class="glossterm">RT-OI-02</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot7268', 'POPUP7268');
+//]]></script><span class="glosstext" id="POPUP7268" style="display: none;"> [보조블럭]Relay 2 For MTF Oil Pump Thermal Protection</span> 접점의 동작 및 배선 상태를 점검한다.</p>
+<p><a href="javascript:TextPopup(this)" id="HotSpot18055" class="glossterm">TT-MT-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot18055', 'POPUP18055');
+//]]></script><span class="glosstext" id="POPUP18055" style="display: none;"> [주변압기]MTF Thermostat 01</span>, <a href="javascript:TextPopup(this)" id="HotSpot11606" class="glossterm">TT-MT-02</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot11606', 'POPUP11606');
+//]]></script><span class="glosstext" id="POPUP11606" style="display: none;"> [주변압기]MTF Thermostat 02</span> 접점의 동작 및 배선 상태를 점검한다.</p>
+<p><a href="javascript:TextPopup(this)" id="HotSpot49318" class="glossterm">R-OI-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot49318', 'POPUP49318');
+//]]></script><span class="glosstext" id="POPUP49318" style="display: none;"> [주변압기]Relay 01 For Oil Flow</span>, R-0I-02 접점의 동작 및 배선 상태를 점검한다.</p>
+<p>☞ 배선 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2300-T-300</p>
+<p>☞ 연결 작업 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2300-T-302</p>
+<p>RR-OI-01, RR-OI-02의 동작 상태를 점검한다.</p>
+<p>52KVA INVERTER 3, 52KVA INVERTER 4의 제어 전원측 <a href="javascript:TextPopup(this)" id="HotSpot34238" class="glossterm">CB-VTINV-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot34238', 'POPUP34238');
+//]]></script><span class="glosstext" id="POPUP34238" style="display: none;"> [운전실 배전반]Circuit Breaker For Comp. Inv. 5 Power Supply</span> 과 CB-VTINV-02의 
+ 트립 여부를 확인한다.</p>
+<p>보조블럭 내부의 52KVA INVERTER 3, 52KVA INVERTER 4의 입력 전원측 FU-AFU -03 과 FU-AFU-04의 
+ 상태를 확인한다.</p>
+<p>☞ K3-1-U2400-T-410</p>
+<p>52KVA INVERTER 3, 52KVA INVERTER 4에서 AC380V 출력여부 점검한다.</p>
+<p><a href="javascript:TextPopup(this)" id="HotSpot35878" class="glossterm">K-OI-12</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot35878', 'POPUP35878');
+//]]></script><span class="glosstext" id="POPUP35878" style="display: none;"> [보조블럭]Contactor 12 For MTF Oil Pump</span> 및 <a href="javascript:TextPopup(this)" id="HotSpot60355" class="glossterm">K-OI-22</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot60355', 'POPUP60355');
+//]]></script><span class="glosstext" id="POPUP60355" style="display: none;"> [보조블럭]Contactor 22 For MTF Oil Pump</span> 접촉기 투입여부를 확인한다.</p>
+<p>오일펌프 작동음 청취해 본다.</p>
+<p>☞ K3-1-U2600-T-306</p>
+<p>오일펌프 교환시</p>
+<p>☞ K3-1-U2600-T-366</p>
+<p>● 고장코드 51-23-04, 51-23-05 가 존재할 가능성이 있으니 연계하여 점검한다.</p>
+<p>7.17.8 고장수리 및 시험</p>
+<p>진단 결과에 따라 필요시 해당 부분을 수정 보완 작업을 실시한 후 아래 순서에 의하여 확인 시험을 실시한다.</p>
+<p>● 모터블럭 제어 전원 인가 후 변압기 오일펌프 두 대 이상검지 해제 확인</p>
+<p>(운전석 모니터)</p>
+<p>● 모터블럭 제어기 하단 IFU(Interface Unit)상 FAULT LED(RED) 및 ISO LED (Yellow)가 
+ 소등되는지 확인한다.</p>
+<p>● 모터블럭 제어기 하단 IFU(Interface Unit)상 RUN LED(Green)가 점등되는지 확인한다.</p>
+<p>● 아래 항목의 시험을 실시한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>주 변압기 냉각송품 및 오일펌프 모터</p>
+<p>주 변압기 송풍기</p>
+<p>견인 시험</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

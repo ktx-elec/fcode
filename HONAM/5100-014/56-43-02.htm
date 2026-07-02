@@ -1,0 +1,126 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>56-43-02 : 주공기 압축기 2 강제차단</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "4.0_74";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-014 동력차 기타 고장(OF) - 2/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>56-43-02 : 주공기 압축기 2 강제차단</h1>
+<p>7.73 56-43-02 : 주공기 압축기 2 강제차단</p>
+<p>7.73.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC33]</p>
+<p>● K3-1-U2200-T-072 &#160;&#160;편성 공압회로</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2500-T-520 &#160;&#160;제동장치 및 공압계통</p>
+<p>● K3-1-U2600-T-540 &#160;&#160;주공기압축기</p>
+<p>7.73.2 회로도</p>
+<p>그림 60. 차량 ↔ 에어건조기 ↔ 주공기압축기 1, 2 간 전기 결선도</p>
+<p>7.73.3 고장코드 출력 논리식</p>
+<p>56-43-02 = 1, if /<a href="javascript:TextPopup(this)" id="HotSpot12054" class="glossterm">IC-SWCPIS21</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot12054', 'POPUP12054');
+//]]></script><span class="glosstext" id="POPUP12054" style="display: none;"> [CCU 입출력 신호]No.2 주 공기압축기 수동 차단 아님.</span> * T3 = 1</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot38099" class="glossterm">IC-SWCPIS21</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot38099', 'POPUP38099');
+//]]></script><span class="glosstext" id="POPUP38099" style="display: none;"> [CCU 입출력 신호]No.2 주 공기압축기 수동 차단 아님.</span>(0) : 주공기압축기 2 강제차단</p>
+<p>● T3 : 3초 지연</p>
+<p>7.73.4 검지 원칙</p>
+<p>주공기압축기는 RP상태 및 열차 속도 조건에 따라 운행 중에 RP가 7± 0.3Bar ~ 9± 0.3Bar가 유지 하도록 
+ 압력센서 및 <a href="javascript:TextPopup(this)" id="HotSpot36196" class="glossterm">CCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot36196', 'POPUP36196');
+//]]></script><span class="glosstext" id="POPUP36196" style="display: none;"> [장치 용어]TDCS 중앙장치(Central Control Unit)</span> 제어 신호에 의해 주공기압축기를 FULL SPEED와 HALF SPEED로 동작시킨다. 열차 기동 초기에 
+ 주공기압축기 압력 스위치 PS-RGCP-01에서 RP압력이 7Bar 이하로 검지되면, R-CP-03이 여자되어 양쪽 동력차이하 
+ 4대 이하 주공기압축기가 RP가 9Bar 이상이 검지될 때까지 기동한다. 만약 차량 기동 시 RP가 7Bar ~ 7.8Bar 
+ 인 경우(<a href="javascript:TextPopup(this)" id="HotSpot32638" class="glossterm">IC-PSRGCP03</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot32638', 'POPUP32638');
+//]]></script><span class="glosstext" id="POPUP32638" style="display: none;"> [CCU 입출력 신호]RP 정상 상태</span> = 0) TDCS는 주공기압축기 FULL SPEED 기동명령(OC-RCP01, OC-RCP02)을 
+ 출력하여 차량의 RP가 9Bar 이상(IC- PSRGC03 = 1)일 때 까지 4대의 주공기압축기를 제어한다.</p>
+<p>주공기압축기 차단 스위치 SW-CPIS-01의 차단 위치가 "CP 2 OFF"이면 주공기압축기 1 수동차단 
+ 아님 입력신호(<a href="javascript:TextPopup(this)" id="HotSpot18212" class="glossterm">IC-SWCPIS21</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot18212', 'POPUP18212');
+//]]></script><span class="glosstext" id="POPUP18212" style="display: none;"> [CCU 입출력 신호]No.2 주 공기압축기 수동 차단 아님.</span>)가 3초 동안 LOW가 되면 TDCS는 해당 고장코드를 저장한다.</p>
+<p>7.73.5 고장의 결과</p>
+<p>● 동력차에 해당 고장이 발생 시 56-43-02 코드가 저장된다.</p>
+<p>● &quot;주공기압축기 2 강제차단&quot; 메시지 현시 - DU2</p>
+<p>● 주공기압축기 2번이 차단된다.</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.73.6 진단 </p>
+<p>● SW-CPIS-11 스위치 &quot;OFF&quot; 위치가 &quot;CP 2 OFF&quot;인지 확인한다.</p>
+<p>● CB-CPCO-02의 투입 상태 및 입력 전원 상태를 점검한다.</p>
+<p>● 주공기압축기 제어용 52KVA 인버터 2 고장 고장코드 55-53-02 발생 여부를 확인하고, 해당 고장코드설명서 참조</p>
+<p>● 주공기압축기 압력 스위치(<a href="javascript:TextPopup(this)" id="HotSpot39766" class="glossterm">PS-RGCP-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot39766', 'POPUP39766');
+//]]></script><span class="glosstext" id="POPUP39766" style="display: none;"> [공압장치 BLOCK]Pressure Switch 1 For Main Compressor Control</span>) 점검 및 조정</p>
+<p>● 주공기압축기 조절모드 압력 스위치(<a href="javascript:TextPopup(this)" id="HotSpot30165" class="glossterm">PS-RGCP-03</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot30165', 'POPUP30165');
+//]]></script><span class="glosstext" id="POPUP30165" style="display: none;"> [공압장치 BLOCK]Pressure Switch 3 For Main Compressor Control</span>) 점검 및 조정</p>
+<p>● 주공기압축기 안전밸브(VA-SY-CP-02) 점검 및 교체</p>
+<p>● 주공기압축기 점검 필요시, </p>
+<p>☞ K3-1-U2500-T-540</p>
+<p>● 주공기압축기 전원 공급 점검시, </p>
+<p>☞ 제습기 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2500-T-541 
+ (공기건조기 결선도 참고)</p>
+<p>7.73.7 고장수리 및 시험</p>
+<p>● 차단 스위치를 &quot;ON&quot; 위치로 복귀</p>
+<p>● 아래 항목의 시험을 실시한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>공기압축기 제어</p>
+<p>주공기압축기(필요시)</p>
+<p>제동장치시험</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

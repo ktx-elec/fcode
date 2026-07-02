@@ -1,0 +1,117 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>53-41-34 : (ECU1-ECU26) 전공변환밸브 구동전류 이상 검지</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "10.0_61";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-034 기타 고장(OF) - 2/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>53-41-34 : (ECU1-ECU26) 전공변환밸브 구동전류 이상 검지</h1>
+<p>7.61 53-41-34 : (ECU1-ECU26) 전공변환밸브 구동전류 이상 검지</p>
+<p>7.61.1 참고 문서</p>
+<p>● K3-1-U2200-T-027 &#160;&#160;객차 전기회로 [EC29 ~ EC37]</p>
+<p>● K3-1-U2200-T-051 &#160;&#160;기계 제동</p>
+<p>● K3-1-U2200-T-071 &#160;&#160;공압 설비</p>
+<p>● K3-1-U2400-T-420 &#160;&#160;공압장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2500-T-520 &#160;&#160;제동장치 및 공압계통</p>
+<p>● K3-1-U2600-T-528 &#160;&#160;제동제어 작동장치(제동 중계밸브 포함)</p>
+<p>7.61.2 회로도</p>
+<p>7.61.3 블록 다이어그램</p>
+<p>그림 59. 전공변환밸브 제어 개요도</p>
+<p>&#160;&#160;</p>
+<p>7.61.4 고장코드 출력 논리식</p>
+<p>53-41-34 = 1, if ECU_VUCUMVALVE_DRIVIGCURRENT_F * T1 = 1</p>
+<p>● ECU_VUCUMVALVE_DRIVIGCURRENT_F(1) : 전공변환 밸브 구동전류 이상 검지</p>
+<p>● T1 : 1초 지연</p>
+<p>ECU_VUCUMVALVE_DRIVIGCURRENT_F = 1, if <a href="javascript:TextPopup(this)" id="HotSpot28604" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot28604', 'POPUP28604');
+//]]></script><span class="glosstext" id="POPUP28604" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span>(ep_error =1), WHEN {(ep_current 
+ > 1000) * (ep_error_cnt > 20*1)}</p>
+<p>● ep_current : 제동밸브 전류 피드백 값</p>
+<p>7.61.5 검지 원칙</p>
+<p>(제동밸브 전류 피드백 값이 1A 이상) AND (1초 이상) 검지되면 고장으로 판단한다. 이 고장신호는 통신을 통하여 TDCS로 
+ 전송되고, TDCS는 고장코드 53-41-34를 저장한다.</p>
+<p>7.61.6 고장의 결과</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot16322" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot16322', 'POPUP16322');
+//]]></script><span class="glosstext" id="POPUP16322" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> Network Line(통신)으로 TDCS에 고장정보를 지속적으로 출력한다.</p>
+<p>● CPU Board 전면 LED 디스플레이 정보의 스위치 SW8(B), SW9(0)으로 돌리면 고장정보 &quot;1&quot; 
+ 현시</p>
+<p>☞ K3-1-U2500-T-520</p>
+<p>● 고장기록에 &quot;진공변환밸브 구동전류 이상 검지&quot; 현시</p>
+<p>● 해당대차 상용제동 기능상실, 비상제동은 정상 동작</p>
+<p>● 발생 위치 : T1 ~ T8 (중련 편성시 T1 ~ T16)</p>
+<p>7.61.7 진단</p>
+<p>● 전공변환밸브(MV-EPL) 점검</p>
+<p>☞ K3-1-U2600-T-528</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot34331" class="glossterm">ECU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot34331', 'POPUP34331');
+//]]></script><span class="glosstext" id="POPUP34331" style="display: none;"> [장치 용어]제동제어장치(Electric Control Unit)</span> CPU Board, IF2 Board 점검 및 교환</p>
+<p>☞ K3-1-U2600-T-528</p>
+<p>● 정상 상태 시, CPU Board 전면 LED 디스플레이 정보의 스위치 SW8(B), SW9(0)로 돌리면 고장정보 &quot;0&quot; 
+ 현시</p>
+<p>☞ K3-1-U2500-T-520</p>
+<p>● 필요시, 모니터링 프로그램을 이용하여 고장기록 및 상태 DATA 점검</p>
+<p>☞ KII-1-U3100-1-T-028</p>
+<p>7.61.8 고장수리 및 시험</p>
+<p>● 상용제동 체결 완해 3회 반복</p>
+<p>● 교체 후 시험 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2600-T-528</p>
+<p>● 아래 항목의 시험을 실시한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>제동장치시험</p>
+<p>단독제동 시험</p>
+<p>● 수리 후 동일 고장 발생여부를 확인한다.</p>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>51-13-24 : ATESS MVB 모듈 비정상 상태</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "3.0_44";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-013 동력차 기타 고장(OF) - 1/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>51-13-24 : ATESS MVB 모듈 비정상 상태</h1>
+<p>7.44 51-13-24 : ATESS <a href="javascript:TextPopup(this)" id="HotSpot45790" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot45790', 'POPUP45790');
+//]]></script><span class="glosstext" id="POPUP45790" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> 모듈 비정상 상태</p>
+<p>7.44.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC53]</p>
+<p>● K3-1-U2200-T-025 &#160;&#160;열차 무선통신</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2500-T-400 &#160;&#160;속도계 및 속도연산장치</p>
+<p>● K3-1-U2600-T-407 &#160;&#160;속도연산장치</p>
+<p>7.44.2 회로도</p>
+<p>7.44.3 블록 다이어그램</p>
+<p>7.44.4 고장코드 출력 논리식</p>
+<p>51-13-24 = 1, if SB_KEY_ON * MVB_DEFAULT * T1 = 1</p>
+<p>● SB_KEY_ON(1) : SB 투입 동력차</p>
+<p>● MVB_DEFAULT(1) : <a href="javascript:TextPopup(this)" id="HotSpot11115" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot11115', 'POPUP11115');
+//]]></script><span class="glosstext" id="POPUP11115" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> 모듈비정상</p>
+<p>● T1 : 1초 지연</p>
+<p>IF <a href="javascript:TextPopup(this)" id="HotSpot61325" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot61325', 'POPUP61325');
+//]]></script><span class="glosstext" id="POPUP61325" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span>(<a href="javascript:TextPopup(this)" id="HotSpot28616" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot28616', 'POPUP28616');
+//]]></script><span class="glosstext" id="POPUP28616" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> = 1), THEN MVB_DEFAULT = 1</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot23825" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot23825', 'POPUP23825');
+//]]></script><span class="glosstext" id="POPUP23825" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> : <a href="javascript:TextPopup(this)" id="HotSpot32070" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot32070', 'POPUP32070');
+//]]></script><span class="glosstext" id="POPUP32070" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> 링크 상태 내부 변수</p>
+<p>0 : TDCS의 HEART BEAT DATA 수신 없음</p>
+<p>1 : TDCS의 HEART BEAT DATA 수신 있음</p>
+<p>7.44.5 검지 원칙</p>
+<p>SB가 투입된 동력차에서 ATESS가 TDCS의 HEART BEAT DATA 수신에 이상이 있을 때 <a href="javascript:TextPopup(this)" id="HotSpot53848" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot53848', 'POPUP53848');
+//]]></script><span class="glosstext" id="POPUP53848" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> 변수가 1이 되어 
+ 통신으로 TDCS로 전송되고, TDCS는 고장코드 51-13-24를 기록한다.</p>
+<p>7.44.6 고장의 결과</p>
+<p>● TDCS와 통신이 단절 되어 있다.</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.44.7 진단 </p>
+<p>● ALEN 카드 전면의 LED &quot;ON&quot; 상태를 점검한다.</p>
+<p>● CJRU 카드, ELEN 카드 전면의 LED &quot;ON&quot; 상태를 점검한다.</p>
+<p>● MVA 소프트웨어로 ATESS 내부 결함 기록을 조사한다.</p>
+<p>● CJRU 카드 전면 상부에 위치한 2개의 DB9 커넥터의 배선 및 접촉 여부를 점검한다.</p>
+<p>● CJRU 카드의 점검 및 교체</p>
+<p>☞ K3-1-U2500-T-400, K3-1-U2600-T-407</p>
+<p>7.44.8 고장수리 및 시험</p>
+<p>● MVA 소프트웨어로 ATESS 내부 결함 기록을 삭제한다.</p>
+<p>● 아래 항목의 시험을 실시한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>TSL</p>
+<p>운전자 경계장치</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

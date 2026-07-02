@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="8.0_17"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>91-41-0E : 공기현수장치 고장</title>
+<meta name="rh-index-keywords" content="91-41-0E"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+<p>1.16. 91-41-0E : 공기현수장치 고장<br/>1.16.1. 참고 문서<br/>1) K14-1-U2200-T-027 객차 전기회로 [EC46]<br/>2) K14-1-U2200-T-071 공압 설비<br/>3) K14-1-U2400-T-410 전기장치 전반검수<br/>4) K14-1-U2400-T-450 전반검수 시험<br/>5) K14-1-U2500-T-402 열차진단제어장치<br/>6) K14-1-U2500-T-607 공압현수장치<br/>7) K14-1-U2600-T-531 공기 현수장치 교환</p>
+<p>1.16.2. 회로도 <br/> <br/> </p>
+<p><br/>1.16.3. 회로도 <br/> <br/> </p>
+<p><br/>1.16.4. 블록 다이어그램</p>
+<p>그림 33. 정보 인터페이스<br/>1.16.5. 고장코드 출력 논리식<br/>91-41-0E = 1, if SPD_OV270 * (IV_PSSUx) * T1 = 1<br/>1) SPD_0V270 : 열차속도 270 초과상태<br/>2) IV_PSSUx(1) : 해당 대차x 공기현수장치 (IV_PSSU01, IV_PSSU02) 고장 상태<br/>3) T1 : 1초 지연</p>
+<p>1.16.6. 검지 원칙<br/>열차 속도 270Km/h 초과 상태에서 VCU로 Air Suspension 01의 압력이 2Bar 이하 신호(IV-PSSU01 =1) 또는 Air Suspension 02의 압력이 2Bar 이하 신호(IV-PSSU02 =1)가 1초 이상 계속 인가되면 해당 고장코드 91-41-0E를 저장한다.</p>
+<p>1.16.7. 고장의 결과<br/>1) 객차에 해당 고장이 발생 시 91-41-0E 코드가 저장된다.<br/>2) &quot;공기 현수장치 고장&quot; 고장 메시지 현시 - DU2<br/>3) 발생 위치 : T1 ~ T8 (중련 편성시 T1 ~ T16)<br/>1.16.8. 진단 <br/>1) 고장난 현수장치의 압력 측정구 TP-PE-SU-01 또는 TP-PE-SU-02에 압력계를 연결하여 에어스프링의 압력을 점검한다.<br/>1) 에어스프링이 외관상 절단되거나 충격을 받은 흔적이 없는지 점검한다. K14-1-U2500-T-607<br/>2) 공압현수장치(연결부위, 호스, 밸브, 레벨링 밸브, 등)에 공기가 누설되는 곳은 없는지 점검한다. K14-1-U2500-T-607, K14-1-U2200-T-071<br/>2) 압력이 낮은 스프링의 압력스위치 PS-SU-01 또는 PS-SU-02의 작동상태 점검 및 배선 상태 점검한다.<br/>3) CB-SU-01의 투입 상태 및 입력 전압 상태 점검</p>
+<p>1.16.9. 고장수리 및 시험<br/>1) 에어스프링의 조정 K14-1-U2500-T-607<br/>2) 고장부품 교체 K14-1-U2600-T-531<br/>1) 수리완료 후 비누거품으로 누설부위가 없는지 확인한다.<br/>2) 수리 후 동일 고장 발생여부를 확인한다.</p>
+
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="4.0_39"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>54-31-38 : (MB1-MB8) 제어전원 고장</title>
+<meta name="rh-index-keywords" content="54-31-38"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+1.22. 54-31-38 : (MB1-MB8) 제어전원 고장<br/>1.22.1. 참고 문서<br/>1) K14-1-U2200-T-011 동력차<br/>2) K14-1-U2200-T-012 동력차 저전압 전기회로 [EC23 ~ EC26]<br/>3) K14-1-U2200-T-041 견인 및 전기제동<br/>4) K14-1-U2200-T-042 동력차 동력 및 보조회로 [EC85]<br/>5) K14-1-U2200-T-081 데이터 관리 및 전송<br/>6) K14-1-U2400-T-410 전기장치 전반검수<br/>7) K14-1-U2400-T-450 전반검수 시험<br/>8) K14-1-U2500-T-402 열차진단제어장치<br/>9) K14-1-U2600-T-107 주전력변환장치<br/>10) 161511M01-11412000-E1350T001 <br/> 부품설명서 - 주전력변환장치 제어기(산천Ⅰ, Ⅱ)<br/>11) 161511M01-11412300-E5330X001<br/> 검사 및 시험기준서 – 주전력변환장치(산천Ⅰ, Ⅱ)<br/>1) K14-111431-E1330-T-003 부품설명서-주전력변환장치제어기( )<br/>2) REDV205056 검사 및 시험절차서-주전력변환장치 제어기( )<br/>1.22.2. 회로도 <br/> <br/> <p></p>
+<p><br/>1.22.3. 회로도 <br/> <br/> </p>
+<p><br/>1.22.4. 블록 다이어그램 <br/> <br/> </p>
+<p><br/>1.22.5. 블록 다이어그램 <br/> <br/> </p>
+<p><br/>1.22.6. 고장코드 출력 논리식 <br/> <br/> </p>
+<p>54-31-38 = 1, if ConPS_FT * T1 = 1<br/>1) ConPS_FT(1) : 제어전원 고장<br/>2) T1 : 1초 지연</p>
+<p>ConPS_FT = 1, when CPS_FT = P5ALVD = P5A &lt; 4.75V <br/> = P15ALVD = P15A &lt; 13.5V <br/> = M15ALVD = M15A &gt; -13.5V<br/> = P24ALVD = P24A &lt; 22.8V<br/> = P24LVD = P24 &lt; 22.8V<br/> = M24LVD = M24 &gt; -22.8V<br/> = P15BLVD = P15B &lt; 13.5V<br/> = P15CLVD = P15C &lt; 13.5V<br/> = P15DLVD = P15D &lt; 13.5V<br/>1) CPS_FT : 제어전원 고장에 대한 내부 변수<br/>2) P5ALVD : 제어전원 저전압 고장(PS1의 5V)에 대한 내부 변수<br/>3) P5A : PS1의 5V 제어 전원<br/>4) P15ALVD : 제어전원 저전압 고장(PS1의 15V)에 대한 내부 변수<br/>5) P15A : PS1의 15V 제어 전원<br/>6) M15ALVD : 제어전원 저전압 고장(PS1의 -15V)에 대한 내부 변수<br/>7) M15A : PS1의 -15V 제어 전원<br/>8) P24ALVD : 제어전원 저전압 고장(PS1의 24V)에 대한 내부 변수<br/>9) P24A : PS1의 24V 제어 전원<br/>10) P24LVD : 제어전원 저전압 고장(PS2의 24V)에 대한 내부 변수<br/>11) P24 : PS2의 24V 제어 전원<br/>12) M24LVD : 제어전원 저전압 고장(PS2의 -24V)에 대한 내부 변수<br/>13) M24 : PS2의 24V 제어 전원<br/>14) P15BLVD : 제어전원 저전압 고장(PS2의 15V)에 대한 내부 변수<br/>15) P15B : PS2의 15V 제어 전원<br/>16) P15CLVD : 제어전원 저전압 고장(PS3의 15V)에 대한 내부 변수<br/>17) P15C : PS3의 15V 제어 전원<br/>18) P15DLVD : 제어전원 저전압 고장(PS3의 15V)에 대한 내부 변수<br/>19) P15D : PS3의 15V 제어 전원</p>
+<p>1.22.7. 고장코드 출력 논리식 <br/> <br/> </p>
+<p>CPS_FT = P5 LVD = P5 &lt; 4.75V<br/>= P15 LVD = P15 &lt; 13.5V<br/>= N15 LVD = N15 &gt; -13.5V<br/>= P24 LVD = P24 &lt; 22.8V<br/>= N24 LVD = N24 &gt; -22.8V<br/>= P72 LVD = P72 &lt; 50V</p>
+<p>1.22.8. 검지 원칙 <br/> <br/> </p>
+<p>제어전원 저전압 고장은 제어기 유니트에서 사용되는 전자부품의 동작 전압이 보장 되도록 설정한다.<br/>1) 제어기에 장착된 PS1(POWER SUPPLY 1)에서 P5A(5V, 설정치 4.75V), P15A(15V, 설정치 13.5V), M15A(-15A, 설정치 -13.5V), P24A(24V, 설정치 22.8V)를 모니터링하여 설정치 이하로 전압이 인가될 경우 저전압 고장을 검지한다.<br/>2) 제어기에 장착된 PS2(POWER SUPPLY 2)에서 P24(24V, 설정치 22.8V), M24(-24V, 설정치 -22.8V), P15B(15V, 설정치 13.5V)를 모니터링하여 설정치 이하로 전압이 인가될 경우 저전압 고장을 검지한다.<br/>3) MB에 장착된 PS3(POWER SUPPLY 3)에서 P15C(15V, 설정치 13.5V), P15D(15V, 설정치 13.5V)를 모니터링하여 설정치 이하로 전압이 인가될 경우 저전압 고장을 검지한다.<br/>4) 이 고장신호는 3분 2회 고장시 통신을 통하여 TDCS로 전송되고, TDCS는 고장코드 54-31-38을 저장한다.<br/>1.22.9. 검지 원칙 <br/> <br/> </p>
+<p>제어전원 저전압 고장은 제어기 유니트에서 사용되는 전자부품의 동작 전압이 보장되도록 설정한다.<br/>제어기에 장착된 SEN BOARD에서 P5(5V, 설정치 4.75V), P15(15V, 설정치 13.5V), N15(-15V, 설정치 -13.5V), P24(24V,설정치 22.8V), N24(-24V, 설정치 –22.8V), P72(72V, 설정치 48V)를 모니터링하여 설정치 이하로 전압이 인가될 경우 저전압 고장을 검지한다.</p>
+<p>1.22.10. 고장의 결과<br/>MB에서는 경고장으로 처리하여 자동 재기동 실시<br/>1) 고장 발생 시점에 대한 FAULT EVENT 및 FAULT TRACE DATA 기록 후 3분 2회 고장시 TDCS로 전송<br/>2) 컨버터 및 인버터 Gate 차단하고 주 메인 컨텍터 OPEN(K-MK-01, K-MK-02) 시킨다.<br/>3) MB에서는 자동 재기동을 실시<br/>4) 자동 재기동을 실시 후 3분내 3회 이상 고장 발생시 중고장으로 처리<br/>5) 중고장이 발생할 경우 모터블럭 제어기 하단 IFU(Interface Unit)상 FAULT LED(RED)가 점등된다.<br/>6) 모터블럭 제어기 하단 IFU(Interface Unit)상 RUN LED(Green)가 소등된다.<br/>7) 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>1.22.11. 진단 <br/> <br/> </p>
+<p>1) FAULT TRACE DATA를 검토하여 관련 전압 변동 등의 외부 요인이 없는지 파악한다. 다음문서를 참조한다.주전력변환장치 고장분석용 프로그램 KII-1-U3100-T-025<br/>1) PS1 점검<br/>2) PS2 점검<br/>3) PS3 점검<br/>4) ACON BOARD 점검<br/>5) MASTER BOARD 점검<br/>1.22.12. 진단 <br/> <br/> </p>
+<p>1) FAULT TRACE DATA를 검토하여 관련 전압 변동 등의 외부요인이 없는지 파악한다.<br/>2) PWR BOARD 점검<br/>3) SPW BOARD 점검<br/>4) SEM BOARD 점검<br/>5) IDSP 점검</p>
+<p>1.22.13. 고장수리 및 시험<br/>진단 결과에 따라 필요시 해당 부분을 수정 보완 작업을 실시한 후 아래 순서에 의하여 확인 시험을 실시한다.<br/>1) 모터블럭 제어 전원 인가 후 제어전원 고장 해제 확인(운전석 모니터)<br/>2) 모터블럭 제어기 하단 IFU(Interface Unit)상 FAULT LED(RED)가 소등되는지 확인한다.<br/>3) 모터블럭 제어기 하단 IFU(Interface Unit)상 RUN LED(Green)가 점등되는지 확인한다.<br/>1) 단독 제동시험 및 견인 시험 K14-1-U2400-T-450 <br/>4) 수리 후 동일고장 발생여부를 확인한다.<br/>
+
+
+</p><p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+</body></html>

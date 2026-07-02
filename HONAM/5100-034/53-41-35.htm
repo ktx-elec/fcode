@@ -1,0 +1,127 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>53-41-35 : (ECU1-ECU26) 블렌딩 제어불능 검지</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "10.0_62";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-034 기타 고장(OF) - 2/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>53-41-35 : (ECU1-ECU26) 블렌딩 제어불능 검지</h1>
+<p>7.62 53-41-35 : (ECU1-ECU26) 블렌딩 제어불능 검지</p>
+<p>7.62.1 참고 문서</p>
+<p>● K3-1-U2200-T-027 &#160;&#160;객차 전기회로 [EC29 ~ EC37]</p>
+<p>● K3-1-U2200-T-051 &#160;&#160;기계 제동</p>
+<p>● K3-1-U2200-T-071 &#160;&#160;공압 설비</p>
+<p>● K3-1-U2400-T-420 &#160;&#160;공압장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2500-T-520 &#160;&#160;제동장치 및 공압계통</p>
+<p>● K3-1-U2600-T-528 &#160;&#160;제동제어 작동장치(제동 중계밸브 포함)</p>
+<p>7.62.2 회로도</p>
+<p>7.62.3 블록 다이어그램</p>
+<p>그림 60. 블렌딩 제어 개요도</p>
+<p>&#160;</p>
+<p>7.62.4 고장코드 출력 논리식</p>
+<p>53-41-35 = 1, if ECU_DISABLE_BLENDING_F * T1 = 1</p>
+<p>● ECU_DISABLE_BLENDING_F(1) : 블렌딩 제어불능 검지</p>
+<p>● T1 : 1초 지연</p>
+<p>ECU_DISABLE_BLENDING_F = 1, if <a href="javascript:TextPopup(this)" id="HotSpot37413" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot37413', 'POPUP37413');
+//]]></script><span class="glosstext" id="POPUP37413" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> (dsb_error =1), WHEN {(dsb < 5%) 
+ * (dsb_ cnt > 20*1)} + {(dsb > 95%) * (dsb_cnt > 20*1)}</p>
+<p>● dsb : 감쇄지령 <a href="javascript:TextPopup(this)" id="HotSpot13843" class="glossterm">pwm</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot13843', 'POPUP13843');
+//]]></script><span class="glosstext" id="POPUP13843" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> 신호</p>
+<p>● dsb_cnt : 고장검지 카운터</p>
+<p>7.62.5 검지 원칙</p>
+<p>BBCU로부터 수신되는 감쇄지령 <a href="javascript:TextPopup(this)" id="HotSpot44076" class="glossterm">pwm</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot44076', 'POPUP44076');
+//]]></script><span class="glosstext" id="POPUP44076" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> 신호가 5% 이하 또는 95% 이상 수신 상태가 1초 이상 지속되면 고장으로 검지한다. 
+ 이 고장신호는 통신을 통하여 TDCS로 전송되고, TDCS는 고장코드 53-41-35를 저장한다.</p>
+<p>7.62.6 고장의 결과</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot58822" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot58822', 'POPUP58822');
+//]]></script><span class="glosstext" id="POPUP58822" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span> Network Line(통신)으로 TDCS에 고장정보를 지속적으로 출력한다.</p>
+<p>● CPU Board 전면 LED 디스플레이 정보의 스위치 SW8(C), SW9(0)로 돌리면 고장정보 &quot;1&quot; 
+ 현시 &#160;</p>
+<p>☞ K3-1-U2500-T-520</p>
+<p>● 고장기록에 "블렌딩 제어불능 검지"를 현시함. BBCU에서 제어하는 편성단위의 블렌딩 제어가 수행되지 
+ 않으며 <a href="javascript:TextPopup(this)" id="HotSpot31395" class="glossterm">ECU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot31395', 'POPUP31395');
+//]]></script><span class="glosstext" id="POPUP31395" style="display: none;"> [장치 용어]제동제어장치(Electric Control Unit)</span> 자체적인 제동프로파일을 수행한다.</p>
+<p>7.62.7 진단</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot18400" class="glossterm">ECU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot18400', 'POPUP18400');
+//]]></script><span class="glosstext" id="POPUP18400" style="display: none;"> [장치 용어]제동제어장치(Electric Control Unit)</span> IF2 Board 점검 및 교환</p>
+<p>☞ K3-1-U2600-T-528</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot37413" class="glossterm">BBCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot37413', 'POPUP37413');
+//]]></script><span class="glosstext" id="POPUP37413" style="display: none;"> [장치 용어]제동 블렌딩 제어장치(Brake Blending Control Unit)</span> <a href="javascript:TextPopup(this)" id="HotSpot13843" class="glossterm">PWM</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot13843', 'POPUP13843');
+//]]></script><span class="glosstext" id="POPUP13843" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> 출력 배선점검(DISC BRAKE REDUCING COM 1442F, 1442G, SH1442F 점검)</p>
+<p>● CPU Board 전면 LED 디스플레이 정보의 스위치 SW8(5), SW9(0)로 돌려서 <a href="javascript:TextPopup(this)" id="HotSpot44076" class="glossterm">PWM</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot44076', 'POPUP44076');
+//]]></script><span class="glosstext" id="POPUP44076" style="display: none;"> [장치 용어]제동레버 포지션을 검지하여 CCU로 출력하는 주파수 펄스폭 변환 신호</span> 입력값 확인</p>
+<p>● 정상 상태 시, CPU Board 전면 LED 디스플레이 정보의 스위치 SW8(C), SW9(0)로 돌리면 고장정보 &quot;0&quot; 
+ 현시</p>
+<p>☞ K3-1-U2500-T-520</p>
+<p>● 필요시, 모니터링 프로그램을 이용하여 고장기록 및 상태 DATA 점검</p>
+<p>☞ KII-1-U3100-1-T-028</p>
+<p>7.62.8 고장수리 및 시험</p>
+<p>● 교체 후 시험 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2600-T-528</p>
+<p>● 아래 항목의 시험을 실시한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>제동장치시험</p>
+<p>● 수리 후 동일 고장 발생여부를 확인한다.</p>
+</body>
+</html>

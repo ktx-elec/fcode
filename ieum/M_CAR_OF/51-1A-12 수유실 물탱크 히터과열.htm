@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="8.0_128"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/emu260/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>51-1A-12: 수유실 물탱크 히터과열</title>
+<meta name="rh-index-keywords" content="51-1A-12"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-이음 고장코드">
+        <span>KTX-이음 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+1.8. 51-1A-12: 수유실 물탱크 히터과열<br/>1.8.1. 회로도<p></p>
+<p><br/>1.8.2. 블록 다이아그램</p>
+<p>1.8.3. 고장검지 로직<br/>51-1A-12 = 1 IV_RSYWC01 * /CAR_COM_FLT * T3 = 1<br/>1) IV_RSYWC01(1) : 장애인화장실(수유실) 히터과온<br/>2) CAR_COM_FLT(1) : 해당 차량 통신 고장<br/>3) T3 : 3초 지연</p>
+<p>1.8.4. 검지원칙<br/>물탱크용 히터는 겨울철 물탱크의 동파방지를 위하여 설치되어 있으며, 온도조절기에 의하여, 탱크 내부가 8℃ ~ 10℃로 유지되도록 자동제어 한다. 수온 70℃ 이하 정상시의 제어 릴레이 R-SYWC-01 여자조건에서, 온도조절기 TT-WC-01이 수온 8℃에서 작동을 멈추어 해당접점이 &quot;ON&quot; 되고, 10℃에서 작동을 하여 해당접점이 &quot;OFF&quot; 되어, Heater Contactor K-WHWC-01를 투입하여 350W Heater 2개를 동작 시킨다. 안전 목적으로 온도조절기 고장 등으로 인하여 수온이 70℃ 이상으로 가열되는 경우에는 Safety Themostat TT-SYWC-01 동작에 의해 해당접점이 &quot;OFF&quot; 되어 제어 릴레이 R-SYWC-01의 전원 공급을 차단하여, Heater의 작동을 정지 시킨다. 일단 안전 회로가 작동하면, 단락회로가 구성되어 CB-SIWC-01이 트립 되므로, 고장 조치 후, 해당 CB를 복귀 시켜야 한다. 또한 안전 회로 작동 시, IV_RWC01의 신호가 HIGH에서 LOW로 바뀌게 된다. 이때 일반 화장실이 있는 각 차량의 VCU가 이 신호를 검지하면, TCMS는 해당 고장코드를 저장한다.</p>
+<p>1.8.5. 고장의 결과<br/>1) 구동차에 해당 고장이 발생 시 51-1A-12 코드가 저장된다.<br/>2) &quot;수유실 물탱크 히터과열&quot; 메시지 현시 - DU2<br/>3) 발생 위치 : T4</p>
+<p>1.8.6. 진단<br/>1) DU2 화면 고장현시 확인<br/>2) 물탱크 온도센서 계전기 R-SYWC-01 작동 여부 점검<br/>3) CB-SIWC-01의 작동 상태 및 입력 전압 점검<br/>4) 센서 작동 온도와 물의 온도가 일치 하는지 점검 다음문서를 참조한다.</p>
+<p>1.8.7. 고장수리 및 시험<br/>1) 고장부품 교체 <br/>2) 오물처리 장치 시험 <br/>3) 수리 후 동일 고장 발생여부를 확인한다.<br/>4) 부품에 이상이 없는 경우에는 과열 검지용 센서 온도 설정이 70℃ 로 되어 있는지 추가 확인한다.<br/>
+
+
+</p><p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+</body></html>

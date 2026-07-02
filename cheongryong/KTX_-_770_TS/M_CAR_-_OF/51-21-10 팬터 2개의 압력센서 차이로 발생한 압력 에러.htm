@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../../gate-check.js" data-root="../../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content="../.."/>
+	<meta name="gCommonRootRelPath" content="../.."/>
+  <meta name="gTopicId" content="1.8.0_132"/>
+  <script type="text/javascript" src="../../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../../template/single_page/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>51-21-10: 팬터 2개의 압력센서 차이로 발생한 압력 에러</title>
+<meta name="rh-index-keywords" content="51-21-10"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX - 770 TS">
+        <span>KTX - 770 TS</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+<p>1.62. 51-21-10: 팬터 2개의 압력센서 차이로 발생한 압력 에러<br/>1.62.1. 회로도</p>
+<p> </p>
+<p>1.62.2. 블록 다이아그램</p>
+<p>1.62.3. 고장검지 로직<br/>51-21-10 = 1 if /PTCU_COM_FLT * PRESS SENSOR FAIL * T2 = 1<br/>1) PTCU_COM_FLT(1) : PTCU 통신 고장<br/>2) PRESS SENSOR FAIL(1) : 팬터 2개의 압력센서 차이로 발생한 압력 에러<br/>3) T2 : 2초 지연</p>
+<p>1.62.4. 검지원칙<br/>2개의 압력센서의 검지압력 차이가 500ms 동안 400mBar 초과 할 때 &quot;l_d_pres&quot;의 값이 1인 경우</p>
+<p>1.62.5. 고장의 결과<br/>팬터그래프의 압력은 백업압력에 의해 자동으로 하강하지 않는다.</p>
+<p>1.62.6. 진단<br/>1) Mona의 메인 창에서 2개의 압력센서 검지압력 검사<br/>2) 압력센서 CA1, CA2의 커넥터 P6, Pin A1, A2, A3, A4의 31-32, 33-34의 케이블의 쉴드 확인<br/>3) P6의 핀들이 안으로 삽입되어 있는지 확인<br/>4) 상기와 같이 점검했는데도 정상으로 되지 않는다면 센서 교체<br/>5) 상기와 같이 점검했는데도 정상으로 되지 않는다면 EPCU 교체</p>
+<p>1.62.7. 고장수리 및 시험<br/>1) EPCU의 수리 후 재조립 시 팬터그래프와 캘리브레이션 진행<br/>2) 팬터그래프의 기본 기능 검사<br/>
+</p><p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+
+</body></html>

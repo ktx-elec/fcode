@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="2.0_39"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>95-53-03 : 52KVA 인버터 3 고장</title>
+<meta name="rh-index-keywords" content="95-53-03"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+1.38. 95-53-03 : 52KVA 인버터 3 고장<br/>1.38.1. 참고 문서<br/>1) K14-1-U2200-T-011 동력차<br/>2) K14-1-U2200-T-012 동력차 저전압 전기회로 [EC31]<br/>3) K14-1-U2200-T-041 견인 및 전기제동<br/>4) K14-1-U2200-T-061 보조 전력<br/>5) K14-1-U2200-T-081 데이터 관리 및 전송<br/>6) K14-1-U2400-T-410 전기장치 전반검수<br/>7) K14-1-U2400-T-450 전반검수 시험<br/>8) K14-1-U2500-T-102 저항기<br/>9) K14-1-U2500-T-105 고압 접촉기<br/>10) K14-1-U2500-T-402 열차진단제어장치<br/>11) K14-1-U2600-T-203 보조 전력변환장치<br/>1.38.2. 회로도<p></p>
+<p>1.38.3. 블록 다이어그램</p>
+<p> </p>
+<p>그림 56. 52KVA 인버터 3 고장 블록 다이어그램</p>
+<p><br/>그림 57. 정보 인터페이스<br/>1.38.4. 고장코드 출력 논리식<br/>95-53-03 = 1, if IC_RMJF03 * T1 = 1<br/>1) IC_RMJF03(1) : 52KVA 인버터 3 중고장<br/>2) T1 : 1초 지연</p>
+<p>1.38.5. 검지 원칙<br/>INVERTER 정상조건에서 670V 정상신호가 인가되면 기동 CONTACTOR ACHK 제어용 신호를 출력하고 이후, 초기 충전전압 정상이 검지되면, LINE CONTACTOR ALK 제어용 신호를 출력하고, 기동 CONTACTOR 제어용 신호를 &quot;OFF&quot; 시킨다. 단 기동 CONTACTOR 제어용 신호 출력 1초 후, 초기 충전전압이 620V 이상으로 검지되지 않으면, 기동회로 이상으로 검지하여 INVERTER 제어를 중지하고 기동 CONTACTOR 제어용 신호를 &quot;OFF&quot; 시킨다.<br/>아래의 항목의 고장 검지시는 GATING 제어를 중지하고 5초후, GATING 제어를 재기하며, 30초 이내에 고장이 발생하면 INVERTER 고장으로 검지하여 INVERTER를 차단시킨다.<br/>1) 입력 과전류 (140A± 5% 이상시 검지)<br/>2) 출력 과전류 (111A± 5% 이상시 검지)<br/>3) STACK 과열 (110℃± 10% 이상시 검지, 검지시 20초 이상 경과시 시스템 정지)<br/>4) 제어기 고장 검지시<br/>5) 기동회로 이상 검지시<br/>52KVA 인버터 3에 고장이 발생하면 52KVA 인버터의 OUTPUT SIGNAL 모듈에서 고장 신호가 출력되어 R-MJF-03 릴레이를 여자 시키고, CCU는 이 고장신호(IC_RMJF03)를 인지하여, 해당 고장코드를 저장한다.</p>
+<p>1.38.6. 고장의 결과<br/>1) 동력차에 해당 고장이 발생 시 95-53-03 코드가 저장된다.<br/>2) &quot;52KVA 인버터3 고장&quot; 메시지 현시 - DU2<br/>3) 연장급전<br/>4) 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)<br/>1.38.7. 진단<br/>1) MTF/AUX 냉각용 모터 1번이 정지되었는지 점검한다.<br/>2) 52KVA 인버터 제어 전압 CB-VTINV-02의 투입 상태 및 공급 전압을 점검한다.<br/>3) 보조블럭 내부의 제어 전압 CB-AINV-03의 투입 상태 및 공급 전압을 점검한다.<br/>4) R-MV-01 또는 R-MV-02 릴레이의 여자 상태 및 관련 보조접점의 &quot;ON&quot; 여부를 점검한다.<br/>1) 인버터 입력 고전압 퓨즈 FU-AFU-03의 융단 여부를 점검한다. K14-1-U2400-T-410<br/>2) K-ACHK-03 및 K-ALK-03 컨텍터의 작동 상태 및 소손 상태를 점검한다. K14-1-U2500-T-105<br/>3) Z-ACHR-03 저항의 소손 상태 및 저항 값을 Z-ACHR-01과 비교한다. K14-1-U2500-T-102<br/>5) MTF/AUX 냉각용 모터 1번 VF-MT-01, VF-AUX-01의 권선의 절연 상태를 점검한다.<br/>6) R-MJF-03 계전기 여자 되었는지 점검한다.</p>
+<p>1.38.8. 고장수리 및 시험<br/>1) 고장부품을 교체한다. K14-1-U2600-T-203<br/>2) 필요시, 다음 항목의 시험을 추가한다. K14-1-U2400-T-450<br/>가) 단독 제동 시험<br/>나) 견인 시험<br/>1) 수리 후 동일고장 발생여부를 확인한다.<br/>
+
+
+</p><p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

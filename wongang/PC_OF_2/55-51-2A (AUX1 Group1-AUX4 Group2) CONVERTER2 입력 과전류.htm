@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="4.0_89"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>55-51-2A : (AUX1 Group1-AUX4 Group2) CONVERTER2 입력 과전류</title>
+<meta name="rh-index-keywords" content="55-51-2A"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+1.64. 55-51-2A : (AUX1 Group1-AUX4 Group2) CONVERTER2 입력 과전류<br/>1.64.1. 참고 문서<br/>1) K14-1-U2200-T-011 동력차<br/>2) K14-1-U2200-T-012 동력차 저전압 전기회로 [EC28, EC29]<br/>3) K14-1-U2200-T-041 견인 및 전기제동<br/>4) K14-1-U2200-T-042 동력차 동력 및 보조회로 [EC85, EC86]<br/>5) K14-1-U2200-T-061 보조 전력<br/>6) K14-1-U2200-T-081 데이터 관리 및 전송<br/>7) K14-1-U2400-T-410 전기장치 전반검수<br/>8) K14-1-U2400-T-450 전반검수 시험<br/>9) K14-1-U2500-T-101 전력반도체소자<br/>10) K14-1-U2500-T-102 저항기<br/>11) K14-1-U2500-T-105 고압 접촉기<br/>12) K14-1-U2500-T-402 열차진단제어장치 <br/>13) K14-1-U2600-T-203 보조 전력변환장치<br/>1.64.2. 회로도<p></p>
+<p>그림 3. 보조블럭 1군 제어기</p>
+<p>그림 7. 보조블럭 2군 제어기<br/>1.64.3. 블록 다이어그램</p>
+<p><br/>그림 8. SENSOR Board Block Diagram</p>
+<p>그림 9. MON &amp; TCN Board Block Diagram</p>
+<p><br/>1.64.4. 고장코드 출력 논리식<br/>55-51-2A = 1, if ISOC2 * T1 = 1<br/>1) ISOC2(1) : AUX Converter 2 입력 과전류<br/>2) T1 : 1초 지연</p>
+<p>SOC2 = 1, if INPUT CURRENT OF AUX1 Group 1 Converter 2 &gt; 1848[A] <br/>1) INPUT CURRENT OF AUX1 Group 1 Converter 2: AUX1 Group 1 Converter 2의 입력 전류<br/>2) AUX1 Group 1 Converter 2 입력전류 : ACT2의 전류센서에서 SEN 보드로 검지<br/>1.64.5. 검지 원칙 <br/>1) 고장 내용<br/>가) 센서명 : 컨버터 STACK 1의 ACT2검지 센서<br/>나) LED 현시 : SENSOR 보드 ACOC2 LED 현시 <br/>다) 보조전력변환장치의 컨버터 2의 입력부에 입력되는 전류를 ACT Sensor에 의해 검지하고, 검지된 전류는 Sensor Board로 보내져 설정된 전류 값과 비교하여 설정된 값보다 높은 전류이면 주회로 컨텍터 및 Gate Enable 신호를 &quot;OFF&quot; 시켜 보조전력변환장치를 기동정지 시킨다.※ 입력 과전류 Set값 : 1848[A]± 5% (검지전압 : 6.1[V]± 5%)<br/>2) 고장 검지 시 제어 시퀀스 전송 경로상기 조건으로 1군 중고장시 제어기를 통해 TCN NETWORK 차량 CCU, DU 고장 상태 네트워크 전송</p>
+<p>1.64.6. 고장의 결과<br/>1) 1회 경고장 자동 재기동, 3분 3회 차단 격리 <br/>2) MON TCN 네트워크 TCN NETWORK로 1회 경고장 및 중고장 전송<br/>3) 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>1.64.7. 진단 <br/>1) Test Monitoring Program으로 중고장 처리 격리 고장 기록을 조사한다.다음문서를 참조한다.보조블럭 진단 시험기 KII-1-U3100-T-020<br/>1) 보조권선 입력단 상태를 점검한다. <br/>2) 퓨즈 : FU-AF-02 ☞ K14-1-U2400-T-410<br/>3) 충전 컨텍터 : K-CHK-01 ☞ K14-1-U2500-T-105<br/>4) 충전 저항 : Z-CHRE-01 ☞ K14-1-U2500-T-102<br/>5) 센서 ACT2<br/>가) 입력부하단 문제가 없으면 장치내 입력센서 ACT1, ACT2 상태를 점검한다.<br/>나) DSP 보드 및 SENSOR 보드상태를 점검한다.<br/>6) 중고장 처리 SW-AUX-01을 통하여 제어전원 RESET 한다.<br/>1.64.8. 고장수리 및 시험<br/>1) 하드웨어, 또는 제어기 문제시 고장수리 교체 후 제어전원 시험을 한다.<br/>2) 제어전원 시험시에는 Test Mode로 시험을 진행한다.※ 고압 미 투입 여부 절대 확인<br/>3) Test Mode 시 정상적인 시퀀스 여부를 확인한다.<br/>4) Test Mode 시퀀스시험 완료 후 고압투입 후 Normal Mode로 시험을 추진<br/>5) 장치내 정상상태 여부 확인 후 차량 정적 및 동적 시험을 수행한다.<br/>6) 적용 문서 <br/>가) 검사 및 시험기준서 - 보조전력변환장치<br/> 161511M01-11421000-P3100X001(산천Ⅰ, Ⅱ)<br/>나) 부품설명서 - 보조전력변환장치 제어기<br/> 161511M01-11421U00-E1350T008(산천Ⅰ, Ⅱ)<br/>다) 부품설명서 – 보조전력변환장치 제어기 K14-11144-E1330-T-004( )<br/>7) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

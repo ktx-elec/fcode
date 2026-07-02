@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="5.0_10"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>98-11-01 : VCU 통신고장</title>
+<meta name="rh-index-keywords" content="98-11-01"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+<p>1.10. 98-11-01 : VCU 통신고장<br/>1.10.1. 참고 문서<br/>1) K14-1-U2200-T-012 동력차 저전압 전기회로 [EC69]<br/>2) K14-1-U2200-T-025 열차 무선통신<br/>3) K14-1-U2400-T-410 전기장치 전반검수<br/>4) K14-1-U2400-T-450 전반검수 시험<br/>5) K14-1-U2500-T-402 열차진단제어장치<br/>1.10.2. 회로도</p>
+<p>1.10.3. 블록 다이어그램</p>
+<p>1.10.4. 고장코드 출력 논리식<br/>98-11-01 = 1, if VCUx_COMFLT * T2 = 1<br/>1) VCUx_COMFLT(1) : VCUx와 5초 이상 통신 비정상인 상태<br/>2) T2 : 2초 지연<br/>1.10.5. 검지 원칙<br/>차량과 차량 사이에는 WTB를 통하여 통신하고 있다. WTB는 하나의 마스터에 의해서 관리 되며, 나머지 모든 노드는 슬레이브 노드가 되며, 자신들이 임의적으로 전송 할 수 없다. 기본주기(Basic Period)가, 고정 25ms인 주기적 전송구간(Periodic Phase)과 산발적 전송구간(Sporadic Phase)으로 나누어 사용된다. 주기적 전송구간에서는 Process Data가 전송되며, 비주기적 전송구간에서는 Message Data 또는 Supervisory Data가 대역폭을 할당 받아 전송한다. 기본 주기의 동작은 마스터에 의해 결정되며, 각 슬레이브는 마스터의 폴링에 따라 브로드캐스팅에 응답하는 형태이다.<br/>1) CCU와 VCU간의 통신 이상시 고장 코드 발생통신 시 VCUx 장치로부터 통신 확인용 내부 신호가 일정시간(5초) 동안 변하지 않는 조건이 2초 동안 지속되면, 통신 이상으로 간주하여 해당 통신 고장 코드를 발생한다.</p>
+<p>1.10.6. 고장의 결과<br/>1) 해당 고장이 발생 시 98-11-01 코드가 저장된다.<br/>2) &quot;VCU 통신고장&quot; 현시 - DU2<br/>3) 고장이 발생한 VCU에 연결된 하부 장치의 상태를 알 수 없다.<br/>4) 발생 위치 : T1 ~ T8 (중련 편성시 T11 ~ T18)</p>
+<p>1.10.7. 진단 <br/>1) 해당 차량의 VCU 장치의 이상 유무를 점검한다. <br/>2) 해당 차량의 VCU 장치의 입력 전압을 점검한다.<br/>3) 해당 차량의 VCU 장치 PS72V 카드의 LED &quot;ON&quot; 상태를 점검한다.<br/>4) 해당 차량의 VCU 장치 VCPU2 카드의 RUN LED &quot;ON&quot; 상태를 점검한다.<br/>5) 해당 차량의 VCU 장치의 WTB 통신 연결 부위의 결합 상태를 점검한다.<br/>6) 해당 차량 VCU 장치의 VGW 카드 전면에 있는 WTB관련 LED &quot;ON&quot; 상태를 점검한다. <br/>가) PWR(점등), VME(고속 깜빡임), RUN(점등)<br/>나) WTB : LA 와 LB(고속 깜빡임), ST(점등), MF(SB 투입 동력차_고속 깜빡임, 기타 동력차_소등)<br/>가) MVB : LA 와 LB(고속 깜빡임), ST(점등), MF(고속 깜빡임) K14-1-U2500-T-402</p>
+<p><br/>① ST - WTB or MVB의 상태를 의미하며 정상적일 경우 점등되어 있다.<br/>② MF - WTB or MVB의 Master 상태를 의미하며 Master Mode로 세팅되었을 경우에만 고속으로 깜빡인다.<br/>③ LA, LB - WTB 또는 MVB의 상태를 나타내며 항상 혹은 번갈아 깜빡일 수 있다.</p>
+<p>7) 해당 차량 VCU 장치 인접 장치와의 WTB 통신 케이블 배선 상태를 점검한다. K14-1-U2500-T-402<br/>7) 필요시, MVB Tester를 이용하여 하부 장치와 MVB 통신의 상태를 점검한다. KII-1-U3100-T-208</p>
+<p>WTB 통신점검 방법TDCS의 차량과 차량간 WTB 통신에 이상이 발생했을 경우 아래 그림과 같이 PC1의 CCU1을 기준으로 T1 ~ PC2까지를 순차적으로 PC2로 호차변경 및 WTB 종단처리를 해가면서 통신파형을 오실로스코프로 확인하여 통신케이블 커넥터 작업상태, 케이블 접지상태, 케이블 뒤바뀜 등을 확인한다. 작업 순서는 아래와 같다.<br/>1) T1부터 PC2까지 CCU/VCU 전원을 OFF한다.<br/>2) T1의 VCPU2 전면 로터리를 PC2 차량으로 설정하고, VCU의 전원을 리셋한 후 VCU가 재기동 할 때까지 대기한다.<br/>3) 노트북을 T1 VGW에 연결하고 프로그램 다운로드 시와 같은 환경을 구성한다.<br/>4) 노트북에서 WTBHalSetEnd&lt;엔터&gt;를 수행하여 VGW카드 내에 설치되어 있는 WTB 종단 저항을 Close 한다.<br/>5) DU2 차량상태화면[아래 그림 참조]에서 PC1과 PC2간 통신이 상태를 확인하고, 필요 시 오실로 스코프로 통신파형을 확인한다. 아래 그림과 같은 유형으로 파형이 나오면 정상으로 판단한다.<br/>6) T1 VGW에서 WTBHalSetInt&lt;엔터&gt;를 수행하여 WTB 종단을 Open 하고, T2 차량에서 상기 1)부터 6)까지를 반복한다.</p>
+<p>그림 1. MVB 통신 점검방법 1</p>
+<p><br/>그림 1. WTB 통신점검 방법 2<br/>1.10.8. 고장수리 및 시험<br/>1) 고장부품을 교체한다. K14-1-U2500-T-402<br/>2) TDCS 장치 시험 K14-1-U2400-T-410<br/>3) 제동장치 시험 K14-1-U2400-T-450<br/>4) 수리 후 동일 고장 발생여부를 확인한다.<br/>
+
+
+
+</p><p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

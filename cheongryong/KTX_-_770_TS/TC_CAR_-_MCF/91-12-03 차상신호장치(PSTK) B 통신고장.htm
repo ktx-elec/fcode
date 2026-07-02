@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../../gate-check.js" data-root="../../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content="../.."/>
+	<meta name="gCommonRootRelPath" content="../.."/>
+  <meta name="gTopicId" content="1.2.0_2"/>
+  <script type="text/javascript" src="../../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../../template/single_page/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>91-12-03: 차상신호장치(PSTK) B 통신고장</title>
+<meta name="rh-index-keywords" content="91-12-03"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX - 770 TS">
+        <span>KTX - 770 TS</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+<p>1.2. 91-12-03: 차상신호장치(PSTK) B 통신고장<br/>1.2.1. 회로도</p>
+<p><br/>1.2.2. 블록 다이아그램</p>
+<p>1.2.3. 고장검지 로직<br/>91-12-03 = 1 if PSTK_B_COM_FLT * /CCU_COM_FLT * INIT_PSTK * IC_SWPSTK01 * T5 = 1<br/>1) PSTK_B_COM_FLT(1) ; PSTK B 통신고장<br/>2) CCU_COM_FLT(1) : CCU 통신 고장<br/>3) INIT_PSTK(1) : PSTK 초기화 완료<br/>4) IC_SWPSTK01(1) : 신호장치 차단아님<br/>5) T5 : 5초 지연<br/>1.2.4. 검지원칙<br/>1) 제어차에 해당 고장이 발생 시 나타나는 고장코드임. <br/>2) 현재 활성화된 운전실만 통신고장 검지함.<br/>3) 해당 신호장치의 전원공급이 정상이고 차단되지 않았으며 초기화가 완료된 상태 20초 이후부터 검지를 시작한다. 통신 시 PSTK B 장치로부터 통신 확인용 내부 신호가 일정시간(5초) 동안 변하지 않는 조건이 5초 동안 지속되면, 통신 이상으로 간주하여 해당 통신 고장 코드를 발생한다.</p>
+<p>1.2.5. 고장의 결과<br/>1) 해당 고장이 발생 시 91-12-03 코드가 저장된다.<br/>2) &quot;차상신호장치(PSTK) B 통신고장&quot; 현시 - DU2<br/>3) 발생 위치 : TC1, TC2 (중련 편성 시 TC1, TC2, TC3, TC4)</p>
+<p>1.2.6. 진단<br/>1) 해당 차량의 PSTK1 장치의 이상 유무를 점검한다. <br/>2) 해당 차량의 PSTK1 장치의 입력 전압을 점검한다.<br/>3) 해당 차량의 PSTK1 장치의 MVB 통신 연결 부위의 결합 상태를 점검한다.<br/>4) PCSAM 소프트웨어로 PSTK 내부 결함 기록을 조사한다.<br/>5) 운전실 DISPLAY UNIT2 와 PSTK1 사이, 그리고 PSTK1 과 PSTK2 사이의 통신 케이블 배선 상태를 점검한다. <br/>6) 해당 차량의 CCU 장치 PS72V 카드의 LED &quot;ON&quot; 상태를 점검한다.<br/>7) 해당 차량의 CCU 장치 VCPU2 카드의 RUN LED &quot;ON&quot; 상태를 점검한다.<br/>8) 해당 차량 CCU 장치의 VGW 카드 전면에 있는 MVB 관련 LED &quot;ON&quot; 상태를 점검한다.</p>
+<p>1.2.7. 고장수리 및 시험<br/>1) 고장부품을 교체한다 K22-2-U2600-HQ-T-401<br/>2) TCMS 장치 시험 <br/>3) ATS/ATP 시험 <br/>4) 수리 후 동일 고장 발생여부를 확인한다.<br/>
+
+
+</p><p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

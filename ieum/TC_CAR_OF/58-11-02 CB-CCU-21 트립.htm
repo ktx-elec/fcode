@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="3.0_444"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/emu260/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>58-11-02: CB-CCU-21 트립</title>
+<meta name="rh-index-keywords" content="58-11-02"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-이음 고장코드">
+        <span>KTX-이음 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+<p>1.446. 58-11-02: CB-CCU-21 트립<br/>1.446.1. 회로도</p>
+<p>1.446.2. 고장검지 로직<br/>58-11-02 = 1 if /IV_CBCCU21 * T2 = 1<br/>1) IV_CBCCU21(0) : CCU DO 출력 CB 절체<br/>2) T2 : 2초 지연</p>
+<p>1.446.3. 검지원칙<br/>열차 편성 내 CCU는 TC1, TC2에 설치되어 있으며 각각 CB-CCU-21을 가지고 있다.<br/>CB-CCU-21이 트립되면 IV-CBCCU21 신호가 “Low”가 된다.이때 CCU가 이 신호를 검지하면, TCMS는 해당 고장코드를 저장한다.</p>
+<p>1.446.4. 고장의 결과<br/>1) 해당 고장이 발생 시 58-11-02 코드가 저장된다.<br/>2) &quot;CB-CCU-21 트립&quot; 메시지 현시 - DU2<br/>3) 발생 위치 : TC1, TC2 (중련 편성 시 TC3, TC4)</p>
+<p>1.446.5. 진단<br/>1) DU2 화면 고장현시 확인<br/>2) CB-CCU-21 트립 여부 점검 <br/>1.446.6. 고장수리 및 시험<br/>1) 고장해당 차량의 CB-CCU-21복귀 후 상태 확인<br/>2) 재트립시 관련 회로의 배선 점검<br/>
+
+
+</p><p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+</body></html>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="8.0_127"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/emu260/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>51-1A-10: 장애인화장실 물탱크 물부족</title>
+<meta name="rh-index-keywords" content="51-1A-10"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-이음 고장코드">
+        <span>KTX-이음 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+1.6. 51-1A-10: 장애인화장실 물탱크 물부족<br/>1.6.1. 회로도<p></p>
+<p><br/>1.6.2. 블록 다이아그램<br/> <br/>입 력 부<br/>출 력 부<br/>FS-C<br/>Flush Switch-Commode(대변용 수세스위치)<br/>EV<br/>Ejector Valve(진공sol.)<br/>FS-U<br/>Flush Switch-Urinal(소변용 수세스위치)<br/>ACO<br/>Air Cutout Valve(급기차단sol.)<br/>BLS<br/>Bowl Sensor(변기고수위센서)<br/>FV<br/>Flush Valve(세정sol.)<br/>WLLS<br/>Water Leakage Level Sensor(누수센서)<br/>WPV<br/>Water Pressure Valve(가압sol.)<br/>SVS<br/>Suction Valve Sensor(흡입밸브센서)<br/>SV<br/>Suction Valve(흡입sol.)<br/>LWL<br/>Low Water Level sensor(저수위센서)<br/>WSV<br/>Water Supply Cutout Valve(급수차단sol.)<br/>APS<br/>Air Pressure Switch(공압스위치)<br/>IND-C<br/>Indicator-Commode(대변용 수세스위치표시등)<br/>WLS<br/>Wastes Level Sensor(80%, 만수위센서)<br/>IND-U<br/>Indicator-Urinal(소변용 수세스위치표시등)<br/>VSW<br/>Vacuum Switch(진공스위치)</p>
+<p>1.6.3. 고장검지 로직<br/>51-1A-10 = 1 if IV_WATERLOW * /CAR_COM_FLT * T3 = 1<br/>1) IV_WATERLOW(1) : 장애인화장실(수유실) 물탱크 물부족<br/>2) CAR_COM_FLT(1) : 해당 차량 통신 고장<br/>3) T3 : 3초 지연</p>
+<p>1.6.4. 검지원칙<br/>열차 편성 M1에 장애인 화장실 설치되어 있다.<br/>DC 100V 전원이 화장실 제어 판넬(TVCU)에 공급되면 100VDC/24VDC 컨버터를 통하여 DC 24V의 전원이 화장실 제어 전원으로 공급된다.<br/>장애인 화장실의 물탱크에 물이 부족하면 물탱크에 장착된 물탱크 저수위 감지 센서(SE-LWL-01)가 물부족을 60초간 검지하게 되면 TVCU 내부의 WT0001 접점을 &quot;ON&quot; 시켜서 IV_WT0001 에 HIGH 신호를 입력한다. 이때 장애인 화장실이 있는 T1의 VCU가 이 신호를 검지하면, TCMS는 해당 고장코드를 저장한다.</p>
+<p>1.6.5. 고장의 결과<br/>1) 구동차에 해당 고장이 발생 시 51-1A-0A 코드가 저장된다.<br/>2) &quot;장애인화장실 물탱크 물 부족&quot; 메시지 현시 - DU2<br/>3) 승무원 정보현시 장치로 해당 정보를 전송한다.<br/>4) 발생 위치 : M1</p>
+<p>1.6.6. 진단<br/>1) DU2 화면 고장현시 확인<br/>2) 물탱크 수위 센서 SE-LWL-01 접점 구동 여부 점검<br/>가) 배선 점검<br/>나) TVCU 내부 접점(WT0001)의 출력 확인<br/>3) 제어반의 고장 표시등 확인 및 수리절차의거 점검 <br/>가) 해당 구동차 화장실 제어 판넬(TVCU) 시스템 상태 표시등 &quot;급수 부족&quot; LED 점등 여부 확인<br/> <br/>1.6.7. 고장수리 및 시험<br/>1) 급수 및 고장부품 교체 <br/>2) 오물처리 장치 시험 <br/>3) 수리 후 동일 고장 발생여부를 확인한다.<br/>4) 장치에 이상이 없을시 물탱크에 물을 보충하고 제어기를 리셋 후 해당 고장이 재발생하지 않는지 확인한다.</p>
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+</body></html>

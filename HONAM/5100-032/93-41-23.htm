@@ -1,0 +1,135 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>93-41-23 : 위치 미확인 제동완해 불량</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "8.0_20";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-032 주요 보완 고장(MCF)" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>93-41-23 : 위치 미확인 제동완해 불량</h1>
+<p>7.20 93-41-23 : 위치 미확인 제동완해 불량</p>
+<p>7.20.1 참고 문서</p>
+<p>● K3-1-U2200-T-027 &#160;&#160;객차 전기회로 [EC29 ~ EC38]</p>
+<p>● K3-1-U2200-T-051 &#160;&#160;기계 제동</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-420 &#160;&#160;공압장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2600-T-528 &#160;&#160;제동 제어, 작동 장치(제동 중계밸브 포함)</p>
+<p>● KII-1-U3100-T-028  Monitoring program for <a href="javascript:TextPopup(this)" id="HotSpot51114" class="glossterm">ECU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot51114', 'POPUP51114');
+//]]></script><span class="glosstext" id="POPUP51114" style="display: none;"> [장치 용어]제동제어장치(Electric Control Unit)</span> & <a href="javascript:TextPopup(this)" id="HotSpot43410" class="glossterm">BBCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot43410', 'POPUP43410');
+//]]></script><span class="glosstext" id="POPUP43410" style="display: none;"> [장치 용어]제동 블렌딩 제어장치(Brake Blending Control Unit)</span></p>
+<p>7.20.2 회로도</p>
+<p>7.20.3 블록 다이어그램</p>
+<p>그림 36. 제동장치 제어 개요</p>
+<p>그림 37. 정보 인터페이스</p>
+<p>7.20.4 고장코드출력 논리식</p>
+<p>93-41-23 = 1, if ONE_OF_CCU_VCU_COMFLT * IC_CBBK20 * NO_BK_ST * /IC_BNR01 
+ * ALL_BKREL_NORMAL_TDCS * /IC_PBHDBK01 * T20 = 1</p>
+<p>● ONE_OF_CCU_VCU_COMFLT(1) : 1개 이상의 <a href="javascript:TextPopup(this)" id="HotSpot37667" class="glossterm">CCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot37667', 'POPUP37667');
+//]]></script><span class="glosstext" id="POPUP37667" style="display: none;"> [장치 용어]TDCS 중앙장치(Central Control Unit)</span> 혹은 VCU가 통신 고장상태 임.</p>
+<p>● IC_CBBK20(1) : 주제어 동력차 제동완해 불량 검지 회로용 전원공급 차단기 투입 상태</p>
+<p>● NO_BK_ST(1) : 차량에 제동제어간 혹은 신호장치 등에 의한 제동체결 상태 아님</p>
+<p>● IC_BNR01(1) : 주제어 동력차에서 임의 제동완해 불량 상태 현시용 신호</p>
+<p>● ALL_BKREL_NORMAL_TDCS(1) : 통신 정상인 <a href="javascript:TextPopup(this)" id="HotSpot23306" class="glossterm">CCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot23306', 'POPUP23306');
+//]]></script><span class="glosstext" id="POPUP23306" style="display: none;"> [장치 용어]TDCS 중앙장치(Central Control Unit)</span> 및 VCU에서 모두 제동이 정상적으로 완해된 상태</p>
+<p>● IC_PBHDBK01(1) : 편성내 임의 동력차 정차제동(HOLDING BRAKE) 버튼 취급상태</p>
+<p>● T20 : 20초 지연</p>
+<p>7.20.5 검지 원칙</p>
+<p>편성내 하나 이상의 <a href="javascript:TextPopup(this)" id="HotSpot37808" class="glossterm">CCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot37808', 'POPUP37808');
+//]]></script><span class="glosstext" id="POPUP37808" style="display: none;"> [장치 용어]TDCS 중앙장치(Central Control Unit)</span> 혹은 VCU가 통신 고장인 상태, SB가 투입된 주제어 동력차에서 임의 제동완해 불량 상태 확인용 
+ 회로 전원공급 정상, 주제어 동력차에서 제동 완해한 상태, 통신이 정상인 CCU와 VCU에서 제동완해 불량 상태가 없는 상태, 
+ 편성내 동력차에서 HOLDING BRAKE 버튼이 취급되지 않은 상태를 만족하는 상태에서 주제어 동력차로 입력되는 임의 대차 
+ 제동완해 불량 신호가 HIGH인 상태를 20초 이상 지속하는 경우 93-41-23 고장을 검지하여 화면현시 및 기록한다.</p>
+<p>7.20.6 고장의 결과</p>
+<p>● <a href="javascript:TextPopup(this)" id="HotSpot48730" class="glossterm">TDCS</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot48730', 'POPUP48730');
+//]]></script><span class="glosstext" id="POPUP48730" style="display: none;"> [장치 용어]열차 진단 및 제어장치(Train Diagnostic and Contorl System)</span> 통신 불량 상태인 호차에서 제동완해 불량이 발생 함.</p>
+<p>● 운전실 DU화면에 제동완해 불량 경고등 점등</p>
+<p>● 제동완해 불량 경고등 점등시 강제완해 버튼을 취급하여 제동완해 2 ~ 3회 동작</p>
+<p>● 강제완해 불능시 통신 불량상태인 <a href="javascript:TextPopup(this)" id="HotSpot30162" class="glossterm">CCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot30162', 'POPUP30162');
+//]]></script><span class="glosstext" id="POPUP30162" style="display: none;"> [장치 용어]TDCS 중앙장치(Central Control Unit)</span> 혹은 VCU와 연계된 대차 차단(BC COCK 또는 SR COCK 차단 요구)</p>
+<p>● 발생 위치 : 통신 불량인 <a href="javascript:TextPopup(this)" id="HotSpot41082" class="glossterm">CCU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot41082', 'POPUP41082');
+//]]></script><span class="glosstext" id="POPUP41082" style="display: none;"> [장치 용어]TDCS 중앙장치(Central Control Unit)</span> 혹은 VCU와 연계된 대차</p>
+<p>7.20.7 진단</p>
+<p>● 해당 객차 대차 제동판넬 공기누설 확인</p>
+<p>● 해당 객차 대차 BC압력센서 점검 및 교환</p>
+<p>☞ K3-1-U2500-T-520</p>
+<p>● 해당 객차 대차 전자제어장치(<a href="javascript:TextPopup(this)" id="HotSpot39399" class="glossterm">ECU</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot39399', 'POPUP39399');
+//]]></script><span class="glosstext" id="POPUP39399" style="display: none;"> [장치 용어]제동제어장치(Electric Control Unit)</span>) CPU Board, IF1 Board, IF2 Board 순차적으로 점검 및 교환</p>
+<p>☞ K3-1-U2600-T-528</p>
+<p>● 해당 객차 대차 전공변환밸브(MV-EPL) 제동 체결 및 완해상태 점검</p>
+<p>☞ K3-1-U2500-T-520</p>
+<p>● 해당 객차 대차 제동표시기(ID-BK-11, ID-BK-12, ID-BK-21, ID-BK-22) 점검 및 교환</p>
+<p>● 필요시, 모니터링 프로그램을 이용하여 고장기록 및 상태 DATA 점검</p>
+<p>☞ KII-1-U3100-1-T-028</p>
+<p>● 필요시, 해당 객차대차 전공변환밸브(MV-EPL)를 분해 점검한다. </p>
+<p>☞ K3-1-U2600-T-528</p>
+<p>7.20.8 고장수리 및 시험</p>
+<p>● 교체 후 시험 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2600-T-528</p>
+<p>● 아래 항목의 시험을 실시한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>활주방지시험</p>
+<p>제동장치시험</p>
+<p>견인 시험</p>
+<p>● 수리 후 동일 고장 발생여부를 확인한다.</p>
+</body>
+</html>

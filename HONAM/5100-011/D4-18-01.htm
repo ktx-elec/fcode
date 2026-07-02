@@ -1,0 +1,137 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>D4-18-01 : 모터블럭 열감지</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "1.0_23";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-011 동력차 주요 고장(MF)" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>D4-18-01 : 모터블럭 열감지</h1>
+<p>7.23 D4-18-01 : 모터블럭 열감지</p>
+<p>7.23.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;동력차 저전압 전기회로 [EC23]</p>
+<p>● K3-1-U2200-T-026 &#160;&#160;열차 화재감지</p>
+<p>● K3-1-U2200-T-041 &#160;&#160;견인 및 전기제동</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2600-T-300 &#160;&#160;주 전력변환장치</p>
+<p>7.23.2 회로도</p>
+<p>7.23.3 블록 다이어그램</p>
+<p>그림 42. 모터블럭 열감지</p>
+<p>그림 43. 정보 인터페이스</p>
+<p>7.23.4 고장코드 출력 논리식</p>
+<p>D4-18-01 = 1, if IC_RMRPS01 * IC_RMBHEATx * T1 = 1</p>
+<p>● IC_RMRPS01(1) : 주공기압 7.0 이상</p>
+<p>● IC_RMBHEATx(1) : 모터블럭 x 열감지, IC_RMBHEAT01, IC_RMBHEAT02</p>
+<p>● T1 : 1초 지연</p>
+<p>7.23.5 검지 원칙</p>
+<p>주공기압 정상(7Bar 이상, <a href="javascript:TextPopup(this)" id="HotSpot42560" class="glossterm">R-MRPS-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot42560', 'POPUP42560');
+//]]></script><span class="glosstext" id="POPUP42560" style="display: none;"> [운전실 배전반]Relay For Mr Pressure</span>)상태에서 모터블럭 열감지 정보 1초 이상 HIGH 인 경우</p>
+<p>● 주공기관(MR) 압력 > 7Bar± 0.2, <a href="javascript:TextPopup(this)" id="HotSpot28332" class="glossterm">PS-MA-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot28332', 'POPUP28332');
+//]]></script><span class="glosstext" id="POPUP28332" style="display: none;"> [객차 Under Frame]Fire Detection Main Duct Pressure Switch / [공압장치블럭]Pressure Switch For Main Reservior Pressure / [공압장치 BLOCK]Pressure Switch For Main Reservior Pressure</span> = 1이면 <a href="javascript:TextPopup(this)" id="HotSpot6277" class="glossterm">IC-RMRPS01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot6277', 'POPUP6277');
+//]]></script><span class="glosstext" id="POPUP6277" style="display: none;"> [CCU 입출력 신호]MR 7Bar 이상 검지</span> = 1이고 R-MRPS-01은 
+ 여자(ON)된다.</p>
+<p>● 열감지 압력 스위치 PS-MBHEAT-01의 보조접점이 2.8 Bar ± 0.15에서 &quot;ON&quot; 된다.</p>
+<p>● 이때, 모터블럭1, 2의 <a href="javascript:TextPopup(this)" id="HotSpot38080" class="glossterm">K-MBHEAT-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot38080', 'POPUP38080');
+//]]></script><span class="glosstext" id="POPUP38080" style="display: none;"> [모터블럭]Contactor For MB Heat Detection</span> 여자(ON)이 되고 IC-RMBHEAT-01 = 1이 된다.</p>
+<p>● 위의 조건이 만족되면, R-HEAT-01이 여자(ON)된다.</p>
+<p>7.23.6 고장의 결과</p>
+<p>● 동력차에 해당 고장이 발생 시 D5-18-01 코드가 저장된다.</p>
+<p>● &quot;모터블럭 열감지&quot; 메시지 현시 - DU2</p>
+<p>● 열감지 램프 점등 - DU1</p>
+<p>● 정상(비상)팬터 사용 시 반대편(현위치) 동력차 모터블럭인 경우 &quot;주회로 차단기 차단 램프&quot; 점등 -DU1 
+ 및 &quot;지붕라인 25KV&quot; 개방점등 - DU2</p>
+<p>● 정상(비상)팬터 사용 시 현 위치(반대편) 동력차 모터블럭인 경우 &quot;주회로 차단기 개방&quot; 램프 점등 
+ - DU1 및 &quot;지붕라인 25KV&quot; 개방 점등 - DU2</p>
+<p>● 모터블럭 차단현시 - DU1</p>
+<p>● 견인력 차단램프(MBTT) 점등 - DU1</p>
+<p>- 주공기압이 정상 상태에서 모터블럭 열감지 신호가 1초 이상 발생하면, <a href="javascript:TextPopup(this)" id="HotSpot30970" class="glossterm">R-HEAT-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot30970', 'POPUP30970');
+//]]></script><span class="glosstext" id="POPUP30970" style="display: none;"> [운전실 배전반]Relay For Heat Detection</span> 여자(ON)시 보조접점이 R-ISMCB-01을 
+ 여자(ON)시키고, R-HEAT-01의 보조접점과 R-ISMCB-01의 보조접점이 "OFF" 되어 MCB를 
+ 차단시킴. </p>
+<p>R-HEAT-01이 여자(ON) 되면서 보조접점에 의하여 R-ISHV-01이 여자(ON) 되어, ISW-HV-01 이 작동된다.</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.23.7 진단 </p>
+<p>● CCU에 고장코드 D4-18-01이 저장되어 있는지 점검한다.</p>
+<p>● 모터블럭에 화재의 징후(탄 냄새, 릴산 튜브의 공기누설)를 확인한다.</p>
+<p>● 접촉기, 콘덴서, 전선, 터미널 함, 고압 터미널 등과 같은 고압 장치 누전, 아크 흔적을 확인한다.</p>
+<p>● 블럭 내외부의 통로에서 릴산튜브 절손 여부 확인</p>
+<p>● 릴산튜브 연결부에서의 공기누설 여부 확인</p>
+<p>● 계전기 R-HEAT-01이 부정확하게 설치된 베이스, 금속 부스러기 등, 충격에 의하여 우연히 전원공급(bistable)여부 
+ 확인</p>
+<p>● 압력 스위치 <a href="javascript:TextPopup(this)" id="HotSpot28456" class="glossterm">PS-MBHEAT-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot28456', 'POPUP28456');
+//]]></script><span class="glosstext" id="POPUP28456" style="display: none;"> [모터블럭]Pressure Switch For MB Heat Detection</span>, PS-MBHEAT-02를 확인한다.</p>
+<p>7.23.8 고장수리 및 시험</p>
+<p>● 수리</p>
+<p>릴산 튜브</p>
+<p>전기 장치</p>
+<p>손상된 부품</p>
+<p>푸쉬버튼 PB-RSMCB-01을 취급하여 <a href="javascript:TextPopup(this)" id="HotSpot12368" class="glossterm">R-ISMCB-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot12368', 'POPUP12368');
+//]]></script><span class="glosstext" id="POPUP12368" style="display: none;"> [운전실 배전반]Relay For MCB Isolation</span>, <a href="javascript:TextPopup(this)" id="HotSpot35459" class="glossterm">R-ISHV-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot35459', 'POPUP35459');
+//]]></script><span class="glosstext" id="POPUP35459" style="display: none;"> [T8 객차 배전반]Relay For High Voltage Isolating</span>/02를 재 활성화 한다.</p>
+<p>● 동력차 열감지 시험 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2400-T-450</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>51-62-28 : 운전실 방송장치 Slave Sub Rx 고장</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "3.0_119";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-013 동력차 기타 고장(OF) - 1/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+<h1>51-62-28 : 운전실 방송장치 Slave Sub Rx 고장</h1>
+<p>7.119 51-62-28 : 운전실 방송장치 Slave Sub Rx 고장</p>
+<p>7.119.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;&#160;동력차 저전압 전기회로 [EC50]</p>
+<p>● K3-1-U2200-T-024 &#160;&#160;&#160;열차 방송장치</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2500-T-406 &#160;&#160;&#160;방송/비디오, 인터컴, 알람장치</p>
+<p>7.119.2 회로도</p>
+<p>7.119.3 블록 다이어그램</p>
+<p>7.119.4 고장코드 출력 논리식</p>
+<p>51-62-28 = 1, if PA_SLAVE_SUB_RX_FT * T1 = 1</p>
+<p>● PA_SLAVE_SUB_RX_FT(1) : 방송장치가 전송하는 Slave Sub Rx 고장</p>
+<p>● T1 : 1초 지연 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</p>
+<p>7.119.5 검지 원칙</p>
+<p>● PACR(방송제어랙)의 Slave 부분의 PA MSP2에서 출력되는 Sub Rx 상태 신호가 &quot;0&quot;이면 
+ PA CPU2 카드가 해당 상태신호를 검지하고 Slave Sub RX 고장 신호를 활성화한다.</p>
+<p>● Slave Sub Rx 신호가 불량인 것을 검지한 PA CPU2 카드는 TDCS측으로 해당 고장정보를 전송한다.</p>
+<p>7.119.6 고장의 결과</p>
+<p>● TDCS로 고장보고</p>
+<p>7.119.7 진단 </p>
+<p>● PA MSP2의 Slave Sub Rx 동축 라인 점검</p>
+<p>7.119.8 고장수리 및 시험</p>
+<p>● 수리</p>
+<p>PA MSP2 교체(보드 불량일 경우)</p>
+<p>● 통신 선로 점검</p>
+<p>동축 라인 점검</p>
+</body>
+</html>

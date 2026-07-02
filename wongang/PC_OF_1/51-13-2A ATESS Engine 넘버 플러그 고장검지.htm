@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="3.0_50"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>51-13-2A : ATESS Engine 넘버 플러그 고장검지</title>
+<meta name="rh-index-keywords" content="51-13-2A"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+<p>1.50. 51-13-2A : ATESS Engine 넘버 플러그 고장검지<br/>1.50.1. 참고 문서<br/>1) K14-1-U2200-T-011 동력차<br/>2) K14-1-U2200-T-012 동력차 저전압 전기회로 [EC53]<br/>3) K14-1-U2200-T-025 열차 무선통신<br/>4) K14-1-U2200-T-081 데이터 관리 및 전송<br/>5) K14-1-U2400-T-410 전기장치 전반검수<br/>6) K14-1-U2400-T-450 전반검수 시험<br/>7) K14-1-U2500-T-402 열차진단제어장치<br/>8) K14-1-U2500-T-404 속도계 및 속도연산장치<br/>9) K14-1-U2600-T-408 속도연산장치<br/>1.50.2. 회로도</p>
+<p>1.50.3. 블록 다이어그램</p>
+<p><br/>1.50.4. 고장코드 출력 논리식<br/>51-13-2A = 1, if SB_KEY_ON * ENGINNUMBER_FLAG_DEFAULT * T1 = 1<br/>1) SB_KEY_ON(1) : SB 투입 동력차<br/>2) ENGINNUMBER_FLAG_DEFAULT(1) : ENGIN NUMBER FLAG 고장<br/>3) T1 : 1초 지연</p>
+<p>ENGINNUMBER_FLAG_DEFAULT = 1, if MVB(FAULT 7 = 1), WHEN [(E_CONNECTUREUR + E_ABSENCE_EEPROM_CONNECTEUR + E_ACCESS_EEPROM_CONNECTEUR + E_INVAILD_DATA_EEPROM_CONNECTEUR)] = 1<br/>1) FAULT 7 : ATESS Engin 넘버 플러그 감시 내부 변수<br/>2) E_CONNECTUREUR : 엔진 플러그 코딩 관련 내부 변수<br/>3) E_ABSENCE_EEPROM_CONNECTEUR : EEPROM 플러그 코딩 부재 내부 변수<br/>4) E_ACCESS_EEPROM_CONNECTEUR : EEPROM 플러그 코딩 엑세스 내부 변수<br/>5) E_INVAILD_DATA_EEPROM_CONNECTEUR : EEPROM 플러그 코딩에서 읽기정보 무효 내부 변수</p>
+<p>1.50.5. 검지 원칙 <br/>SB가 투입된 동력차에서, 전원 공급 시 엔진 번호의 범위가 설정되어 있지 않거나 그 배열에서 번호는 0과 같거나, 엔진 차단기의 문제가 필터링 되었다. 또는 EEPROM 플러그 코딩이 없다. 또는 EEPROM 플러그 코딩에 접근 문제가 있다. 또는 EEPROM 플러그 코딩에서 읽기 정보가 무효 할 때 내부고장코드 FAULT 7의 변수가 1이 되어 통신으로 TDCS로 전송되고, TDCS는 고장코드 51-13-2A를 기록한다.</p>
+<p>1.50.6. 고장의 결과<br/>1) 작동하는 시작할 때, 엔진 번호를 읽는 동안 이 결함이 검지된다.<br/>2) 이것은 엔진 번호가 잘못되었다는 것을 나타낸다.<br/>3) 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)<br/>1.50.7. 진단 <br/>1) CJRU 카드 전면의 LED &quot;ON&quot; 상태를 점검한다.<br/>2) MVA 소프트웨어로 ATESS 내부 결함 기록을 조사한다.<br/>3) CJRU 카드 전면의 디스플레이 창에 &quot;DEF&quot;가 표시되는지 확인한다.<br/>4) CJRU 카드 전면의 디스플레이 창에 &quot;D07&quot;이 표시되는지 확인한다.<br/>1) CJRU 카드의 점검 및 교체 K14-1-U2500-T-400, K14-1-U2600-T-408</p>
+<p>1.50.8. 고장수리 및 시험<br/>1) MVA 소프트웨어로 ATESS 내부 결함 기록을 삭제한다.<br/>1) 아래 항목의 시험을 실시한다. K14-1-U2400-T-450<br/>가) TSL<br/>나) 운전자 경계장치<br/>2) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+
+</body></html>

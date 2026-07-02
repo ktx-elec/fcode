@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="3.0_84"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/WONGANG/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>51-21-11 : 팬터 전기적 변환장치 고장(팬터그래프(EPCU) 압력조정 고장)</title>
+<meta name="rh-index-keywords" content="51-21-11"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-원강 고장코드">
+        <span>KTX-원강 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+<p>1.84. 51-21-11 : 팬터 전기적 변환장치 고장(팬터그래프(EPCU) 압력조정 고장) <br/> <br/> </p>
+<p>1.84.1. 참고 문서<br/>1) K14-1-U2200-T-011 동력차<br/>2) K14-1-U2200-T-012 동력차 저전압 전기회로 [EC07]<br/>3) K14-1-U2200-T-041 견인 및 전기제동<br/>4) K14-1-U2200-T-071 공압 설비<br/>5) K14-1-U2200-T-081 데이터 관리 및 전송<br/>6) K14-1-U2400-T-410 전기장치 전반검수<br/>7) K14-1-U2400-T-450 전반검수 시험<br/>8) K14-1-U2500-T-402 열차진단제어장치<br/>9) K14-1-U2500-T-107 팬터그래프<br/>10) K14-1-U2600-T-104 팬터그래프<br/>11) KII-1-U3100-T-034 팬터그래프 유지보수 소프트웨어<br/>1.84.2. 회로도 <br/> <br/> </p>
+<p><br/>1.84.3. 회로도 <br/> <br/> </p>
+<p><br/>1.84.4. 블록 다이어그램</p>
+<p>1.84.5. 고장코드 출력 논리식<br/>51-21-11 = 1, if l_d_crc_comp_e2p * T2 = 1<br/>1) l_d_crc_comp_e2p : EPCU로 압력조정 불가<br/>2) 압력조정이 되지 않는다면,<br/>3) T2 : 2초 지연</p>
+<p>1.84.6. 검지 원칙<br/>EPCU의 메모리에서 압력센서 입력값이 출력되지 않을 때 &quot;l_d_crc_comp_e2p&quot;가 1인 경우</p>
+<p>1.84.7. 고장의 결과<br/>팬터그래프의 압력은 백업압력에 의해 자동으로 하강하지 않는다.</p>
+<p>1.84.8. 진단 <br/>1) 압력센서의 입력값이 공장내에서 조정되지 않는 경우와 같은 중요한 고장은 검지되어야 한다.<br/>2) EPCU의 교체 후 정상으로 되지 않는다면 제작사에 EPCU 수리 요청</p>
+<p>1.84.9. 고장수리 및 시험<br/>1) EPCU의 수리 후 재조립 시 팬터그래프와 캘리브레이션 진행<br/>2) 팬터그래프의 기본 기능 검사<br/>
+
+
+
+</p><p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+</body></html>

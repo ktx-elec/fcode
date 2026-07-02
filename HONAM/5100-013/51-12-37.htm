@@ -1,0 +1,120 @@
+<!DOCTYPE HTML>
+<html>
+<head><script src="../../gate-check.js" data-root="../../index.html"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta name="generator" content="Adobe RoboHelp 2015" />
+ <title>51-12-37 : PSTK 알람메시지6 : CSD 고장</title>
+<link rel="StyleSheet" href="../default.css" type="text/css" />
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+p.WebHelpNavBar { text-align:right; }
+-->
+</style>
+
+<script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+<script type="text/javascript" src="../template/scripts/common.min.js"></script>
+<script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+<script type="text/javascript" src="../template/scripts/constants.js"></script>
+<script type="text/javascript" src="../template/scripts/utils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhutils.js"></script>
+<script type="text/javascript" src="../template/scripts/mhlang.js"></script>
+<script type="text/javascript" src="../template/scripts/mhver.js"></script>
+<script type="text/javascript" src="../template/scripts/settings.js"></script>
+<script type="text/javascript" src="../template/scripts/XmlJsReader.js"></script>
+<script type="text/javascript" src="../template/scripts/loadparentdata.js"></script>
+<script type="text/javascript" src="../template/scripts/loadscreen.js"></script>
+<script type="text/javascript" src="../template/scripts/loadprojdata.js"></script>
+<script type="text/javascript" src="../template/scripts/mhtopic.js"></script>
+ <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css">
+<script type="text/javascript" >
+gRootRelPath = "..";
+gCommonRootRelPath = "..";
+gTopicId = "3.0_35";
+</script>
+ <meta name="topic-breadcrumbs" content="5100-013 동력차 기타 고장(OF) - 1/2" />
+</head>
+
+<body>
+<script type="text/javascript" src="../ehlpdhtm.js"></script>
+
+
+<h1>51-12-37 : PSTK 알람메시지6 : CSD 고장</h1>
+<p>7.35 51-12-37 : PSTK 알람메시지6 : CSD 고장</p>
+<p>7.35.1 참고 문서</p>
+<p>● K3-1-U2200-T-011 &#160;&#160;&#160;동력차</p>
+<p>● K3-1-U2200-T-012 &#160;&#160;&#160;동력차 저전압 전기회로 [EC55]</p>
+<p>● K3-1-U2200-T-025 &#160;&#160;&#160;열차 무선통신</p>
+<p>● K3-1-U2200-T-081 &#160;&#160;&#160;데이터 관리 및 전송</p>
+<p>● K3-1-U2400-T-410 &#160;&#160;&#160;전기장치 전반검수</p>
+<p>● K3-1-U2400-T-450 &#160;&#160;&#160;전반검수 시험</p>
+<p>● K3-1-U2500-T-409 &#160;&#160;&#160;열차진단제어장치</p>
+<p>● K3-1-U2500-T-407 &#160;&#160;&#160;신호장치 및 신호현시장치</p>
+<p>● K3-1-U2600-T-402 &#160;&#160;&#160;신호장치 및 센서</p>
+<p>7.35.2 회로도</p>
+<p>7.35.3 블록 다이어그램</p>
+<p>1) TVM 2G 센서</p>
+<p>2) TVM BSP 센서</p>
+<p>● 휠 센서 및 레이더 관련 : 51-12-15 참조</p>
+<p>● BTM 및 BTM 안테나 관련 : 51-12-22 참조</p>
+<p>7.35.4 고장코드 출력 논리식</p>
+<p>51-12-37 = 1, if PSTK_MSG6_CSD_DEF * T2 = 1</p>
+<p>● PSTK_MSG6_CSD_DEF(1) : PSTK가 CSD 고장 메시지 MVB로 전송</p>
+<p>● T2 : 2초 지연</p>
+<p>PSTK_MSG6_CSD_DEF = 1, IF <a href="javascript:TextPopup(this)" id="HotSpot8158" class="glossterm">MVB</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot8158', 'POPUP8158');
+//]]></script><span class="glosstext" id="POPUP8158" style="display: none;"> [장치 용어]Multifunction Vehicle Bus의 약어로 차량 내에 인터페이스 되는 제어기기 사이의 네트워크</span>(MSG6_CSD_DEF = 1) WHEN [CSD_STATE = 3]</p>
+<p>● MSG6_CSD_DEF : 알람 메시지6 CSD 결함 내부 변수</p>
+<p>0 : 정상</p>
+<p>1 : 결함 검지</p>
+<p>● CSD_STATE : EVC 상태 내부 변수</p>
+<p>0 : EVC 초기화</p>
+<p>1 : EVC 동작 상태</p>
+<p>3 : 결함</p>
+<p>7.35.5 검지 원칙</p>
+<p>PSTK 랙 논리 연산 처리를 위해 시스템이 동작할 경우에는 CSD_STATE 변수가 1이 되어 PSTK 랙의 정상 작동 
+ 상태를 나타내고, PSTK는 차량에 기본적인 작동이 불가한 경우, CSD_STATE 변수가 3이 되어 통신으로 TDCS로 전송되고, 
+ TDCS는 고장코드 51-12-2E를 기록한다. 이때 MSG6_CSD_DEF 변수가 1이 되어 통신으로 TDCS로 전송되고, 
+ TDCS는 고장코드 51-12-37을 기록한다.</p>
+<p>7.35.6 고장의 결과</p>
+<p>● PSTK-A 랙, PSTK-B 랙에 문제가 있으므로 PSTK의 동작을 제한한다.</p>
+<p>● 발생 위치 : PC1, PC2 (중련 편성시 PC1, PC2, PC3, PC4)</p>
+<p>7.35.7 진단 </p>
+<p>● PSTK 랙의 전원 공급라인 <a href="javascript:TextPopup(this)" id="HotSpot37528" class="glossterm">CB-PSTKC1-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot37528', 'POPUP37528');
+//]]></script><span class="glosstext" id="POPUP37528" style="display: none;"> [운전실 배전반]Circuit Breaker 01 For PSTKC1</span>, <a href="javascript:TextPopup(this)" id="HotSpot38894" class="glossterm">CB-PSTKC2-01</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot38894', 'POPUP38894');
+//]]></script><span class="glosstext" id="POPUP38894" style="display: none;"> [운전실 배전반]Circuit Breaker 01 For PSTKC2</span>, 및 SW-PSTK-01을 점검하여 공급전압 
+ 상태를 확인한다.</p>
+<p>● PSTK-A 랙과 PSTK-B 랙의 각종 카드의 LED 점등 상태를 비교 점검한다.</p>
+<p>☞ K3-1-U2200-T-081, K3-1-U2500-T-407</p>
+<p>● PCSAM 소프트웨어로 PSTK 내부 결함 기록을 조사한다.</p>
+<p>● PSTK-A 랙, PSTK-B 랙의 작동 상태 점검 및 교체</p>
+<p>● 해당 센서의 설치상태를 점검한다.</p>
+<p>☞ K3-1-U2600-T-402</p>
+<p>7.35.8 고장수리 및 시험</p>
+<p>● 고장부품을 교체한다. &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;K3-1-U2600-T-402</p>
+<p>● ATS/<a href="javascript:TextPopup(this)" id="HotSpot20253" class="glossterm">ATC</a><script type="text/javascript">//<![CDATA[
+TextPopupInit('HotSpot20253', 'POPUP20253');
+//]]></script><span class="glosstext" id="POPUP20253" style="display: none;"> [장치 용어]Automatic Train Control의 약어로 차상장치(PSTK)의 하나의 구성기능</span>/ATP 시험                                  K3-1-U2400-T-450</p>
+<p>● 수리 후 동일고장 발생여부를 확인한다.</p>
+</body>
+</html>

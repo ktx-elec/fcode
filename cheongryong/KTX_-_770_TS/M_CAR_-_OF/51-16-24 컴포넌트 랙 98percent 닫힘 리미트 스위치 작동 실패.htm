@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../../gate-check.js" data-root="../../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content="../.."/>
+	<meta name="gCommonRootRelPath" content="../.."/>
+  <meta name="gTopicId" content="1.8.0_59"/>
+  <script type="text/javascript" src="../../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../../template/single_page/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>51-16-24: 컴포넌트 랙 98% 닫힘 리미트 스위치 작동 실패</title>
+</head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX - 770 TS">
+        <span>KTX - 770 TS</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+<p>1.140. 51-16-24: 컴포넌트 랙 98% 닫힘 리미트 스위치 작동 실패<br/>1.140.1. 회로도</p>
+<p>1.140.2. 블록 다이아그램</p>
+<p>승강문<br/>닫힘 및 잠금<br/>DCU 포트<br/>X1:3=1 유지<br/>승강문<br/>MVB 통신<br/>F_SW_DOOR_CLS=1MVB 통신으로 출력<br/>DCU X8:2=0 유지<br/>DCU X99:20=0 유지</p>
+<p>1.140.3. 고장검지 로직<br/>51-16-24 = 1 if /DCU_COM_FLT * DOOR_F_DC071 * T1 = 1<br/>1) DCU_COM_FLT(1) : DCU 통신 고장<br/>2) DOOR_F_DC071(1) : 컴포넌트 랙 98% 닫힘 리미트 스위치 작동 실패<br/>3) T1 : 1초 지연</p>
+<p>1.140.4. 검지원칙<br/>Door Control Unit가 잠금장치의 도어 닫힘 스위치 접점의 조정 불량, 파손 및 고장 등의 이유로 고장을 감지하면, F_SW_DOOR_CLS 변수가 1이 되어 통신으로 TCMS로 전송되고, TCMS는 고장코드 51-16-24를 기록한다.</p>
+<p>1.140.5. 고장의 결과<br/>1) 고장코드 51-16-24를 기록<br/>2) 도어는 닫힘 행정을 3회 반복하고, 닫히지 않고 열린 상태를 유지하게 된다.<br/>3) 하지만, 다른 원인으로 도어 닫힘 상태를 유지하지 못하는 경우도 있다.<br/>다) 잠금 스위치 1과 2의 접점 불량 및 S4(발판 Green Loop) 스위치 접점불량<br/>라) 발판 잠금 스위치 접점 불량 또는 발판 슬라이딩 부분에 이물질(너트 등)존재 시 <br/>5) 발생 위치 : TC1, TC2 (중련 편성 시 TC1, TC2, TC3, TC4)</p>
+<p>1.140.6. 진단<br/>1) 잠금장치의 잠금 스위치의 접점 간격이 정확한지 확인하고 조정한다.<br/>2) 진단 후 발판을 제외한 신호에 이상이 없다면 발판의 잠금 스위치를 확인한다.<br/>1) 발판의 잠금 스위치의 파손이나, 접점불량을 확인한다. K22-3-U2500-HQ-T-810<br/>1.140.7. 고장수리 및 시험<br/>1) 해당 구동차에서 도어의 개별 작동 버튼으로 열림/닫힘 행정을 반복하여 시험한다.<br/>2) 운전실에서 일괄 제어하여 작동에 정상적으로 차량에 현시되는지 확인한다.<br/>1) 고장진단에 따른 시험 실시 K22-3-U2500-HQ-T-810<br/>3) 수리 후 동일 고장 발생여부를 확인한다.<br/>
+
+
+
+</p><p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

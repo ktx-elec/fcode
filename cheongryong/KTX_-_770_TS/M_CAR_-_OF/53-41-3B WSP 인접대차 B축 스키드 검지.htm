@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../../gate-check.js" data-root="../../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content="../.."/>
+	<meta name="gCommonRootRelPath" content="../.."/>
+  <meta name="gTopicId" content="1.8.0_210"/>
+  <script type="text/javascript" src="../../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../../template/single_page/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>53-41-3B: WSP 인접대차 B축 스키드 검지</title>
+</head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX - 770 TS">
+        <span>KTX - 770 TS</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+<p>1.125. 53-41-3B: WSP 인접대차 B축 스키드 검지<br/>1.125.1. 회로도</p>
+<p>1.125.2. 블록 다이아그램</p>
+<p>1.125.3. 고장검지 로직<br/>53-41-3B = 1 if /WSP_COM_FLT * Skid_NearAxle_B * T1 = 1<br/>1) WSP_COM_FLT(1) : WSP 통신 고장<br/>2) Skid_NearAxle_B(1) : WSP 인접대차 B축 스키드 검지<br/>3) T1 : 1초 지연</p>
+<p>1.125.4. 검지원칙<br/>속도차 혹은 감속도가 크게 발생한 경우 고장신호가 발생한다. 이 고장신호는 통신을 통하여 TCMS로 전송되고, TCMS는 고장코드 53-41-3B를 저장한다. TCMS는 자기대차 스키드검지와 WSP 인접대차 스키드 검지를 or 연산한다.</p>
+<p>1.125.5. 고장의 결과<br/>1) 고장기록에 WSP 스키드 검지가 기록되고,<br/>2) 운행에 영향을 주지는 않는다.<br/>3) 발생 위치 : Tc1, M&#39;1, M1, M2, M&#39;2, Tc2</p>
+<p>1.125.6. 고장수리 및 시험<br/>1) 인접대차 해당 축의 속도센서 커넥터 및 취부상태를 점검한다.<br/> K22-4-U2600-HQ-T-603 <br/>2) 아래 항목의 시험을 실시한다. <br/> - 활주방지시험 K22-5-U2400-HQ-T-301<br/>
+
+</p><p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+</body></html>

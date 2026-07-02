@@ -1,0 +1,3489 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ppfml version="2.00" project="KTX - 770 TS" type="4">
+  <contextmap>
+    
+  </contextmap>
+  <topiclist defaulttopic="First_Topic.htm">
+    
+    <topic>
+      First_Topic.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MF\D1-12-09 신호장치 고장에 의한 비상제동 체결.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MF\D1-14-03 운전방향 불일치.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MF\D1-14-0B 주간제어기(MC-IC-01) 채널 모두고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MF\D1-17-03 열차무선 전원 차단.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MF\D1-17-1C 비상제동 전원공급 CB트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MF\D1-21-03 팬터선택 부적절한 위치.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MF\D1-21-04 가선전압측정계통 전원공급 CB 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MF\D1-45-01 대차불안정 검지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MF\D1-46-01 차축비회전.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MF\D1-46-03 활주방지 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MF\D5-18-02 보조전원장치 열검지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MF\D5-51-3A 모든 보조전원장치(SIV) 출력접지고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MF\D5-52-3B 모든 보조전원장치(CON)출력접지고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MF\D6-43-01 주공기압축기 75percent 상실.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MF\D6-43-02 주공기 압축기 100percent 상실.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\91-12-02 차상신호장치(PSTK) A 통신고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\91-12-03 차상신호장치(PSTK) B 통신고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\91-12-08 신호장치 ATP 두 채널 모두 고장(BTM 혹은 EVC ANTENNA).htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\91-12-09 차상신호장치(PSTK) 제어랙 A 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\91-12-0A 차상신호장치(PSTK) 제어랙 B 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\91-14-01 주간제어기(MC-IC-01) 채널1 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\91-14-02 주간제어기(MC-IC-01) 채널2 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\91-14-0D 견인 중 전기제동체결.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\91-16-02 2개의 승강문 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\91-16-64 고상홈 수동(MANUAL) 취급.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\91-16-65 저상홈 수동(MANUAL) 취급.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\91-17-01 제어명령회로 01 전원공급 CB 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\91-17-06 제어명령회로 02 전원공급 CB 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\91-17-07 제어명령회로 03 전원공급 CB 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\91-17-08 안전스위치(SW-SY-01)차단.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\91-17-09 안전계전기 계통1에 의한 비상제동 체결.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\91-17-0A 안전계전기 계통2에 의한 비상제동 체결.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\91-17-0B 주회로차단기 전원공급CB 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\91-17-0C 가선전압 검지 계통이상.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\91-18-04 객실화재검지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\91-18-06 남자 화장실 화재검지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\91-18-07 여자 화장실 화재검지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\91-18-0C 운전실 화재검지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\91-18-0E 부속실 화재검지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\91-19-04 축전지충전기 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\91-19-1B 축전지 충전기 열검지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\91-19-20 축전지충전기 모듈1 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\91-19-21 축전지충전기 모듈2 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\91-19-22 BCM1OK 5분간 미출력.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\91-19-23 BCM2OK 5분간 미출력.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\91-19-24 축전지 방전 경고 (85V 미만).htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\91-19-25 축전지 저전압 검지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\91-1B-01 절연구간내 정차.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\91-21-04 팬터상승 전원공급 차단.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\91-22-01 부적절한 MCB 개방명령 지속.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\91-22-03 MCB 제어전원 공급 CB 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\91-22-04 MCB 투입불량.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\91-22-05 Mm2 MCB 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\91-41-0E 공기현수장치 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\91-41-0F 대차 속도센서 모두 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\91-46-04 차축발열.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\93-41-04 제동장치(ECU) 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\93-41-05 활주방지장치(WSP) 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\93-41-22 제동완해불량.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\93-41-23 위치 미확인 제동완해불량.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\95-51-09 보조전원 인버터(SIV) 중고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\95-51-38 보조전원 인버터(SIV) 접지고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\95-52-0A 보조전원 컨버터(CON) 중고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\95-52-3F 보조전원 컨버터(CON) 접지고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\98-11-02 마스터 CCU고장에 의한 절체.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\98-11-03 CCU 통신고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_MCF\98-11-04 슬레이브 CCU고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-12-12 PSTK 비상제동 체결(경고장).htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-12-13 PSTK 비상제동 체결(중고장).htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-12-14 PSTK 비상제동 체결(시스템 고장).htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-12-15 PSTK Odometer 시스템 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-12-16 PSTK 휠 센서 A 상태(채널 1) 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-12-17 PSTK 휠 센서 B 상태(채널 1) 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-12-18 PSTK 휠 센서 A 상태(채널 2) 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-12-19 PSTK 휠 센서 B 상태(채널 2) 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-12-1A PSTK 휠 센서 A 상태(채널 3) 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-12-1B PSTK 휠 센서 B 상태(채널 3) 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-12-22 PSTK BTM A 상태(채널 1) 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-12-23 PSTK BTM B 상태(채널 1) 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-12-26 PSTK 안테나 1 상태(Cab 1) 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-12-27 PSTK 안테나 2 상태(Cab 1) 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-12-2A PSTK DMI A(ETCS) 상태(채널 1) 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-12-2B PSTK DMI B(ETCS) 상태(채널 1) 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-12-2E PSTK EVC CSD 상태 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-12-2F PSTK IO 보드 상태(MTORE) 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-12-30 PSTK EVC MVB BOX A 상태 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-12-31 PSTK EVC MVB BOX B 상태 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-12-32 PSTK 알람 메시지1.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-12-33 PSTK 알람 메시지2 2개이상 Wheel 센서 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-12-35 PSTK 알람 메시지4 BTM 혹은 유로 안테나 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-12-36 PSTK 알람 메시지5.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-12-37 PSTK 알람 메시지6 CSD 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-12-38 PSTK 알람 메시지7 MTORE 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-12-39 PSTK 알람 메시지8 MVB 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-12-3A PSTK 알람 메시지9 ODO Degraded.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-12-3B PSTK 알람 메시지10 휠경 불일치.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-13-12 VDS 고장 CB 트립(CB_VA_01트립).htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-13-31 ER 운행기록 다운로드 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-13-32 ER USB 메모리 남은 공간 부족.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-13-33 ER 시스템 메모리 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-13-34 ER CPM 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-70 운전실 HVAC 히터 CB트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-71 운전실 HVAC 신선공기 팬모터 CB트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-72 운전실 HVAC 부속실 히터 CB트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-73 운전실 HVAC 압축기 CB트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-74 운전실 HVAC 응축기 CB트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-75 운전실 HVAC 증발기팬 CB트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-76 운전실 HVAC 히터1 컨택터 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-77 운전실 HVAC 히터2 컨택터 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-78 운전실 HVAC 히터 컨택터1 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-79 운전실 HVAC 히터 컨택터2 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-7A 운전실 HVAC 신선공기 팬 컨택터 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-7B 운전실 HVAC 신선공기 비상운전 컨택터 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-7C 운전실 HVAC 압축기 컨택터 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-7D 운전실 HVAC 응축기 팬 컨택터 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-7E 운전실 HVAC 증발기 팬 컨택터 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-7F 운전실 HVAC 증발기 비상운전 컨택터 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-80 운전실 HVAC 히터 1차 과온.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-81 운전실 HVAC 증발기 팬 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-82 운전실 HVAC 고압시스템 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-83 운전실 HVAC 저압시스템 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-84 운전실 HVAC 순환공기 온도센서 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-85 운전실 HVAC 부속실 온도센서 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-86 운전실 HVAC 신선공기 온도센서 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-87 운전실 HVAC 증발기 온도센서 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-88 운전실 HVAC 압력센서1 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-89 운전실 HVAC 압력센서2 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-8A 운전실 HVAC 순환공기 댐퍼 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-8B 운전실 HVAC 공기분배 댐퍼 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-8C 운전실 HVAC MVB 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-90 HVAC 히터1 CB 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-91 HVAC 히터2 CB 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-92 HVAC 압축기1 CB 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-93 HVAC 압축기2 CB 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-94 HVAC 응축기팬 1 CB 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-95 HVAC 응축기팬 2 CB 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-96 HVAC 증발기팬1 저속 CB 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-97 HVAC 증발기팬1 고속 CB 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-98 HVAC 증발기팬2 저속 CB 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-99 HVAC 증발기팬2 고속 CB 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-9A HVAC 배기팬 CB 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-9B HVAC 보조히터 CB 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-9C HVAC 덕트히터 CB 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-9D HVAC 히터1 컨택터 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-9E HVAC 보조히터 컨택터 1 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-9F HVAC 보조히터 컨택터 2 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-A0 HVAC 증발기팬1 저속 컨택터 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-A1 HVAC 증발기팬1 고속 컨택터 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-A2 HVAC 증발기팬2 저속 컨택터 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-A3 HVAC 증발기팬2 고속 컨택터 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-A4 HVAC 배기팬 컨택터 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-A5 HVAC 배기팬 비상운전 컨택터 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-A6 HVAC 압축기1 컨택터 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-A7 HVAC 응축기팬1 컨택터 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-A8 HVAC 압축기2 컨택터 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-A9 HVAC 응축기팬2 컨택터 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-AA HVAC 덕트히터 컨택터 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-AB HVAC 비상인버터 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-AC HVAC 히터 1차 과온.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-AD HVAC 순환공기 온도센서 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-AE HVAC 신선공기 온도센서 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-AF HVAC 증발기 온도센서 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-B0 HVAC 객실 온도센서1 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-B1 HVAC 객실 온도센서2 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-B2 HVAC 여자화장실 온도센서 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-B3 HVAC 남자화장실 온도센서 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-B4 HVAC 장애인화장실 온도센서 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-B5 HVAC 수유실 온도센서 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-B6 HVAC 승무원실 온도센서 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-B7 HVAC 승강대 온도센서 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-B8 HVAC 증발기팬 1 정지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-B9 HVAC 증발기팬 2 정지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-BA HVAC 배기팬 정지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-BB HVAC 고압시스템1 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-BC HVAC 저압시스템1 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-BD HVAC 고압시스템2 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-BE HVAC 저압시스템2 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-BF HVAC 순환공기 댐퍼1 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-C0 HVAC 순환공기 댐퍼2 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-C1 HVAC 신선공기 댐퍼1 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-C2 HVAC 신선공기 댐퍼2 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-C3 HVAC 배기댐퍼 열림 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-C4 HVAC 배기댐퍼 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-C5 HVAC 증발기 댐퍼 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-15-C6 HVAC MVB 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-04 승강문 바이패스.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-21 승강문 도어 엔진 모터 전선 단락.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-23 컴포넌트 랙 닫힘 잠김 리미트 스위치 작동 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-24 컴포넌트 랙 98percent 닫힘 리미트 스위치 작동 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-25 승강문 닫히지 않은 상태에서 차단 장치 작동됨.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-26 승강문 차단장치 리미트 스위치 신호 불일치.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-27 승강문 열림 작동 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-28 승강문 닫힘 신호 미 인가 상태에서 닫힘.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-29 승강문 모터 엔코더(위치 센서) 작동 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-2A 승강문 닫힘 장애 감지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-2B 승강문 열림 장애 감지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-2C 승강문 안전 루프 장애.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-2D 외부 장애 감지 스위치 60초 이상 작동.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-2E 외부 장애 감지 스위치 단락.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-2F 내부 장애 감지 스위치 60초 이상 작동.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-30 내부 장애 감지 스위치 단락.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-31 컴포넌트 랙 잠금 해지 작동 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-33 작동 공압 부족.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-34 제어기 서비스 버튼 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-35 승강문 내부 개별 열림 버튼 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-36 승강문 내부 개별 닫힘 버튼 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-37 승강문 외부 개별 열림 버튼 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-38 승강문 외부 개별 닫힘 버튼 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-39 고상 발판 모터 전선 단락.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-3A 고상 발판 닫힘 리미트 스위치 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-3B 고상 발판 모터 브레이크 작동 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-3C 고상 발판 차단 작동 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-3D 고상 발판 차단장치 리미트 스위치 신호 불일치.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-3E 고상 발판 잠금 해지 작동 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-3F 고상 발판 닫힘 신호 미 인가 상태에서 닫힘.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-40 고상 발판 모터 엔코더(위치 센서) 작동 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-41 고상 발판 닫힘 장애 감지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-42 고상 발판 열림 장애 감지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-43 저상 발판 모터 전선 단락.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-44 저상 발판 닫힘 리미트 스위치 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-45 저상 발판 모터 브레이크 작동 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-46 저상 발판 차단 작동 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-47 저상 발판 차단장치 리미트 스위치 신호 불일치.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-48 저상 발판 잠금 해지 작동 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-49 저상 발판 닫힘 신호 미 인가 상태에서 닫힘.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-4A 저상 발판 모터 엔코더(위치 센서) 작동 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-4B 저상 발판 닫힘 장애 감지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-4C 저상 발판 열림 장애 감지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-4D 저상 발판 장애 감지 스위치 60초 이상 작동.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-4E 저상 발판 장애 감지 스위치 단락.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-4F 발판 안전 루프 장애.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-50 저상,고상 발판 선택 기능 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-51 발판 모터 브레이크 해지 작동 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-52 발판 열림 가능 신호 단락.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-53 출력 - 작동 오류 램프 (A1) 합선.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-54 출력 - 차단 램프 (A2) 합선.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-55 출력 - 잠금 해지 E.P 밸브 (A5) 합선.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-56 출력 - 컴프레션 램 E.P 밸브 (A6) 합선.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-57 출력 - 음향 경고 장치 (A9) 합선.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-58 출력 - 실내 열림 버튼 (A10) 합선.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-59 출력 - 실내 닫힘 버튼 (A11) 합선.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-5A 출력 - 실외 열림 버튼 (A12) 합선.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-5B 출력 - 실외 닫힘 버튼 (A13) 합선.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-5C 출력 - 저고상 발판 선택 릴레이 (A17) 합선.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-5D 출력 - 발판 제동 장치 (A18) 합선.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-5E 제어기 메모리 베터리 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-5F 출력 - A3 합선.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-60 출력 - A4 합선.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-61 승강문 열림 가능 신호 단락.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-62 승강문 닫힘,잠김 작동 후, 승강 문 열림 명령 없이 닫힘,잠김 리미트 스위치 신호 단락.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-16-63 승강문 닫힘,잠김 작동 후, 승강 문 열림 명령 없이 98percent 닫힘 리미트 스위치 신호 단락.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-22 열차무전기용 축전지 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-A1 BCM1 ACDC IGBT Gate Driver1 Fault.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-A2 BCM1 ACDC IGBT Gate Driver2 Fault.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-A3 BCM1 DCDC IGBT Gate Driver1 Fault.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-A4 BCM1 DCDC IGBT Gate Driver2 Fault.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-A5 BCM1 입력전압 과전압 폴트.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-A6 BCM1 입력전압 저전압 폴트.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-A7 BCM1 DCLINK 과전압 폴트.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-A8 BCM1 출력 과전압 폴트.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-A9 BCM1 출력 저전압 폴트.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-AA BCM1 입력 과전류 폴트.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-AB BCM1 모듈 전체 출력 과전류.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-AC BCM1 BCH Box 전체 출력 과전류.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-AD BCM1 BCH Box 충전 과전류.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-AE BCM1 FAN 폴트.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-AF BCM1 스택과온 폴트.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-B0 BCM1 제어전원 폴트.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-B1 BCM1 휴즈 폴트.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-B2 BCM1 Charging Contactor 폴트.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-B3 BCM1 Line Contactor 폴트.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-B4 BCM1 출력 저전류 폴트.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-B5 BCM1 시퀸스 폴트.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-B7 BCM1 CAN통신상태(통신보드-BCM1)고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-B8 BCM1 BCK 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-BA BCM2 ACDC IGBT Gate Driver1 Fault.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-BB BCM2 ACDC IGBT Gate Driver2 Fault.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-BC BCM2 DCDC IGBT Gate Driver1 Fault.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-BD BCM2 DCDC IGBT Gate Driver2 Fault.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-BE BCM2 입력전압 과전압 폴트.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-BF BCM2 입력전압 저전압 폴트.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-C0 BCM2 DCLINK 과전압 폴트.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-C1 BCM2 출력 과전압 폴트.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-C2 BCM2 출력 저전압 폴트.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-C3 BCM2 입력 과전류 폴트.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-C4 BCM2 모듈 전체 출력 과전류.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-C5 BCM2 BCH Box 전체 출력 과전류.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-C6 BCM2 BCH Box 충전 과전류.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-C7 BCM2 FAN 폴트.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-C8 BCM2 스택과온 폴트.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-C9 BCM2 제어전원 폴트.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-CA BCM2 휴즈 폴트.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-CB BCM2 Charging Contactor 폴트.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-CC BCM2 Line Contactor 폴트.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-CD BCM2 출력 저전류 폴트.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-CE BCM2 시퀸스 폴트.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-D0 BCM2 CAN통신상태(통신보드-BCM2)고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-D1 BCM2 BCK 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-D2 축전지 충전기 모듈1 팬1 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-D3 축전지 충전기 모듈1 팬2 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-D4 축전지 충전기 모듈1 팬3 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-D5 축전지 충전기 모듈2 팬1 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-D6 축전지 충전기 모듈2 팬2 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-D7 축전지 충전기 모듈2 팬3 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-D8 축전지 충전기 박스팬1 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-D9 축전지 충전기 박스팬2 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-DA 축전지 충전기 박스팬3 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-E1 축전지 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-E4 축전지 팩 과충전에 의한 전압차단.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-E5 축전지 팩 과방전에 의한 전압차단.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-E6 축전지 셀 고전압에 의한 전압차단.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-E7 축전지 셀 저전압에 의한 전압차단.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-E8 축전지 팩 방전과전류에 의한 전압차단.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-E9 축전지 팩 충전과전류에 의한 전압차단.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-EA 축전지 셀 고온에 의한 팩 전압차단.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-EC 축전지 충전 접촉기 융착상태.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-EE 축전지 방전 접촉기 융착상태.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-EF 축전지 돌입전류 방지 접촉기 융착상태.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-F0 축전지 SBMS 통신상태.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-F1 축전지 외부쇼트 상태.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-19-F2 축전지 접지 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-1A-01 AC220용 Tr 접지검지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-1A-09 일반화장실 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-1A-0B 일반화장실 오물탱크 만충.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-1A-0F 일반화장실 물탱크 물부족.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-1A-11 일반화장실 물탱크 히터과열.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-1A-14 승강대회로 전원공급CB 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-46-04 대차 A축 속도차 발생.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-46-05 대차 B축 속도차 발생.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-61-01 TRCP 연결실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-61-02 마이크 연결 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-61-03 PTT서버 등록 실패 (기장).htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-61-04 VoLTE 등록 실패 (기장).htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-61-05 VHF RADIO(기장) 연결 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-61-06 VHF RADIO(승무원) 연결 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-61-07 TETRA(V)(기장) Radio 연결 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-61-09 TETRA(D)(기장) Radio 연결 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-61-0B TETRA(V)(승무원) Radio 연결 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-61-0D GPS(기장) 연결 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-61-0E Modem(기장) 시리얼통신 연결 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-61-0F GPS(승무원) 연결 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-61-10 Modem(승무원) 시리얼통신 연결 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-61-11 AP Controller 연결 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-61-12 AP1 연결 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-61-13 AP2 연결 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-61-14 AP3 연결 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-61-15 AP4 연결 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-61-16 AP5 연결 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-61-17 AP6 연결 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-61-18 AP7 연결 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-61-19 AP8 연결 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-61-1A LRC(기장) 연결 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-61-1B RCC(기장) 연결 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-61-1C VRC(기장) 연결 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-61-1E LRC(승무원) 연결 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-61-1F RCC(승무원) 연결 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-61-20 PTT서버 등록 실패 (승무원).htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-61-21 VRC(승무원) 연결 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-61-22 승무통합용 휴대단말 미연결.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-62-20 (TC)통합제어기 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-62-21 (TC)중앙제어판넬 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-62-22 (TC)출력증폭기1 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-62-23 (TC)출력증폭기2 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-62-24 (TC)비상인터폰1 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-62-25 (TC)비상인터폰2 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-62-26 (TC)시트 오디오 유니트 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-62-27 (TC)비디오서버 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-62-28 (TC)단면객실안내표시기1 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-62-29 (TC)단면객실안내표시기2 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-62-2A (TC)양면객실안내표시기 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-62-2B (TC)측면행선표시기1 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-62-2C (TC)측면행선표시기2 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-62-2F (TC)특실용모니터1 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-62-30 (TC)특실용모니터2 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-62-31 (TC)특실용모니터3 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-62-32 (TC)특실용모니터4 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-62-33 (TC)네트워크 비디오 레코더 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-62-34 (TC)연결기카메라 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-62-35 (TC)운전실카메라 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-62-36 (TC)전방카메라 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-63-10 화재검지장치 경고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-63-11 화재검지장치 중고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-63-12 화재검지장치 센서1 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-63-13 화재검지장치 센서2 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-63-14 화재검지장치 센서3 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-63-15 화재검지장치 센서4 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-63-16 화재검지장치 센서5 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-63-17 화재검지장치 센서6 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\51-65-01 해치(Hatch) 제어기 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\53-41-23 초기화 시 자기진단에러 검지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\53-41-29 제동 논리이상.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\53-41-2E BC압력 센서고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\53-41-37 WSP 자기진단에러.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\53-41-38 WSP 자기대차 A축 스키드 검지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\53-41-39 WSP 자기대차 B축 스키드 검지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\53-41-3A WSP 인접대차 A축 스키드 검지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\53-41-3B WSP 인접대차 B축 스키드 검지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\53-41-3C WSP 자기대차 속도센서 A고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\53-41-3D WSP 자기대차 속도센서 B고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\53-41-3E WSP 인접대차 속도센서 A고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\53-41-3F WSP 인접대차 속도센서 B고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\53-41-40 WSP 자기대차 활주방지 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\53-41-41 WSP 인접대차 활주방지 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\53-41-42 WSP 자기대차 A축 차축 비회전.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\53-41-43 WSP 자기대차 B축 차축 비회전.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\53-41-44 WSP 인접대차 A축 차축 비회전.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\53-41-45 WSP 인접대차 B축 차축 비회전.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\53-41-46 WSP 자기대차 A축 압력센서고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\53-41-47 WSP 자기대차 B축 압력센서고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\53-41-50 AC압력 센서고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\53-41-51 AS1압력 센서고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\53-41-52 AS2압력 센서고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\53-41-53 상용전자변 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\53-41-54 AS1 압력저하.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\53-41-55 AS2 압력저하.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\53-41-57 AS1 압력과다.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\53-41-58 AS2 압력과다.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\55-51-40 SIV 컨버터 입력 과전압 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\55-51-41 SIV 컨버터 입력 저전압 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\55-51-42 SIV 컨버터 출력 과전압 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\55-51-43 SIV 컨버터 출력 저전압 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\55-51-44 SIV 인버터 출력 과전압 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\55-51-45 SIV 인버터 출력 저전압 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\55-51-46 SIV 인버터 출력 상전압 불평형.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\55-51-47 SIV 컨버터 입력 과전류 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\55-51-48 SIV 인버터 출력 과전류 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\55-51-49 SIV 인버터 출력 과부하 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\55-51-4A SIV 열검지 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\55-51-4B SIV 스택 과온 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\55-51-4C SIV 제어 전원 이상 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\55-51-4D SIV 입력 퓨즈 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\55-51-4E SIV 인버터 출력 접지 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\55-51-4F SIV 컨버터 U상 GDU 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\55-51-50 SIV 컨버터 V상 GDU 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\55-51-51 SIV 인버터 U상 GDU 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\55-51-52 SIV 인버터 V상 GDU 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\55-51-53 SIV 인버터 W상 GDU 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\55-51-54 SIV 기동 정지 시퀀스 이상 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\55-51-55 SIV 냉각팬 전원 공급 이상 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\55-51-56 SIV 중고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\55-51-58 보조전원 전원공급1 CB 차단.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\55-51-59 보조전원 전원공급2 CB 차단.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\55-52-60 CON 접지고장 검지 상태.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\55-52-61 CON 열검지 신호 입력 상태.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\55-52-62 CON 컨버터 입력 과전압 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\55-52-63 CON 컨버터 입력 저전압 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\55-52-64 CON 컨버터 출력 과전압 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\55-52-65 CON 컨버터 출력 저전압 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\55-52-66 CON 컨버터 입력 과전류 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\55-52-67 CON 컨버터 출력 과전류 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\55-52-68 CON 열검지 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\55-52-69 CON 컨버터 스택 과온 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\55-52-6A CON 제어 전원 이상 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\55-52-6B CON 컨버터 입력 퓨즈 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\55-52-6C CON 컨버터 출력 접지 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\55-52-6D CON 컨버터 U상 GDU 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\55-52-6E CON 컨버터 V상 GDU 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\55-52-6F CON 기동 정지 시퀀스 이상 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\55-52-70 CON 냉각팬 전원 공급 이상 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\55-52-71 CON 중고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-01 VOD 서버 1 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-02 VOD 서버 2 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-03 VOD 모니터 1 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-04 VOD 모니터 2 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-05 VOD 모니터 3 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-06 VOD 모니터 4 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-07 VOD 모니터 5 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-08 VOD 모니터 6 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-09 VOD 모니터 7 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-0A VOD 모니터 8 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-0B VOD 모니터 9 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-0C VOD 모니터 10 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-0D VOD 모니터 11 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-0E VOD 모니터 12 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-0F VOD 모니터 13 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-10 VOD 모니터 14 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-11 VOD 모니터 15 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-12 VOD 모니터 16 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-13 VOD 모니터 17 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-14 VOD 모니터 18 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-15 VOD 모니터 19 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-16 VOD 모니터 20 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-17 VOD 모니터 21 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-18 VOD 모니터 22 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-19 VOD 모니터 23 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-1A VOD 모니터 24 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-1B VOD 모니터 25 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-1C VOD 모니터 26 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-1D VOD 모니터 27 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-1E VOD 모니터 28 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-1F VOD 모니터 29 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-20 VOD 모니터 30 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-21 VOD 모니터 31 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-22 VOD 모니터 32 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-23 VOD 모니터 33 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-24 VOD 모니터 34 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-25 VOD 모니터 35 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-26 VOD 모니터 36 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-27 VOD 모니터 37 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-28 VOD 모니터 38 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-29 VOD 모니터 39 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-2A VOD 모니터 40 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-2B VOD 모니터 41 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-2C VOD 모니터 42 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-2D VOD 모니터 43 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-2E VOD 모니터 44 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-2F VOD 모니터 45 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-30 VOD 모니터 46 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-31 VOD 모니터 47 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-32 VOD 모니터 48 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-33 VOD 모니터 49 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-34 VOD 모니터 50 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-35 VOD 모니터 51 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-36 VOD 모니터 52 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-37 VOD 모니터 53 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\57-62-39 VOD 모니터 54 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\58-11-01 CB-CCU-11 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\58-11-02 CB-CCU-21 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\58-61-01 RTD WCM 보드 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\58-61-02 RTD LTEM 보드 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\TC_CAR_-_OF\58-61-03 RTD CPUM 보드 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\NETWORK_-_MCF\91-21-23 팬터그래프제어기통신고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\NETWORK_-_MCF\93-41-01 제동장치(ECU) 통신고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\NETWORK_-_MCF\93-41-02 활주방지장치(WSP) 통신고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\NETWORK_-_MCF\94-31-05 주변환장치(CI) 통신고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\NETWORK_-_MCF\95-51-0B 보조전원 인버터(SIV) 통신고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\NETWORK_-_MCF\95-52-0C 보조전원 컨버터(CON) 통신고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\NETWORK_-_OF\51-13-10 운행정보저장장치(ER) 통신고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\NETWORK_-_OF\51-15-01 운전실 공조장치(HVAC) 통신고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\NETWORK_-_OF\51-15-02 공조장치(HVAC) 통신고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\NETWORK_-_OF\51-16-01 승강문 제어장치(DCU R) 통신고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\NETWORK_-_OF\51-16-03 승강문 제어장치(DCU L) 통신고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\NETWORK_-_OF\51-19-05 축전지제어기(BMS) 통신고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\NETWORK_-_OF\51-19-06 축전지충전기장치(BCH) 통신고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\NETWORK_-_OF\51-22-03 위상제어기 통신고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\NETWORK_-_OF\51-43-07 주공기압축기제어기(CMIB) 통신고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\NETWORK_-_OF\51-61-24 열차무전제어기 통신고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\NETWORK_-_OF\51-62-02 방송제어장치(AVC) 통신고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\NETWORK_-_OF\51-62-03 승무원 제어판넬(SOP) 통신고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\NETWORK_-_OF\51-62-05 승무원 현시모니터(SOM) 통신고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\NETWORK_-_OF\51-63-01 화재검지장치(FDU) 통신고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\NETWORK_-_OF\57-62-3A VODS 통신고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\NETWORK_-_OF\58-61-04 운행정보전송장치(RTD) 통신고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_MF\D1-17-1D 접지스위치 접지상태.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_MF\D1-21-04 가선전압측정계통 전원공급 CB 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_MF\D1-21-15 팬터그래프 중요고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_MF\D1-22-04 회귀전류(Return Current) 검지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_MF\D1-23-01 지붕라인 25kV 과전류.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_MF\D1-23-02 변압기 1차측 과전류.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_MF\D1-23-03 주변압기(MTR) 과압.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_MF\D1-23-06 주변압기(MTR) 오일펌프 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_MF\D1-23-07 주변압기(MTR) 150도 과온.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_MF\D1-45-01 대차불안정 검지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_MF\D1-46-01 차축비회전.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_MF\D1-46-03 활주방지 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_MF\D4-31-39 주변환장치(CI) 접지고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_MCF\91-16-02 2개의 승강문고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_MCF\91-16-64 고상홈 발판 매뉴얼 취급.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_MCF\91-16-65 저상홈 발판 매뉴얼 취급.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_MCF\91-18-04 객실화재검지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_MCF\91-18-08 장애인 화장실 화재검지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_MCF\91-18-0A 수유실 화재검지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_MCF\91-18-0D 승무원실 화재검지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_MCF\91-18-0E 승강대 화재검지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_MCF\91-21-07 보조공기 압축기 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_MCF\91-21-08 전차선 단전.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_MCF\91-22-02 주회로 차단기 개방불능.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_MCF\91-22-03 MCB 제어전원 공급 CB 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_MCF\91-23-08 주변환장치(CI) 견인력제한.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_MCF\91-41-0E 공기현수장치 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_MCF\91-41-0F 대차 속도센서 모두 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_MCF\93-41-04 제동장치(ECU) 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_MCF\93-41-05 활주방지장치(WSP) 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_MCF\93-41-22 제동완해 불량.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_MCF\94-31-01 주변환장치(CI) 차단.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_MCF\94-31-02 견인 시 주변환장치(CI) 성능부족.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_MCF\94-31-11 주변환장치(CI) 열검지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_MCF\94-31-14 수냉각장치 냉각팬 2개 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_MCF\94-31-15 주변환장치(CI) 송풍인버터(VTI) 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_MCF\96-43-01 주공기압축기 제어기1 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_MCF\96-43-02 주공기압축기 제어기2 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_MCF\98-11-01 VCU 통신고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-90 HVAC 히터1 CB 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-91 HVAC 히터2 CB 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-92 HVAC 압축기1 CB 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-93 HVAC 압축기2 CB 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-94 HVAC 응축기팬 1 CB 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-95 HVAC 응축기팬 2 CB 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-96 HVAC 증발기팬1 저속 CB 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-97 HVAC 증발기팬1 고속 CB 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-98 HVAC 증발기팬2 저속 CB 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-99 HVAC 증발기팬2 고속 CB 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-9A HVAC 배기팬 CB 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-9B HVAC 보조히터 CB 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-9C HVAC 덕트히터 CB 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-9D HVAC 히터1 컨택터 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-9E HVAC 보조히터 컨택터 1 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-9F HVAC 보조히터 컨택터 2 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-A0 HVAC 증발기팬1 저속 컨택터 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-A1 HVAC 증발기팬1 고속 컨택터 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-A2 HVAC 증발기팬2 저속 컨택터 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-A3 HVAC 증발기팬2 고속 컨택터 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-A4 HVAC 배기팬 컨택터 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-A5 HVAC 배기팬 비상운전 컨택터 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-A6 HVAC 압축기1 컨택터 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-A7 HVAC 응축기팬1 컨택터 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-A8 HVAC 압축기2 컨택터 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-A9 HVAC 응축기팬2 컨택터 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-AA HVAC 덕트히터 컨택터 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-AB HVAC 비상인버터 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-AC HVAC 히터 1차 과온.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-AD HVAC 순환공기 온도센서 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-AE HVAC 신선공기 온도센서 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-AF HVAC 증발기 온도센서 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-B0 HVAC 객실 온도센서1 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-B1 HVAC 객실 온도센서2 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-B2 HVAC 여자화장실 온도센서 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-B3 HVAC 남자화장실 온도센서 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-B4 HVAC 장애인화장실 온도센서 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-B5 HVAC 수유실 온도센서 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-B6 HVAC 승무원실 온도센서 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-B7 HVAC 승강대 온도센서 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-B8 HVAC 증발기팬 1 정지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-B9 HVAC 증발기팬 2 정지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-BA HVAC 배기팬 정지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-BB HVAC 고압시스템1 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-BC HVAC 저압시스템1 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-BD HVAC 고압시스템2 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-BE HVAC 저압시스템2 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-BF HVAC 순환공기 댐퍼1 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-C0 HVAC 순환공기 댐퍼2 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-C1 HVAC 신선공기 댐퍼1 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-C2 HVAC 신선공기 댐퍼2 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-C3 HVAC 배기댐퍼 열림 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-C4 HVAC 배기댐퍼 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-C5 HVAC 증발기 댐퍼 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-15-C6 HVAC MVB 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-04 승강문 바이패스.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-21 승강문 도어 엔진 모터 전선 단락.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-23 컴포넌트 랙 닫힘,잠김 리미트 스위치 작동 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-24 컴포넌트 랙 98percent 닫힘 리미트 스위치 작동 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-25 승강문 닫히지 않은 상태에서 차단 장치 작동됨.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-26 승강문 차단장치 리미트 스위치 신호 불일치.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-27 승강문 열림 작동 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-28 승강문 닫힘 신호 미 인가 상태에서 닫힘.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-29 승강문 모터 엔코더(위치 센서) 작동 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-2A 승강문 닫힘 장애 감지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-2B 승강문 열림 장애 감지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-2C 승강문 안전 루프 장애.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-2D 외부 장애 감지 스위치 60초 이상 작동.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-2E 외부 장애 감지 스위치 단락.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-2F 내부 장애 감지 스위치 60초 이상 작동.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-30 내부 장애 감지 스위치 단락.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-31 컴포넌트 랙 잠금 해지 작동 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-33 작동 공압 부족.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-34 제어기 서비스 버튼 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-35 승강문 내부 개별 열림 버튼 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-36 승강문 내부 개별 닫힘 버튼 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-37 승강문 외부 개별 열림 버튼 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-38 승강문 외부 개별 닫힘 버튼 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-39 고상 발판 모터 전선 단락.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-3A 고상 발판 닫힘 리미트 스위치 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-3B 고상 발판 모터 브레이크 작동 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-3C 고상 발판 차단 작동 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-3D 고상 발판 차단장치 리미트 스위치 신호 불일치.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-3E 고상 발판 잠금 해지 작동 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-3F 고상 발판 닫힘 신호 미 인가 상태에서 닫힘.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-40 고상 발판 모터 엔코더(위치 센서) 작동 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-41 고상 발판 닫힘 장애 감지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-42 고상 발판 열림 장애 감지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-43 저상 발판 모터 전선 단락.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-44 저상 발판 닫힘 리미트 스위치 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-45 저상 발판 모터 브레이크 작동 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-46 저상 발판 차단 작동 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-47 저상 발판 차단장치 리미트 스위치 신호 불일치.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-48 저상 발판 잠금 해지 작동 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-49 저상 발판 닫힘 신호 미 인가 상태에서 닫힘.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-4A 저상 발판 모터 엔코더(위치 센서) 작동 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-4B 저상 발판 닫힘 장애 감지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-4C 저상 발판 열림 장애 감지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-4D 저상 발판 장애 감지 스위치 60초 이상 작동.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-4E 저상 발판 장애 감지 스위치 단락.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-4F 발판 안전 루프 장애.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-50 저상,고상 발판 선택 기능 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-51 발판 모터 브레이크 해지 작동 실패.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-52 발판 열림 가능 신호 단락.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-53 출력 - 작동 오류 램프 (A1) 합선.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-54 출력 - 차단 램프 (A2) 합선.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-55 출력 - 잠금 해지 E.P 밸브 (A5) 합선.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-56 출력 - 컴프레션 램 E.P 밸브 (A6) 합선.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-57 출력 - 음향 경고 장치 (A9) 합선.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-58 출력 - 실내 열림 버튼 (A10) 합선.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-59 출력 - 실내 닫힘 버튼 (A11) 합선.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-5A 출력 - 실외 열림 버튼 (A12) 합선.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-5B 출력 - 실외 닫힘 버튼 (A13) 합선.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-5C 출력 - 저고상 발판 선택 릴레이 (A17) 합선.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-5D 출력 - 발판 제동 장치 (A18) 합선.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-5E 제어기 메모리 축전지 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-5F  출력 - A3 합선.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-60 출력 - A4 합선.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-61 승강문 열림 가능 신호 단락.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-62 승강문 닫힘,잠김 작동 후, 승강 문 열림 명령 없이 닫힘,잠김 리미트 스위치 신호 단락.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-16-63 승강문 닫힘,잠김 작동 후, 승강 문 열림 명령 없이 98percent 닫힘 리미트 스위치 신호 단락.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-19-F3 CI 수냉각 펌프 전원공급 CB 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-1A-01 AC220용 Tr 접지검지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-1A-0A 장애인화장실 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-1A-0C 장애인화장실 오물탱크 만충.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-1A-0D 수유실 물탱크 물부족.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-1A-10 장애인화장실 물탱크 물부족.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-1A-12 수유실 물탱크 히터과열.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-1A-13 장애인 화장실 물탱크 히터과열.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-1A-14 승강대회로 전원공급CB 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-21-09 팬터 부적절한 팽창제어밸브의 상태.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-21-10 팬터 2개의 압력센서 차이로 발생한 압력 에러.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-21-11 팬터 전기적 변환장치 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-21-12 팬터 자동 드롭장치 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-21-13 팬터 레귤레이션 에러.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-21-14 팬터 레귤레이션 체크 에러.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-21-17 팬터 속도 범위 벗어남.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-21-18 팬터그래프 위치와 차량 타입 차이 발생.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-21-19 팬터그래프 상승 시간 초과.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-21-20 팬터위치 정의 오류.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-21-21 팬터 기존고속선 팬터 범위 벗어남.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-21-22 팬터 위치 범위 벗어남.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-21-24 팬터 crc 에러 또는 안전순서 에러.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-21-25 팬터 공기압력 정보의 crc 에러.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-21-26 팬터 센서입력 보증 정보의 crc 에러.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-21-27 팬터그래프제어회로 전원공급 CB 차단.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-22-05 MPHCU 가선전압 과전압.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-22-06 MPHCU 가선전압 저전압.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-22-07 MPHCU 가선전압 과주파수.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-22-08 MPHCU 가선전압 저주파수.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-22-09 MPHCU 비휘발성 메모리 이상.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-22-0A MPHCU 휘발성 메모리 이상.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-22-0B MPHCU 계측부 이상.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-22-0C MPHCU 제어부 이상.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-23-09 주변압기 오일펌프 전원공급 CB 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-23-10 주변압기 냉각팬 전원공급 CB 1 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-23-11 주변압기 냉각팬 전원공급 CB 2 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-23-12 고전압과전류검지회로 전원공급 CB 차단.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-23-13 주변압기(MTR) 냉각계통 전원공급 CB 1 차단.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-23-14 주변압기(MTR) 냉각계통 전원공급 CB 2 차단.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-46-04 대차 A축 속도차 발생.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-46-05 대차 B축 속도차 발생.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-53-01 CMINV1 출력 AC 과전류.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-53-02 CMINV1 입력 DC 과전류.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-53-03 CMINV1 입력 과전압.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-53-04 CMINV1 Heatsink PIN 과열.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-53-05 CMINV1 DC Source MC ON 단자 신호 입력 후 DC Source 투입 없음.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-53-06 CMINV1 입력 저전압.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-53-07 CMINV1 출력 단락 전류 발생.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-53-08 CMINV1 퓨즈 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-53-09 CMINV2 출력 AC 과전류.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-53-0A CMINV2 입력 DC 과전류.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-53-0B CMINV2 입력 과전압.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-53-0C CMINV2 Heatsink PIN 과열.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-53-0D CMINV2 DC Source MC ON 단자 신호 입력 후 DC Source 투입 없음.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-53-0E CMINV2 입력 저전압.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-53-0F CMINV2 출력 단락 전류 발생.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-53-10 CMINV2 퓨즈 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-53-11 CMINV1 동작 시퀀스 타임아웃.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-53-12 CMINV2 동작 시퀀스 타임아웃.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-61-23 VoLTE 등록 실패 (승무원).htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-62-37 (M)승무원현시모니터 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-62-38 (M)승무원제어패널 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-62-39 (M)출력증폭기1 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-62-3A (M)출력증폭기2 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-62-3B (M)비상인터폰1 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-62-3C (M)비상인터폰2 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-62-3D (M)시트오디오유니트 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-62-3E (M)단면객실안내표시기1 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-62-3F (M)단면객실안내표시기2 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-62-40 (M)양면객실안내표시기 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-62-41 (M)측면행선표시기1 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-63-10 화재검지장치 경고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-63-11 화재검지장치 중고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-63-12 화재검지장치 센서1 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-63-13 화재검지장치 감지기2 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-63-14 화재검지장치 감지기3 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-63-15 화재검지장치 감지기4 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-63-16 화재검지장치 감지기5 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-63-17 화재검지장치 감지기6 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-63-18 화재검지장치 감지기7 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\51-63-19 화재검지장치 센서8 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\53-41-23 초기화시 자기진단에러 검지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\53-41-29 제동 논리이상.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\53-41-2E BC압력 센서고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\53-41-37 WSP 자기진단에러.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\53-41-38 WSP 자기대차 A축 스키드 검지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\53-41-39 WSP 자기대차 B축 스키드 검지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\53-41-3A WSP 인접대차 A축 스키드 검지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\53-41-3B WSP 인접대차 B축 스키드 검지.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\53-41-3C WSP 자기대차 속도센서 A고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\53-41-3D WSP 자기대차 속도센서 B고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\53-41-3E WSP 인접대차 속도센서 A고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\53-41-3F WSP 인접대차 속도센서 B고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\53-41-40 WSP 자기대차 활주방지 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\53-41-41 WSP 인접대차 활주방지 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\53-41-42 WSP 자기대차 A축 차축 비회전.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\53-41-43 WSP 자기대차 B축 차축 비회전.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\53-41-44 WSP 인접대차 A축 차축 비회전.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\53-41-45 WSP 인접대차 B축 차축 비회전.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\53-41-46 WSP 자기대차 A축 압력센서고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\53-41-47 WSP 자기대차 B축 압력센서고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\53-41-50 AC압력 센서고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\53-41-51 AS1압력 센서고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\53-41-52 AS2압력 센서고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\53-41-53 상용전자변 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\53-41-54 AS1 압력저하.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\53-41-55 AS2 압력저하.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\53-41-56 회생제동 달성 신호 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\53-41-57 AS1 압력과다.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\53-41-58 AS2 압력과다.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\54-31-22 컨버터출력(직류측) 과전압 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\54-31-23 컨버터출력(직류측) 저전압 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\54-31-24 충전불량.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\54-31-26 MAK 컨택터 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\54-31-38 제어전원 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\54-31-3B Long Slip 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\54-31-3D 인버터 과전류 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\54-31-3E 쵸퍼 과전류 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\54-31-3F 상전류 불평형 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\54-31-40 인버터 IGU GDU .htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\54-31-41 인버터 IGV GDU 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\54-31-42 인버터 IGW GDU 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\54-31-43 인버터 IGX GDU 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\54-31-44 인버터 IGY GDU 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\54-31-45 인버터 IGZ GDU 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\54-31-46 인버터 GCH GDU 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\54-31-4B 인버터 쵸퍼스택 과온 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\54-31-4E TM 과속도 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\54-31-4F BED_PWM 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\54-31-53 제어기 CPU 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\54-31-54 컨버터 입력전압 위상에러 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\54-31-63 MK 컨택터 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\54-31-64 컨버터 입력 과전류 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\54-31-65 컨버터 GCU GDU 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\54-31-66 컨버터 GCV GDU 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\54-31-67 컨버터 GCX GDU 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\54-31-68 컨버터 GCY GDU 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\54-31-69 컨버터 CU 스택 과온 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\54-31-6A 컨버터 CV 스택 과온 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\54-31-6B 인버터 스택 과온 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\54-31-6C 속도센서1 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\54-31-6F 가선입력 과전압 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\54-31-70 가선입력 저전압 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\54-31-72 DC라인 접지고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\54-31-75 수냉각시스템 수온 상승에 의한 고장 .htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\54-31-77 수냉각 펌프 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\54-31-78 수냉각시스템 압력 센서 접점 동작.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\54-31-79 수냉각시스템 수위 레벨 센서 접점 동작.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\54-31-7A 속도센서2 고장.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\55-51-3C 440VAC 연장급전 접촉기 이상.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\55-51-57 리셋제어회로 전원공급 CB 차단.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\55-52-3D 670VDC 연장급전 접촉기 이상.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\56-43-03 주공기압축기 1 강제차단.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\56-43-04 주공기압축기 2 강제차단.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\56-43-07 주공기압력스위치 동작이상.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\56-43-08 주공기압력센서 이상.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\56-43-09 공기압축기 제어회로차단기 01 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\56-43-10 공기압축기 제어회로차단기 02 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\58-11-03 CB-VCU-11 트립.htm
+    </topic>
+    
+    <topic>
+      KTX_-_770_TS\M_CAR_-_OF\D1-21-04 가선전압측정 전원공급 CB 트립.htm
+    </topic>
+    
+  </topiclist>
+  <filenamemap>
+    <filenameentry moniker="wh_languagetype">
+      <filename>
+        ko_KR
+      </filename>
+    </filenameentry>
+    <filenameentry moniker="wh_stoplist">
+      <filename>
+        whxdata/stopwords.xml
+      </filename>
+    </filenameentry>
+    <filenameentry moniker="startpage">
+      <filename>
+        index.htm
+      </filename>
+    </filenameentry>
+        
+    <filenameentry moniker="favicon">
+      <filename>
+        C:/Users/RAM/Desktop/청룡 고장코드/KTX_-_770_TS/contents/assets/images/ktx아이콘.webp
+      </filename>
+    </filenameentry>
+    
+  </filenamemap>
+</ppfml>

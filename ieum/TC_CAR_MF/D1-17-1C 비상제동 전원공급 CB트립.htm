@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script src="../../gate-check.js" data-root="../../index.html"></script>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="1.0_5"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/emu260/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+<meta charset="UTF-8"/>
+<title>D1-17-1C: 비상제동 전원공급 CB트립</title>
+<meta name="rh-index-keywords" content="D1-17-1C"/></head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="KTX-이음 고장코드">
+        <span>KTX-이음 고장코드</span>
+      </div>
+      <div class="gotohome" title="이 페이지의 전체 내용을 보려면 여기를 클릭">
+        <a href="#" onclick="rh._.goToFullLayout()">이 페이지의 전체 내용을 보려면 여기를 클릭</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+
+
+<p>1.12. D1-17-1C: 비상제동 전원공급 CB트립<br/>1.12.1. 회로도</p>
+<p><br/>1.12.2. 블록 다이아그램</p>
+<p><br/>1.12.3. 고장검지 로직<br/>D1-17-1C = 1 if SB_KEY_ON * /IC_CBEB01 * T1 = 1<br/>1) SB_KEY_ON(1) : 주제어 운전실<br/>2) IC_CBEB01(1) : : 비상제동제어회로 전원공급 CB 정상<br/>3) T1 : 1초 지연</p>
+<p>1.12.4. 검지원칙<br/>SB가 투입된 부수제어차에서 차량의 비상제동 회로의 전원공급 회로차단기(CB-EB-01)가 트립되고, 이에 의해 비상제동이 체결된 경우 CCU는 &quot;비상제동 전원공급 CB 트립&quot; 고장을 검지한다.</p>
+<p>1.12.5. 고장의 결과<br/>1) 부수제어차에 해당 고장이 발생 시 D1-17-1C 코드가 저장된다.<br/>2) &quot;비상제동 전원공급 CB 트립&quot; 메시지 현지 - DU2<br/>3) &quot;비상제동 체결&quot; 점등 - DU1<br/>4) &quot;CB CUT 표시등&quot; 점등 - DU2<br/>5) 발생 위치 : TC1 ~ TC2 (중련 편성 시 TC1, TC2, TC3, TC4)</p>
+<p>1.12.6. 진단<br/>1) 비상제동 회로차단기 CB-EB-01이 트립되어 있는가 확인한다.<br/>2) BL 및 ABL이 중립 또는 B 위치에서 SW-EBIS-01을 ISO 위치로 하여 비상제동이 완해 되는지 확인한다.</p>
+<p>1.12.7. 고장수리 및 시험<br/>1) 비상제동 체결 및 완해하여 &quot;비상제동 체결&quot; 램프(DU1)가 소등되는지 확인한다.<br/>2) 수리 후 동일고장 발생여부를 확인한다.</p>
+
+
+
+
+<p style="font-size:70%; text-align: center; color:blue;">수도권철도차량정비단 품질안전처 신뢰성관리부</p>
+
+
+
+
+</body></html>
